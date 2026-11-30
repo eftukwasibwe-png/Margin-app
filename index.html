@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#142f8c">
+<meta name="description" content="Small news from far away. Every story real, reported and linked.">
+<title>The Margin</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,700&family=Public+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a wire desk for the world's small news: curious, precise, warm.
+   IDEA: airmail. Each story arrives as a dispatch; the lead comes in a striped envelope.
+   PICTURE: a large SVG postmark struck with the lead story's place and date.
+   COLOUR and TYPE: white paper, airmail blue #142f8c, signal red #d7263d; night is deep blue paper. Newsreader + Public Sans.
+   LAYOUT: app bar, envelope lead, filters, dispatch cards; on phones a bottom tab bar like a native app. */
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0b1130);--ink:light-dark(#0f1733,#eef1ff);--soft:light-dark(#4a5375,#aeb6d8);
+--blue:light-dark(#142f8c,#8fa7ff);--red:light-dark(#d7263d,#ff6b7d);--line:light-dark(#dfe3f0,#263066);
+--card:light-dark(#f5f7fd,#121a45);--chip:light-dark(#eaeefb,#1a2459);--bar:light-dark(#142f8c,#1b2a78)}
+*{box-sizing:border-box;min-width:0;-webkit-tap-highlight-color:transparent}
+html{scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Public Sans",system-ui,sans-serif;overflow-x:clip;padding-bottom:env(safe-area-inset-bottom)}
+.band{padding:clamp(18px,3.4vw,48px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+h1,h2,h3{font-family:Newsreader,Georgia,serif;font-weight:700;line-height:1.08;text-wrap:balance;margin:0}
+a{color:var(--blue)}
+button,select,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.mast{background:var(--bar);color:#fff;padding:calc(14px + env(safe-area-inset-top)) max(5vw,16px) 14px;position:sticky;top:0;z-index:5}
+.mast .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:10px 20px;justify-content:space-between}
+.mast h1{font-size:clamp(28px,5vw,44px);color:#fff}
+.mast p{margin:0;opacity:.85;font-size:14px}
+.nav{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.nav button,.nav select{min-height:44px;border-radius:10px;border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.1);color:#fff;padding:0 12px;cursor:pointer}
+.nav select option{color:#0f1733}
+.nav button[aria-pressed=true]{background:#fff;color:#142f8c;font-weight:700}
+.nav button:disabled{opacity:.4;cursor:default}
+.env{border-radius:14px;padding:12px;background:repeating-linear-gradient(-45deg,var(--red) 0 22px,var(--bg) 22px 32px,var(--blue) 32px 54px,var(--bg) 54px 64px)}
+.env-in{background:var(--bg);border-radius:8px;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(16px,3vw,40px);padding:clamp(20px,3.5vw,44px);align-items:center}
+.place{font-weight:700;color:var(--red);font-size:15px;margin:0 0 10px}
+.env h2{font-size:clamp(28px,4.2vw,50px)}
+.env .sum{font-size:17px;margin:16px 0 10px;max-width:62ch}
+.why{color:var(--soft);font-size:15px;margin:0 0 16px;max-width:62ch}
+.why b{color:var(--ink)}
+.pm{width:100%;aspect-ratio:1.25;display:block}
+.acts{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.btn{min-height:44px;display:inline-flex;align-items:center;gap:8px;padding:0 14px;border-radius:10px;border:1.5px solid var(--blue);background:transparent;color:var(--blue);font-weight:600;text-decoration:none;cursor:pointer;font-size:15px}
+.btn.solid{background:var(--blue);color:var(--bg)}
+.btn[aria-pressed=true]{background:var(--red);border-color:var(--red);color:#fff}
+.note{margin:18px 0 0;font-size:15px;color:var(--soft)}
+.filters{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;padding-bottom:6px;border-bottom:1px solid var(--line)}
+.chips{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;max-width:100%}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:none;min-height:44px;padding:0 14px;border-radius:999px;border:0;background:var(--chip);cursor:pointer;font-size:15px}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);font-weight:600}
+.search{flex:1 1 220px;min-height:44px;border-radius:10px;border:1.5px solid var(--line);background:var(--bg);padding:0 14px;font-size:16px}
+.count{color:var(--soft);font-size:15px;margin:14px 0 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:18px;margin-top:16px}
+.card{background:var(--card);border-radius:12px;padding:20px;display:flex;flex-direction:column;gap:10px;border-top:4px solid var(--blue)}
+.card:nth-child(3n+2){border-top-color:var(--red)}
+.meta{display:flex;justify-content:space-between;gap:10px;font-size:14px;color:var(--soft);flex-wrap:wrap}
+.meta .pl{color:var(--ink);font-weight:700}
+.card h3{font-size:23px}
+.card p{margin:0}
+.card .why{margin:0}
+.card .acts{margin-top:auto;padding-top:6px}
+.card .acts .src{flex:1 1 auto}
+.obs{display:inline-flex;gap:3px;align-items:center;white-space:nowrap}
+.obs i{width:8px;height:8px;border-radius:2px;background:var(--line)}
+.obs i.on{background:var(--red)}
+.msg{padding:40px 0;font-size:17px;color:var(--soft);max-width:60ch}
+.msg h2{color:var(--ink);font-size:32px;margin-bottom:10px}
+.install{display:none;background:var(--chip);border-radius:12px;padding:14px 16px;margin-bottom:18px;align-items:center;gap:12px;flex-wrap:wrap;justify-content:space-between}
+.install.show{display:flex}
+.foot{background:var(--chip)}
+.foot .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:24px}
+.foot h3{font-size:22px;margin-bottom:6px}
+.foot p{margin:0;color:var(--soft);font-size:15px}
+.tabs{display:none}
+.toast{position:fixed;left:50%;bottom:calc(84px + env(safe-area-inset-bottom));transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 18px;border-radius:10px;font-size:15px;opacity:0;transition:opacity .25s;pointer-events:none;z-index:9}
+.toast.show{opacity:1}
+@media(max-width:760px){
+  .env-in{grid-template-columns:1fr}.pm{max-width:300px;margin:0 auto;order:-1}
+  .mast .nav .tabbtn{display:none}
+  .mast p{display:none}
+  .tabs{display:grid;grid-template-columns:1fr 1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:6;background:var(--bg);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom)}
+  .tabs button{min-height:60px;border:0;background:none;font-size:13px;font-weight:600;color:var(--soft);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;cursor:pointer}
+  .tabs button svg{width:24px;height:24px}
+  .tabs button[aria-pressed=true]{color:var(--red)}
+  body{padding-bottom:calc(64px + env(safe-area-inset-bottom))}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+@media(prefers-reduced-motion:no-preference){.pm .waves{animation:ink 1.2s ease-out both}@keyframes ink{from{opacity:0;transform:translateX(18px)}to{opacity:1;transform:none}}}
+</style>
+</head>
+<body>
+<header class="mast">
+  <div class="wrap">
+    <div>
+      <h1>The Margin</h1>
+      <p>Small news from far away. Every story real, reported and linked.</p>
+    </div>
+    <nav class="nav" aria-label="Editions">
+      <button id="prev" type="button" aria-label="Older edition">‹</button>
+      <select id="pick" aria-label="Choose edition"></select>
+      <button id="next" type="button" aria-label="Newer edition">›</button>
+      <button class="tabbtn" id="tabToday" type="button" aria-pressed="true">Edition</button>
+      <button class="tabbtn" id="tabSaved" type="button" aria-pressed="false">Saved</button>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="band" id="leadBand">
+    <div class="wrap">
+      <div class="install" id="install"><span>Add The Margin to your home screen for a new edition every morning.</span><button class="btn solid" id="installBtn" type="button">Install app</button></div>
+      <div id="lead"><div class="msg"><h2>Sorting the post…</h2>Fetching today's dispatches.</div></div>
+    </div>
+  </section>
+  <section class="band" id="listBand" style="padding-top:0">
+    <div class="wrap">
+      <div class="filters">
+        <div class="chips" id="regions" aria-label="Region"></div>
+        <div class="chips" id="cats" aria-label="Category"></div>
+        <input class="search" id="q" type="search" placeholder="Search places, stories, sources" aria-label="Search stories">
+      </div>
+      <p class="count" id="count"></p>
+      <div class="grid" id="grid"></div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot band">
+  <div class="wrap">
+    <div><h3>How the agent works</h3><p>Every morning a Claude agent searches regional papers, wire bulletins and science releases in several languages for stories that were reported but barely travelled, and files 10–12 of them as a new edition.</p></div>
+    <div><h3>What gets in</h3><p>Real, recent, checkable stories a curious person would retell at dinner. Every dispatch links to its original source. No satire, no tragedy-as-entertainment, no front-page news.</p></div>
+    <div><h3>Obscurity score</h3><p>The red squares rate how little a story was covered: one is "a few outlets picked it up", five is "only the local paper had it".</p><p id="ran" style="margin-top:8px"></p></div>
+  </div>
+</footer>
+
+<nav class="tabs" aria-label="Sections">
+  <button type="button" id="tTop" aria-pressed="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>Edition</button>
+  <button type="button" id="tSaved" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg>Saved</button>
+  <button type="button" id="tRefresh"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 12a8 8 0 1 1-2.3-5.7M20 4v5h-5"/></svg>Refresh</button>
+</nav>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+{
+const $ = s => document.querySelector(s);
+const esc = v => String(v ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const safeUrl = u => typeof u === 'string' && /^https:\/\//i.test(u) ? u : '';
+const fmtDate = (d, opts) => { const t = new Date(d + 'T12:00:00Z'); return isNaN(t) ? esc(d) : t.toLocaleDateString('en-GB', opts || {day:'numeric', month:'long', year:'numeric', timeZone:'UTC'}); };
+const REGIONS = ['All regions','Africa','Americas','Asia','Europe','Middle East','Oceania'];
+const store = { get(k, d){ try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } }, set(k, v){ try { localStorage.setItem(k, JSON.stringify(v)); } catch {} } };
+
+let index = [], cache = {}, cur = null, view = 'today', region = 'All regions', cat = 'All', query = '';
+let saved = store.get('margin.saved', {});
+
+const toast = t => { const el = $('#toast'); el.textContent = t; el.classList.add('show'); clearTimeout(toast.h); toast.h = setTimeout(() => el.classList.remove('show'), 2200); };
+const storiesOf = e => (Array.isArray(e?.stories) ? e.stories : []).filter(s => s && s.headline);
+const keyOf = (s, e) => String(s.id || s.headline).slice(0, 80) + '@' + (e?.date || s.date || '');
+
+function obs(n){ n = Math.max(0, Math.min(5, Number(n) || 0)); let h = '<span class="obs" aria-label="Obscurity ' + n + ' of 5">'; for (let i = 1; i <= 5; i++) h += '<i class="' + (i <= n ? 'on' : '') + '"></i>'; return h + '</span>'; }
+
+function postmark(s, e){
+  const place = esc((s.place || s.country || 'Somewhere').slice(0, 34));
+  const country = esc((s.country || '').slice(0, 24));
+  const d = fmtDate(s.date || e?.date || '', {day:'numeric', month:'short', year:'numeric', timeZone:'UTC'});
+  return `<svg class="pm" viewBox="0 0 400 320" role="img" aria-label="Postmark: ${place}, ${country}, ${d}">
+  <defs><path id="arcT" d="M 42 160 A 108 108 0 0 1 258 160"/><path id="arcB" d="M 28 160 A 122 122 0 0 0 272 160"/></defs>
+  <g class="waves" fill="none" stroke="var(--blue)" stroke-width="6" stroke-linecap="round" opacity=".85">
+    ${[0,1,2,3,4].map(i => `<path d="M 262 ${108 + i*26} q 17 -12 34 0 t 34 0 t 34 0 t 34 0"/>`).join('')}
+  </g>
+  <circle cx="150" cy="160" r="132" fill="var(--bg)" stroke="var(--blue)" stroke-width="7"/>
+  <circle cx="150" cy="160" r="84" fill="none" stroke="var(--blue)" stroke-width="3"/>
+  <text font-family="Public Sans,sans-serif" font-weight="700" font-size="21" fill="var(--blue)" letter-spacing="1"><textPath href="#arcT" startOffset="50%" text-anchor="middle">${place}</textPath></text>
+  <text font-family="Public Sans,sans-serif" font-weight="600" font-size="17" fill="var(--blue)"><textPath href="#arcB" startOffset="50%" text-anchor="middle">${country}</textPath></text>
+  <text x="150" y="152" text-anchor="middle" font-family="Newsreader,serif" font-weight="700" font-size="30" fill="var(--red)">${esc(d.split(' ').slice(0,2).join(' '))}</text>
+  <text x="150" y="184" text-anchor="middle" font-family="Public Sans,sans-serif" font-weight="600" font-size="20" fill="var(--blue)">${esc(d.split(' ').slice(2).join(' '))}</text>
+  </svg>`;
+}
+
+const sourceLink = s => { const u = safeUrl(s.url); return u ? `<a class="btn src" href="${esc(u)}" target="_blank" rel="noopener">Read at ${esc(s.source || 'source')} ↗</a>` : `<span class="why">${esc(s.source || 'Source not given')}</span>`; };
+const saveBtn = k => { const on = !!saved[k]; return `<button class="btn" type="button" data-save="${esc(k)}" aria-pressed="${on}" aria-label="${on ? 'Remove from saved' : 'Save story'}">${on ? '★' : '☆'}</button>`; };
+const shareBtn = k => `<button class="btn" type="button" data-share="${esc(k)}" aria-label="Share story">Share</button>`;
+const pickLead = list => list.find(s => s.lead) || [...list].sort((a,b) => (b.obscurity||0) - (a.obscurity||0))[0];
+
+function renderLead(){
+  const el = $('#lead');
+  if (view === 'saved'){ const n = Object.keys(saved).length; el.innerHTML = `<div class="msg"><h2>Your saved dispatches</h2>${n ? n + ' stor' + (n === 1 ? 'y' : 'ies') + ' kept on this phone.' : 'Nothing saved yet. Tap ☆ on any story to keep it here.'}</div>`; return; }
+  if (!cur) return;
+  const list = storiesOf(cur), s = pickLead(list);
+  if (!s){ el.innerHTML = `<div class="msg"><h2>This edition is empty</h2>The agent filed no stories for ${fmtDate(cur.date)}.</div>`; return; }
+  const k = keyOf(s, cur);
+  el.innerHTML = `<div class="env"><div class="env-in">
+    <div>
+      <p class="place">${esc(s.place)}${s.country ? ', ' + esc(s.country) : ''} · ${esc(s.category || '')}</p>
+      <h2>${esc(s.headline)}</h2>
+      <p class="sum">${esc(s.summary)}</p>
+      ${s.why ? `<p class="why"><b>Why it's here:</b> ${esc(s.why)}</p>` : ''}
+      <div class="acts">${sourceLink(s)}${saveBtn(k)}${shareBtn(k)}</div>
+    </div>
+    ${postmark(s, cur)}
+  </div></div>
+  ${cur.note ? `<p class="note">${esc(cur.note)}</p>` : ''}`;
+}
+
+function card(s, e){
+  const k = keyOf(s, e);
+  return `<article class="card">
+    <div class="meta"><span><span class="pl">${esc(s.place)}</span>${s.country ? ', ' + esc(s.country) : ''}</span>${obs(s.obscurity)}</div>
+    <div class="meta"><span>${esc(s.category || '')}${s.region ? ' · ' + esc(s.region) : ''}</span><span>${s.date ? fmtDate(s.date, {day:'numeric', month:'short', timeZone:'UTC'}) : ''}</span></div>
+    <h3>${esc(s.headline)}</h3>
+    <p>${esc(s.summary)}</p>
+    ${s.why ? `<p class="why"><b>Why it's here:</b> ${esc(s.why)}</p>` : ''}
+    <div class="acts">${sourceLink(s)}${saveBtn(k)}${shareBtn(k)}</div>
+  </article>`;
+}
+
+function pool(){
+  if (view === 'saved') return Object.values(saved).sort((a,b) => (b.savedAt||'').localeCompare(a.savedAt||'')).map(v => ({s: v.story || {}, e: {date: v.edition}})).filter(x => x.s.headline);
+  if (!cur) return [];
+  const list = storiesOf(cur), lead = pickLead(list);
+  return list.filter(s => s !== lead).map(s => ({s, e: cur}));
+}
+
+function renderChips(){
+  const src = view === 'saved' ? pool() : storiesOf(cur).map(s => ({s}));
+  const cats = ['All', ...new Set(src.map(x => x.s.category).filter(Boolean))];
+  if (!cats.includes(cat)) cat = 'All';
+  $('#regions').innerHTML = REGIONS.map(r => `<button class="chip" type="button" data-region="${esc(r)}" aria-pressed="${r === region}">${esc(r)}</button>`).join('');
+  $('#cats').innerHTML = cats.map(c => `<button class="chip" type="button" data-cat="${esc(c)}" aria-pressed="${c === cat}">${esc(c === 'All' ? 'All topics' : c)}</button>`).join('');
+}
+
+function renderGrid(){
+  const q = query.trim().toLowerCase();
+  const items = pool().filter(({s}) => (region === 'All regions' || s.region === region) && (cat === 'All' || s.category === cat) &&
+    (!q || [s.headline, s.summary, s.place, s.country, s.source, s.why].join(' ').toLowerCase().includes(q)));
+  $('#grid').innerHTML = items.map(({s, e}) => card(s, e)).join('');
+  const filtered = region !== 'All regions' || cat !== 'All' || q;
+  $('#count').textContent = items.length ? items.length + (view === 'saved' ? ' saved' : ' more dispatches') + (filtered ? ' match' : '') : (view === 'saved' && !Object.keys(saved).length ? '' : 'Nothing matches those filters.');
+}
+
+function renderNav(){
+  const pick = $('#pick');
+  pick.innerHTML = index.map(e => `<option value="${esc(e.date)}">${fmtDate(e.date, {weekday:'short', day:'numeric', month:'short', timeZone:'UTC'})}</option>`).join('') || '<option>No editions yet</option>';
+  if (cur) pick.value = cur.date;
+  const i = cur ? index.findIndex(e => e.date === cur.date) : -1;
+  $('#prev').disabled = view === 'saved' || i < 0 || i >= index.length - 1;
+  $('#next').disabled = view === 'saved' || i <= 0;
+  pick.disabled = view === 'saved' || !index.length;
+  for (const [a, b] of [['#tabToday', '#tTop'], ['#tabSaved', '#tSaved']]){ const on = (a === '#tabSaved') === (view === 'saved'); $(a).setAttribute('aria-pressed', on); $(b).setAttribute('aria-pressed', on); }
+  const latest = cache[index[0]?.date];
+  $('#ran').textContent = latest?.generatedAt ? 'Latest edition filed ' + new Date(latest.generatedAt).toLocaleString('en-GB', {dateStyle:'medium', timeStyle:'short'}) + '.' : '';
+}
+
+function render(){ renderNav(); renderLead(); renderChips(); renderGrid(); }
+function msg(t, b){ $('#lead').innerHTML = `<div class="msg"><h2>${esc(t)}</h2>${esc(b)}</div>`; }
+
+async function getJSON(path){ const r = await fetch(path, {cache: 'no-cache'}); if (!r.ok) throw new Error(r.status); const j = await r.json(); if (j && j.offline) throw new Error('offline'); return j; }
+
+async function loadEdition(date){
+  if (!cache[date]){ try { cache[date] = await getJSON('editions/' + encodeURIComponent(date) + '.json'); } catch { toast("Couldn't load that edition. You may be offline."); return false; } }
+  cur = cache[date]; return true;
+}
+
+async function route(){
+  const h = location.hash.slice(1);
+  if (h === 'saved'){ view = 'saved'; render(); return; }
+  view = 'today';
+  const m = h.match(/^e-(\d{4}-\d{2}-\d{2})$/);
+  const want = (m && index.find(e => e.date === m[1])?.date) || cur?.date || index[0]?.date;
+  if (!want){ render(); return; }
+  if (await loadEdition(want)) render();
+}
+const go = h => { if (location.hash.slice(1) === h) route(); else location.hash = h; };
+
+async function refresh(manual){
+  try {
+    const j = await getJSON('editions/index.json');
+    const list = (Array.isArray(j.editions) ? j.editions : []).filter(e => /^\d{4}-\d{2}-\d{2}$/.test(e?.date)).sort((a,b) => b.date.localeCompare(a.date));
+    const newer = list[0] && index[0] && list[0].date !== index[0].date;
+    index = list;
+    if (!index.length){ msg('No edition yet', "The agent hasn't filed its first edition. It runs every morning; check back after breakfast."); renderNav(); return; }
+    if (newer || manual) { delete cache[index[0].date]; if (view !== 'saved') cur = null; }
+    if (manual) toast(newer ? 'New edition arrived' : "You're up to date");
+    await route();
+  } catch {
+    msg('The post is running late', "Couldn't reach the dispatches and nothing is saved on this phone yet. Check your connection and tap Refresh.");
+  }
+}
+
+function findStory(k){
+  for (const e of Object.values(cache)) for (const s of storiesOf(e)) if (keyOf(s, e) === k) return {s, e};
+  return saved[k] ? {s: saved[k].story, e: {date: saved[k].edition}} : null;
+}
+
+document.addEventListener('click', async ev => {
+  const t = ev.target.closest('button'); if (!t) return;
+  if (t.dataset.region){ region = t.dataset.region; renderChips(); renderGrid(); }
+  else if (t.dataset.cat){ cat = t.dataset.cat; renderChips(); renderGrid(); }
+  else if (t.dataset.save != null){
+    const k = t.dataset.save, next = {...saved};
+    if (next[k]) delete next[k]; else { const f = findStory(k); if (!f) return; next[k] = {story: f.s, edition: f.e.date || '', savedAt: new Date().toISOString()}; toast('Saved'); }
+    saved = next; store.set('margin.saved', saved); render();
+  }
+  else if (t.dataset.share != null){
+    const f = findStory(t.dataset.share); if (!f) return;
+    const text = f.s.headline + ' (' + [f.s.place, f.s.country].filter(Boolean).join(', ') + ') via The Margin';
+    const url = safeUrl(f.s.url) || location.href;
+    try { if (navigator.share) await navigator.share({title: f.s.headline, text, url}); else { await navigator.clipboard.writeText(text + '\n' + url); toast('Link copied'); } } catch {}
+  }
+});
+$('#prev').onclick = () => { const i = index.findIndex(e => e.date === cur?.date); if (index[i + 1]) go('e-' + index[i + 1].date); };
+$('#next').onclick = () => { const i = index.findIndex(e => e.date === cur?.date); if (i > 0) go('e-' + index[i - 1].date); };
+$('#pick').onchange = ev => go('e-' + ev.target.value);
+$('#tabToday').onclick = $('#tTop').onclick = () => { go(cur ? 'e-' + cur.date : ''); scrollTo({top: 0}); };
+$('#tabSaved').onclick = $('#tSaved').onclick = () => { go('saved'); scrollTo({top: 0}); };
+$('#tRefresh').onclick = () => refresh(true);
+$('#q').oninput = ev => { query = ev.target.value; renderGrid(); };
+window.addEventListener('hashchange', route);
+document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') refresh(false); });
+
+let deferred = null;
+window.addEventListener('beforeinstallprompt', e => { e.preventDefault(); deferred = e; $('#install').classList.add('show'); });
+$('#installBtn').onclick = async () => { if (!deferred) return; deferred.prompt(); await deferred.userChoice.catch(() => {}); deferred = null; $('#install').classList.remove('show'); };
+window.addEventListener('appinstalled', () => { $('#install').classList.remove('show'); toast('Installed. Find The Margin on your home screen.'); });
+
+if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
+refresh(false);
+}
+</script>
+</body>
+</html>
