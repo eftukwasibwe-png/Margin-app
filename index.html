@@ -11,138 +11,193 @@
 <link rel="icon" href="icons/logo.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,600;6..72,700&family=Public+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,600;0,6..72,700;1,6..72,500&family=Public+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
 <style>
-/* VOICE: quick, curious, a little playful; one surprising story at a time.
-   IDEA: a deck of flashcards. Front: the hook in one bold line on a colour that says what kind of story it is. Back: the facts, why it matters, the source.
-   PICTURE: the deck itself, full height, with the next cards peeking behind; swipe or tap to move, tap to flip.
-   COLOUR and TYPE: soft paper ground, cobalt brand #1238d6, signal red #ff4b5c, one rich colour per category; Newsreader headlines, Public Sans UI.
-   LAYOUT: brand bar, segmented progress, region chips, deck, controls. Sheets slide up for editions and about. */
+/* VOICE: a wire desk for the world's small news: curious, warm, quick.
+   IDEA: airmail. The edition arrives as a front page with the lead in an envelope; each story is a postcard you flip over to read.
+   PICTURE: the lead envelope with its postmark; then the postcard deck, striped borders, a postmark struck with place and date.
+   COLOUR and TYPE: soft paper ground, cobalt #1238d6, airmail red #e0283f and blue #1d3fb8 stripes, one colour per category; Newsreader + Public Sans.
+   LAYOUT: front page (bar, envelope lead, chips, dispatch list, Read as cards); deck (bar with back, progress, postcards, controls). */
 :root{color-scheme:light dark;
 --bg:light-dark(#eef0f7,#090d26);--ink:light-dark(#0f1733,#eef1ff);--soft:light-dark(#525b7d,#a9b2d6);
---card:light-dark(#ffffff,#141c4a);--line:light-dark(#dde1ee,#28316a);--chip:light-dark(#ffffff,#161f52);
---brand:#1238d6;--red:#ff4b5c;--shadow:0 18px 40px -18px rgba(10,20,70,.45)}
+--paper:light-dark(#fffdf8,#141c4a);--line:light-dark(#dde1ee,#28316a);--chip:light-dark(#ffffff,#161f52);
+--brand:#1238d6;--red:#e0283f;--blu:light-dark(#1d3fb8,#7f9cff);--rule:light-dark(#e6e9f3,#232c63);
+--shadow:0 18px 40px -20px rgba(10,20,70,.5);
+--stripes:repeating-linear-gradient(-45deg,#e0283f 0 14px,transparent 14px 20px,#1d3fb8 20px 34px,transparent 34px 40px)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0;-webkit-tap-highlight-color:transparent}
 html,body{height:100%}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Public Sans",system-ui,sans-serif;overflow:hidden;display:flex;flex-direction:column;
-  padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom)}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Public Sans",system-ui,sans-serif;padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom)}
+body.deckmode{overflow:hidden;display:flex;flex-direction:column}
 button{font:inherit;color:inherit;cursor:pointer}
 :focus-visible{outline:3px solid var(--red);outline-offset:2px}
 h2,h3{font-family:Newsreader,Georgia,serif;margin:0;line-height:1.08;text-wrap:balance}
-.top{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px max(4vw,14px) 6px;max-width:760px;width:100%;margin:0 auto}
-.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:19px;white-space:nowrap;letter-spacing:-.01em;border:0;background:none;padding:0;min-height:44px}
+[hidden]{display:none!important}
+.wrap{max-width:760px;margin:0 auto;padding:0 max(4vw,14px);width:100%}
+.top{position:sticky;top:0;z-index:5;background:var(--bg)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:10px;padding-top:12px;padding-bottom:8px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:19px;letter-spacing:-.01em;border:0;background:none;padding:0;min-height:44px;white-space:nowrap}
 .brand svg{width:36px;height:36px;border-radius:10px;flex:none}
+.back{display:flex;align-items:center;gap:6px;font-weight:700;font-size:16px;border:0;background:none;min-height:44px;padding:0 6px 0 0;white-space:nowrap}
+.back svg{width:22px;height:22px}
 .tools{display:flex;gap:8px;align-items:center}
 .pill,.ic{white-space:nowrap;min-height:44px;border-radius:999px;border:1px solid var(--line);background:var(--chip);padding:0 14px;font-weight:700;font-size:15px;display:inline-flex;align-items:center;gap:6px}
 .ic{width:44px;padding:0;justify-content:center}
 .ic[aria-pressed=true]{background:var(--red);border-color:var(--red);color:#fff}
 .ic svg,.pill svg{width:20px;height:20px}
-.prog{display:flex;gap:4px;padding:4px max(4vw,14px) 0;max-width:760px;width:100%;margin:0 auto}
-.prog i{flex:1;height:4px;border-radius:4px;background:var(--line);transition:background .25s}
-.prog i.done{background:var(--ink)}.prog i.on{background:var(--red)}
-.chips{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding:10px max(4vw,14px) 4px;max-width:760px;width:100%;margin:0 auto}
+.env{border-radius:18px;padding:10px;background:var(--stripes),var(--paper);box-shadow:var(--shadow);border:0;width:100%;text-align:left;display:block;margin-top:6px}
+.env-in{background:var(--paper);border-radius:10px;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:18px;padding:22px;align-items:center}
+.kicker{font-weight:800;color:var(--red);font-size:14px;margin:0 0 8px}
+.env h2{font-size:clamp(28px,5.4vw,42px)}
+.env .sum{margin:12px 0 0;color:var(--soft);font-size:16px;max-width:60ch}
+.env .cta{margin-top:14px;display:inline-flex;align-items:center;gap:6px;font-weight:800;color:var(--blu);font-size:15px}
+.env .cta svg{width:18px;height:18px}
+.pm{width:100%;max-width:240px;aspect-ratio:1.25;display:block;justify-self:center}
+.note{color:var(--soft);margin:14px 2px 0;font-style:italic;font-family:Newsreader,Georgia,serif;font-size:17px}
+.chips{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding:18px 0 4px}
 .chips::-webkit-scrollbar{display:none}
 .chip{flex:none;min-height:38px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:var(--chip);font-size:14px;font-weight:600}
 .chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-.stage{flex:1;display:grid;place-items:center;padding:10px 14px 0;min-height:0}
+.sec{display:flex;justify-content:space-between;align-items:baseline;margin:16px 2px 6px}
+.sec h3{font-size:22px}.sec span{color:var(--soft);font-size:14px}
+.list{display:flex;flex-direction:column;gap:10px;padding-bottom:110px}
+.row{display:grid;grid-template-columns:62px minmax(0,1fr);gap:14px;align-items:center;width:100%;text-align:left;border:0;background:var(--paper);border-radius:14px;padding:12px 14px 12px 12px;box-shadow:0 4px 14px -10px rgba(10,20,70,.35)}
+.stamp{width:62px;height:72px;background:var(--c);display:grid;place-items:center;color:#fff;font:700 11px/1.15 "Public Sans",sans-serif;text-align:center;padding:6px;
+  -webkit-mask:radial-gradient(circle 3.5px at 50% 50%,transparent 95%,#000) -4px -4px/8px 8px,linear-gradient(#000,#000) 4px 4px/calc(100% - 8px) calc(100% - 8px) no-repeat;
+  mask:radial-gradient(circle 3.5px at 50% 50%,transparent 95%,#000) -4px -4px/8px 8px,linear-gradient(#000,#000) 4px 4px/calc(100% - 8px) calc(100% - 8px) no-repeat;overflow-wrap:anywhere}
+.stamp b{display:block;font:700 22px/1 Newsreader,serif;margin-bottom:3px}
+.row .m{font-size:13px;color:var(--soft);font-weight:600;display:flex;gap:8px;justify-content:space-between}
+.row h4{margin:3px 0 0;font:700 19px/1.18 Newsreader,Georgia,serif;text-wrap:balance}
+.dots{display:inline-flex;gap:3px;align-items:center;flex:none}.dots i{width:7px;height:7px;border-radius:50%;background:var(--line)}.dots i.on{background:var(--red)}
+.readbar{position:fixed;left:0;right:0;bottom:0;padding:14px 14px calc(14px + env(safe-area-inset-bottom));background:linear-gradient(to top,var(--bg) 60%,transparent);display:flex;justify-content:center;z-index:4;pointer-events:none}
+.cta-btn{pointer-events:auto;min-height:56px;padding:0 28px;border-radius:999px;border:0;background:var(--brand);color:#fff;font-weight:800;font-size:16px;display:inline-flex;gap:10px;align-items:center;box-shadow:0 12px 26px -12px rgba(18,56,214,.8)}
+.cta-btn svg{width:20px;height:20px}
+.empty{color:var(--soft);padding:24px 4px}
+.empty h2{color:var(--ink);font-size:28px;margin-bottom:6px}
+#progWrap{display:block;padding-bottom:4px}
+.prog{display:flex;gap:4px;padding:2px 0 0}
+.prog i{flex:1;height:4px;border-radius:4px;background:var(--line);transition:background .25s}
+.prog i.done{background:var(--ink)}.prog i.on{background:var(--red)}
+#deckView{flex:1;display:flex;flex-direction:column;min-height:0}
+.stage{flex:1;display:grid;place-items:center;padding:16px 14px 0;min-height:0}
 .deck{position:relative;width:min(92vw,440px);height:min(100%,620px);perspective:1600px;touch-action:pan-y}
-.card{position:absolute;inset:0;transition:transform .35s cubic-bezier(.2,.8,.2,1),opacity .35s;will-change:transform}
-.card.b1{transform:translateY(14px) scale(.95);opacity:.9}
-.card.b2{transform:translateY(28px) scale(.90);opacity:.6}
+.card{position:absolute;inset:0;transition:transform .35s cubic-bezier(.2,.8,.2,1),opacity .35s}
+.card.b1{transform:translateY(14px) scale(.95) rotate(1.2deg);opacity:.95}
+.card.b2{transform:translateY(28px) scale(.90) rotate(-1.5deg);opacity:.7}
 .card.gone{pointer-events:none}
 .inner{position:absolute;inset:0;transform-style:preserve-3d;transition:transform .5s cubic-bezier(.2,.8,.2,1)}
 .card.flipped .inner{transform:rotateY(180deg)}
-.card .back,.card.flipped .front{pointer-events:none}.card.flipped .back{pointer-events:auto}
-.face{position:absolute;inset:0;border-radius:26px;backface-visibility:hidden;-webkit-backface-visibility:hidden;box-shadow:var(--shadow);overflow:hidden;display:flex;flex-direction:column}
-.front{background:var(--c,#1238d6);color:#fff;padding:24px 24px 20px}
-.front::after{content:"";position:absolute;right:-60px;top:-60px;width:220px;height:220px;border-radius:50%;background:rgba(255,255,255,.08);pointer-events:none}
-.ftop{display:flex;justify-content:space-between;align-items:center;gap:8px;position:relative;z-index:1}
-.tag{background:rgba(255,255,255,.18);border-radius:999px;padding:5px 12px;font-size:13px;font-weight:700}
-.tag.lead{background:#fff;color:var(--c,#1238d6)}
-.dots{display:inline-flex;gap:4px;align-items:center}.dots i{width:9px;height:9px;border-radius:50%;background:rgba(255,255,255,.3)}.dots i.on{background:#fff}
-.ghost{position:relative;z-index:1;margin-top:18px;font:700 clamp(44px,13vw,64px)/.95 Newsreader,Georgia,serif;letter-spacing:-.02em;color:rgba(255,255,255,.16);overflow-wrap:anywhere;max-height:3em;overflow:hidden}
-.where{margin-top:auto;font-size:15px;font-weight:600;opacity:.92;position:relative;z-index:1}
-.where b{font-weight:800}
-.front h2{font-size:clamp(28px,7.4vw,38px);margin:10px 0 18px;position:relative;z-index:1}
-.fbot{display:flex;justify-content:space-between;align-items:center;font-size:14px;font-weight:600;opacity:.85;position:relative;z-index:1}
-.fbot .hint{white-space:nowrap;display:inline-flex;align-items:center;gap:6px}
-.back{background:var(--card);color:var(--ink);transform:rotateY(180deg);padding:22px 22px 18px}
-.back .bt{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:14px;color:var(--soft);font-weight:600}
-.back .bt .sw{width:12px;height:12px;border-radius:50%;background:var(--c);display:inline-block;margin-right:6px;vertical-align:-1px}
-.back h3{font-size:22px;margin:10px 0 8px}
-.scroll{overflow-y:auto;flex:1;margin-right:-8px;padding-right:8px}
-.sum{font-size:17px;margin:0 0 14px}
-.why{margin:0;padding:14px;border-radius:14px;background:light-dark(#f2f4fb,#1b2457);font-size:15px}
-.why b{display:block;font-size:13px;color:var(--c);filter:brightness(1.1);margin-bottom:2px}
-.acts{display:flex;gap:8px;padding-top:14px;flex-wrap:wrap}
-.btn{min-height:46px;border-radius:14px;border:1.5px solid var(--line);background:transparent;padding:0 14px;font-weight:700;font-size:15px;display:inline-flex;align-items:center;justify-content:center;gap:6px;text-decoration:none;color:var(--ink)}
-.btn.src{flex:1 1 180px;background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.card .bk,.card.flipped .fr{pointer-events:none}.card.flipped .bk{pointer-events:auto}
+.face{position:absolute;inset:0;border-radius:18px;backface-visibility:hidden;-webkit-backface-visibility:hidden;box-shadow:var(--shadow);overflow:hidden;background:var(--stripes),var(--paper)}
+.sheetin{position:absolute;inset:9px;border-radius:10px;background:var(--paper);display:flex;flex-direction:column;padding:20px 20px 16px;overflow:hidden}
+.fr .ftop{display:flex;justify-content:space-between;align-items:flex-start;gap:8px}
+.tag{background:var(--c);color:#fff;border-radius:999px;padding:5px 12px;font-size:13px;font-weight:700;white-space:nowrap}
+.tag.lead{background:var(--red)}
+.fr .pmk{width:48%;max-width:190px;transform:rotate(-8deg);margin:-8px -10px 0 0;flex:none}
+.fr .ghost{margin-top:14px;font:700 clamp(46px,13vw,66px)/.95 Newsreader,Georgia,serif;letter-spacing:-.02em;color:var(--c);opacity:.13;overflow-wrap:anywhere;max-height:2.9em;overflow:hidden}
+.fr .where{margin-top:auto;font-size:15px;font-weight:600;color:var(--soft)}
+.fr .where b{color:var(--ink);font-weight:800}
+.fr h2{font-size:clamp(26px,7vw,36px);margin:8px 0 16px}
+.fr .rule{height:4px;width:56px;border-radius:4px;background:var(--c);margin-bottom:14px}
+.fbot{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:14px;font-weight:600;color:var(--soft)}
+.fbot .hint{display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+.fbot .n{display:inline-flex;align-items:center;gap:8px;white-space:nowrap}
+.fbot svg{width:18px;height:18px}
+.bk{transform:rotateY(180deg)}
+.bk .bt{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:13px;color:var(--soft);font-weight:700}
+.bk .bt .sw{width:11px;height:11px;border-radius:50%;background:var(--c);display:inline-block;margin-right:6px;vertical-align:-1px}
+.letter{overflow-y:auto;flex:1;margin:10px -8px 0 0;padding-right:8px}
+.letter h3{font-size:21px;margin-bottom:10px}
+.letter .sum{font-size:17px;line-height:28px;margin:0 0 14px;background:repeating-linear-gradient(to bottom,transparent 0 27px,var(--rule) 27px 28px)}
+.letter .why{margin:0;font:italic 500 18px/1.4 Newsreader,Georgia,serif;color:var(--ink);border-left:3px solid var(--c);padding-left:12px}
+.letter .why small{display:block;font:700 12px "Public Sans",sans-serif;font-style:normal;color:var(--soft);margin-bottom:2px}
+.addr{border-top:1.5px dashed var(--line);margin-top:14px;padding-top:12px;display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:8px;align-items:center}
+.addr .from{font-size:13px;color:var(--soft);line-height:1.3}
+.addr .from a,.addr .from b{display:block;font-weight:800;font-size:15px;color:var(--ink);text-decoration:none;overflow-wrap:anywhere}
+.addr .from a::after{content:" ↗";color:var(--blu)}
+.btn{min-height:46px;min-width:46px;border-radius:14px;border:1.5px solid var(--line);background:transparent;padding:0 12px;display:inline-flex;align-items:center;justify-content:center;gap:6px;color:var(--ink)}
 .btn[aria-pressed=true]{background:var(--red);border-color:var(--red);color:#fff}
 .btn svg{width:18px;height:18px}
-.end .front{background:var(--brand)}
-.end h2{font-size:34px;margin:0 0 10px}
-.end p{margin:0 0 18px;opacity:.9;font-size:16px}
-.end .acts .btn{border-color:rgba(255,255,255,.4);color:#fff;flex:1 1 140px}
-.end .acts .btn.w{background:#fff;color:var(--brand);border-color:#fff}
-.controls{display:flex;justify-content:center;align-items:center;gap:14px;padding:16px 14px 18px}
+.end .sheetin{background:var(--brand);color:#fff;justify-content:flex-end}
+.end h2{font-size:32px;margin:0 0 10px}
+.end p{margin:0 0 18px;opacity:.92}
+.end .acts{display:flex;gap:8px;flex-wrap:wrap}
+.end .acts button{flex:1 1 120px;min-height:48px;border-radius:14px;border:1.5px solid rgba(255,255,255,.45);background:transparent;color:#fff;font-weight:800}
+.end .acts button.w{background:#fff;color:var(--brand);border-color:#fff}
+.end .pmk{position:absolute;top:18px;right:10px;width:160px;transform:rotate(10deg);--blu:#fff;--red:#fff;--paper:#1238d6}
+.controls{display:flex;justify-content:center;align-items:center;gap:14px;padding:18px 14px 18px}
 .round{width:56px;height:56px;border-radius:50%;border:1px solid var(--line);background:var(--chip);display:grid;place-items:center;box-shadow:0 6px 18px -10px rgba(10,20,70,.4)}
 .round svg{width:24px;height:24px}
 .round:disabled{opacity:.35;cursor:default}
-.flip{min-height:56px;padding:0 26px;border-radius:999px;border:0;background:var(--ink);color:var(--bg);font-weight:800;font-size:16px;display:inline-flex;gap:8px;align-items:center}
+.flip{min-height:56px;padding:0 26px;border-radius:999px;border:0;background:var(--ink);color:var(--bg);font-weight:800;font-size:16px;display:inline-flex;gap:8px;align-items:center;white-space:nowrap}
 .flip svg{width:20px;height:20px}
-.msg{position:absolute;inset:0;display:grid;place-items:center;text-align:center;color:var(--soft);padding:20px}
-.msg h2{color:var(--ink);font-size:28px;margin-bottom:8px}
+.flip:disabled{opacity:.35}
+.kbd{display:none;text-align:center;color:var(--soft);font-size:13px;padding-bottom:12px}
+@media(min-width:900px) and (hover:hover){.kbd{display:block}}
 .veil{position:fixed;inset:0;background:rgba(5,10,35,.45);opacity:0;pointer-events:none;transition:opacity .25s;z-index:10}
 .veil.show{opacity:1;pointer-events:auto}
-.sheet{position:fixed;left:0;right:0;bottom:0;max-width:560px;margin:0 auto;background:var(--card);border-radius:24px 24px 0 0;padding:10px 20px calc(24px + env(safe-area-inset-bottom));transform:translateY(105%);transition:transform .3s cubic-bezier(.2,.8,.2,1);z-index:11;max-height:80vh;overflow-y:auto}
+.sheet{position:fixed;left:0;right:0;bottom:0;max-width:560px;margin:0 auto;background:var(--paper);border-radius:24px 24px 0 0;padding:10px 20px calc(24px + env(safe-area-inset-bottom));transform:translateY(105%);transition:transform .3s cubic-bezier(.2,.8,.2,1);z-index:11;max-height:80vh;overflow-y:auto}
 .sheet.show{transform:none}
 .sheet .grab{width:40px;height:5px;border-radius:5px;background:var(--line);margin:0 auto 14px}
 .sheet h3{font-size:24px;margin-bottom:10px}
 .sheet p{color:var(--soft);margin:0 0 12px}
+.sheet p b{color:var(--ink)}
 .ed{display:flex;gap:12px;align-items:flex-start;width:100%;text-align:left;border:0;border-top:1px solid var(--line);background:none;padding:14px 2px}
 .ed:first-of-type{border-top:0}
 .ed .d{font-weight:800;min-width:96px;white-space:nowrap}
 .ed .l{color:var(--soft);font-size:15px}
 .ed[aria-current=true] .d{color:var(--red)}
-.toast{position:fixed;left:50%;bottom:calc(100px + env(safe-area-inset-bottom));transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 18px;border-radius:12px;font-size:15px;font-weight:600;opacity:0;transition:opacity .25s;pointer-events:none;z-index:12}
+.toast{position:fixed;left:50%;bottom:calc(100px + env(safe-area-inset-bottom));transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 18px;border-radius:12px;font-size:15px;font-weight:600;opacity:0;transition:opacity .25s;pointer-events:none;z-index:12;white-space:nowrap}
 .toast.show{opacity:1}
-.kbd{display:none;text-align:center;color:var(--soft);font-size:13px;padding-bottom:12px}
-@media(min-width:900px) and (hover:hover){.kbd{display:block}}
-@media(max-width:380px){.brand span{font-size:17px}.pill{padding:0 10px}}
-@media(max-height:640px){.ghost{display:none}.chips{padding-top:6px}.front h2{font-size:26px}.controls{padding:10px 14px 12px}.round{width:48px;height:48px}.flip{min-height:48px}}
+@media(max-width:560px){.env-in{grid-template-columns:1fr;padding:18px}.pm{max-width:190px;order:-1;margin-bottom:-6px}}
+@media(max-width:380px){.brand span{font-size:17px}.pill{padding:0 10px}.fbot .hint span{display:none}}
+@media(max-height:660px){.fr .ghost{display:none}.fr h2{font-size:24px;margin-bottom:10px}.fr .pmk{width:36%}.controls{padding:10px 14px 12px}.round{width:48px;height:48px}.flip{min-height:48px}}
 @media(prefers-reduced-motion:reduce){.card,.inner,.sheet,.veil{transition:none!important}}
+@media(prefers-reduced-motion:no-preference){.env .pm .waves{animation:ink 1.2s ease-out both}@keyframes ink{from{opacity:0;transform:translateX(18px)}to{opacity:1;transform:none}}}
 </style>
 </head>
 <body>
 <header class="top">
-  <button class="brand" id="home" type="button" aria-label="The Margin, back to latest edition">
-    <svg viewBox="0 0 512 512" aria-hidden="true"><rect width="512" height="512" fill="#1238d6"/><g fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="44"><path d="M150 350V230a50 50 0 0 1 100 0v120"/><path d="M250 230a50 50 0 0 1 100 0v120"/></g><circle cx="372" cy="172" r="26" fill="#ff4b5c"/></svg>
-    <span>The Margin</span>
-  </button>
-  <div class="tools">
-    <button class="pill" id="dateBtn" type="button" aria-haspopup="dialog"><span id="dateLbl">Today</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M6 9l6 6 6-6"/></svg></button>
-    <button class="ic" id="savedBtn" type="button" aria-pressed="false" aria-label="Saved stories"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button>
-    <button class="ic" id="infoBtn" type="button" aria-label="About The Margin"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></svg></button>
+  <div class="wrap">
+    <button class="brand" id="home" type="button" aria-label="The Margin front page">
+      <svg viewBox="0 0 512 512" aria-hidden="true"><rect width="512" height="512" fill="#1238d6"/><g fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="44"><path d="M150 350V230a50 50 0 0 1 100 0v120"/><path d="M250 230a50 50 0 0 1 100 0v120"/></g><circle cx="372" cy="172" r="26" fill="#ff4b5c"/></svg>
+      <span>The Margin</span>
+    </button>
+    <button class="back" id="backBtn" type="button" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M15 5l-7 7 7 7"/></svg><span id="backLbl">Front page</span></button>
+    <div class="tools">
+      <button class="pill" id="dateBtn" type="button" aria-haspopup="dialog"><span id="dateLbl">Today</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M6 9l6 6 6-6"/></svg></button>
+      <button class="ic" id="savedBtn" type="button" aria-pressed="false" aria-label="Saved stories"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button>
+      <button class="ic" id="infoBtn" type="button" aria-label="About The Margin"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></svg></button>
+    </div>
   </div>
+  <div class="wrap" id="progWrap" hidden><div class="prog" id="prog" aria-hidden="true"></div></div>
 </header>
-<div class="prog" id="prog" aria-hidden="true"></div>
-<div class="chips" id="chips" role="toolbar" aria-label="Filter by region"></div>
-<main class="stage"><div class="deck" id="deck" aria-live="polite"><div class="msg"><div><h2>Sorting the post…</h2>Fetching today's dispatches.</div></div></div></main>
-<nav class="controls" aria-label="Cards">
-  <button class="round" id="prevBtn" type="button" aria-label="Previous story"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M15 5l-7 7 7 7"/></svg></button>
-  <button class="flip" id="flipBtn" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M4 12a8 8 0 0 1 14-5.3M20 12a8 8 0 0 1-14 5.3M18 3v4h-4M6 21v-4h4"/></svg><span id="flipLbl">Read story</span></button>
-  <button class="round" id="nextBtn" type="button" aria-label="Next story"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M9 5l7 7-7 7"/></svg></button>
-</nav>
-<div class="kbd">← → to move · Space to flip · S to save</div>
+
+<main id="front" class="wrap">
+  <div id="leadSlot"><div class="empty"><h2>Sorting the post…</h2>Fetching today's dispatches.</div></div>
+  <div class="chips" id="chips" role="toolbar" aria-label="Filter by region"></div>
+  <div class="sec"><h3 id="secT">More dispatches</h3><span id="secN"></span></div>
+  <div class="list" id="list"></div>
+  <div class="readbar" id="readbar"><button class="cta-btn" id="readAll" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="4" y="6" width="14" height="14" rx="2"/><path d="M8 3h12v14"/></svg>Read as postcards</button></div>
+</main>
+
+<section id="deckView" hidden>
+  <div class="stage"><div class="deck" id="deck" aria-live="polite"></div></div>
+  <nav class="controls" aria-label="Postcards">
+    <button class="round" id="prevBtn" type="button" aria-label="Previous story"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M15 5l-7 7 7 7"/></svg></button>
+    <button class="flip" id="flipBtn" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M4 12a8 8 0 0 1 14-5.3M20 12a8 8 0 0 1-14 5.3M18 3v4h-4M6 21v-4h4"/></svg><span id="flipLbl">Turn over</span></button>
+    <button class="round" id="nextBtn" type="button" aria-label="Next story"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M9 5l7 7-7 7"/></svg></button>
+  </nav>
+  <div class="kbd">← → to move · Space to turn over · S to save · Esc for the front page</div>
+</section>
 
 <div class="veil" id="veil"></div>
 <section class="sheet" id="edSheet" role="dialog" aria-modal="true" aria-labelledby="edT"><div class="grab"></div><h3 id="edT">Editions</h3><div id="edList"></div></section>
 <section class="sheet" id="aboutSheet" role="dialog" aria-modal="true" aria-labelledby="abT"><div class="grab"></div>
   <h3 id="abT">About The Margin</h3>
   <p>Small news from far away. Every morning a Claude agent searches regional papers, wire bulletins and science releases in several languages for stories that were reported but barely travelled, and files 10–12 of them as a new edition.</p>
-  <p><b style="color:var(--ink)">How to read:</b> swipe or tap the arrows to move between cards, tap a card to flip it for the full story, its source and why it's here.</p>
-  <p><b style="color:var(--ink)">Obscurity dots:</b> one means a few outlets picked it up; five means only the local paper had it.</p>
+  <p><b>How to read:</b> skim the front page, or tap any story to read it as a postcard. Swipe or use the arrows to move between postcards; tap one to turn it over for the full story and its source.</p>
+  <p><b>Obscurity dots:</b> one means a few outlets picked it up; five means only the local paper had it.</p>
   <p>Real, recent, checkable. No satire, no tragedy-as-entertainment, no front-page news. Every story links to its original source.</p>
   <p id="ran"></p>
 </section>
@@ -154,145 +209,170 @@ const $ = s => document.querySelector(s);
 const esc = v => String(v ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const safeUrl = u => typeof u === 'string' && /^https:\/\//i.test(u) ? u : '';
 const fmt = (d, o) => { const t = new Date(d + 'T12:00:00Z'); return isNaN(t) ? '' : t.toLocaleDateString('en-GB', {timeZone:'UTC', ...o}); };
+const host = u => { try { return new URL(u).hostname.replace(/^www\./, ''); } catch { return ''; } };
 const REGIONS = ['All','Africa','Americas','Asia','Europe','Middle East','Oceania'];
 const CAT = {Animals:'#0b7f60', Science:'#5b3fd6', Places:'#c2510a', People:'#d7263d', Mishaps:'#a86a00', Culture:'#a3287f', History:'#6e4a2c'};
 const ls = { get(k, d){ try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } }, set(k, v){ try { localStorage.setItem(k, JSON.stringify(v)); } catch {} } };
 const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-let index = [], cache = {}, cur = null, mode = 'edition', region = 'All', deckList = [], pos = 0, flipped = false;
+let index = [], cache = {}, cur = null, mode = 'edition', view = 'front', region = 'All', items = [], pos = 0, flipped = false;
 let saved = {}, persistSaved = () => {}, writing = Promise.resolve();
 
 const toast = t => { const el = $('#toast'); el.textContent = t; el.classList.add('show'); clearTimeout(toast.h); toast.h = setTimeout(() => el.classList.remove('show'), 2000); };
 const storiesOf = e => (Array.isArray(e?.stories) ? e.stories : []).filter(s => s && s.headline);
 const keyOf = (s, d) => String(s.id || s.headline).slice(0, 80) + '@' + (d || s.date || '');
 const leadFirst = list => { const l = list.find(s => s.lead) || [...list].sort((a,b) => (b.obscurity||0) - (a.obscurity||0))[0]; return l ? [l, ...list.filter(s => s !== l)] : list; };
+const abbr = c => { const w = String(c || '').split(/\s+/).filter(Boolean); return w.length > 1 ? w.map(x => x[0]).join('').slice(0, 3).toUpperCase() : String(c || '').slice(0, 3).toUpperCase(); };
 
-function buildDeck(){
-  let items;
-  if (mode === 'saved') items = Object.values(saved).sort((a,b) => (b.savedAt||'').localeCompare(a.savedAt||'')).map(v => ({s: v.story, d: v.edition})).filter(x => x.s?.headline);
-  else items = leadFirst(storiesOf(cur)).map(s => ({s, d: cur.date}));
-  deckList = items.filter(x => region === 'All' || x.s.region === region);
+function build(){
+  let all;
+  if (mode === 'saved') all = Object.values(saved).sort((a,b) => (b.savedAt||'').localeCompare(a.savedAt||'')).map(v => ({s: v.story, d: v.edition})).filter(x => x.s?.headline);
+  else all = leadFirst(storiesOf(cur)).map(s => ({s, d: cur?.date}));
+  items = all.filter(x => region === 'All' || x.s.region === region);
 }
 
 function dots(n){ n = Math.max(0, Math.min(5, Number(n) || 0)); let h = '<span class="dots" aria-label="Obscurity ' + n + ' of 5">'; for (let i = 1; i <= 5; i++) h += '<i class="' + (i <= n ? 'on' : '') + '"></i>'; return h + '</span>'; }
 const icon = {
   save: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M6 3h12v18l-6-4-6 4z"/></svg>',
   share: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 3v13M7 8l5-5 5 5M5 14v6h14v-6"/></svg>',
-  out: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M14 4h6v6M20 4l-9 9M18 14v6H4V6h6"/></svg>',
-  flip: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M4 12a8 8 0 0 1 14-5.3M18 3v4h-4"/></svg>'
+  turn: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M4 12a8 8 0 0 1 14-5.3M18 3v4h-4"/></svg>'
 };
 
+let pmId = 0;
+function postmark(place, country, date, cls){
+  const id = 'pm' + (++pmId), p = esc(String(place || country || 'Somewhere').slice(0, 30)), c = esc(String(country || '').slice(0, 22));
+  const d = fmt(date, {day:'numeric', month:'short', year:'numeric'}).split(' ');
+  return `<svg class="${cls}" viewBox="0 0 400 320" role="img" aria-label="Postmark: ${p}, ${c}">
+  <defs><path id="${id}t" d="M 42 160 A 108 108 0 0 1 258 160"/><path id="${id}b" d="M 28 160 A 122 122 0 0 0 272 160"/></defs>
+  <g class="waves" fill="none" stroke="var(--blu)" stroke-width="6" stroke-linecap="round" opacity=".8">${[0,1,2,3,4].map(i => `<path d="M 262 ${108 + i*26} q 17 -12 34 0 t 34 0 t 34 0 t 34 0"/>`).join('')}</g>
+  <circle cx="150" cy="160" r="132" fill="var(--paper)" stroke="var(--blu)" stroke-width="7"/>
+  <circle cx="150" cy="160" r="84" fill="none" stroke="var(--blu)" stroke-width="3"/>
+  <text font-family="Public Sans,sans-serif" font-weight="700" font-size="21" fill="var(--blu)" letter-spacing="1"><textPath href="#${id}t" startOffset="50%" text-anchor="middle">${p}</textPath></text>
+  <text font-family="Public Sans,sans-serif" font-weight="600" font-size="17" fill="var(--blu)"><textPath href="#${id}b" startOffset="50%" text-anchor="middle">${c}</textPath></text>
+  <text x="150" y="152" text-anchor="middle" font-family="Newsreader,serif" font-weight="700" font-size="30" fill="var(--red)">${esc((d[0] || '') + ' ' + (d[1] || ''))}</text>
+  <text x="150" y="184" text-anchor="middle" font-family="Public Sans,sans-serif" font-weight="600" font-size="20" fill="var(--blu)">${esc(d[2] || '')}</text></svg>`;
+}
+
+/* ---------- front page ---------- */
+function renderFront(){
+  const lead = $('#leadSlot');
+  if (mode === 'saved'){
+    lead.innerHTML = `<div class="empty" style="padding-bottom:0"><h2>Saved dispatches</h2>${Object.keys(saved).length ? 'Stories you kept, newest first.' : 'Nothing saved yet. Turn any postcard over and tap the bookmark to keep it here.'}</div>`;
+  } else if (cur){
+    const s = leadFirst(storiesOf(cur))[0];
+    lead.innerHTML = s ? `<button class="env" type="button" data-open="lead"><div class="env-in"><div>
+      <p class="kicker">Lead dispatch · ${esc(s.place)}${s.country ? ', ' + esc(s.country) : ''}</p>
+      <h2>${esc(s.headline)}</h2>
+      <p class="sum">${esc(s.summary)}</p>
+      <span class="cta">${icon.turn} Read the postcard</span></div>
+      ${postmark(s.place, s.country, s.date || cur.date, 'pm')}</div></button>
+      ${cur.note ? `<p class="note">${esc(cur.note)}</p>` : ''}` : `<div class="empty"><h2>This edition is empty</h2></div>`;
+  }
+  $('#chips').innerHTML = REGIONS.map(r => `<button class="chip" type="button" data-region="${esc(r)}" aria-pressed="${r === region}">${r === 'All' ? 'All regions' : esc(r)}</button>`).join('');
+  const leadKey = mode === 'edition' && cur ? keyOf(leadFirst(storiesOf(cur))[0] || {}, cur.date) : '';
+  const rows = items.map((x, i) => ({x, i})).filter(({x}) => !(region === 'All' && keyOf(x.s, x.d) === leadKey));
+  $('#secT').textContent = mode === 'saved' ? 'Your pile' : (region === 'All' ? 'More dispatches' : region);
+  $('#secN').textContent = rows.length ? rows.length + (rows.length === 1 ? ' story' : ' stories') : '';
+  $('#list').innerHTML = rows.map(({x, i}) => { const s = x.s, c = CAT[s.category] || '#1238d6';
+    return `<button class="row" type="button" data-open="${i}" style="--c:${c}">
+      <span class="stamp" aria-hidden="true"><span><b>${esc(abbr(s.country || s.region))}</b>${esc(s.category || '')}</span></span>
+      <span><span class="m"><span>${esc(s.place)}${s.country ? ' · ' + esc(s.country) : ''}</span>${dots(s.obscurity)}</span><h4>${esc(s.headline)}</h4></span></button>`; }).join('')
+    || (mode === 'saved' ? '' : `<p class="empty">No ${esc(region)} stories in this edition.</p>`);
+  $('#readbar').hidden = !items.length;
+}
+
+/* ---------- postcard deck ---------- */
 function cardHTML(x, i, cls){
   const s = x.s, c = CAT[s.category] || '#1238d6', k = keyOf(s, x.d), on = !!saved[k], u = safeUrl(s.url);
   const isLead = mode === 'edition' && i === 0 && region === 'All';
-  return `<article class="card ${cls}" data-i="${i}" style="--c:${c}" aria-label="Story ${i + 1} of ${deckList.length}">
+  return `<article class="card ${cls}" data-i="${i}" style="--c:${c}" aria-label="Postcard ${i + 1} of ${items.length}">
   <div class="inner">
-    <section class="face front">
-      <div class="ftop"><span class="tag ${isLead ? 'lead' : ''}">${isLead ? 'Lead dispatch' : esc(s.category || 'Dispatch')}</span>${dots(s.obscurity)}</div>
+    <section class="face fr"><div class="sheetin">
+      <div class="ftop"><span class="tag ${isLead ? 'lead' : ''}">${isLead ? 'Lead dispatch' : esc(s.category || 'Dispatch')}</span>${postmark(s.place, s.country, s.date || x.d, 'pmk')}</div>
       <div class="ghost" aria-hidden="true">${esc(s.country || s.region || '')}</div>
       <div class="where"><b>${esc(s.place)}</b>${s.country ? ' · ' + esc(s.country) : ''}</div>
       <h2>${esc(s.headline)}</h2>
-      <div class="fbot"><span class="hint">${icon.flip} Tap to read</span><span>${i + 1} / ${deckList.length}</span></div>
-    </section>
-    <section class="face back">
+      <div class="rule"></div>
+      <div class="fbot"><span class="hint">${icon.turn}<span>Tap to turn over</span></span><span class="n">${dots(s.obscurity)} ${i + 1}/${items.length}</span></div>
+    </div></section>
+    <section class="face bk"><div class="sheetin">
       <div class="bt"><span><span class="sw"></span>${esc(s.category || '')}${s.region ? ' · ' + esc(s.region) : ''}</span><span>${s.date ? fmt(s.date, {day:'numeric', month:'short'}) : ''}</span></div>
-      <div class="scroll">
+      <div class="letter">
         <h3>${esc(s.headline)}</h3>
         <p class="sum">${esc(s.summary)}</p>
-        ${s.why ? `<p class="why"><b>Why it's here</b>${esc(s.why)}</p>` : ''}
+        ${s.why ? `<p class="why"><small>Why it's here</small>${esc(s.why)}</p>` : ''}
       </div>
-      <div class="acts">
-        ${u ? `<a class="btn src" href="${esc(u)}" target="_blank" rel="noopener">${icon.out} ${esc(s.source || 'Source')}</a>` : `<span class="btn src">${esc(s.source || 'Source')}</span>`}
+      <div class="addr">
+        <div class="from">From${u ? `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(s.source || host(u) || 'Source')}</a>` : `<b>${esc(s.source || 'Source not given')}</b>`}</div>
         <button class="btn" type="button" data-save="${esc(k)}" aria-pressed="${on}" aria-label="${on ? 'Remove from saved' : 'Save story'}">${icon.save}</button>
         <button class="btn" type="button" data-share="${i}" aria-label="Share story">${icon.share}</button>
       </div>
-    </section>
+    </div></section>
   </div></article>`;
 }
-
-function endHTML(){
+function endHTML(cls){
   const i = index.findIndex(e => e.date === cur?.date), older = mode === 'edition' && index[i + 1];
-  const countries = new Set(deckList.map(x => x.s.country).filter(Boolean)).size;
+  const n = items.length, countries = new Set(items.map(x => x.s.country).filter(Boolean)).size;
   const body = mode === 'saved'
-    ? (deckList.length ? `<h2>That's your saved pile</h2><p>${deckList.length} stor${deckList.length === 1 ? 'y' : 'ies'} kept for later.</p>` : `<h2>Nothing saved yet</h2><p>Flip any card and tap the bookmark to keep a story here.</p>`)
-    : (deckList.length ? `<h2>You're all caught up</h2><p>${deckList.length} dispatch${deckList.length === 1 ? '' : 'es'} from ${countries} countr${countries === 1 ? 'y' : 'ies'}. The next edition lands tomorrow morning.</p>` : `<h2>No ${esc(region)} stories today</h2><p>Try another region, or see the whole edition.</p>`);
-  return `<article class="card end" data-i="${deckList.length}"><div class="inner"><section class="face front">
-    <div class="ftop"><span class="tag">${mode === 'saved' ? 'Saved' : esc(fmt(cur?.date, {weekday:'long', day:'numeric', month:'long'}))}</span></div>
-    <div style="margin-top:auto;position:relative;z-index:1">${body}
-    <div class="acts">${deckList.length ? '<button class="btn w" type="button" data-act="restart">Start again</button>' : ''}${region !== 'All' ? '<button class="btn w" type="button" data-act="all">All regions</button>' : ''}${older ? '<button class="btn" type="button" data-act="older">Older edition</button>' : ''}${mode === 'saved' ? '<button class="btn" type="button" data-act="edition">Back to edition</button>' : ''}</div></div>
-  </section></div></article>`;
+    ? `<h2>That's your pile</h2><p>${n} saved stor${n === 1 ? 'y' : 'ies'}.</p>`
+    : `<h2>You're all caught up</h2><p>${n} postcard${n === 1 ? '' : 's'} from ${countries} countr${countries === 1 ? 'y' : 'ies'}. The next edition lands tomorrow morning.</p>`;
+  return `<article class="card end ${cls}" data-i="${n}"><div class="inner"><section class="face"><div class="sheetin">
+    ${postmark('The Margin', 'Delivered', mode === 'saved' ? new Date().toISOString().slice(0, 10) : (cur?.date || ''), 'pmk')}
+    ${body}<div class="acts"><button class="w" type="button" data-act="front">${mode === 'saved' ? 'Saved list' : 'Front page'}</button><button type="button" data-act="restart">Start again</button>${older ? '<button type="button" data-act="older">Older edition</button>' : ''}</div>
+  </div></section></div></article>`;
 }
-
 function renderDeck(){
-  const deck = $('#deck'), n = deckList.length;
-  pos = Math.max(0, Math.min(pos, n));
+  const n = items.length; pos = Math.max(0, Math.min(pos, n));
   let h = '';
-  for (let j = Math.min(pos + 2, n); j >= pos; j--){
-    const cls = j === pos ? 'top' : j === pos + 1 ? 'b1' : 'b2';
-    h += j === n ? endHTML().replace('class="card end"', `class="card end ${cls}"`) : cardHTML(deckList[j], j, cls);
-  }
-  deck.innerHTML = h;
-  flipped = false;
-  $('#prog').innerHTML = deckList.map((_, j) => `<i class="${j < pos ? 'done' : j === pos ? 'on' : ''}"></i>`).join('');
-  $('#prevBtn').disabled = pos === 0;
-  $('#nextBtn').disabled = pos >= n;
-  $('#flipBtn').disabled = pos >= n;
-  $('#flipLbl').textContent = 'Read story';
-  if (mode === 'edition' && cur) ls.set('margin.pos.' + cur.date, pos);
+  for (let j = Math.min(pos + 2, n); j >= pos; j--){ const cls = j === pos ? 'top' : j === pos + 1 ? 'b1' : 'b2'; h += j === n ? endHTML(cls) : cardHTML(items[j], j, cls); }
+  $('#deck').innerHTML = h; flipped = false;
+  $('#prog').innerHTML = items.map((_, j) => `<i class="${j < pos ? 'done' : j === pos ? 'on' : ''}"></i>`).join('');
+  $('#prevBtn').disabled = pos === 0; $('#nextBtn').disabled = pos >= n; $('#flipBtn').disabled = pos >= n;
+  $('#flipLbl').textContent = 'Turn over';
 }
 
+/* ---------- chrome & views ---------- */
 function renderChrome(){
-  $('#chips').innerHTML = REGIONS.map(r => `<button class="chip" type="button" data-region="${esc(r)}" aria-pressed="${r === region}">${r === 'All' ? 'All regions' : esc(r)}</button>`).join('');
+  const deck = view === 'deck';
+  document.body.classList.toggle('deckmode', deck);
+  $('#front').hidden = deck; $('#deckView').hidden = !deck; $('#progWrap').hidden = !deck;
+  $('#home').hidden = deck; $('#backBtn').hidden = !deck;
+  $('#backLbl').textContent = mode === 'saved' ? 'Saved' : 'Front page';
   $('#savedBtn').setAttribute('aria-pressed', mode === 'saved');
   $('#dateLbl').textContent = mode === 'saved' ? 'Saved' : (cur ? (index[0]?.date === cur.date ? 'Today' : fmt(cur.date, {day:'numeric', month:'short'})) : '…');
   $('#edList').innerHTML = index.map(e => `<button class="ed" type="button" data-ed="${esc(e.date)}" aria-current="${e.date === cur?.date && mode === 'edition'}"><span class="d">${esc(fmt(e.date, {weekday:'short', day:'numeric', month:'short'}))}</span><span class="l">${esc(e.lead || (e.count ? e.count + ' stories' : ''))}</span></button>`).join('') || '<p>No editions yet.</p>';
   const g = cache[index[0]?.date]?.generatedAt;
   $('#ran').textContent = g ? 'Latest edition filed ' + new Date(g).toLocaleString('en-GB', {dateStyle:'medium', timeStyle:'short'}) + '.' : '';
 }
+function render(){ build(); renderChrome(); if (view === 'deck') renderDeck(); else renderFront(); }
+let frontScroll = 0;
+function openDeck(i){ frontScroll = scrollY; view = 'deck'; pos = i; render(); scrollTo({top: 0}); }
+function closeDeck(){ view = 'front'; render(); scrollTo({top: frontScroll}); }
+function msg(t, b){ $('#leadSlot').innerHTML = `<div class="empty"><h2>${esc(t)}</h2>${esc(b)}</div>`; }
 
-function render(resetPos){
-  buildDeck();
-  if (resetPos === 'restore' && mode === 'edition' && cur) pos = Number(ls.get('margin.pos.' + cur.date, 0)) || 0;
-  else if (resetPos) pos = 0;
-  renderChrome(); renderDeck();
-}
-function msg(t, b){ $('#deck').innerHTML = `<div class="msg"><div><h2>${esc(t)}</h2>${esc(b)}</div></div>`; $('#prog').innerHTML = ''; }
-
-/* ---------- moving and flipping ---------- */
-function topCard(){ return $('#deck .card.top'); }
+/* ---------- moving & turning ---------- */
+const topCard = () => $('#deck .card.top');
 function flip(force){
   const c = topCard(); if (!c || c.classList.contains('end')) return;
   flipped = force ?? !flipped; c.classList.toggle('flipped', flipped);
-  $('#flipLbl').textContent = flipped ? 'Show headline' : 'Read story';
+  $('#flipLbl').textContent = flipped ? 'Front of card' : 'Turn over';
 }
 function go(dir){
-  const n = deckList.length, to = pos + dir;
-  if (to < 0 || to > n) return;
+  const to = pos + dir; if (to < 0 || to > items.length) return;
   const c = topCard();
-  if (c && dir > 0 && !reduce){
-    c.classList.add('gone'); c.style.transition = 'transform .3s ease-in, opacity .3s'; c.style.transform = 'translateX(-120%) rotate(-12deg)'; c.style.opacity = '0';
-    setTimeout(() => { pos = to; renderDeck(); }, 220);
-  } else { pos = to; renderDeck(); }
+  if (c && dir > 0 && !reduce){ c.classList.add('gone'); c.style.transition = 'transform .3s ease-in, opacity .3s'; c.style.transform = 'translateX(-120%) rotate(-12deg)'; c.style.opacity = '0'; setTimeout(() => { pos = to; renderDeck(); }, 220); }
+  else { pos = to; renderDeck(); }
 }
-
-/* swipe */
 {
   let sx = 0, sy = 0, dx = 0, dyMax = 0, dragging = false, card = null, id = null;
   const deck = $('#deck');
-  deck.addEventListener('pointerdown', e => {
-    card = e.target.closest('.card.top'); if (!card || e.target.closest('a,button')) { card = null; return; }
-    sx = e.clientX; sy = e.clientY; dx = 0; dyMax = 0; dragging = true; id = e.pointerId; card.style.transition = 'none';
-  });
-  deck.addEventListener('pointermove', e => {
-    if (!dragging || e.pointerId !== id || !card) return;
-    dx = e.clientX - sx; const dy = e.clientY - sy; dyMax = Math.max(dyMax, Math.abs(dy));
-    if (Math.abs(dx) > 8 && Math.abs(dx) > Math.abs(dy)) { try { deck.setPointerCapture(id); } catch {} card.style.transform = `translateX(${dx}px) rotate(${dx / 22}deg)`; }
-  });
+  deck.addEventListener('pointerdown', e => { card = e.target.closest('.card.top'); if (!card || e.target.closest('a,button')) { card = null; return; } sx = e.clientX; sy = e.clientY; dx = 0; dyMax = 0; dragging = true; id = e.pointerId; card.style.transition = 'none'; });
+  deck.addEventListener('pointermove', e => { if (!dragging || e.pointerId !== id || !card) return; dx = e.clientX - sx; const dy = e.clientY - sy; dyMax = Math.max(dyMax, Math.abs(dy)); if (Math.abs(dx) > 8 && Math.abs(dx) > Math.abs(dy)) { try { deck.setPointerCapture(id); } catch {} card.style.transform = `translateX(${dx}px) rotate(${dx / 22}deg)`; } });
   const end = e => {
-    if (!dragging || e.pointerId !== id) return; dragging = false;
-    if (!card) return; card.style.transition = ''; const c = card; card = null;
+    if (!dragging || e.pointerId !== id) return; dragging = false; if (!card) return;
+    card.style.transition = ''; const c = card; card = null;
     if (Math.abs(dx) < 8) { c.style.transform = ''; if (dyMax < 8 && !c.classList.contains('end')) flip(); return; }
-    if (dx < -90 && pos < deckList.length) { c.style.transform = 'translateX(-130%) rotate(-14deg)'; c.style.opacity = '0'; setTimeout(() => { pos++; renderDeck(); }, 200); }
+    if (dx < -90 && pos < items.length) { c.style.transform = 'translateX(-130%) rotate(-14deg)'; c.style.opacity = '0'; setTimeout(() => { pos++; renderDeck(); }, 200); }
     else if (dx > 90 && pos > 0) { c.style.transform = ''; pos--; renderDeck(); }
     else c.style.transform = '';
   };
@@ -312,26 +392,29 @@ async function share(x){
 function toggleSave(k){
   const next = {...saved};
   if (next[k]) { delete next[k]; toast('Removed from saved'); }
-  else { const x = deckList.find(x => keyOf(x.s, x.d) === k); if (!x) return; next[k] = {story: x.s, edition: x.d || '', savedAt: new Date().toISOString()}; toast('Saved'); }
+  else { const x = items.find(x => keyOf(x.s, x.d) === k); if (!x) return; next[k] = {story: x.s, edition: x.d || '', savedAt: new Date().toISOString()}; toast('Saved'); }
   saved = next; persistSaved();
-  const b = document.querySelector(`.card.top [data-save]`); if (b){ const on = !!saved[k]; b.setAttribute('aria-pressed', on); b.setAttribute('aria-label', on ? 'Remove from saved' : 'Save story'); }
-  if (mode === 'saved') { buildDeck(); renderDeck(); }
+  const b = document.querySelector('.card.top [data-save]'); if (b){ const on = !!saved[k]; b.setAttribute('aria-pressed', on); b.setAttribute('aria-label', on ? 'Remove from saved' : 'Save story'); }
+  if (mode === 'saved' && view === 'front') render();
 }
+function setMode(m){ mode = m; region = 'All'; view = 'front'; history.replaceState(null, '', m === 'saved' ? '#saved' : (cur ? '#e-' + cur.date : '#')); render(); scrollTo({top: 0}); }
 
 document.addEventListener('click', e => {
   const t = e.target.closest('button'); if (!t) return;
-  if (t.dataset.region){ region = t.dataset.region; render(true); }
-  else if (t.dataset.save != null){ e.stopPropagation(); toggleSave(t.dataset.save); }
-  else if (t.dataset.share != null){ share(deckList[Number(t.dataset.share)]); }
+  if (t.dataset.region){ region = t.dataset.region; render(); }
+  else if (t.dataset.open != null){ openDeck(t.dataset.open === 'lead' ? 0 : Number(t.dataset.open)); }
+  else if (t.dataset.save != null){ toggleSave(t.dataset.save); }
+  else if (t.dataset.share != null){ share(items[Number(t.dataset.share)]); }
   else if (t.dataset.ed){ sheet(null); openEdition(t.dataset.ed); }
   else if (t.dataset.act){
     const a = t.dataset.act;
     if (a === 'restart'){ pos = 0; renderDeck(); }
-    else if (a === 'all'){ region = 'All'; render(true); }
-    else if (a === 'edition'){ setMode('edition'); }
+    else if (a === 'front'){ closeDeck(); }
     else if (a === 'older'){ const i = index.findIndex(x => x.date === cur?.date); if (index[i + 1]) openEdition(index[i + 1].date); }
   }
 });
+$('#readAll').onclick = () => openDeck(0);
+$('#backBtn').onclick = closeDeck;
 $('#prevBtn').onclick = () => go(-1);
 $('#nextBtn').onclick = () => go(1);
 $('#flipBtn').onclick = () => flip();
@@ -341,29 +424,27 @@ $('#savedBtn').onclick = () => setMode(mode === 'saved' ? 'edition' : 'saved');
 $('#home').onclick = () => { if (index[0]) openEdition(index[0].date); };
 document.addEventListener('keydown', e => {
   if (e.target.closest('input,textarea,select')) return;
-  if (e.key === 'Escape' && openSheet) return sheet(null);
-  if (openSheet) return;
+  if (e.key === 'Escape'){ if (openSheet) return sheet(null); if (view === 'deck') return closeDeck(); }
+  if (openSheet || view !== 'deck') return;
   if (e.key === 'ArrowRight') go(1);
   else if (e.key === 'ArrowLeft') go(-1);
   else if (e.key === ' ' && !e.target.closest('button,a')) { e.preventDefault(); flip(); }
-  else if (e.key.toLowerCase() === 's'){ const x = deckList[pos]; if (x) toggleSave(keyOf(x.s, x.d)); }
+  else if (e.key.toLowerCase() === 's'){ const x = items[pos]; if (x) toggleSave(keyOf(x.s, x.d)); }
 });
-
-function setMode(m){ mode = m; region = 'All'; location.hash = m === 'saved' ? 'saved' : (cur ? 'e-' + cur.date : ''); render(m === 'saved' ? true : 'restore'); }
 
 /* ---------- data: claude.ai database or JSON files ---------- */
 let getEdition = async () => null;
 async function openEdition(date){
-  mode = 'edition'; region = 'All';
   const e = await getEdition(date); if (!e) { toast("Couldn't load that edition"); return; }
-  cur = e; if (location.hash !== '#e-' + date) history.replaceState(null, '', '#e-' + date);
-  render('restore');
+  cur = e; mode = 'edition'; view = 'front'; region = 'All';
+  history.replaceState(null, '', '#e-' + date); render(); scrollTo({top: 0});
 }
-function startFromHash(){
+async function startFromHash(){
   const h = location.hash.slice(1), m = h.match(/^e-(\d{4}-\d{2}-\d{2})$/);
-  if (h === 'saved'){ cur = cur || null; mode = 'saved'; if (index[0] && !cur) getEdition(index[0].date).then(e => { cur = e; render(true); }); else render(true); return; }
   const d = (m && index.find(e => e.date === m[1])?.date) || index[0]?.date;
-  if (d) openEdition(d);
+  if (!d) return;
+  await openEdition(d);
+  if (h === 'saved') setMode('saved');
 }
 
 const inClaude = typeof window.claude !== 'undefined' && typeof window.claude.use === 'function';
@@ -385,7 +466,7 @@ if (inClaude){
     if (uid){
       const ref = db.collection('data/users/' + uid).doc('saved');
       persistSaved = () => { writing = writing.then(() => ref.set({items: saved})).catch(() => toast("Couldn't save")); };
-      ref.onSnapshot(d => { saved = (d.exists && d.data()?.items && typeof d.data().items === 'object') ? d.data().items : {}; if (mode === 'saved') render(); }, () => {});
+      ref.onSnapshot(d => { saved = (d.exists && d.data()?.items && typeof d.data().items === 'object') ? d.data().items : {}; if (mode === 'saved' && view === 'front') render(); }, () => {});
     } else $('#savedBtn').hidden = true;
   })();
 } else {
@@ -393,16 +474,14 @@ if (inClaude){
   persistSaved = () => ls.set('margin.saved', saved);
   const getJSON = async p => { const r = await fetch(p, {cache: 'no-cache'}); if (!r.ok) throw new Error(r.status); const j = await r.json(); if (j?.offline) throw new Error('offline'); return j; };
   getEdition = async d => { if (!cache[d]) { try { cache[d] = {...await getJSON('editions/' + encodeURIComponent(d) + '.json'), date: d}; } catch { return null; } } return cache[d]; };
-  const refresh = async (quiet) => {
+  const refresh = async quiet => {
     try {
       const j = await getJSON('editions/index.json');
       const list = (Array.isArray(j.editions) ? j.editions : []).filter(e => /^\d{4}-\d{2}-\d{2}$/.test(e?.date)).sort((a,b) => b.date.localeCompare(a.date));
       const newer = index[0] && list[0] && list[0].date !== index[0].date;
       index = list;
       if (!index.length){ msg('No edition yet', "The agent hasn't filed its first edition. Check back after breakfast."); return; }
-      if (!cur) startFromHash();
-      else if (newer){ toast('A new edition has arrived'); renderChrome(); }
-      else renderChrome();
+      if (!cur) await startFromHash(); else { if (newer) toast('A new edition has arrived'); renderChrome(); }
     } catch { if (!quiet || !cur) msg('The post is running late', "Couldn't reach the dispatches. Check your connection."); }
   };
   refresh(false);
