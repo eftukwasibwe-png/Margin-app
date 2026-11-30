@@ -7,7 +7,8 @@
 <meta name="description" content="Small news from far away. Every story real, reported and linked.">
 <title>The Margin</title>
 <link rel="manifest" href="manifest.webmanifest">
-<link rel="icon" href="icons/icon-192.png">
+<link rel="icon" href="icons/logo.svg" type="image/svg+xml">
+<link rel="icon" href="icons/icon-192.png" sizes="192x192">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,700&family=Public+Sans:wght@400;600;700&display=swap" rel="stylesheet">
@@ -32,6 +33,7 @@ button,select,input{font:inherit;color:inherit}
 :focus-visible{outline:3px solid var(--red);outline-offset:2px}
 .mast{background:var(--bar);color:#fff;padding:calc(14px + env(safe-area-inset-top)) max(5vw,16px) 14px;position:sticky;top:0;z-index:5}
 .mast .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:10px 20px;justify-content:space-between}
+.brand{display:flex;align-items:center;gap:12px}.brand img{width:40px;height:40px;border-radius:11px;box-shadow:0 0 0 1.5px rgba(255,255,255,.35)}
 .mast h1{font-size:clamp(28px,5vw,44px);color:#fff}
 .mast p{margin:0;opacity:.85;font-size:14px}
 .nav{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
@@ -101,7 +103,7 @@ button,select,input{font:inherit;color:inherit}
 <header class="mast">
   <div class="wrap">
     <div>
-      <h1>The Margin</h1>
+      <h1 class="brand"><img src="icons/logo.svg" alt="" width="40" height="40">The Margin</h1>
       <p>Small news from far away. Every story real, reported and linked.</p>
     </div>
     <nav class="nav" aria-label="Editions">

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" fill="#1238d6"/>
+  <!-- geometric lowercase m; the last stroke breaks out into the margin in red -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="44">
+    <path d="M 150 350 V 230 a 50 50 0 0 1 100 0 V 350" stroke="#fff"/>
+    <path d="M 250 230 a 50 50 0 0 1 100 0 V 350" stroke="#fff"/>
+  </g>
+  <circle cx="372" cy="172" r="26" fill="#ff4b5c"/>
+</svg>
