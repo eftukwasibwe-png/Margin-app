@@ -12,7 +12,9 @@
    "source": "PACNEWS (Islands Business)",
    "summary": "An analysis by the Pacific Community (SPC) for a special session of the Western and Central Pacific Fisheries Commission's Scientific Committee found that proposed harvest rules for skipjack, bigeye and South Pacific albacore would not keep yellowfin spawning biomass at its 2012-2015 average. Across six candidate bigeye management procedures the chance of meeting that target was only 9 to 17 per cent, although all kept at least a 95 per cent chance of staying above the stock's danger limit. The commission's annual meeting, WCPFC23, runs in Port Vila from 30 November to 5 December.",
    "url": "https://islandsbusiness.com/pacnews/pacnews-three-26-november-2026/",
-   "why": "The region supplies more than half the world's tuna, so the trade-offs agreed in Port Vila this week could shape catches for years, and earlier work this year already found bigeye more depleted than models had assumed."
+   "why": "The region supplies more than half the world's tuna, so the trade-offs agreed in Port Vila this week could shape catches for years, and earlier work this year already found bigeye more depleted than models had assumed.",
+   "lat": -17.73,
+   "lon": 168.32
   },
   {
    "category": "Economy",
@@ -26,7 +28,9 @@
    "source": "Gabon Media Time",
    "summary": "Gabon's vice-president of the government, Hermann Immongault, presented President Brice Clotaire Oligui Nguema with a plan to end the fuel price subsidy from 1 January 2027, according to the Presidency. The subsidy is estimated at 35 billion CFA francs a month, about 420 billion a year. Promised cushioning measures include cheaper fares on the national transport company CNT and support for moving essential goods, but the official daily L'Union notes that no new pump prices have been published.",
    "url": "https://gabonmediatime.com/gabon-vers-la-suppression-des-subventions-aux-carburants-des-le-1er-janvier-2027/",
-   "why": "Local press warn that dearer fuel could push up transport and consumer prices in a road-dependent economy; how Gabon handles the switch could be watched by other oil producers weighing similar cuts."
+   "why": "Local press warn that dearer fuel could push up transport and consumer prices in a road-dependent economy; how Gabon handles the switch could be watched by other oil producers weighing similar cuts.",
+   "lat": 0.39,
+   "lon": 9.45
   },
   {
    "category": "Animals",
@@ -40,12 +44,14 @@
    "source": "JKN (Jaekyung Ilbo)",
    "summary": "South Korea's foot-and-mouth disease headquarters confirmed 24 infected cattle in Ganghwa County on 29 November, found during tests meant to lift a quarantine zone set up after earlier outbreaks there on 16 and 19 September and 28 October. That takes the national total to 20 cases this year, also including Yecheon in North Gyeongsang and Goyang. Authorities declared a nationwide disinfection week from 30 November to 6 December and had already ordered vaccination of all cattle and goats in border areas such as Ganghwa and Ongjin.",
    "url": "https://news.jkn.co.kr/editions/english/post/1131942",
-   "why": "Infections turning up inside an existing quarantine zone, found only during checks to lift it, suggest the virus is lingering in the area; officials are now inspecting every cattle farm in the country for missed vaccinations."
+   "why": "Infections turning up inside an existing quarantine zone, found only during checks to lift it, suggest the virus is lingering in the area; officials are now inspecting every cattle farm in the country for missed vaccinations.",
+   "lat": 37.75,
+   "lon": 126.49
   }
  ],
  "date": "2026-12-01",
- "generatedAt": "2026-12-01T17:12:53Z",
- "note": "A reptile with gills, chain mail in a sunken chest, a Brisbane suburb buried under a runway: today is about things hidden in plain sight.",
+ "generatedAt": "2026-12-01T21:39:45Z",
+ "note": "A reptile with gills, a curse on a Roman judge in a museum drawer, a Brisbane suburb buried under a runway: today is about things hidden in plain sight.",
  "stories": [
   {
    "category": "Science",
@@ -60,7 +66,9 @@
    "source": "ScienceDaily (American Museum of Natural History / University of Oxford)",
    "summary": "Westlothiana lizziae, a 345-million-year-old skeleton found in Scotland in 1984, was described in 1990 as one of the earliest known reptiles. Synchrotron X-rays of its two crushed rock slabs have now revealed a primitive skull, bony internal gills and a fish-like mouth lined with thousands of tiny teeth, making it an older kind of animal, a stem tetrapod that probably lived in or near water. The study, led by the American Museum of Natural History and the University of Oxford, is published in Nature.",
    "url": "https://www.sciencedaily.com/releases/2026/11/261125045307.htm",
-   "why": "If claws and five-fingered limbs first evolved in animals that still had gills, the story of how vertebrates conquered land needs redrawing, and ancient footprints credited to early reptiles may have been made by something else."
+   "why": "If claws and five-fingered limbs first evolved in animals that still had gills, the story of how vertebrates conquered land needs redrawing, and ancient footprints credited to early reptiles may have been made by something else.",
+   "lat": 55.9,
+   "lon": -3.64
   },
   {
    "category": "Science",
@@ -74,7 +82,9 @@
    "source": "Mongabay",
    "summary": "In July 1984 a research vessel hauled up a beardfish from 370-450 m deep off Kita-iwo Island; inside it was an 8 cm deepwater cardinalfish, damaged and possibly regurgitated. The specimen sat in a Tokyo museum collection for 42 years before taxonomist Makoto Okamoto described it as Epigonus masamunei, named after the medieval swordsmith Masamune because its spine curves like his blades. It is known from that single specimen, and nobody has ever seen one alive.",
    "url": "https://news.mongabay.com/short-article/2026/11/a-tiny-deep-sea-fish-eaten-42-years-ago-has-now-been-named-a-new-species/",
-   "why": "Museum shelves are a frontier of their own: an entire species can be known only from something another animal ate."
+   "why": "Museum shelves are a frontier of their own: an entire species can be known only from something another animal ate.",
+   "lat": 25.43,
+   "lon": 141.28
   },
   {
    "category": "Animals",
@@ -88,7 +98,9 @@
    "source": "BBC Wildlife (Discover Wildlife)",
    "summary": "Vaticinaria gulicola, a slightly translucent clam up to 19 mm long, lives inside the oesophagus of the sea urchin Carnarechinus clypeatus, 4,000-5,000 m down off southern Australia. A Russian scientist originally assumed the urchin was eating the clams; DNA samples helped show they were living there instead. Described in ZooKeys, it is the first clam genus known to make its home inside a sea urchin.",
    "url": "https://www.discoverwildlife.com/animal-facts/marine-animals/vaticinaria-gulicola-australia",
-   "why": "The host urchin has never been collected intact, so nobody knows what it looks like: a neat measure of how little we know about the abyssal floor."
+   "why": "The host urchin has never been collected intact, so nobody knows what it looks like: a neat measure of how little we know about the abyssal floor.",
+   "lat": -34.0,
+   "lon": 131.0
   },
   {
    "category": "Animals",
@@ -102,7 +114,9 @@
    "source": "La República",
    "summary": "Peru's wildlife service SERFOR and customs stopped two Chinese nationals bound for China at Jorge Chávez airport carrying 386 tarantulas, 166 centipedes, 112 scorpions and seven lizards, packed in zip bags and food tubs lined with damp paper towels; one container of tarantulas was tucked in a small plush backpack. The animals, taken from five regions including Madre de Dios and Loreto, were valued at about US$100,000. On 4 November three Europeans were caught trying to leave with more than 10,000 tarantulas hidden in socks.",
    "url": "https://larepublica.pe/sociedad/2026/11/29/se-iban-para-china-hallan-677-animales-silvestres-ocultos-en-maletas-de-extranjeros-en-el-aeropuerto-jorge-chavez-1594478",
-   "why": "The exotic-pet trade is moving down the food chain: invertebrates are small, easy to hide and, SERFOR warns, increasingly sought in Europe and Asia."
+   "why": "The exotic-pet trade is moving down the food chain: invertebrates are small, easy to hide and, SERFOR warns, increasingly sought in Europe and Asia.",
+   "lat": -12.02,
+   "lon": -77.11
   },
   {
    "category": "Places",
@@ -116,7 +130,9 @@
    "source": "Associated Press (via The Gleaner)",
    "summary": "In July officials found the trees, each weighing 20-30 tonnes, lying on their sides in a freight company's car park in Durban, uprooted without authorisation and destined for a private collector in Georgia, in the Caucasus. After at least four months on tarmac with their roots and branches cut, they were replanted in early November at Timbavati, near Kruger National Park, behind electric fences to keep elephants off. They have begun sprouting leaves, and a landscaper has been charged with wildlife offences.",
    "url": "https://jamaica-gleaner.com/article/world-news/20261130/last-ditch-effort-save-centuries-old-baobab-trees-dug-export",
-   "why": "Even trees that have stood for centuries are now portable commodities in the trade in living trophies, and saving them means monitoring twice a year for a decade."
+   "why": "Even trees that have stood for centuries are now portable commodities in the trade in living trophies, and saving them means monitoring twice a year for a decade.",
+   "lat": -24.35,
+   "lon": 31.3
   },
   {
    "category": "History",
@@ -130,7 +146,9 @@
    "source": "Futura-Sciences",
    "summary": "Scanning imagery of the desert between the Nile and the Red Sea, archaeologists identified 280 circular stone enclosures, 5 to 82 m across and dating from roughly 4500 to 2500 BCE. Most lie near water sources, and several contain human burials alongside animal remains, mainly cattle, matching rock paintings of herds in the region. The study, in African Archaeological Review, suggests cattle herding there lasted until at least the third millennium BCE.",
    "url": "https://futura-sciences.com/en/scanning-satellite-images-of-a-sudanese-desert-archaeologists-counted-280-stone-circles-inside-some-lay-people-buried-with-cattle-as-long-as-6500-years-ago_903542",
-   "why": "As the monsoon retreated south, this corner of the desert may have been a refuge where herding cultures held on far longer than anyone assumed."
+   "why": "As the monsoon retreated south, this corner of the desert may have been a refuge where herding cultures held on far longer than anyone assumed.",
+   "lat": 20.5,
+   "lon": 35.0
   },
   {
    "category": "History",
@@ -144,7 +162,9 @@
    "source": "The Times of Israel",
    "summary": "Israel Antiquities Authority volunteer Ran Levy unearthed the bronze coin during a salvage excavation ahead of road construction. Minted between 175 and 172 BCE, it shows a war elephant's head and a ship's prow on one side and, on the other, Laodice IV, who was both the king's sister and his wife. The IAA unveiled it days before Hanukkah, which marks the revolt that Antiochus's decrees against Jewish practice helped provoke.",
    "url": "https://www.timesofisrael.com/coin-of-evil-king-antiochus-featuring-war-elephant-unearthed-in-central-israel",
-   "why": "The coin is not rare, but its elephant was government propaganda, and the First Book of Maccabees describes war elephants deployed against the rebels in 162 BCE."
+   "why": "The coin is not rare, but its elephant was government propaganda, and the First Book of Maccabees describes war elephants deployed against the rebels in 162 BCE.",
+   "lat": 31.93,
+   "lon": 34.8
   },
   {
    "category": "People",
@@ -158,7 +178,9 @@
    "source": "SoraNews24",
    "summary": "Toshiko Morishita, who lives at the Amigo House assisted-living home, plays the fighting game mostly as Jun Kazama and will compete online on 6 December in the 14th Care e-Sports Cup. Her likely opponent is Kinuko Watanabe, 86, from the same home. The organisers, a senior e-sports association, have applied to Guinness World Records for the highest average player age in an e-sports tournament.",
    "url": "https://soranews24.com/2026/11/30/103-year-old-japanese-granny-training-for-tekken-fighting-video-game-tournament-video",
-   "why": "Video games are becoming a care-home activity in Japan, and Morishita is clear-eyed about it: \"it's fun to play, even if you lose.\""
+   "why": "Video games are becoming a care-home activity in Japan, and Morishita is clear-eyed about it: \"it's fun to play, even if you lose.\"",
+   "lat": 34.73,
+   "lon": 136.51
   },
   {
    "category": "Animals",
@@ -172,7 +194,9 @@
    "source": "Mongabay",
    "summary": "Field surveys between 2021 and 2025 turned up five new species of miniature Asian horned frog, 22-41 mm long, nearly doubling the genus Jingophrys from six known species to 11. A team led by Sonali Garg found complete snail shells in the stomach of one, now named Jingophrys tanogogo after the Apatani word for snails: the first recorded case of an Asian horned frog eating snails whole. Another honours the Indigenous Tanii people.",
    "url": "https://news.mongabay.com/short-article/2026/11/five-new-frogs-just-dropped-in-the-indian-himalayas-and-one-of-them-eats-snails-whole/",
-   "why": "Genetics suggest each mountain valley evolved its own frog over millions of years, which is exactly what road expansion now threatens to erase."
+   "why": "Genetics suggest each mountain valley evolved its own frog over millions of years, which is exactly what road expansion now threatens to erase.",
+   "lat": 28.2,
+   "lon": 94.7
   },
   {
    "category": "Science",
@@ -186,7 +210,9 @@
    "source": "ScienceDaily (Oregon State University)",
    "summary": "Rattlesnakes were largely eliminated west of the Cascade Range in the 1800s, yet when Oregon State University researchers placed model predators beside red-winged blackbird nests, the birds struck harmless gopher-snake models more than 80 times and rattlesnake models only once. They swooped at both, and physical attacks on snakes came only after the eggs had hatched. The study is published in Behavioral Ecology.",
    "url": "https://www.sciencedaily.com/releases/2026/11/261126063328.htm",
-   "why": "It hints that a bird's caution about venomous snakes can survive generations of never actually meeting one."
+   "why": "It hints that a bird's caution about venomous snakes can survive generations of never actually meeting one.",
+   "lat": 44.5,
+   "lon": -123.1
   },
   {
    "category": "Mishaps",
@@ -200,7 +226,9 @@
    "source": "ZA49",
    "summary": "At one of the polling stations in the city of Zamora during Spain's general election on 29 November, an envelope in the ballot box turned out to contain 50 euros instead of a ballot paper. The central government's local office disclosed the find without explaining how the money got there, and said election day in the province otherwise passed without notable incidents.",
    "url": "https://www.za49.es/zamora/zamora-sorpresa-urna-electoral-elecciones-generales-29n_1_6115243.html",
-   "why": "A protest, an absent-minded mix-up or a very misguided bribe: nobody is saying, which is half the charm."
+   "why": "A protest, an absent-minded mix-up or a very misguided bribe: nobody is saying, which is half the charm.",
+   "lat": 41.5,
+   "lon": -5.75
   },
   {
    "category": "Animals",
@@ -214,7 +242,9 @@
    "source": "MONTSAME",
    "summary": "The Davs-Erdene cooperative in Davst soum, Uvs province, handed the salt to the Uvs Lake Basin Strictly Protected Area, and it has been spread through the Turgen Mountain and Tsagaan Shuvuut Mountain reserves. The aim is to meet wild animals' mineral needs during the harsh winter. The basin shelters globally threatened species including snow leopards, argali sheep, Siberian ibex and musk deer.",
    "url": "https://montsame.mn/en/article/iwgJXVAe59ViAq5M4kDn5",
-   "why": "Conservation at its most literal: a salt lick for some of Asia's rarest mountain animals, supplied by the people who live alongside them."
+   "why": "Conservation at its most literal: a salt lick for some of Asia's rarest mountain animals, supplied by the people who live alongside them.",
+   "lat": 50.33,
+   "lon": 92.75
   },
   {
    "category": "History",
@@ -228,7 +258,9 @@
    "source": "University of Southampton",
    "summary": "Archaeologists diving on Gribshunden (Griffin), the 15th-century flagship of King Hans of Denmark, have found well-preserved fragments of copper-alloy chain mail inside a chest of ammunition and tools beneath the forecastle. The ship exploded, caught fire and sank in 1495 while anchored north of the Swedish island of Stora Ekö, reportedly with German Landsknecht mercenaries on board. The team from Southampton, Södertörn and Stockholm universities mapped the wreck with an uncrewed surface vessel and photogrammetry and took samples of lead and other materials from the chest.",
    "url": "https://www.southampton.ac.uk/news/2026/11/medieval-armour-discovered-on-centuries-old-danish-shipwreck.page",
-   "why": "Rather than a nobleman's finery, the mail may be well-worn, repaired kit, a rare glimpse of what hired fighters actually wore aboard a royal warship of the 1490s."
+   "why": "Rather than a nobleman's finery, the mail may be well-worn, repaired kit, a rare glimpse of what hired fighters actually wore aboard a royal warship of the 1490s.",
+   "lat": 56.13,
+   "lon": 15.4
   },
   {
    "category": "History",
@@ -242,7 +274,9 @@
    "source": "La Brújula Verde",
    "summary": "At Mrdaja, a pile-dwelling settlement in Lake Dojran on the Greek border, a team of five or six excavated about 350 square metres this year and documented three Bronze Age houses on wooden platforms linked by walkways. One was a metalworker's workshop with moulds for double-edged axes and a façade of concentric-ring reliefs and a spiral frieze, probably painted red with cinnabar from the nearby Kožuf mountains. Four bronze weapons lay scattered nearby, including a Mycenaean-type thrusting sword and a Carpathian-style battle axe, which archaeologist Zoran Rujak of the Strumica museum reads as signs of an attack.",
    "url": "https://www.labrujulaverde.com/en/2026/11/a-mycenaean-type-sword-and-weapons-from-a-possible-attack-during-the-bronze-age-collapse-found-at-a-lake-settlement-from-the-age-of-troy-in-the-balkans/",
-   "why": "Found by accident in 2012 when army beach works bulldozed much of it, the site hints at a lakeside village plugged into networks from Mycenae to the Carpathians, possibly caught up in the violence of the Bronze Age collapse."
+   "why": "Found by accident in 2012 when army beach works bulldozed much of it, the site hints at a lakeside village plugged into networks from Mycenae to the Carpathians, possibly caught up in the violence of the Bronze Age collapse.",
+   "lat": 41.2,
+   "lon": 22.73
   },
   {
    "category": "Science",
@@ -256,49 +290,121 @@
    "source": "SVT Nyheter Jämtland",
    "summary": "Sweden's Environmental Protection Agency counted 103 avalanche incidents, including accidents and near misses, in the 2025/26 season, an unusually high number for a winter with relatively little snow. A long cold spell early on built weak layers in the snowpack that later snow and wind loaded, and more than 50 slides were triggered remotely, from a distance. Hunters, walkers and backcountry skiers, groups that rarely set off avalanches, triggered some of them; nobody died, and the danger peaked in March.",
    "url": "https://www.svt.se/nyheter/lokalt/jamtland/ovanligt-manga-farliga-laviner-utlostes-forra-vintern-drabbade-aven-jagare-och-turskidakare",
-   "why": "It runs against intuition: a lean, cold winter can build a snowpack more treacherous than a snowy one, with weak layers that collapse even when people are well away from the slope."
+   "why": "It runs against intuition: a lean, cold winter can build a snowpack more treacherous than a snowy one, with weak layers that collapse even when people are well away from the slope.",
+   "lat": 63.4,
+   "lon": 13.3
   },
   {
-   "id": "meeniyan-neighbours-liver-transplants",
-   "headline": "Neighbours on two dairy farms became Australia's first liver transplants for spread bowel cancer",
-   "place": "Meeniyan, Gippsland",
-   "country": "Australia",
-   "region": "Oceania",
    "category": "People",
+   "country": "Australia",
    "date": "2026-12-01",
-   "summary": "Mitchell Snow, diagnosed with bowel cancer at 29, was told at 31 that tumours in both lobes of his liver made it incurable; in August 2023 he became what his surgeon calls the first patient in Australasia to receive a liver transplant for bowel cancer that had spread to the liver, through Royal Prince Alfred Hospital's transplant oncology programme. A few hundred metres away, dairy farmer's wife Amanda Calder had been given two years to live after a stage 4 diagnosis at 33 weeks pregnant; the local post office manager put the pair in touch, and Mitchell urged her to contact his doctors. After a retransplant, both are now cancer-free, and Amanda was best woman at Mitchell's wedding in October.",
-   "why": "A new use of an old operation turned two terminal diagnoses around, and in a town of under 1,000 people the introduction that saved the second life came via the post office.",
+   "headline": "Neighbours on two dairy farms became Australia's first liver transplants for spread bowel cancer",
+   "id": "meeniyan-neighbours-liver-transplants",
+   "obscurity": 3,
+   "place": "Meeniyan, Gippsland",
+   "region": "Oceania",
    "source": "ABC News (7.30)",
+   "summary": "Mitchell Snow, diagnosed with bowel cancer at 29, was told at 31 that tumours in both lobes of his liver made it incurable; in August 2023 he became what his surgeon calls the first patient in Australasia to receive a liver transplant for bowel cancer that had spread to the liver, through Royal Prince Alfred Hospital's transplant oncology programme. A few hundred metres away, dairy farmer's wife Amanda Calder had been given two years to live after a stage 4 diagnosis at 33 weeks pregnant; the local post office manager put the pair in touch, and Mitchell urged her to contact his doctors. After a retransplant, both are now cancer-free, and Amanda was best woman at Mitchell's wedding in October.",
    "url": "https://www.abc.net.au/news/2026-12-01/australia-first-liver-transplant-terminal-bowel-cancer-meeniyan/107399216",
-   "obscurity": 3
+   "why": "A new use of an old operation turned two terminal diagnoses around, and in a town of under 1,000 people the introduction that saved the second life came via the post office.",
+   "lat": -38.58,
+   "lon": 146.02
   },
   {
-   "id": "southern-bell-frogs-heat-treated",
-   "headline": "Heat-treated to kill a deadly fungus, southern bell frogs are back on the Lower Murray after two decades",
-   "place": "Currency Creek, Lower Murray",
-   "country": "Australia",
-   "region": "Oceania",
    "category": "Animals",
+   "country": "Australia",
    "date": "2026-12-01",
-   "summary": "About 40 southern bell frogs collected in New South Wales have been released at a restored wetland near Currency Creek in South Australia, where the Millennium Drought essentially wiped the species out in the early 2000s. Before release they went through a heat-treatment protocol against chytrid fungus; ecologist Luke Price of Landscape SA Hills and Fleurieu said the team essentially cooks them 'in an oven at a very low temperature'. The wetland was bought and restored by Investigator College, whose students still grow about 10,000 trees a year, and several of the released frogs have since been found doing well.",
-   "why": "With about one in five Australian frog species threatened with extinction, a gentle bake and a wetland built by schoolchildren add up to a rare comeback.",
+   "headline": "Heat-treated to kill a deadly fungus, southern bell frogs are back on the Lower Murray after two decades",
+   "id": "southern-bell-frogs-heat-treated",
+   "obscurity": 4,
+   "place": "Currency Creek, Lower Murray",
+   "region": "Oceania",
    "source": "ABC News",
+   "summary": "About 40 southern bell frogs collected in New South Wales have been released at a restored wetland near Currency Creek in South Australia, where the Millennium Drought essentially wiped the species out in the early 2000s. Before release they went through a heat-treatment protocol against chytrid fungus; ecologist Luke Price of Landscape SA Hills and Fleurieu said the team essentially cooks them 'in an oven at a very low temperature'. The wetland was bought and restored by Investigator College, whose students still grow about 10,000 trees a year, and several of the released frogs have since been found doing well.",
    "url": "https://www.abc.net.au/news/2026-12-01/southern-bell-frog-returns-to-lower-murray/107401024",
-   "obscurity": 4
+   "why": "With about one in five Australian frog species threatened with extinction, a gentle bake and a wetland built by schoolchildren add up to a rare comeback.",
+   "lat": -35.45,
+   "lon": 138.77
   },
   {
-   "id": "cribb-island-wiped-off-map",
-   "headline": "Brisbane once had a seaside suburb of 1,000 people. It was erased from the map in 1986 for a runway",
-   "place": "Cribb Island, Brisbane",
-   "country": "Australia",
-   "region": "Oceania",
    "category": "Places",
+   "country": "Australia",
    "date": "2026-11-29",
-   "summary": "Cribb Island, a bayside Brisbane suburb that boomed before the First World War as the 'nearest watering place to the city', once had more than a thousand residents, a skating rink, a community hall and a pie shop. Most homes were compulsorily acquired by the mid-1970s for a longer airport runway; the last resident left around 1980, and the state removed the suburb from maps in 1986 because no trace remained. Roof tiles and porcelain plates still wash up near Brisbane Airport, which opened in 1988, and the Bee Gees were once among the suburb's residents.",
-   "why": "A whole community can vanish under concrete within a generation, and the sea is still handing bits of it back.",
+   "headline": "Brisbane once had a seaside suburb of 1,000 people. It was erased from the map in 1986 for a runway",
+   "id": "cribb-island-wiped-off-map",
+   "obscurity": 4,
+   "place": "Cribb Island, Brisbane",
+   "region": "Oceania",
    "source": "ABC News",
+   "summary": "Cribb Island, a bayside Brisbane suburb that boomed before the First World War as the 'nearest watering place to the city', once had more than a thousand residents, a skating rink, a community hall and a pie shop. Most homes were compulsorily acquired by the mid-1970s for a longer airport runway; the last resident left around 1980, and the state removed the suburb from maps in 1986 because no trace remained. Roof tiles and porcelain plates still wash up near Brisbane Airport, which opened in 1988, and the Bee Gees were once among the suburb's residents.",
    "url": "https://www.abc.net.au/news/2026-11-29/brisbane-history-cribb-island/107439538",
-   "obscurity": 4
+   "why": "A whole community can vanish under concrete within a generation, and the sea is still handing bits of it back.",
+   "lat": -27.38,
+   "lon": 153.11
+  },
+  {
+   "category": "History",
+   "country": "Italy",
+   "date": "2026-11-30",
+   "headline": "A lead curse naming a Roman judge sat unread in an Italian museum store for 66 years",
+   "id": "manduria-curse-judge",
+   "obscurity": 4,
+   "place": "Manduria, Apulia",
+   "region": "Europe",
+   "source": "Arkeonews",
+   "summary": "A lead tablet dug from a tomb in Manduria in 1958 lay in the National Archaeological Museum of Taranto until a study commissioned in 2024 read it as a curse on four men, one labelled 'iudex', a judge. Dated to the early first century BC, it is the first Latin curse tablet known from Apulia, and its second column of names runs right to left.",
+   "url": "https://arkeonews.net/apulias-first-latin-curse-tablet-reveals-a-2100-year-old-spell-against-a-roman-judge/",
+   "why": "It appears to be the only known curse tablet that explicitly targets a judge, a 2,100-year-old glimpse of someone who lost faith in the courts and turned to magic instead.",
+   "lat": 40.4,
+   "lon": 17.63
+  },
+  {
+   "category": "People",
+   "country": "Canada",
+   "date": "2026-11-28",
+   "headline": "An Arctic hamlet of 750 people grew a C$1.45m lottery jackpot; some crossed rivers by snowmobile to see it drawn",
+   "id": "fort-mcpherson-chase-the-ace",
+   "obscurity": 5,
+   "place": "Fort McPherson, Northwest Territories",
+   "region": "Americas",
+   "source": "Cabin Radio",
+   "summary": "Fort McPherson's Chase the Ace fundraiser ran for more than a year before the last card was drawn, with $400,000 of tickets sold on the final afternoon alone. Winners had to be in the town to claim, so visitors arrived while freeze-up had cut it off from the road network; the money funds the new Peel River Music Festival.",
+   "url": "https://cabinradio.ca/323561/news/beaufort-delta/fort-mcpherson/fort-mcphersons-1-45m-chase-the-ace-is-won/",
+   "why": "It is the biggest such pot Cabin Radio could find in the Northwest Territories, raised by a community smaller than many city streets.",
+   "lat": 67.44,
+   "lon": -134.88
+  },
+  {
+   "category": "Science",
+   "country": "Spain",
+   "date": "2026-11-24",
+   "headline": "A titanosaur neck that may outsize Europe's biggest dinosaur left a Catalan hill in an 18-tonne cast",
+   "id": "isona-titanosaur-neck",
+   "obscurity": 3,
+   "place": "Isona, Pallars Jussà",
+   "region": "Europe",
+   "source": "Segre",
+   "summary": "At the Molí del Piteu site near Isona, a team from the Museu de la Conca Dellà and the Catalan Institute of Palaeontology lifted out the neck of a 70-million-year-old titanosaur, its remains up to 7 metres long and over 15 tonnes. Wrapped in an iron-and-polyurethane 'mummy', the 18-tonne block took four hours to load; one front fragment broke off on the way. The find also includes chest, forelimb and skull bones, and the site is littered with carnivore teeth.",
+   "url": "https://www.segre.com/ca/societat/261123/extreuen-coll-d-titanosaure-d-jaciment-d-isona-i-ara-investigaran-correspon-nova-especie_1407697.html",
+   "why": "The same team's 2014 neck from nearby Orcau was then Europe's largest dinosaur specimen, and this one may be bigger and a new species, from just before the asteroid struck.",
+   "lat": 42.12,
+   "lon": 1.05
+  },
+  {
+   "category": "Science",
+   "country": "Oman",
+   "date": "2026-11-28",
+   "headline": "55 ancient lakeshores in Arabia's Empty Quarter held no stone tools: early humans needed flint too",
+   "id": "arabia-flint-not-water",
+   "obscurity": 3,
+   "place": "Dhofar and the Empty Quarter",
+   "region": "Middle East",
+   "source": "Oman Observer",
+   "summary": "A study on the cover of Nature, drawing on 301 Middle Stone Age sites from 44 Omani survey campaigns since 2002, finds that fresh water alone did not decide where early humans lived in the Arabian desert. On a 1,500 km crossing of the Empty Quarter, researchers found traces of old freshwater lakes at 55 of 125 sites but no tools, because there was no workable rock nearby. About 57% of land near ancient rivers sits on geology with no suitable toolstone.",
+   "url": "https://www.omanobserver.om/article/1200368/oman/study-reveals-secrets-of-ancient-settlement-in-arabian-peninsula",
+   "why": "It complicates the tidy idea of a 'green Arabia' as an open corridor out of Africa: a lake was little use without stone to make a blade.",
+   "lat": 18.6,
+   "lon": 53.0
   }
  ]
 }
