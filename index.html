@@ -131,6 +131,18 @@ h2,h3{font-family:Newsreader,Georgia,serif;margin:0;line-height:1.08;text-wrap:b
 .dots{display:inline-flex;gap:3px;align-items:center;flex:none}.dots i{width:7px;height:7px;border-radius:50%;background:var(--line)}.dots i.on{background:var(--ink)}
 .empty{color:var(--soft);padding:24px 4px}
 .empty h2{color:var(--ink);font-size:26px;margin-bottom:6px}
+.bubSec{margin-top:34px}
+.bubSec .sec{border-bottom-color:var(--red)}
+.bubSec .sec h2::before{content:"";display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--red);margin-right:10px;vertical-align:4px;animation:pulse 2.4s ease-in-out infinite}
+@keyframes pulse{50%{opacity:.35}}
+.bubIntro{color:var(--soft);margin:0 2px 14px;font-size:15px}
+.bub{background:var(--paper);border-radius:16px;padding:18px;border-left:4px solid var(--red);box-shadow:0 4px 14px -10px rgba(10,20,70,.35)}
+.bub .m{font-size:13px;color:var(--soft);font-weight:600}
+.bub h3{font-size:clamp(20px,3vw,24px);margin:6px 0 10px}
+.bub .sum{margin:0 0 12px;font-size:16.5px;max-width:68ch}
+.bub .why{border-left-color:var(--red);font-size:17px;margin-bottom:14px}
+.bub .acts{display:flex;gap:8px;align-items:center;border-top:1.5px dashed var(--line);padding-top:12px}
+.bub .acts .from{flex:1 1 160px}
 .foot{color:var(--soft);font-size:14px;text-align:center;padding:24px 14px 40px}
 .veil{position:fixed;inset:0;background:rgba(5,10,35,.45);opacity:0;pointer-events:none;transition:opacity .25s;z-index:10}
 .veil.show{opacity:1;pointer-events:auto}
@@ -150,7 +162,7 @@ h2,h3{font-family:Newsreader,Georgia,serif;margin:0;line-height:1.08;text-wrap:b
 @media(max-width:520px){.story,.story.isLead .leadin{grid-template-columns:48px minmax(0,1fr);gap:4px 12px}.stamp{width:48px;height:58px}.stamp b{font-size:17px}.stamp{font-size:9px}}
 @media(max-width:380px){.brand span{font-size:17px}.pill{padding:0 10px}.fbot .hint span{display:none}}
 @media(max-height:700px){.deck{min-height:380px}.fr .ghost{display:none}.fr h2{font-size:24px}}
-@media(prefers-reduced-motion:reduce){.card,.inner,.sheet,.veil{transition:none!important}}
+@media(prefers-reduced-motion:reduce){.card,.inner,.sheet,.veil{transition:none!important}.bubSec .sec h2::before{animation:none}}
 </style>
 </head>
 <body>
@@ -186,6 +198,11 @@ h2,h3{font-family:Newsreader,Georgia,serif;margin:0;line-height:1.08;text-wrap:b
     <div class="sec"><h2 id="secT">The whole edition</h2><span id="secN"></span></div>
     <div class="stories" id="stories"></div>
     <p class="note" id="note" hidden></p>
+    <div class="bubSec" id="bubSec" hidden>
+      <div class="sec"><h2>Bubbling under</h2><span id="bubN"></span></div>
+      <p class="bubIntro">Reported locally, not yet picked up by the world's big outlets. Any of these could become a much bigger story.</p>
+      <div class="stories" id="bubbles"></div>
+    </div>
     <p class="foot" id="ran"></p>
   </section>
 </main>
@@ -194,7 +211,8 @@ h2,h3{font-family:Newsreader,Georgia,serif;margin:0;line-height:1.08;text-wrap:b
 <section class="sheet" id="edSheet" role="dialog" aria-modal="true" aria-labelledby="edT"><div class="grab"></div><h3 id="edT">Editions</h3><div id="edList"></div></section>
 <section class="sheet" id="aboutSheet" role="dialog" aria-modal="true" aria-labelledby="abT"><div class="grab"></div>
   <h3 id="abT">About The Margin</h3>
-  <p>Small news from far away. Every morning a Claude agent searches regional papers, wire bulletins and science releases in several languages for stories that were reported but barely travelled, and files 10–12 of them as a new edition.</p>
+  <p>Small news from far away. Every few hours a Claude agent searches local papers and regional outlets in many languages for quirky, genuinely interesting stories that were reported but barely travelled, and adds the best to today's edition.</p>
+  <p><b>Bubbling under:</b> credible local reports of things that could become big news, before the wider world has picked them up.</p>
   <p><b>Two ways to read:</b> flick through the postcards at the top (swipe or use the arrows, tap a card to turn it over), or scroll down for every story in full.</p>
   <p><b>Obscurity dots:</b> one means a few outlets picked it up; five means only the local paper had it.</p>
   <p>Real, recent, checkable. No satire, no tragedy-as-entertainment, no front-page news. Every story links to its original source.</p>
@@ -215,6 +233,7 @@ const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 let index = [], cache = {}, cur = null, mode = 'edition', region = 'All', items = [], pos = 0, flipped = false;
 let saved = {}, persistSaved = () => {}, writing = Promise.resolve();
+let bubbles = [];
 
 const toast = t => { const el = $('#toast'); el.textContent = t; el.classList.add('show'); clearTimeout(toast.h); toast.h = setTimeout(() => el.classList.remove('show'), 2000); };
 const storiesOf = e => (Array.isArray(e?.stories) ? e.stories : []).filter(s => s && s.headline);
@@ -284,7 +303,7 @@ function endHTML(cls){
   const n = items.length, countries = new Set(items.map(x => x.s.country).filter(Boolean)).size;
   const body = mode === 'saved'
     ? (n ? `<h2>That's your pile</h2><p>${n} saved stor${n === 1 ? 'y' : 'ies'}.</p>` : `<h2>Nothing saved yet</h2><p>Turn a postcard over, or scroll to any story, and tap the bookmark to keep it.</p>`)
-    : (n ? `<h2>You're all caught up</h2><p>${n} postcard${n === 1 ? '' : 's'} from ${countries} countr${countries === 1 ? 'y' : 'ies'}. The next edition lands tomorrow morning.</p>` : `<h2>No ${esc(region)} stories today</h2><p>Try another region.</p>`);
+    : (n ? `<h2>You're all caught up</h2><p>${n} postcard${n === 1 ? '' : 's'} from ${countries} countr${countries === 1 ? 'y' : 'ies'}. Fresh stories land every few hours.</p>` : `<h2>No ${esc(region)} stories today</h2><p>Try another region.</p>`);
   return `<article class="card end ${cls}" data-i="${n}"><div class="inner"><section class="face"><div class="sheetin">
     ${postmark('The Margin', 'Delivered', mode === 'saved' ? new Date().toISOString().slice(0, 10) : (cur?.date || ''), 'pmk')}
     ${body}<div class="acts">${n ? '<button class="w" type="button" data-act="restart">Start again</button><button type="button" data-act="list">Read in full ↓</button>' : ''}${region !== 'All' ? '<button type="button" data-act="all">All regions</button>' : ''}${older ? '<button type="button" data-act="older">Older edition</button>' : ''}</div>
@@ -315,12 +334,25 @@ function storyHTML(x, i){
     </div>`;
   return `<article class="story ${lead ? 'isLead' : ''}" id="st-${i}" style="--c:${c}">${lead ? `<div class="leadin">${inner}</div>` : inner}</article>`;
 }
+function bubbleHTML(s, i){
+  return `<article class="bub">
+    <div class="m">${esc(s.place)}${s.country ? ' · ' + esc(s.country) : ''}${s.date ? ' · ' + esc(fmt(s.date, {day:'numeric', month:'short'})) : ''}${s.category ? ' · ' + esc(s.category) : ''}</div>
+    <h3>${esc(s.headline)}</h3>
+    <p class="sum">${esc(s.summary)}</p>
+    ${s.why ? `<p class="why"><small>Why it could get bigger</small>${esc(s.why)}</p>` : ''}
+    <div class="acts">${fromLine(s)}<button class="btn" type="button" data-bshare="${i}" aria-label="Share story">${icon.share}</button></div>
+  </article>`;
+}
 function renderList(){
   $('#chips').innerHTML = REGIONS.map(r => `<button class="chip" type="button" data-region="${esc(r)}" aria-pressed="${r === region}">${r === 'All' ? 'All regions' : esc(r)}</button>`).join('');
   $('#secT').textContent = mode === 'saved' ? 'Saved stories' : (region === 'All' ? 'The whole edition' : region);
   $('#secN').textContent = items.length ? items.length + (items.length === 1 ? ' story' : ' stories') : '';
   $('#stories').innerHTML = items.map(storyHTML).join('') || `<p class="empty">${mode === 'saved' ? 'Nothing saved yet. Tap the bookmark on any story to keep it here.' : 'No ' + esc(region) + ' stories in this edition.'}</p>`;
   const note = $('#note'); note.hidden = !(mode === 'edition' && cur?.note); note.textContent = cur?.note || '';
+  bubbles = mode === 'edition' ? (Array.isArray(cur?.bubbling) ? cur.bubbling : []).filter(s => s && s.headline && (region === 'All' || s.region === region)) : [];
+  $('#bubSec').hidden = !bubbles.length;
+  $('#bubN').textContent = bubbles.length ? bubbles.length + (bubbles.length === 1 ? ' signal' : ' signals') : '';
+  $('#bubbles').innerHTML = bubbles.map(bubbleHTML).join('');
 }
 
 /* ---------- chrome ---------- */
@@ -397,6 +429,7 @@ document.addEventListener('click', e => {
   else if (t.dataset.card != null){ showCard(Number(t.dataset.card)); }
   else if (t.dataset.save != null){ toggleSave(t.dataset.save); }
   else if (t.dataset.share != null){ share(items[Number(t.dataset.share)]); }
+  else if (t.dataset.bshare != null){ const b = bubbles[Number(t.dataset.bshare)]; if (b) share({s: b}); }
   else if (t.dataset.ed){ sheet(null); openEdition(t.dataset.ed); }
   else if (t.dataset.act){
     const a = t.dataset.act;
@@ -451,7 +484,11 @@ if (inClaude){
       index = Object.values(cache).sort((a,b) => b.date.localeCompare(a.date)).map(e => ({date: e.date, count: storiesOf(e).length, lead: leadFirst(storiesOf(e))[0]?.headline}));
       getEdition = async d => cache[d] || null;
       if (!index.length){ if (!snap.metadata.fromCache) msg('No edition yet', "The agent hasn't filed its first edition. Check back after breakfast."); return; }
-      if (first){ first = false; startFromHash(); } else { if (cur) cur = cache[cur.date] || cur; renderChrome(); }
+      if (first){ first = false; startFromHash(); } else {
+        const size = e => storiesOf(e).length + (Array.isArray(e?.bubbling) ? e.bubbling.length : 0) + '|' + (e?.generatedAt || '');
+        const before = size(cur); if (cur) cur = cache[cur.date] || cur;
+        if (mode === 'edition' && cur && size(cur) !== before) { render(true); toast('Fresh stories just arrived'); } else renderChrome();
+      }
     }, err => { clearTimeout(timer); msg("Couldn't load the dispatches", 'The store answered with an error (' + (err?.code || 'unknown') + ').'); });
     const user = await claude.use('user'), uid = user ? await user.id() : null;
     if (uid){
@@ -470,12 +507,23 @@ if (inClaude){
       const j = await getJSON('editions/index.json');
       const list = (Array.isArray(j.editions) ? j.editions : []).filter(e => /^\d{4}-\d{2}-\d{2}$/.test(e?.date)).sort((a,b) => b.date.localeCompare(a.date));
       const newer = index[0] && list[0] && list[0].date !== index[0].date;
+      const sig = e => e ? [e.updated, e.count, e.bubbling].join('|') : '';
+      const was = cur && index.find(e => e.date === cur.date);
       index = list;
       if (!index.length){ msg('No edition yet', "The agent hasn't filed its first edition. Check back after breakfast."); return; }
-      if (!cur) await startFromHash(); else { if (newer) toast('A new edition has arrived'); renderChrome(); }
+      if (!cur) await startFromHash();
+      else {
+        const now = index.find(e => e.date === cur.date);
+        if (now && was && sig(now) !== sig(was)) {
+          delete cache[cur.date]; const e = await getEdition(cur.date);
+          if (e) { cur = e; if (mode === 'edition') { render(true); toast('Fresh stories just arrived'); return; } }
+        }
+        if (newer) toast('A new edition has arrived'); renderChrome();
+      }
     } catch { if (!quiet || !cur) msg('The post is running late', "Couldn't reach the dispatches. Check your connection."); }
   };
   refresh(false);
+  setInterval(() => { if (document.visibilityState === 'visible') refresh(true); }, 5 * 60 * 1000);
   document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') refresh(true); });
   if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
 }
