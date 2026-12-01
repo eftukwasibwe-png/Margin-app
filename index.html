@@ -14,16 +14,15 @@
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,600;0,6..72,700;1,6..72,500&family=Public+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
 <style>
 /* VOICE: a wire desk for the world's small news: curious, warm, quick.
-   IDEA: airmail. Today's stories arrive as a deck of postcards at the top; underneath, the same edition laid out as a readable newspaper column.
-   PICTURE: the postcard deck: striped airmail borders, a postmark struck with place and date, cards stacked behind.
-   COLOUR and TYPE: soft paper ground, navy brand #0b1a4f, airmail red #e0283f and blue #1d3fb8, one colour per category; Newsreader + Public Sans.
+   IDEA: postcards, in one ink. Today's stories arrive as a deck of postcards at the top; underneath, the same edition laid out as a readable newspaper column.
+   PICTURE: the postcard deck: clean paper cards, a navy postmark struck with place and date, cards stacked behind.
+   COLOUR and TYPE: monochrome navy #0b1a4f on soft paper, one red accent (the logo's dot) for the lead; Newsreader + Public Sans.
    LAYOUT: bar; postcards with controls; region chips; full stories. On wide screens the postcards stay pinned on the left while the stories scroll on the right. */
 :root{color-scheme:light dark;
 --bg:light-dark(#eef0f7,#090d26);--ink:light-dark(#0f1733,#eef1ff);--soft:light-dark(#525b7d,#a9b2d6);
 --paper:light-dark(#fffdf8,#141c4a);--line:light-dark(#dde1ee,#28316a);--chip:light-dark(#ffffff,#161f52);
---navy:#0b1a4f;--red:#e0283f;--blu:light-dark(#1d3fb8,#7f9cff);--rule:light-dark(#e6e9f3,#232c63);
---shadow:0 18px 40px -20px rgba(10,20,70,.5);
---stripes:repeating-linear-gradient(-45deg,#e0283f 0 14px,transparent 14px 20px,#1d3fb8 20px 34px,transparent 34px 40px)}
+--navy:#0b1a4f;--red:#e0283f;--mono:light-dark(#0b1a4f,#3d52b8);--blu:light-dark(#0b1a4f,#c3cdfa);--rule:light-dark(#e6e9f3,#232c63);
+--shadow:0 18px 40px -20px rgba(10,20,70,.5)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0;-webkit-tap-highlight-color:transparent}
 html{scroll-padding-top:76px}
@@ -40,7 +39,7 @@ h2,h3{font-family:Newsreader,Georgia,serif;margin:0;line-height:1.08;text-wrap:b
 .tools{display:flex;gap:8px;align-items:center}
 .pill,.ic{white-space:nowrap;min-height:44px;border-radius:999px;border:1px solid var(--line);background:var(--chip);padding:0 14px;font-weight:700;font-size:15px;display:inline-flex;align-items:center;gap:6px}
 .ic{width:44px;padding:0;justify-content:center}
-.ic[aria-pressed=true]{background:var(--red);border-color:var(--red);color:#fff}
+.ic[aria-pressed=true]{background:var(--mono);border-color:var(--mono);color:#fff}
 .ic svg,.pill svg{width:20px;height:20px}
 .layout{display:grid;gap:8px}
 @media(min-width:1000px){.layout{grid-template-columns:460px minmax(0,1fr);gap:48px;align-items:start}.deckSec{position:sticky;top:72px}}
@@ -49,7 +48,7 @@ h2,h3{font-family:Newsreader,Georgia,serif;margin:0;line-height:1.08;text-wrap:b
 .dhead h2{font-size:22px}.dhead span{color:var(--soft);font-size:14px;white-space:nowrap}
 .prog{display:flex;gap:4px;margin:0 2px 12px}
 .prog i{flex:1;height:4px;border-radius:4px;background:var(--line);transition:background .25s}
-.prog i.done{background:var(--ink)}.prog i.on{background:var(--red)}
+.prog i.done{background:var(--soft)}.prog i.on{background:var(--ink)}
 .deck{position:relative;width:min(100%,440px);height:min(64vh,560px);min-height:420px;margin:0 auto;perspective:1600px;touch-action:pan-y}
 .card{position:absolute;inset:0;transition:transform .35s cubic-bezier(.2,.8,.2,1),opacity .35s}
 .card.b1{transform:translateY(12px) scale(.95) rotate(1.2deg);opacity:.95}
@@ -58,8 +57,8 @@ h2,h3{font-family:Newsreader,Georgia,serif;margin:0;line-height:1.08;text-wrap:b
 .inner{position:absolute;inset:0;transform-style:preserve-3d;transition:transform .5s cubic-bezier(.2,.8,.2,1)}
 .card.flipped .inner{transform:rotateY(180deg)}
 .card .bk,.card.flipped .fr{pointer-events:none}.card.flipped .bk{pointer-events:auto}
-.face{position:absolute;inset:0;border-radius:18px;backface-visibility:hidden;-webkit-backface-visibility:hidden;box-shadow:var(--shadow);overflow:hidden;background:var(--stripes),var(--paper)}
-.sheetin{position:absolute;inset:9px;border-radius:10px;background:var(--paper);display:flex;flex-direction:column;padding:20px 20px 16px;overflow:hidden}
+.face{position:absolute;inset:0;border-radius:18px;backface-visibility:hidden;-webkit-backface-visibility:hidden;box-shadow:var(--shadow);overflow:hidden;background:var(--paper);border:1.5px solid var(--line)}
+.sheetin{position:absolute;inset:0;border-radius:17px;background:var(--paper);display:flex;flex-direction:column;padding:22px 22px 18px;overflow:hidden}
 .fr .ftop{display:flex;justify-content:space-between;align-items:flex-start;gap:8px}
 .tag{background:var(--c);color:#fff;border-radius:999px;padding:5px 12px;font-size:13px;font-weight:700;white-space:nowrap}
 .tag.lead{background:var(--red)}
@@ -86,7 +85,7 @@ h2,h3{font-family:Newsreader,Georgia,serif;margin:0;line-height:1.08;text-wrap:b
 .from a,.from b{display:block;font-weight:800;font-size:15px;color:var(--ink);text-decoration:none;overflow-wrap:anywhere}
 .from a::after{content:" ↗";color:var(--blu)}
 .btn{min-height:46px;min-width:46px;border-radius:14px;border:1.5px solid var(--line);background:transparent;padding:0 12px;display:inline-flex;align-items:center;justify-content:center;gap:6px;color:var(--ink);font-weight:700;font-size:14px;white-space:nowrap}
-.btn[aria-pressed=true]{background:var(--red);border-color:var(--red);color:#fff}
+.btn[aria-pressed=true]{background:var(--mono);border-color:var(--mono);color:#fff}
 .btn svg{width:18px;height:18px}
 .end .sheetin{background:var(--navy);color:#fff;justify-content:flex-end}
 .end h2{font-size:30px;margin:0 0 10px}
@@ -115,8 +114,8 @@ h2,h3{font-family:Newsreader,Georgia,serif;margin:0;line-height:1.08;text-wrap:b
 .sec h2{font-size:26px}.sec span{color:var(--soft);font-size:14px}
 .stories{display:flex;flex-direction:column;gap:14px}
 .story{background:var(--paper);border-radius:16px;padding:18px 18px 16px;box-shadow:0 4px 14px -10px rgba(10,20,70,.35);display:grid;grid-template-columns:62px minmax(0,1fr);gap:4px 16px;scroll-margin-top:84px}
-.story.isLead{background:var(--stripes),var(--paper);padding:8px;display:block}
-.story.isLead .leadin{background:var(--paper);border-radius:10px;padding:16px 16px 14px;display:grid;grid-template-columns:62px minmax(0,1fr);gap:4px 16px}
+.story.isLead{padding:0;display:block;border:2px solid var(--mono)}
+.story.isLead .leadin{border-radius:14px;padding:18px 18px 16px;display:grid;grid-template-columns:62px minmax(0,1fr);gap:4px 16px}
 .stamp{width:62px;height:72px;background:var(--c);display:grid;place-items:center;color:#fff;font:700 11px/1.15 "Public Sans",sans-serif;text-align:center;padding:6px;
   -webkit-mask:radial-gradient(circle 3.5px at 50% 50%,transparent 95%,#000) -4px -4px/8px 8px,linear-gradient(#000,#000) 4px 4px/calc(100% - 8px) calc(100% - 8px) no-repeat;
   mask:radial-gradient(circle 3.5px at 50% 50%,transparent 95%,#000) -4px -4px/8px 8px,linear-gradient(#000,#000) 4px 4px/calc(100% - 8px) calc(100% - 8px) no-repeat;overflow-wrap:anywhere}
@@ -129,7 +128,7 @@ h2,h3{font-family:Newsreader,Georgia,serif;margin:0;line-height:1.08;text-wrap:b
 .story .why{font-size:17px;margin-bottom:14px}
 .story .acts{display:flex;gap:8px;flex-wrap:wrap;align-items:center;border-top:1.5px dashed var(--line);padding-top:12px}
 .story .acts .from{flex:1 1 160px}
-.dots{display:inline-flex;gap:3px;align-items:center;flex:none}.dots i{width:7px;height:7px;border-radius:50%;background:var(--line)}.dots i.on{background:var(--red)}
+.dots{display:inline-flex;gap:3px;align-items:center;flex:none}.dots i{width:7px;height:7px;border-radius:50%;background:var(--line)}.dots i.on{background:var(--ink)}
 .empty{color:var(--soft);padding:24px 4px}
 .empty h2{color:var(--ink);font-size:26px;margin-bottom:6px}
 .foot{color:var(--soft);font-size:14px;text-align:center;padding:24px 14px 40px}
@@ -252,13 +251,13 @@ function postmark(place, country, date, cls){
   <circle cx="150" cy="160" r="84" fill="none" stroke="var(--blu)" stroke-width="3"/>
   <text font-family="Public Sans,sans-serif" font-weight="700" font-size="21" fill="var(--blu)" letter-spacing="1"><textPath href="#${id}t" startOffset="50%" text-anchor="middle">${p}</textPath></text>
   <text font-family="Public Sans,sans-serif" font-weight="600" font-size="17" fill="var(--blu)"><textPath href="#${id}b" startOffset="50%" text-anchor="middle">${c}</textPath></text>
-  <text x="150" y="152" text-anchor="middle" font-family="Newsreader,serif" font-weight="700" font-size="30" fill="var(--red)">${esc((d[0] || '') + ' ' + (d[1] || ''))}</text>
+  <text x="150" y="152" text-anchor="middle" font-family="Newsreader,serif" font-weight="700" font-size="30" fill="var(--blu)">${esc((d[0] || '') + ' ' + (d[1] || ''))}</text>
   <text x="150" y="184" text-anchor="middle" font-family="Public Sans,sans-serif" font-weight="600" font-size="20" fill="var(--blu)">${esc(d[2] || '')}</text></svg>`;
 }
 
 /* ---------- postcards ---------- */
 function cardHTML(x, i, cls){
-  const s = x.s, c = CAT[s.category] || '#1d3fb8', k = keyOf(s, x.d);
+  const s = x.s, c = 'var(--mono)', k = keyOf(s, x.d);
   return `<article class="card ${cls}" data-i="${i}" style="--c:${c}" aria-label="Postcard ${i + 1} of ${items.length}">
   <div class="inner">
     <section class="face fr"><div class="sheetin">
@@ -305,7 +304,7 @@ function renderDeck(){
 
 /* ---------- full stories ---------- */
 function storyHTML(x, i){
-  const s = x.s, c = CAT[s.category] || '#1d3fb8', k = keyOf(s, x.d), lead = isLeadAt(i);
+  const s = x.s, c = 'var(--mono)', k = keyOf(s, x.d), lead = isLeadAt(i);
   const inner = `<span class="stamp" aria-hidden="true"><span><b>${esc(abbr(s.country || s.region))}</b>${esc(s.category || '')}</span></span>
     <div class="body">
       <div class="m"><span>${lead ? '<span class="kick">Lead dispatch · </span>' : ''}${esc(s.place)}${s.country ? ' · ' + esc(s.country) : ''}${s.date ? ' · ' + esc(fmt(s.date, {day:'numeric', month:'short'})) : ''}</span>${dots(s.obscurity)}</div>
