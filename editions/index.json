@@ -1,11 +1,18 @@
 {
- "updated": "2026-12-03T12:55:00Z",
+ "updated": "2026-12-04T18:52:08Z",
  "editions": [
   {
-   "date": "2026-12-03",
-   "count": 15,
+   "date": "2026-12-04",
+   "count": 21,
    "bubbling": 3,
-   "updated": "2026-12-03T12:43:19Z",
+   "updated": "2026-12-04T18:42:24Z",
+   "lead": "A Chilean island had 300 pairs of a tiny diving seabird in 1980. With the rabbits gone, it has 90,000"
+  },
+  {
+   "date": "2026-12-03",
+   "count": 21,
+   "bubbling": 4,
+   "updated": "2026-12-03T21:41:55Z",
    "lead": "A deep-sea mollusc keeps bacteria in a new organelle wrapped in 20 membranes, named the 'dragon ball'"
   },
   {
