@@ -507,15 +507,20 @@ document.addEventListener('keydown', e => {
 /* ---------- data: claude.ai database or JSON files ---------- */
 let getEdition = async () => null;
 async function openEdition(date){
-  const e = await getEdition(date); if (!e) { toast("Couldn't load that edition"); return; }
+  const e = await getEdition(date); if (!e) { toast("Couldn't load that edition"); return false; }
   cur = e; mode = 'edition'; region = 'All';
   history.replaceState(null, '', '#e-' + date); render('restore'); scrollTo({top: 0});
+  return true;
 }
 async function startFromHash(){
   const h = location.hash.slice(1), m = h.match(/^e-(\d{4}-\d{2}-\d{2})$/);
   const d = (m && index.find(e => e.date === m[1])?.date) || index[0]?.date;
   if (!d) return;
-  await openEdition(d);
+  // If the chosen edition can't be loaded, fall back to the newest one that can.
+  const order = [d, ...index.map(e => e.date).filter(x => x !== d)];
+  let ok = false;
+  for (const x of order.slice(0, 7)) { const e = await getEdition(x); if (e) { ok = await openEdition(x); break; } }
+  if (!ok) { msg('The post is running late', "Couldn't open any edition. Check your connection."); return; }
   if (h === 'saved') setMode('saved');
 }
 
