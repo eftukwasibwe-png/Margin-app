@@ -25,7 +25,7 @@
 --shadow:0 18px 40px -20px rgba(10,20,70,.5)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0;-webkit-tap-highlight-color:transparent}
-html{scroll-padding-top:76px}
+html{scroll-padding-top:136px}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Public Sans",system-ui,sans-serif;padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom);overflow-x:clip}
 button{font:inherit;color:inherit;cursor:pointer}
 :focus-visible{outline:3px solid var(--red);outline-offset:2px}
@@ -166,6 +166,91 @@ h2,h3{font-family:Newsreader,Georgia,serif;margin:0;line-height:1.08;text-wrap:b
 .ed[aria-current=true] .d{color:var(--red)}
 .toast{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom));transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 18px;border-radius:12px;font-size:15px;font-weight:600;opacity:0;transition:opacity .25s;pointer-events:none;z-index:12;white-space:nowrap}
 .toast.show{opacity:1}
+
+/* ---------- three sections ---------- */
+.tabs{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding:6px 2px 12px}
+.tabs::-webkit-scrollbar{display:none}
+.tab{flex:none;min-height:40px;padding:0 13px;border-radius:999px;border:1px solid var(--line);background:var(--chip);font-size:14px;font-weight:600;display:inline-flex;align-items:center;gap:7px}
+.tab[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.tab .k{width:9px;height:9px;border-radius:50%;flex:none}
+.tab .k.k-head{background:var(--blu);border-radius:2px}.tab .k.k-bub{background:var(--red)}.tab .k.k-margin{background:transparent;border:2px solid currentColor;width:10px;height:10px;box-sizing:border-box}
+.prog i.k-head{background:color-mix(in srgb,var(--blu) 26%,var(--line))}.prog i.k-head.done,.prog i.k-head.on{background:var(--blu)}
+.prog i.k-bub{background:color-mix(in srgb,var(--red) 28%,var(--line))}.prog i.k-bub.done,.prog i.k-bub.on{background:var(--red)}
+.prog i.on{transform:scaleY(1.6)}
+.progL{display:flex;gap:4px;margin:-6px 2px 12px;font-size:11px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--soft)}
+.progL span{overflow:hidden;white-space:nowrap;text-overflow:ellipsis;min-width:0}
+.card.k-bub .face{border-color:color-mix(in srgb,var(--red) 40%,var(--line))}
+.tag.hd{background:var(--mono)}.tag.bb{background:var(--red)}
+.tag.bb::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:#fff;margin-right:7px;vertical-align:1px}
+.sig{display:flex;align-items:center;gap:8px;font-size:13px;flex-wrap:wrap}
+.sig b{font-weight:800}.sig span{color:var(--soft);font-weight:600}
+.sig.oncard{background:color-mix(in srgb,var(--red) 10%,var(--paper));border-radius:12px;padding:8px 12px;margin:0 0 12px}
+.bars{display:inline-flex;align-items:flex-end;gap:3px}
+.bars i{width:6px;border-radius:2px;background:color-mix(in srgb,var(--red) 30%,var(--line))}
+.bars i:nth-child(1){height:8px}.bars i:nth-child(2){height:13px}.bars i:nth-child(3){height:18px}
+.bars i.on{background:var(--red)}
+.cov{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.called{display:inline-flex;align-items:center;gap:6px;background:var(--red);color:#fff;border-radius:999px;padding:4px 10px;font-size:12px;font-weight:800;white-space:nowrap}
+.called svg{width:13px;height:13px}
+.jump{position:sticky;top:64px;z-index:4;background:var(--bg);display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;padding:10px 0;margin-top:18px;border-bottom:1px solid var(--line)}
+@media(min-width:1000px){.jump{margin-top:0}}
+.jump button{min-height:44px;border-radius:12px;border:1px solid var(--line);background:var(--chip);font-size:13px;font-weight:700;padding:0 6px}
+.jump button.on{background:var(--mono);border-color:var(--mono);color:#fff}
+.sect{margin-top:26px;scroll-margin-top:136px}
+.sect .intro{color:var(--soft);margin:-2px 2px 14px;font-size:15px}
+.secB{border-bottom-color:var(--red)!important}
+.secB h2::before{content:"";display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--red);margin-right:10px;vertical-align:4px;animation:pulse 2.4s ease-in-out infinite}
+.brief{list-style:none;margin:0;padding:0;background:var(--paper);border-radius:16px;box-shadow:0 4px 14px -10px rgba(10,20,70,.35);overflow:hidden}
+.hi{display:grid;grid-template-columns:30px minmax(0,1fr);gap:0 14px;padding:18px 18px 16px;border-top:1px solid var(--rule)}
+.hi:first-child{border-top:0}
+.hi.isCalled{background:color-mix(in srgb,var(--red) 6%,var(--paper))}
+.hi .num{font:700 30px/1 Newsreader,Georgia,serif;color:var(--blu)}
+.hi .m{font-size:12px;font-weight:700;color:var(--soft);text-transform:uppercase;letter-spacing:.04em}
+.hi h3{font-size:clamp(20px,3vw,23px);margin:6px 0 8px}
+.hi .sum{margin:0 0 12px;font-size:16px;max-width:68ch}
+.hi .why{font-size:16.5px;border-left-color:var(--blu);margin-bottom:12px}
+.hi .called{margin-bottom:8px}
+.acts{display:flex;gap:8px;flex-wrap:wrap;align-items:center;border-top:1.5px dashed var(--line);padding-top:12px}
+.acts .from{flex:1 1 100px}
+.k-bub .letter .why{margin-bottom:14px}
+.acts .from .cv{display:block;font-size:12px;margin-top:2px}
+.more{width:100%;min-height:46px;margin-top:10px;border-radius:14px;border:1.5px solid var(--line);background:transparent;font-weight:700;font-size:14px}
+.track{background:var(--navy);color:#fff;border-radius:16px;padding:14px 16px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-bottom:14px}
+.track b{display:block;font:700 26px/1 Newsreader,Georgia,serif}.track b small{font-size:16px;opacity:.7}
+.track span{display:block;font-size:12px;opacity:.88;margin-top:4px;line-height:1.3}
+.bub2{background:var(--paper);border-radius:16px;padding:16px 16px 14px;box-shadow:0 4px 14px -10px rgba(10,20,70,.35);border:1.5px solid var(--line)}
+.bub2.s2,.bub2.s3{border-color:color-mix(in srgb,var(--red) 38%,var(--line))}
+.bhead{display:grid;grid-template-columns:minmax(0,1fr) 76px;gap:12px;align-items:start}
+.bhead .m{font-size:13px;color:var(--soft);font-weight:600;margin-bottom:6px}
+.bhead .fade{display:block;font-size:12px;color:var(--soft);margin-top:4px}
+.mthumb{width:76px;height:64px;display:block}
+.mthumb .cmap{width:100%;height:100%;display:block}
+.bub2 h3{font-size:clamp(20px,3vw,23px);margin:8px 0 12px}
+.lbl{font-size:11px;font-weight:800;color:var(--soft);letter-spacing:.05em;text-transform:uppercase;margin-bottom:6px}
+.mom{list-style:none;margin:0 0 14px 5px;padding:0;border-left:2px solid color-mix(in srgb,var(--red) 35%,var(--line));display:flex;flex-direction:column;gap:8px}
+.mom li{display:flex;gap:10px;align-items:baseline;font-size:14px;margin-left:-8px}
+.mom li i{flex:none;width:12px;height:12px;border-radius:50%;background:var(--paper);border:2.5px solid var(--red);box-sizing:border-box;transform:translateY(1px)}
+.mom li:last-child i{background:var(--red)}
+.bub2 .why{border-left-color:var(--red);font-size:17px;margin-bottom:10px}
+.bub2 .sum{margin:0 0 12px;font-size:15.5px;max-width:68ch}
+.watch{display:flex;gap:10px;align-items:flex-start;background:var(--bg);border-radius:12px;padding:10px 12px;margin-bottom:12px;font-size:14.5px}
+.watch svg{width:18px;height:18px;flex:none;margin-top:2px}
+.btn.fol{border-color:var(--red);color:var(--red)}
+.btn.fol[aria-pressed=true]{background:var(--red);border-color:var(--red);color:#fff}
+.bubs{display:flex;flex-direction:column;gap:14px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+@media(min-width:700px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.tile{text-align:left;background:var(--paper);border:0;border-top:5px solid var(--c);border-radius:14px;padding:12px;box-shadow:0 4px 14px -10px rgba(10,20,70,.35);display:flex;flex-direction:column;gap:8px;font-weight:400}
+.tile.big{grid-column:span 2}
+.tile .tt{display:flex;justify-content:space-between;gap:6px;font-size:11px;font-weight:800;color:var(--c);text-transform:uppercase;letter-spacing:.04em}
+.tile .tt .cc{color:var(--soft)}
+.tile .tmap{display:block;height:72px}.tile.big .tmap{height:96px}
+.tile .tmap .cmap{display:block;width:100%;height:100%}
+.tile .th{font:700 17px/1.18 Newsreader,Georgia,serif;color:var(--ink)}
+.tile.big .th{font-size:21px}
+.tile .tp{font-size:12px;color:var(--soft);margin-top:auto;display:flex;justify-content:space-between;gap:6px;align-items:center}
+.sect .chips{padding-top:0}
+.ghost.sm{font-size:30px;margin:0;opacity:.13;max-height:none}
 @media(max-width:520px){.story,.story.isLead .leadin{grid-template-columns:48px minmax(0,1fr);gap:4px 12px}.stamp{width:48px;height:58px}.stamp b{font-size:17px}.stamp{font-size:9px}}
 @media(max-width:380px){.brand span{font-size:17px}.pill{padding:0 10px}.fbot .hint span{display:none}}
 @media(max-height:700px){.deck{min-height:380px}.fr .ghost{display:none}.fr h2{font-size:24px}}
@@ -189,8 +274,10 @@ h2,h3{font-family:Newsreader,Georgia,serif;margin:0;line-height:1.08;text-wrap:b
 
 <main class="wrap layout">
   <section class="deckSec" id="deckSec" aria-label="Postcards">
+    <div class="tabs" id="tabs" role="toolbar" aria-label="Show postcards from"></div>
     <div class="dhead"><h2 id="deckT">Today's postcards</h2><span id="deckN"></span></div>
     <div class="prog" id="prog" aria-hidden="true"></div>
+    <div class="progL" id="progL" aria-hidden="true"></div>
     <div class="deck" id="deck" aria-live="polite"><div class="empty"><h2>Sorting the post…</h2>Fetching today's dispatches.</div></div>
     <nav class="controls" aria-label="Postcard controls">
       <button class="round" id="prevBtn" type="button" aria-label="Previous postcard"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M15 5l-7 7 7 7"/></svg></button>
@@ -200,15 +287,13 @@ h2,h3{font-family:Newsreader,Georgia,serif;margin:0;line-height:1.08;text-wrap:b
     <div class="kbd">← → to move · Space to turn over · S to save</div>
   </section>
 
-  <section class="listSec" aria-labelledby="secT">
-    <div class="chips" id="chips" role="toolbar" aria-label="Filter by region"></div>
-    <div class="sec"><h2 id="secT">The whole edition</h2><span id="secN"></span></div>
-    <div class="stories" id="stories"></div>
+  <section class="listSec" aria-label="The edition">
+    <nav class="jump" id="jump" aria-label="Jump to a section"></nav>
+    <div id="sections"></div>
     <p class="note" id="note" hidden></p>
-    <div class="bubSec" id="bubSec" hidden>
-      <div class="sec"><h2>Bubbling under</h2><span id="bubN"></span></div>
-      <p class="bubIntro">Reported locally, not yet picked up by the world's big outlets. Any of these could become a much bigger story.</p>
-      <div class="stories" id="bubbles"></div>
+    <div id="savedSec" hidden>
+      <div class="sec"><h2 id="secT">Saved stories</h2><span id="secN"></span></div>
+      <div class="stories" id="stories"></div>
     </div>
     <p class="foot" id="ran"></p>
   </section>
@@ -219,10 +304,11 @@ h2,h3{font-family:Newsreader,Georgia,serif;margin:0;line-height:1.08;text-wrap:b
 <section class="sheet" id="aboutSheet" role="dialog" aria-modal="true" aria-labelledby="abT"><div class="grab"></div>
   <h3 id="abT">About The Margin</h3>
   <p>Small news from far away. Every few hours a Claude agent searches local papers and regional outlets in many languages for quirky, genuinely interesting stories that were reported but barely travelled, and adds the best to today's edition.</p>
-  <p><b>Bubbling under:</b> credible local reports of things that could become big news, before the wider world has picked them up.</p>
-  <p><b>Two ways to read:</b> flick through the postcards at the top (swipe or use the arrows, tap a card to turn it over), or scroll down for every story in full.</p>
+  <p><b>Three sections.</b> <b>Headlines</b>: the big stories everyone is covering, briefly, with the angle most outlets missed. <b>Bubbling under</b>: reliable local or specialist reports that have not reached the big international outlets yet but have a clear path to becoming much bigger. <b>The Margin</b>: small, strange and true stories from local papers.</p>
+  <p><b>Signal strength</b> on a bubbling story shows how much is building behind it. When one breaks through to the big outlets it moves up to Headlines with a <b>Called it</b> badge. Follow a bubbling story and the app tells you when that happens.</p>
+  <p><b>Two ways to read:</b> flick through the postcards at the top (swipe or use the arrows, tap a card to turn it over), or scroll down for each section in full.</p>
   <p><b>Obscurity dots:</b> one means a few outlets picked it up; five means only the local paper had it.</p>
-  <p>Real, recent, checkable. No satire, no tragedy-as-entertainment, no front-page news. Every story links to its original source.</p>
+  <p>Real, recent, checkable. Every story links to its original source.</p>
 </section>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
@@ -281,20 +367,43 @@ const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 let index = [], cache = {}, cur = null, mode = 'edition', region = 'All', items = [], pos = 0, flipped = false;
 let saved = {}, persistSaved = () => {}, writing = Promise.resolve();
-let bubbles = [];
+let sect = 'all', allItems = [], showAllHeads = false;
+let follows = ls.get('margin.follow', {});
 
 const toast = t => { const el = $('#toast'); el.textContent = t; el.classList.add('show'); clearTimeout(toast.h); toast.h = setTimeout(() => el.classList.remove('show'), 2000); };
 const storiesOf = e => (Array.isArray(e?.stories) ? e.stories : []).filter(s => s && s.headline);
 const keyOf = (s, d) => String(s.id || s.headline).slice(0, 80) + '@' + (d || s.date || '');
 const leadFirst = list => { const l = list.find(s => s.lead) || [...list].sort((a,b) => (b.obscurity||0) - (a.obscurity||0))[0]; return l ? [l, ...list.filter(s => s !== l)] : list; };
 const abbr = c => { const w = String(c || '').split(/\s+/).filter(Boolean); return w.length > 1 ? w.map(x => x[0]).join('').slice(0, 3).toUpperCase() : String(c || '').slice(0, 3).toUpperCase(); };
-const isLeadAt = i => mode === 'edition' && i === 0 && region === 'All';
+const headsOf = e => (Array.isArray(e?.headlines) ? e.headlines : []).filter(s => s && s.headline);
+const bubsOf = e => (Array.isArray(e?.bubbling) ? e.bubbling : []).filter(s => s && s.headline);
+const marginOf = e => leadFirst(storiesOf(e));
+const listOf = k => k === 'head' ? headsOf(cur) : k === 'bub' ? bubsOf(cur) : marginOf(cur);
+const KINDS = [['head', 'Headlines'], ['bub', 'Bubbling'], ['margin', 'The Margin']];
+const dayN = d => { const t = Date.parse(d + 'T12:00:00Z'); return isNaN(t) ? NaN : Math.round(t / 864e5); };
+const daysBetween = (a, b) => dayN(b) - dayN(a);
+const isMarginLead = x => mode === 'edition' && x.k === 'margin' && x === allItems.find(y => y.k === 'margin');
+const SIG = {low: 1, medium: 2, high: 3};
+const sigN = s => SIG[String(s?.signal || '').toLowerCase()] || 0;
+function sigHTML(s, onCard){
+  const n = sigN(s); if (!n) return '';
+  const day = s.firstFlagged && cur?.date ? daysBetween(s.firstFlagged, cur.date) + 1 : 0;
+  return `<div class="sig${onCard ? ' oncard' : ''}"><span class="bars" aria-hidden="true">${[1,2,3].map(j => `<i class="${j <= n ? 'on' : ''}"></i>`).join('')}</span><b>${['', 'Low', 'Medium', 'High'][n]} signal</b>${day > 0 ? `<span>· day ${day} on watch</span>` : ''}</div>`;
+}
+const covLine = s => { const c = (Array.isArray(s.coveredBy) ? s.coveredBy : []).filter(Boolean).map(String); return c.length ? 'Covered by ' + c.slice(0, 3).join(', ') + (c.length > 3 ? ' +' + (c.length - 3) : '') : ''; };
+function calledHTML(s){
+  const c = s.calledIt; if (!c || typeof c !== 'object') return '';
+  const n = c.flagged ? daysBetween(c.flagged, s.date || cur?.date) : NaN;
+  return `<span class="called"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M5 12l5 5 9-10"/></svg>Called it${n >= 1 ? ' · flagged ' + n + ' day' + (n === 1 ? '' : 's') + ' earlier' : ''}</span>`;
+}
+const inlineMap = s => mapSVG(s).replace(/^<div/, '<span').replace(/<\/div>$/, '</span>');
 
 function build(){
   let all;
-  if (mode === 'saved') all = Object.values(saved).sort((a,b) => (b.savedAt||'').localeCompare(a.savedAt||'')).map(v => ({s: v.story, d: v.edition})).filter(x => x.s?.headline);
-  else all = leadFirst(storiesOf(cur)).map(s => ({s, d: cur?.date}));
-  items = all.filter(x => region === 'All' || x.s.region === region);
+  if (mode === 'saved') all = Object.values(saved).sort((a,b) => (b.savedAt||'').localeCompare(a.savedAt||'')).map(v => ({s: v.story, d: v.edition, k: v.kind || 'margin'})).filter(x => x.s?.headline);
+  else { const d = cur?.date; all = [...headsOf(cur).map(s => ({s, d, k: 'head'})), ...bubsOf(cur).map(s => ({s, d, k: 'bub'})), ...marginOf(cur).map(s => ({s, d, k: 'margin'}))]; }
+  allItems = all;
+  items = mode === 'saved' ? all : all.filter(x => sect === 'all' || x.k === sect);
 }
 
 function dots(n){ n = Math.max(0, Math.min(5, Number(n) || 0)); let h = '<span class="dots" aria-label="Obscurity ' + n + ' of 5">'; for (let i = 1; i <= 5; i++) h += '<i class="' + (i <= n ? 'on' : '') + '"></i>'; return h + '</span>'; }
@@ -302,6 +411,8 @@ const icon = {
   save: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M6 3h12v18l-6-4-6 4z"/></svg>',
   share: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 3v13M7 8l5-5 5 5M5 14v6h14v-6"/></svg>',
   turn: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M4 12a8 8 0 0 1 14-5.3M18 3v4h-4"/></svg>',
+  bell: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10 21h4"/></svg>',
+  eye: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>',
   card: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="4" y="6" width="14" height="14" rx="2"/><path d="M8 3h12v14"/></svg>'
 };
 const saveBtn = k => { const on = !!saved[k]; return `<button class="btn" type="button" data-save="${esc(k)}" aria-pressed="${on}" aria-label="${on ? 'Remove from saved' : 'Save story'}">${icon.save}</button>`; };
@@ -323,26 +434,53 @@ function postmark(place, country, date, cls){
 }
 
 /* ---------- postcards ---------- */
+function watchHTML(s){ return s.watchFor ? `<div class="watch">${icon.eye}<span><b>Watch for:</b> ${esc(s.watchFor)}</span></div>` : ''; }
+function momHTML(s){
+  const m = (Array.isArray(s.momentum) ? s.momentum : []).filter(x => x && x.text);
+  return m.length ? `<div class="lbl">Momentum</div><ol class="mom">${m.map(x => `<li><i aria-hidden="true"></i><span>${x.date ? `<b>${esc(fmt(x.date, {day:'numeric', month:'short'}))}</b> · ` : ''}${esc(x.text)}</span></li>`).join('')}</ol>` : '';
+}
+const folBtn = s => { const on = !!follows[s.id]; return s.id ? `<button class="btn fol" type="button" data-follow="${esc(s.id)}" aria-pressed="${on}">${icon.bell}<span>${on ? 'Following' : 'Follow'}</span></button>` : ''; };
 function cardHTML(x, i, cls){
-  const s = x.s, c = 'var(--mono)', k = keyOf(s, x.d), map = mapSVG(s);
-  return `<article class="card ${cls}" data-i="${i}" style="--c:${c}" aria-label="Postcard ${i + 1} of ${items.length}">
+  const s = x.s, k = keyOf(s, x.d), map = mapSVG(s), kind = x.k || 'margin';
+  const c = kind === 'bub' ? 'var(--red)' : 'var(--mono)';
+  const hint = `<span class="hint">${icon.turn}<span>Tap to turn over</span></span>`;
+  let tag, left = hint, right = `${i + 1}/${items.length}`, extra = '', back = '';
+  if (kind === 'head'){
+    const r = headsOf(cur).indexOf(s) + 1;
+    tag = `<span class="tag hd">${mode === 'saved' || r < 1 ? 'Headline' : r === 1 ? 'Top story' : 'Headline · No. ' + r}</span>`;
+    if (s.calledIt) left = calledHTML(s); else if (covLine(s)) left = `<span class="cov">${esc(covLine(s))}</span>`;
+    back = `${s.missed ? `<p class="why"><small>What the headlines missed</small>${esc(s.missed)}</p>` : ''}`;
+  } else if (kind === 'bub'){
+    tag = '<span class="tag bb">Bubbling under</span>';
+    extra = sigHTML(s, true);
+    back = `${s.why ? `<p class="why"><small>Why it could get big</small>${esc(s.why)}</p>` : ''}`;
+  } else {
+    const lead = isMarginLead(x);
+    tag = `<span class="tag ${lead ? 'lead' : ''}">${lead ? 'Lead dispatch' : esc(s.category || 'Dispatch')}</span>`;
+    right = `${dots(s.obscurity)} ${right}`;
+    back = `${s.why ? `<p class="why"><small>Why it's here</small>${esc(s.why)}</p>` : ''}`;
+  }
+  const after = kind === 'bub' ? `<div style="height:12px"></div>${momHTML(s)}${watchHTML(s)}` : '';
+  const acts = kind === 'bub' ? `${folBtn(s)}<button class="btn" type="button" data-share="${i}" aria-label="Share story">${icon.share}</button>` : `${saveBtn(k)}<button class="btn" type="button" data-share="${i}" aria-label="Share story">${icon.share}</button>`;
+  return `<article class="card k-${kind} ${cls}" data-i="${i}" style="--c:${c}" aria-label="Postcard ${i + 1} of ${items.length}">
   <div class="inner">
     <section class="face fr"><div class="sheetin">
-      <div class="ftop"><span class="tag ${isLeadAt(i) ? 'lead' : ''}">${isLeadAt(i) ? 'Lead dispatch' : esc(s.category || 'Dispatch')}</span>${postmark(s.place, s.country, s.date || x.d, 'pmk')}</div>
+      <div class="ftop">${tag}${postmark(s.place, s.country, s.date || x.d, 'pmk')}</div>
       ${map || `<div class="ghost" aria-hidden="true">${esc(s.country || s.region || '')}</div>`}
       <div class="where"><b>${esc(s.place)}</b>${s.country ? ' · ' + esc(s.country) : ''}</div>
       <h2>${esc(s.headline)}</h2>
-      <div class="rule"></div>
-      <div class="fbot"><span class="hint">${icon.turn}<span>Tap to turn over</span></span><span class="n">${dots(s.obscurity)} ${i + 1}/${items.length}</span></div>
+      ${extra || '<div class="rule"></div>'}
+      <div class="fbot">${left}<span class="n">${right}</span></div>
     </div></section>
     <section class="face bk"><div class="sheetin">
       <div class="bt"><span><span class="sw"></span>${esc(s.category || '')}${s.region ? ' · ' + esc(s.region) : ''}</span><span>${s.date ? fmt(s.date, {day:'numeric', month:'short'}) : ''}</span></div>
       <div class="letter">
         <h3>${esc(s.headline)}</h3>
+        ${kind === 'bub' ? back : ''}
         <p class="sum">${esc(s.summary)}</p>
-        ${s.why ? `<p class="why"><small>Why it's here</small>${esc(s.why)}</p>` : ''}
+        ${kind !== 'bub' ? back : after}
       </div>
-      <div class="addr">${fromLine(s)}${saveBtn(k)}<button class="btn" type="button" data-share="${i}" aria-label="Share story">${icon.share}</button></div>
+      <div class="addr" style="${kind === 'bub' ? 'grid-template-columns:minmax(0,1fr) auto auto' : ''}">${fromLine(s)}${acts}</div>
     </div></section>
   </div></article>`;
 }
@@ -351,10 +489,10 @@ function endHTML(cls){
   const n = items.length, countries = new Set(items.map(x => x.s.country).filter(Boolean)).size;
   const body = mode === 'saved'
     ? (n ? `<h2>That's your pile</h2><p>${n} saved stor${n === 1 ? 'y' : 'ies'}.</p>` : `<h2>Nothing saved yet</h2><p>Turn a postcard over, or scroll to any story, and tap the bookmark to keep it.</p>`)
-    : (n ? `<h2>You're all caught up</h2><p>${n} postcard${n === 1 ? '' : 's'} from ${countries} countr${countries === 1 ? 'y' : 'ies'}. Fresh stories land every few hours.</p>` : `<h2>No ${esc(region)} stories today</h2><p>Try another region.</p>`);
+    : (n ? `<h2>You're all caught up</h2><p>${n} postcard${n === 1 ? '' : 's'} from ${countries} countr${countries === 1 ? 'y' : 'ies'}. Fresh stories land every few hours.</p>` : `<h2>Nothing here yet</h2><p>This section is empty in this edition.</p>`);
   return `<article class="card end ${cls}" data-i="${n}"><div class="inner"><section class="face"><div class="sheetin">
     ${postmark('The Margin', 'Delivered', mode === 'saved' ? new Date().toISOString().slice(0, 10) : (cur?.date || ''), 'pmk')}
-    ${body}<div class="acts">${n ? '<button class="w" type="button" data-act="restart">Start again</button><button type="button" data-act="list">Read in full ↓</button>' : ''}${region !== 'All' ? '<button type="button" data-act="all">All regions</button>' : ''}${older ? '<button type="button" data-act="older">Older edition</button>' : ''}</div>
+    ${body}<div class="acts">${n ? '<button class="w" type="button" data-act="restart">Start again</button><button type="button" data-act="list">Read in full ↓</button>' : ''}${mode === 'edition' && sect !== 'all' ? '<button type="button" data-act="allsect">All sections</button>' : ''}${older ? '<button type="button" data-act="older">Older edition</button>' : ''}</div>
   </div></section></div></article>`;
 }
 function renderDeck(){
@@ -362,7 +500,9 @@ function renderDeck(){
   let h = '';
   for (let j = Math.min(pos + 2, n); j >= pos; j--){ const cls = j === pos ? 'top' : j === pos + 1 ? 'b1' : 'b2'; h += j === n ? endHTML(cls) : cardHTML(items[j], j, cls); }
   $('#deck').innerHTML = h; flipped = false;
-  $('#prog').innerHTML = items.map((_, j) => `<i class="${j < pos ? 'done' : j === pos ? 'on' : ''}"></i>`).join('');
+  $('#prog').innerHTML = items.map((x, j) => `<i class="k-${x.k || 'margin'} ${j < pos ? 'done' : j === pos ? 'on' : ''}"></i>`).join('');
+  const groups = mode === 'edition' && sect === 'all' ? KINDS.map(([k, l]) => [l, items.filter(x => x.k === k).length]).filter(g => g[1]) : [];
+  $('#progL').innerHTML = groups.length > 1 ? groups.map(([l, c]) => `<span style="flex:${c} 1 0">${esc(l)}</span>`).join('') : '';
   $('#prevBtn').disabled = pos === 0; $('#nextBtn').disabled = pos >= n; $('#flipBtn').disabled = pos >= n;
   $('#flipLbl').textContent = 'Turn over';
   $('#deckN').textContent = n ? Math.min(pos + 1, n) + ' of ' + n : '';
@@ -371,8 +511,8 @@ function renderDeck(){
 
 /* ---------- full stories ---------- */
 function storyHTML(x, i){
-  const s = x.s, c = catColour(s.category), k = keyOf(s, x.d), lead = isLeadAt(i);
-  const inner = `<span class="stamp" aria-hidden="true"><span><b>${esc(abbr(s.country || s.region))}</b>${esc(s.category || '')}</span></span>
+  const s = x.s, c = x.k === 'bub' ? 'var(--red)' : x.k === 'head' ? 'var(--navy)' : catColour(s.category), k = keyOf(s, x.d), lead = false;
+  const inner = `<span class="stamp" aria-hidden="true"><span><b>${esc(abbr(s.country || s.region))}</b>${esc(x.k === 'head' ? 'Headline' : x.k === 'bub' ? 'Bubbling' : (s.category || ''))}</span></span>
     <div class="body">
       <div class="m"><span>${lead ? '<span class="kick">Lead dispatch · </span>' : ''}${esc(s.place)}${s.country ? ' · ' + esc(s.country) : ''}${s.date ? ' · ' + esc(fmt(s.date, {day:'numeric', month:'short'})) : ''}</span>${dots(s.obscurity)}</div>
       <h3>${esc(s.headline)}</h3>
@@ -382,25 +522,109 @@ function storyHTML(x, i){
     </div>`;
   return `<article class="story ${lead ? 'isLead' : ''}" id="st-${i}" style="--c:${c}">${lead ? `<div class="leadin">${inner}</div>` : inner}</article>`;
 }
-function bubbleHTML(s, i){
-  return `<article class="bub">
-    <div class="m">${esc(s.place)}${s.country ? ' · ' + esc(s.country) : ''}${s.date ? ' · ' + esc(fmt(s.date, {day:'numeric', month:'short'})) : ''}${s.category ? ' · ' + esc(s.category) : ''}</div>
+function headItem(s, j){
+  const k = keyOf(s, cur?.date), cv = covLine(s);
+  return `<li class="hi ${s.calledIt ? 'isCalled' : ''}"><span class="num">${j + 1}</span><div>
+    ${calledHTML(s)}
+    <div class="m">${[s.category, s.place && s.country && s.place !== s.country ? s.place + ', ' + s.country : (s.country || s.place)].filter(Boolean).map(esc).join(' · ')}</div>
     <h3>${esc(s.headline)}</h3>
     <p class="sum">${esc(s.summary)}</p>
-    ${s.why ? `<p class="why"><small>Why it could get bigger</small>${esc(s.why)}</p>` : ''}
-    <div class="acts">${fromLine(s)}<button class="btn" type="button" data-bshare="${i}" aria-label="Share story">${icon.share}</button></div>
+    ${s.missed ? `<p class="why"><small>What the headlines missed</small>${esc(s.missed)}</p>` : ''}
+    ${s.calledIt?.headline ? `<p class="why" style="border-left-color:var(--red)"><small>We flagged it as</small>${esc(s.calledIt.headline)}</p>` : ''}
+    <div class="acts"><div class="from">From${safeUrl(s.url) ? `<a href="${esc(safeUrl(s.url))}" target="_blank" rel="noopener">${esc(s.source || host(s.url))}</a>` : `<b>${esc(s.source || 'Source not given')}</b>`}${cv ? `<span class="cv">${esc(cv)}</span>` : ''}</div><button class="btn" type="button" data-open="head:${j}" aria-label="View as postcard">${icon.card}</button>${saveBtn(k)}<button class="btn" type="button" data-xshare="head:${j}" aria-label="Share story">${icon.share}</button></div>
+  </div></li>`;
+}
+function bubItem(s, j){
+  const n = sigN(s), m = Array.isArray(s.momentum) ? s.momentum.filter(x => x && x.date) : [];
+  const last = m.length ? m[m.length - 1].date : (s.date || s.firstFlagged), left = n === 1 && last && cur ? 10 - daysBetween(last, cur.date) : NaN;
+  const map = inlineMap(s);
+  return `<article class="bub2 s${n}">
+    <div class="bhead"><div><div class="m">${esc(s.place)}${s.country && s.country !== s.place ? ' · ' + esc(s.country) : ''}${s.category ? ' · ' + esc(s.category) : ''}</div>${sigHTML(s)}${left >= 1 && left <= 10 ? `<span class="fade">Leaves the watchlist in ${left} day${left === 1 ? '' : 's'} unless it moves</span>` : ''}</div>${map ? `<span class="mthumb">${map}</span>` : ''}</div>
+    <h3>${esc(s.headline)}</h3>
+    ${momHTML(s)}
+    ${s.why ? `<p class="why"><small>Why it could get big</small>${esc(s.why)}</p>` : ''}
+    <p class="sum">${esc(s.summary)}</p>
+    ${watchHTML(s)}
+    <div class="acts">${fromLine(s)}${folBtn(s)}<button class="btn" type="button" data-open="bub:${j}" aria-label="View as postcard">${icon.card}</button><button class="btn" type="button" data-xshare="bub:${j}" aria-label="Share story">${icon.share}</button></div>
   </article>`;
 }
+function tileHTML(s, j, big){
+  const map = inlineMap(s);
+  return `<button class="tile ${big ? 'big' : ''}" type="button" data-open="margin:${j}" style="--c:${catColour(s.category)}">
+    <span class="tt"><span>${big ? 'Lead dispatch · ' : ''}${esc(s.category || 'Dispatch')}</span><span class="cc">${esc(abbr(s.country || s.region))}</span></span>
+    ${map ? `<span class="tmap">${map}</span>` : ''}
+    <span class="th">${esc(s.headline)}</span>
+    <span class="tp"><span>${esc(s.place)}${s.country && s.country !== s.place ? ' · ' + esc(s.country) : ''}</span>${dots(s.obscurity)}</span>
+  </button>`;
+}
+function renderSections(){
+  const heads = headsOf(cur), bubs = bubsOf(cur), stories = marginOf(cur), t = cur?.track;
+  let out = '';
+  if (heads.length){
+    const shown = showAllHeads ? heads : heads.slice(0, 5);
+    out += `<section class="sect" id="sHead" aria-labelledby="hHead"><div class="sec"><h2 id="hHead">Headlines</h2><span>The briefing · ${heads.length}</span></div>
+      <p class="intro">What everyone is covering, in brief, with the angle most outlets missed.</p>
+      <ol class="brief">${shown.map(headItem).join('')}</ol>
+      ${heads.length > shown.length ? `<button class="more" type="button" data-act="moreheads">Show ${heads.length - shown.length} more headline${heads.length - shown.length === 1 ? '' : 's'}</button>` : ''}</section>`;
+  }
+  if (bubs.length){
+    const tr = t && Number(t.flagged) > 0 ? `<div class="track"><div><b>${esc(t.mainstream || 0)}<small>/${esc(t.flagged)}</small></b><span>flagged stories went mainstream</span></div><div><b>${t.avgLeadDays != null && isFinite(t.avgLeadDays) ? esc(Math.round(t.avgLeadDays * 10) / 10) + '<small>d</small>' : '–'}</b><span>average head start</span></div><div><b>${bubs.length}</b><span>on watch now</span></div></div>` : '';
+    out += `<section class="sect" id="sBub" aria-labelledby="hBub"><div class="sec secB"><h2 id="hBub">Bubbling under</h2><span>Watchlist · ${bubs.length}</span></div>
+      <p class="intro">Reported by reliable local or specialist outlets but not yet by the big international ones, with a clear path to becoming much bigger.</p>
+      ${tr}<div class="bubs">${bubs.map(bubItem).join('')}</div></section>`;
+  }
+  const list = stories.map((s, j) => [s, j]).filter(([s]) => region === 'All' || s.region === region);
+  out += `<section class="sect" id="sMargin" aria-labelledby="hMargin"><div class="sec"><h2 id="hMargin">The Margin</h2><span>Postcards · ${list.length}</span></div>
+    <p class="intro">Small, strange and true. Tap a postcard to read it.</p>
+    <div class="chips" role="toolbar" aria-label="Filter by region">${REGIONS.map(r => `<button class="chip" type="button" data-region="${esc(r)}" aria-pressed="${r === region}">${r === 'All' ? 'All regions' : esc(r)}</button>`).join('')}</div>
+    <div class="grid">${list.map(([s, j], n) => tileHTML(s, j, n === 0 && region === 'All' && j === 0)).join('') || `<p class="empty">No ${esc(region)} stories in this edition.</p>`}</div></section>`;
+  $('#sections').innerHTML = out;
+  const have = {head: heads.length, bub: bubs.length, margin: 1};
+  $('#jump').innerHTML = [['head', 'Headlines', 'sHead'], ['bub', 'Bubbling under', 'sBub'], ['margin', 'The Margin', 'sMargin']].filter(([k]) => have[k]).map(([k, l, id]) => `<button type="button" data-jump="${id}">${l}</button>`).join('');
+  $('#jump').style.gridTemplateColumns = `repeat(${$('#jump').children.length},minmax(0,1fr))`;
+  watchJump();
+}
+let jumpObs = null;
+function watchJump(){
+  if (jumpObs) jumpObs.disconnect();
+  if (!('IntersectionObserver' in window)) return;
+  jumpObs = new IntersectionObserver(es => { for (const e of es) if (e.isIntersecting) document.querySelectorAll('#jump button').forEach(b => b.classList.toggle('on', b.dataset.jump === e.target.id)); }, {rootMargin: '-140px 0px -60% 0px'});
+  document.querySelectorAll('#sections .sect').forEach(s => jumpObs.observe(s));
+}
+function renderTabs(){
+  const t = $('#tabs');
+  if (mode !== 'edition'){ t.hidden = true; return; }
+  const counts = {head: headsOf(cur).length, bub: bubsOf(cur).length, margin: storiesOf(cur).length};
+  const shown = KINDS.filter(([k]) => counts[k]);
+  t.hidden = shown.length < 2;
+  t.innerHTML = `<button class="tab" type="button" data-sect="all" aria-pressed="${sect === 'all'}">All ${allItems.length}</button>` + shown.map(([k, l]) => `<button class="tab" type="button" data-sect="${k}" aria-pressed="${sect === k}"><span class="k k-${k}" aria-hidden="true"></span>${l === 'The Margin' ? 'Margin' : l} ${counts[k]}</button>`).join('');
+}
 function renderList(){
-  $('#chips').innerHTML = REGIONS.map(r => `<button class="chip" type="button" data-region="${esc(r)}" aria-pressed="${r === region}">${r === 'All' ? 'All regions' : esc(r)}</button>`).join('');
-  $('#secT').textContent = mode === 'saved' ? 'Saved stories' : (region === 'All' ? 'The whole edition' : region);
+  const ed = mode === 'edition';
+  $('#sections').hidden = !ed; $('#jump').hidden = !ed; $('#savedSec').hidden = ed;
+  const note = $('#note'); note.hidden = !(ed && cur?.note); note.textContent = cur?.note || '';
+  if (ed) { renderSections(); return; }
   $('#secN').textContent = items.length ? items.length + (items.length === 1 ? ' story' : ' stories') : '';
-  $('#stories').innerHTML = items.map(storyHTML).join('') || `<p class="empty">${mode === 'saved' ? 'Nothing saved yet. Tap the bookmark on any story to keep it here.' : 'No ' + esc(region) + ' stories in this edition.'}</p>`;
-  const note = $('#note'); note.hidden = !(mode === 'edition' && cur?.note); note.textContent = cur?.note || '';
-  bubbles = mode === 'edition' ? (Array.isArray(cur?.bubbling) ? cur.bubbling : []).filter(s => s && s.headline && (region === 'All' || s.region === region)) : [];
-  $('#bubSec').hidden = !bubbles.length;
-  $('#bubN').textContent = bubbles.length ? bubbles.length + (bubbles.length === 1 ? ' signal' : ' signals') : '';
-  $('#bubbles').innerHTML = bubbles.map(bubbleHTML).join('');
+  $('#stories').innerHTML = items.map(storyHTML).join('') || '<p class="empty">Nothing saved yet. Tap the bookmark on any story to keep it here.</p>';
+}
+function checkFollows(){
+  if (mode !== 'edition' || !cur) return;
+  let changed = false, msgT = '';
+  for (const s of headsOf(cur)) { const id = s.calledIt?.id; if (id && follows[id] && !follows[id].done) { follows[id].done = true; changed = true; msgT = 'A story you followed has gone mainstream'; } }
+  for (const s of bubsOf(cur)) { const f = follows[s.id]; if (f && !f.done) { const n = sigN(s); if (n === 3 && (f.signal || 0) < 3) msgT = msgT || 'A story you follow is now high signal'; if (n !== f.signal) { f.signal = n; changed = true; } } }
+  if (changed) ls.set('margin.follow', follows);
+  if (msgT) setTimeout(() => toast(msgT), 600);
+}
+function toggleFollow(id){
+  if (follows[id]) { delete follows[id]; toast('Stopped following'); }
+  else { const s = bubsOf(cur).find(b => b.id === id); if (!s) return; follows[id] = {headline: s.headline, signal: sigN(s), since: new Date().toISOString()}; toast("Following. You'll hear if it breaks through"); }
+  ls.set('margin.follow', follows);
+  document.querySelectorAll('[data-follow]').forEach(b => { if (b.dataset.follow === id){ const on = !!follows[id]; b.setAttribute('aria-pressed', on); b.querySelector('span').textContent = on ? 'Following' : 'Follow'; } });
+}
+function openCard(kind, j){
+  const s = listOf(kind)[j]; if (!s) return;
+  if (sect !== 'all' && sect !== kind){ sect = 'all'; build(); renderTabs(); }
+  const i = items.findIndex(x => x.s === s); if (i >= 0) showCard(i);
 }
 
 /* ---------- chrome ---------- */
@@ -416,7 +640,7 @@ function render(keepPos){
   build();
   if (keepPos === 'restore' && mode === 'edition' && cur) pos = Number(ls.get('margin.pos.' + cur.date, 0)) || 0;
   else if (!keepPos) pos = 0;
-  renderChrome(); renderDeck(); renderList();
+  renderChrome(); renderTabs(); renderDeck(); renderList(); checkFollows();
 }
 function msg(t, b){ $('#deck').innerHTML = `<div class="empty"><h2>${esc(t)}</h2>${esc(b)}</div>`; }
 
@@ -465,25 +689,30 @@ function syncSaveButtons(k){ const on = !!saved[k]; document.querySelectorAll('[
 function toggleSave(k){
   const next = {...saved};
   if (next[k]) { delete next[k]; toast('Removed from saved'); }
-  else { const x = items.find(x => keyOf(x.s, x.d) === k); if (!x) return; next[k] = {story: x.s, edition: x.d || '', savedAt: new Date().toISOString()}; toast('Saved'); }
+  else { const x = allItems.find(x => keyOf(x.s, x.d) === k) || items.find(x => keyOf(x.s, x.d) === k); if (!x) return; next[k] = {story: x.s, edition: x.d || '', kind: x.k || 'margin', savedAt: new Date().toISOString()}; toast('Saved'); }
   saved = next; persistSaved();
   if (mode === 'saved') render(true); else syncSaveButtons(k);
 }
-function setMode(m){ mode = m; region = 'All'; history.replaceState(null, '', m === 'saved' ? '#saved' : (cur ? '#e-' + cur.date : '#')); render(m === 'saved' ? false : 'restore'); scrollTo({top: 0}); }
+function setMode(m){ mode = m; region = 'All'; sect = 'all'; history.replaceState(null, '', m === 'saved' ? '#saved' : (cur ? '#e-' + cur.date : '#')); render(m === 'saved' ? false : 'restore'); scrollTo({top: 0}); }
 
 document.addEventListener('click', e => {
   const t = e.target.closest('button'); if (!t) return;
-  if (t.dataset.region){ region = t.dataset.region; render(false); }
+  if (t.dataset.region){ region = t.dataset.region; renderSections(); }
+  else if (t.dataset.sect){ sect = t.dataset.sect; render(false); }
+  else if (t.dataset.open){ const [k, j] = t.dataset.open.split(':'); openCard(k, Number(j)); }
+  else if (t.dataset.xshare){ const [k, j] = t.dataset.xshare.split(':'); const s = listOf(k)[Number(j)]; if (s) share({s}); }
+  else if (t.dataset.follow){ toggleFollow(t.dataset.follow); }
+  else if (t.dataset.jump){ document.getElementById(t.dataset.jump)?.scrollIntoView({behavior: reduce ? 'auto' : 'smooth', block: 'start'}); }
   else if (t.dataset.card != null){ showCard(Number(t.dataset.card)); }
   else if (t.dataset.save != null){ toggleSave(t.dataset.save); }
   else if (t.dataset.share != null){ share(items[Number(t.dataset.share)]); }
-  else if (t.dataset.bshare != null){ const b = bubbles[Number(t.dataset.bshare)]; if (b) share({s: b}); }
   else if (t.dataset.ed){ sheet(null); openEdition(t.dataset.ed); }
   else if (t.dataset.act){
     const a = t.dataset.act;
     if (a === 'restart'){ pos = 0; renderDeck(); }
-    else if (a === 'list'){ $('#stories').scrollIntoView({behavior: reduce ? 'auto' : 'smooth', block: 'start'}); }
-    else if (a === 'all'){ region = 'All'; render(false); }
+    else if (a === 'list'){ (mode === 'saved' ? $('#stories') : $('#jump')).scrollIntoView({behavior: reduce ? 'auto' : 'smooth', block: 'start'}); }
+    else if (a === 'allsect'){ sect = 'all'; render(false); }
+    else if (a === 'moreheads'){ showAllHeads = true; renderSections(); }
     else if (a === 'older'){ const i = index.findIndex(x => x.date === cur?.date); if (index[i + 1]) openEdition(index[i + 1].date); }
   }
 });
@@ -508,7 +737,7 @@ document.addEventListener('keydown', e => {
 let getEdition = async () => null;
 async function openEdition(date){
   const e = await getEdition(date); if (!e) { toast("Couldn't load that edition"); return false; }
-  cur = e; mode = 'edition'; region = 'All';
+  cur = e; mode = 'edition'; region = 'All'; sect = 'all'; showAllHeads = false;
   history.replaceState(null, '', '#e-' + date); render('restore'); scrollTo({top: 0});
   return true;
 }
@@ -538,7 +767,7 @@ if (inClaude){
       getEdition = async d => cache[d] || null;
       if (!index.length){ if (!snap.metadata.fromCache) msg('No edition yet', "The agent hasn't filed its first edition. Check back after breakfast."); return; }
       if (first){ first = false; startFromHash(); } else {
-        const size = e => storiesOf(e).length + (Array.isArray(e?.bubbling) ? e.bubbling.length : 0) + '|' + (e?.generatedAt || '');
+        const size = e => storiesOf(e).length + headsOf(e).length + (Array.isArray(e?.bubbling) ? e.bubbling.length : 0) + '|' + (e?.generatedAt || '');
         const before = size(cur); if (cur) cur = cache[cur.date] || cur;
         if (mode === 'edition' && cur && size(cur) !== before) { render(true); toast('Fresh stories just arrived'); } else renderChrome();
       }
@@ -560,7 +789,7 @@ if (inClaude){
       const j = await getJSON('editions/index.json');
       const list = (Array.isArray(j.editions) ? j.editions : []).filter(e => /^\d{4}-\d{2}-\d{2}$/.test(e?.date)).sort((a,b) => b.date.localeCompare(a.date));
       const newer = index[0] && list[0] && list[0].date !== index[0].date;
-      const sig = e => e ? [e.updated, e.count, e.bubbling].join('|') : '';
+      const sig = e => e ? [e.updated, e.count, e.bubbling, e.headlines].join('|') : '';
       const was = cur && index.find(e => e.date === cur.date);
       index = list;
       if (!index.length){ msg('No edition yet', "The agent hasn't filed its first edition. Check back after breakfast."); return; }

@@ -2,12 +2,12 @@
 
 Small news from far away. Every story real, reported and linked.
 
-An installable Android app (a progressive web app, or PWA) for The Margin. Every morning a Claude agent adds a new edition of obscure-but-real world news.
+An installable Android app (a progressive web app, or PWA) for The Margin. Every three hours a Claude agent updates the day's edition: Headlines, Bubbling under and The Margin.
 
 ## How it fits together
 
 ```
-index.html             the app (edition view, filters, search, saved stories, share)
+index.html             the app (postcard deck, three sections, saved stories, follow, share)
 manifest.webmanifest   app name, icons and colours, so Android can install it
 sw.js                  offline support: caches the app and every edition you've opened
 icons/                 app icons (standard + maskable for Android)
@@ -38,18 +38,40 @@ The daily agent writes `editions/<date>.json` and adds an entry to `editions/ind
 
 ## Edition format
 
+Each edition has three sections: `headlines` (the big stories everyone is covering), `bubbling` (the Bubbling under watchlist) and `stories` (The Margin). Older editions without `headlines` still open; the Headlines section simply doesn't show.
+
 ```json
 {
-  "date": "2026-11-30",
-  "generatedAt": "2026-11-30T23:00:00Z",
-  "note": "One line from the editor",
+  "date": "2026-12-06",
+  "generatedAt": "2026-12-06T00:40:00Z",
+  "note": "One or two sentences from the editor",
+  "headlines": [{
+    "id": "short-id", "headline": "...", "place": "...", "country": "...", "region": "...",
+    "category": "Politics | Conflict | Economy | Climate | Disaster | Science | Health | Technology | Society | Sport",
+    "date": "YYYY-MM-DD", "summary": "...", "missed": "the angle most outlets missed (optional)",
+    "source": "Reuters", "url": "https://...", "coveredBy": ["Reuters", "BBC"],
+    "calledIt": {"id": "bubbling-id", "flagged": "YYYY-MM-DD", "headline": "..."},
+    "lat": 46.2, "lon": 6.15
+  }],
+  "bubbling": [{
+    "id": "stable-id", "headline": "...", "place": "...", "country": "...", "region": "...", "category": "...",
+    "date": "YYYY-MM-DD", "summary": "...", "why": "how it could get big",
+    "source": "Outlet", "url": "https://...", "obscurity": 4,
+    "signal": "low | medium | high", "firstFlagged": "YYYY-MM-DD", "watchFor": "the trigger to watch",
+    "momentum": [{"date": "YYYY-MM-DD", "text": "what happened"}],
+    "lat": -17.75, "lon": 178.05
+  }],
   "stories": [{
     "id": "short-id", "lead": true,
     "headline": "...", "place": "...", "country": "...",
     "region": "Africa | Americas | Asia | Europe | Middle East | Oceania",
     "category": "Animals | Science | Places | People | Mishaps | Culture | History",
     "date": "YYYY-MM-DD", "summary": "...", "why": "...",
-    "source": "Outlet", "url": "https://...", "obscurity": 1
-  }]
+    "source": "Outlet", "url": "https://...", "obscurity": 1, "lat": 0, "lon": 0
+  }],
+  "track": {"since": "YYYY-MM-DD", "flagged": 5, "mainstream": 1, "avgLeadDays": 3.0,
+            "promoted": [{"id": "bubbling-id", "flagged": "YYYY-MM-DD", "date": "YYYY-MM-DD"}]}
 }
 ```
+
+Every item carries `lat`/`lon`, which the app uses to draw the country outline with a red dot on postcards, watchlist cards and Margin tiles.
