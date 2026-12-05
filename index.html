@@ -129,6 +129,7 @@ h2,h3{font-family:Newsreader,Georgia,serif;margin:0;line-height:1.08;text-wrap:b
   mask:radial-gradient(circle 3.5px at 50% 50%,transparent 95%,#000) -4px -4px/8px 8px,linear-gradient(#000,#000) 4px 4px/calc(100% - 8px) calc(100% - 8px) no-repeat;overflow-wrap:anywhere}
 .stamp b{display:block;font:700 22px/1 Newsreader,serif;margin-bottom:3px}
 .story .body{grid-column:2}
+.story .bhead{grid-template-columns:minmax(0,1fr) 64px;align-items:center}.story .bhead .mthumb{width:64px;height:52px}.story .bhead .m{margin:0}
 .story .m{font-size:13px;color:var(--soft);font-weight:600;display:flex;gap:6px 10px;flex-wrap:wrap;align-items:center;justify-content:space-between}
 .story .m .kick{color:var(--red);font-weight:800}
 .story h3{font-size:clamp(21px,3vw,25px);margin:6px 0 10px}
@@ -549,14 +550,18 @@ function bubItem(s, j){
     <div class="acts">${fromLine(s)}${folBtn(s)}<button class="btn" type="button" data-open="bub:${j}" aria-label="View as postcard">${icon.card}</button><button class="btn" type="button" data-xshare="bub:${j}" aria-label="Share story">${icon.share}</button></div>
   </article>`;
 }
-function tileHTML(s, j, big){
-  const map = inlineMap(s);
-  return `<button class="tile ${big ? 'big' : ''}" type="button" data-open="margin:${j}" style="--c:${catColour(s.category)}">
-    <span class="tt"><span>${big ? 'Lead dispatch · ' : ''}${esc(s.category || 'Dispatch')}</span><span class="cc">${esc(abbr(s.country || s.region))}</span></span>
-    ${map ? `<span class="tmap">${map}</span>` : ''}
-    <span class="th">${esc(s.headline)}</span>
-    <span class="tp"><span>${esc(s.place)}${s.country && s.country !== s.place ? ' · ' + esc(s.country) : ''}</span>${dots(s.obscurity)}</span>
-  </button>`;
+function marginItem(s, j, lead){
+  const k = keyOf(s, cur?.date), c = catColour(s.category), map = inlineMap(s);
+  const inner = `<span class="stamp" aria-hidden="true"><span><b>${esc(abbr(s.country || s.region))}</b>${esc(s.category || '')}</span></span>
+    <div class="body">
+      <div class="bhead"><div><div class="m"><span>${lead ? '<span class="kick">Lead dispatch · </span>' : ''}${esc(s.place)}${s.country && s.country !== s.place ? ' · ' + esc(s.country) : ''}${s.date ? ' · ' + esc(fmt(s.date, {day:'numeric', month:'short'})) : ''}</span>${dots(s.obscurity)}</div>
+      </div>${map ? `<span class="mthumb">${map}</span>` : ''}</div>
+      <h3>${esc(s.headline)}</h3>
+      <p class="sum">${esc(s.summary)}</p>
+      ${s.why ? `<p class="why"><small>Why it's here</small>${esc(s.why)}</p>` : ''}
+      <div class="acts">${fromLine(s)}<button class="btn" type="button" data-open="margin:${j}" aria-label="View as postcard">${icon.card}<span>Postcard</span></button>${saveBtn(k)}<button class="btn" type="button" data-xshare="margin:${j}" aria-label="Share story">${icon.share}</button></div>
+    </div>`;
+  return `<article class="story ${lead ? 'isLead' : ''}" style="--c:${c}">${lead ? `<div class="leadin">${inner}</div>` : inner}</article>`;
 }
 function renderSections(){
   const heads = headsOf(cur), bubs = bubsOf(cur), stories = marginOf(cur), t = cur?.track;
@@ -575,10 +580,10 @@ function renderSections(){
       ${tr}<div class="bubs">${bubs.map(bubItem).join('')}</div></section>`;
   }
   const list = stories.map((s, j) => [s, j]).filter(([s]) => region === 'All' || s.region === region);
-  out += `<section class="sect" id="sMargin" aria-labelledby="hMargin"><div class="sec"><h2 id="hMargin">The Margin</h2><span>Postcards · ${list.length}</span></div>
-    <p class="intro">Small, strange and true. Tap a postcard to read it.</p>
+  out += `<section class="sect" id="sMargin" aria-labelledby="hMargin"><div class="sec"><h2 id="hMargin">The Margin</h2><span>${list.length} ${list.length === 1 ? 'story' : 'stories'}</span></div>
+    <p class="intro">Small, strange and true, from local papers around the world.</p>
     <div class="chips" role="toolbar" aria-label="Filter by region">${REGIONS.map(r => `<button class="chip" type="button" data-region="${esc(r)}" aria-pressed="${r === region}">${r === 'All' ? 'All regions' : esc(r)}</button>`).join('')}</div>
-    <div class="grid">${list.map(([s, j], n) => tileHTML(s, j, n === 0 && region === 'All' && j === 0)).join('') || `<p class="empty">No ${esc(region)} stories in this edition.</p>`}</div></section>`;
+    <div class="stories">${list.map(([s, j], n) => marginItem(s, j, n === 0 && region === 'All' && j === 0)).join('') || `<p class="empty">No ${esc(region)} stories in this edition.</p>`}</div></section>`;
   $('#sections').innerHTML = out;
   const have = {head: heads.length, bub: bubs.length, margin: 1};
   $('#jump').innerHTML = [['head', 'Headlines', 'sHead'], ['bub', 'Bubbling under', 'sBub'], ['margin', 'The Margin', 'sMargin']].filter(([k]) => have[k]).map(([k, l, id]) => `<button type="button" data-jump="${id}">${l}</button>`).join('');
