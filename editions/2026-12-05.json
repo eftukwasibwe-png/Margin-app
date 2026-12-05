@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "generatedAt": "2026-12-05T23:48:49Z",
+  "generatedAt": "2026-12-05T23:58:00Z",
   "note": "Old things in new hands: a shipwreck becomes a ball gown, a Roman builder's footprint resurfaces, and Mussolini's face emerges from fallen plaster in Tuscany's 'Little Jerusalem'; plus a fish unseen since 1933 and jellyfish new to Saudi waters. Later: a kettle that has to wait for the heater in Kyrgyzstan, a krait caught mid-meal in Assam, and three currencies in an Estonian attic. This afternoon: a 40-million-year-old caiman tooth on a Cuban cave floor, and mercury-laden turtles on remote Rapa Nui. Tonight: a lifeguard's framed glyptodont fossils seized in Miramar, and a 'Wakanda' wrasse among 940 new East African species. Latest: dancing satyrs recycled into a Sagalassos church, and a Riojan hamlet whose speed-voting record was undone by a late postie. Late: Nepal's police win silver at the game they once got banned, a buffalo slaughterer turned shelter-keeper, and Cook Islanders in a Chinese submersible.",
   "stories": [
     {
@@ -404,7 +404,8 @@
       "source": "FBC News",
       "summary": "Transport and meteorological services minister Ro Filipe Tuisawau says the water level at Monasavu Dam is still falling and could reach a critical point between mid-December and early January; a villager from nearby Rewasau says the small streams feeding it have dried up. Energy Fiji Limited has installed diesel generators at Vuda, Viseisei and Kinoya to replace lost hydropower but warns they may not cover the shortfall, and the government has not ruled out rationing. Newly gazetted drought regulations carry fines of up to $50,000 for defying water-distribution directions.",
       "url": "https://www.fbcnews.com.fj/news/possible-power-cut/",
-      "why": "If Fiji's biggest hydro source runs short over the holiday tourist peak, rationing and a costly switch to imported diesel could follow; worth watching as drought strains other Pacific grids too."
+      "why": "If Fiji's biggest hydro source runs short over the holiday tourist peak, rationing and a costly switch to imported diesel could follow; worth watching as drought strains other Pacific grids too.",
+      "bigScore": 3
     },
     {
       "category": "Economy",
@@ -420,7 +421,8 @@
       "source": "24.kg",
       "summary": "National Bank data reported by 24.kg show gross reserves fell by about $200 million in October, after a $711.7 million drop in September, and the bank sold more than $600 million in three interventions in November and early December. Economist.kg tallies 2026 sales at about $2.5 billion across 14 interventions up to 18 November, against $853 million in eight interventions in all of 2025. The bank says it is smoothing temporary supply-and-demand imbalances rather than fixing the exchange rate.",
       "url": "https://24.kg/en/article/kyrgyzstans-international-reserves-fall-by-nearly-dollar200-million-in-one-month",
-      "why": "Selling on this scale steadily drains reserves; if the pressure behind it persists, it could end in a sharper adjustment of the som, which would ripple through a small, import-dependent economy."
+      "why": "Selling on this scale steadily drains reserves; if the pressure behind it persists, it could end in a sharper adjustment of the som, which would ripple through a small, import-dependent economy.",
+      "bigScore": 2
     },
     {
       "category": "Environment",
@@ -436,7 +438,8 @@
       "source": "ABC News (ABC Rural)",
       "summary": "Grain Producers Australia says mice are a concern across nearly all of South Australia's cropping belt, including the Eyre and Yorke peninsulas, and an expected record harvest is leaving extra grain on the ground for them to eat. The emergency permit for ZP50, a 50 g/kg zinc phosphide bait that CSIRO's Steve Henry says cut numbers by 80% or more in over 80% of trials, expires on 15 December; growers have applied for an extension and the regulator has not yet decided.",
       "url": "https://www.abc.net.au/news/2026-12-03/mice-emergency-bait-permit-ending/107451050",
-      "why": "If numbers stay high through to sowing without the stronger bait, a 2027 plague could hit one of Australia's main grain regions; the regulator's decision in the next fortnight is the thing to watch."
+      "why": "If numbers stay high through to sowing without the stronger bait, a 2027 plague could hit one of Australia's main grain regions; the regulator's decision in the next fortnight is the thing to watch.",
+      "bigScore": 3
     },
     {
       "category": "Environment",
@@ -452,7 +455,8 @@
       "source": "Public Radio Guam (Isla Public Media)",
       "summary": "On 25 November a US federal judge in Hawaii vacated the fisheries service's sign-off for selling rights to mine up to about 280,000 square kilometres of seabed near Guam and the Northern Marianas, finding it ignored the effects of mining itself. The ruling does not cancel the sale, set for 16 December; a sister sale off American Samoa went ahead on 19 November after a similar ruling, drawing a combined bid of $6 for about 125,000 square kilometres.",
       "url": "https://www.islapublic.org/news/2026-11-30/judge-rules-marianas-seabed-mining-lease-assessment-violates-endangered-species-act",
-      "why": "Washington's first deep-sea mining lease sales are going ahead despite two court findings that their wildlife reviews were unlawful, which could set up a larger legal and regional fight over Pacific seabed mining if licences move towards actual extraction."
+      "why": "Washington's first deep-sea mining lease sales are going ahead despite two court findings that their wildlife reviews were unlawful, which could set up a larger legal and regional fight over Pacific seabed mining if licences move towards actual extraction.",
+      "bigScore": 3
     },
     {
       "category": "Environment",
@@ -468,7 +472,8 @@
       "source": "PINA (PACNEWS)",
       "summary": "A Pacific Community report prepared for the Western and Central Pacific Fisheries Commission, meeting in Port Vila until 5 December, found that waters warmer than 30C averaged a record 8 million km² in 2025. Heat content in the upper 300 metres was unusually high, though the broader warm pool above 29C stayed close to its long-term average.",
       "url": "https://pina.com.fj/2026/12/01/pacific-warm-pool-reaches-record-size-as-ocean-heat-threatens-tuna-fisheries/",
-      "why": "The report ties the warm pool's position to where skipjack tuna and the purse-seine fleets chasing them concentrate; if record heat keeps redrawing that map, it could unsettle the access and quota talks many island economies depend on."
+      "why": "The report ties the warm pool's position to where skipjack tuna and the purse-seine fleets chasing them concentrate; if record heat keeps redrawing that map, it could unsettle the access and quota talks many island economies depend on.",
+      "bigScore": 1
     }
   ],
   "headlines": [

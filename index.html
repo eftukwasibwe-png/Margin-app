@@ -191,6 +191,14 @@ h2,h3{font-family:Newsreader,Georgia,serif;margin:0;line-height:1.08;text-wrap:b
 .bars i{width:6px;border-radius:2px;background:color-mix(in srgb,var(--red) 30%,var(--line))}
 .bars i:nth-child(1){height:8px}.bars i:nth-child(2){height:13px}.bars i:nth-child(3){height:18px}
 .bars i.on{background:var(--red)}
+.score{font-size:13px;margin:8px 0 0}
+.score .srow{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.score .seg{display:inline-flex;gap:3px}
+.score .seg i{width:18px;height:8px;border-radius:3px;background:color-mix(in srgb,var(--red) 22%,var(--line))}
+.score .seg i.on{background:var(--red)}
+.score b{font-weight:800}.score .srow>span:last-child{color:var(--soft);font-weight:600}
+.score .ssub{color:var(--soft);font-weight:600;font-size:12px;margin-top:4px}
+.score.oncard{background:color-mix(in srgb,var(--red) 10%,var(--paper));border-radius:12px;padding:9px 12px;margin:0 0 12px}
 .cov{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .called{display:inline-flex;align-items:center;gap:6px;background:var(--red);color:#fff;border-radius:999px;padding:4px 10px;font-size:12px;font-weight:800;white-space:nowrap}
 .called svg{width:13px;height:13px}
@@ -307,7 +315,7 @@ h2,h3{font-family:Newsreader,Georgia,serif;margin:0;line-height:1.08;text-wrap:b
   <h3 id="abT">About The Margin</h3>
   <p>Small news from far away. Every few hours a Claude agent searches local papers and regional outlets in many languages for quirky, genuinely interesting stories that were reported but barely travelled, and adds the best to today's edition.</p>
   <p><b>Three sections.</b> <b>Headlines</b>: the big stories everyone is covering, briefly, with the angle most outlets missed. <b>Bubbling under</b>: reliable local or specialist reports that have not reached the big international outlets yet but have a clear path to becoming much bigger. <b>The Margin</b>: small, strange and true stories from local papers.</p>
-  <p><b>Signal strength</b> on a bubbling story shows how much is building behind it. When one breaks through to the big outlets it moves up to Headlines with a <b>Called it</b> badge. Follow a bubbling story and the app tells you when that happens.</p>
+  <p><b>The 0–5 bar</b> on a bubbling story is our estimate of how likely it is to become big international news; <b>signal</b> shows how much is building behind it right now. When one breaks through to the big outlets it moves up to Headlines with a <b>Called it</b> badge. Follow a bubbling story and the app tells you when that happens.</p>
   <p><b>Two ways to read:</b> flick through the postcards at the top (swipe or use the arrows, tap a card to turn it over), or scroll down for each section in full.</p>
   <p><b>Obscurity dots:</b> one means a few outlets picked it up; five means only the local paper had it.</p>
   <p>Real, recent, checkable. Every story links to its original source.</p>
@@ -387,8 +395,15 @@ const daysBetween = (a, b) => dayN(b) - dayN(a);
 const isMarginLead = x => mode === 'edition' && x.k === 'margin' && x === allItems.find(y => y.k === 'margin');
 const SIG = {low: 1, medium: 2, high: 3};
 const sigN = s => SIG[String(s?.signal || '').toLowerCase()] || 0;
+const scoreOf = s => { const v = s?.bigScore; if (v === null || v === undefined || v === '') return null; const n = Number(v); return isFinite(n) ? Math.max(0, Math.min(5, Math.round(n))) : null; };
+function scoreHTML(s, onCard){
+  const n = scoreOf(s); if (n == null) return '';
+  const day = s.firstFlagged && cur?.date ? daysBetween(s.firstFlagged, cur.date) + 1 : 0, sg = sigN(s);
+  return `<div class="score${onCard ? ' oncard' : ''}"><div class="srow" role="img" aria-label="Chance of becoming big news: ${n} out of 5"><span class="seg" aria-hidden="true">${[1,2,3,4,5].map(j => `<i class="${j <= n ? 'on' : ''}"></i>`).join('')}</span><b>${n}/5</b><span>chance of going big</span></div>${onCard && (sg || day > 0) ? `<div class="ssub">${[sg ? ['', 'Low', 'Medium', 'High'][sg] + ' signal' : '', day > 0 ? 'day ' + day + ' on watch' : ''].filter(Boolean).join(' · ')}</div>` : ''}</div>`;
+}
 function sigHTML(s, onCard){
   const n = sigN(s); if (!n) return '';
+  if (!onCard && scoreOf(s) != null) { const day = s.firstFlagged && cur?.date ? daysBetween(s.firstFlagged, cur.date) + 1 : 0; return `<div class="sig"><span>${['', 'Low', 'Medium', 'High'][n]} signal${day > 0 ? ' · day ' + day + ' on watch' : ''}</span></div>`; }
   const day = s.firstFlagged && cur?.date ? daysBetween(s.firstFlagged, cur.date) + 1 : 0;
   return `<div class="sig${onCard ? ' oncard' : ''}"><span class="bars" aria-hidden="true">${[1,2,3].map(j => `<i class="${j <= n ? 'on' : ''}"></i>`).join('')}</span><b>${['', 'Low', 'Medium', 'High'][n]} signal</b>${day > 0 ? `<span>· day ${day} on watch</span>` : ''}</div>`;
 }
@@ -454,7 +469,7 @@ function cardHTML(x, i, cls){
     back = `${s.missed ? `<p class="why"><small>What the headlines missed</small>${esc(s.missed)}</p>` : ''}`;
   } else if (kind === 'bub'){
     tag = '<span class="tag bb">Bubbling under</span>';
-    extra = sigHTML(s, true);
+    extra = scoreHTML(s, true) || sigHTML(s, true);
     back = `${s.why ? `<p class="why"><small>Why it could get big</small>${esc(s.why)}</p>` : ''}`;
   } else {
     const lead = isMarginLead(x);
@@ -542,6 +557,7 @@ function bubItem(s, j){
   const map = inlineMap(s);
   return `<article class="bub2 s${n}">
     <div class="bhead"><div><div class="m">${esc(s.place)}${s.country && s.country !== s.place ? ' · ' + esc(s.country) : ''}${s.category ? ' · ' + esc(s.category) : ''}</div>${sigHTML(s)}${left >= 1 && left <= 10 ? `<span class="fade">Leaves the watchlist in ${left} day${left === 1 ? '' : 's'} unless it moves</span>` : ''}</div>${map ? `<span class="mthumb">${map}</span>` : ''}</div>
+    ${scoreHTML(s)}
     <h3>${esc(s.headline)}</h3>
     ${momHTML(s)}
     ${s.why ? `<p class="why"><small>Why it could get big</small>${esc(s.why)}</p>` : ''}
