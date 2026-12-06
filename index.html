@@ -280,6 +280,7 @@ h2,h3{font-family:Newsreader,Georgia,serif;margin:0;line-height:1.08;text-wrap:b
     </button>
     <div class="tools">
       <button class="pill" id="dateBtn" type="button" aria-haspopup="dialog"><span id="dateLbl">Today</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M6 9l6 6 6-6"/></svg></button>
+      <button class="ic" id="notifBtn" type="button" aria-pressed="false" aria-label="Notifications" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10 21h4"/></svg></button>
       <button class="ic" id="savedBtn" type="button" aria-pressed="false" aria-label="Saved stories"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button>
       <button class="ic" id="infoBtn" type="button" aria-label="About The Margin"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></svg></button>
     </div>
@@ -323,6 +324,7 @@ h2,h3{font-family:Newsreader,Georgia,serif;margin:0;line-height:1.08;text-wrap:b
   <p><b>The 0–5 bar</b> on a bubbling story is our estimate of how likely it is to become big international news; <b>signal</b> shows how much is building behind it right now. When one breaks through to the big outlets it moves up to Headlines with a <b>Called it</b> badge. Follow a bubbling story and the app tells you when that happens.</p>
   <p><b>Two ways to read:</b> flick through the postcards at the top (swipe or use the arrows, tap a card to turn it over), or scroll down for each section in full.</p>
   <p><b>Obscurity dots:</b> one means a few outlets picked it up; five means only the local paper had it.</p>
+  <p><b>Notifications</b> (Android app): tap the bell to switch them on. The Margin then checks for news in the background and sends you the latest story from Headlines, Bubbling under and The Margin when something new arrives. Android decides how often background checks run, usually every few hours for an app you open often. Tap the bell again any time to see the latest notification now.</p>
   <p>Real, recent, checkable. Every story links to its original source.</p>
 </section>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
@@ -759,6 +761,44 @@ document.addEventListener('keydown', e => {
   else if (e.key.toLowerCase() === 's'){ const x = items[pos]; if (x) toggleSave(keyOf(x.s, x.d)); }
 });
 
+/* ---------- notifications (installed Android app) ---------- */
+function setupNotifications(){
+  const btn = $('#notifBtn');
+  if (!('Notification' in window) || !('serviceWorker' in navigator)) return;
+  btn.hidden = false;
+  const sync = () => btn.setAttribute('aria-pressed', Notification.permission === 'granted');
+  sync();
+  navigator.serviceWorker.addEventListener('message', e => {
+    if (e.data?.type !== 'notify-result') return;
+    const r = String(e.data.result || '');
+    if (r === 'shown') toast('Notification sent');
+    else if (r === 'no-edition' || r === 'empty') toast('No stories to notify about yet');
+    else if (r.startsWith('error')) toast("Couldn't load the latest news");
+  });
+  const registerSync = async reg => {
+    try {
+      if (!('periodicSync' in reg)) return false;
+      const st = await navigator.permissions.query({name: 'periodic-background-sync'}).catch(() => null);
+      if (st && st.state === 'denied') return false;
+      await reg.periodicSync.register('margin-latest', {minInterval: 4 * 60 * 60 * 1000});
+      return true;
+    } catch { return false; }
+  };
+  btn.onclick = async () => {
+    let perm = Notification.permission;
+    if (perm === 'denied') { toast('Notifications are blocked: allow them for The Margin in Android settings'); return; }
+    if (perm !== 'granted') perm = await Notification.requestPermission();
+    sync();
+    if (perm !== 'granted') { toast('Notifications stay off'); return; }
+    const reg = await navigator.serviceWorker.ready;
+    const bg = await registerSync(reg);
+    reg.active?.postMessage({type: 'notify-latest', force: true});
+    if (!bg) setTimeout(() => toast('Background checks need the installed app; notifications come when it checks for news'), 2600);
+  };
+  // keep the background check registered on every open
+  if (Notification.permission === 'granted') navigator.serviceWorker.ready.then(registerSync).catch(() => {});
+}
+
 /* ---------- data: claude.ai database or JSON files ---------- */
 let getEdition = async () => null;
 async function openEdition(date){
@@ -834,6 +874,7 @@ if (inClaude){
   setInterval(() => { if (document.visibilityState === 'visible') refresh(true); }, 5 * 60 * 1000);
   document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') refresh(true); });
   if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
+  setupNotifications();
 }
 }
 </script>
