@@ -72,8 +72,49 @@
     }
   ],
   "date": "2026-12-06",
-  "generatedAt": "2026-12-06T14:00:08Z",
+  "generatedAt": "2026-12-06T20:05:51Z",
   "headlines": [
+    {
+      "category": "Politics",
+      "country": "United Kingdom",
+      "coveredBy": [
+        "ITV News",
+        "The Guardian",
+        "The Times"
+      ],
+      "date": "2026-12-06",
+      "headline": "Backlash grows over reports the £180 licence fee could be charged to Netflix and Prime Video users",
+      "id": "licence-fee-streaming-backlash",
+      "lat": 51.5,
+      "lon": -0.13,
+      "missed": "The Communication Workers Union says Capita's licence-fee call team has already seen a spike in calls, many from people asking to cancel.",
+      "nation": "UK-wide",
+      "place": "Westminster",
+      "region": "Europe",
+      "source": "ITV News",
+      "summary": "Reports say ministers are weighing extending the BBC licence fee to streaming subscribers, or reviving a household levy, ahead of a charter White Paper due before Christmas; Downing Street says no decision has been made. Kemi Badenoch has branded it a \"Netflix poll tax\" and the US State Department says it would oppose measures that discriminate against American firms.",
+      "url": "https://www.itv.com/news/2026-12-06/backlash-continues-over-proposal-to-extend-bbc-licence-fee-to-streaming-users"
+    },
+    {
+      "category": "Politics",
+      "country": "United Kingdom",
+      "coveredBy": [
+        "ITV News",
+        "The Telegraph"
+      ],
+      "date": "2026-12-06",
+      "headline": "Ryan Cornelius, 72, home after 18 years held in Dubai, a decade past the end of his sentence",
+      "id": "cornelius-freed-dubai",
+      "lat": 51.47,
+      "lon": -0.45,
+      "missed": "Pressure for release grew after the Dubai Islamic Bank chairman, described as Cornelius's chief accuser, resigned in September.",
+      "nation": "England",
+      "place": "Heathrow, London",
+      "region": "Europe",
+      "source": "ITV News",
+      "summary": "The British businessman and his partner Charles Ridley landed at Heathrow on Saturday evening after their release from detention in the UAE, which followed personal interventions by Foreign Secretary Ed Miliband and envoy Alistair Burt. Cornelius was convicted over a £372m loan in 2008; his 10-year sentence ended in 2018 but was extended by 20 years.",
+      "url": "https://www.itv.com/news/2026-12-05/british-man-ryan-cornelius-freed-after-18-years-detained-in-dubai"
+    },
     {
       "category": "Society",
       "country": "United Kingdom",
@@ -134,30 +175,9 @@
       "source": "ITV News",
       "summary": "The Prime Minister said the speed and nature of the attack on the Department for Work and Pensions showed it used AI tools, and ordered a cross-government review of cyber defences. The Universal Credit online platform came back on 2 December in a phased recovery, but new claimants still cannot verify identity online and the DWP says other services will return gradually.",
       "url": "https://www.itv.com/news/2026-11-30/cyber-attack-on-dwp-was-ai-enabled-burnham-says"
-    },
-    {
-      "category": "Economy",
-      "country": "United Kingdom",
-      "coveredBy": [
-        "ITV News",
-        "Reuters UK",
-        "PA Media"
-      ],
-      "date": "2026-11-25",
-      "headline": "Poundland collapses into administration, putting about 11,000 jobs and 600 shops at risk",
-      "id": "poundland-administration",
-      "lat": 51.5,
-      "lon": -0.13,
-      "missed": "Poundland runs a distribution centre in the Prime Minister's own Makerfield constituency, and he had urged the owner to engage with bidders.",
-      "nation": "UK-wide",
-      "place": "UK and Ireland",
-      "region": "Europe",
-      "source": "ITV News",
-      "summary": "The discount chain entered administration on 25 November after its owner, Gordon Brothers, failed to agree a rescue sale, and AlixPartners is now looking for buyers. Shops and warehouses stay open for now, but around 11,000 jobs across roughly 600 stores in the UK and Ireland are at risk before Christmas.",
-      "url": "https://www.itv.com/news/2026-11-25/poundland-collpases-into-administration-puttting-11000-jobs-at-risk"
     }
   ],
-  "note": "Sunday lunchtime top-up: three deaths in the Channel lead the day, the DWP's systems limp back, and Stormont's budget talks run through the weekend. No new Margin stories cleared the bar this run.",
+  "note": "Sunday evening top-up: the licence-fee row and Ryan Cornelius's homecoming join the headlines, while Poundland drops off. Both watchlist items hold steady, and no new Margin story cleared the bar tonight.",
   "stories": [
     {
       "category": "History",
