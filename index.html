@@ -22,7 +22,7 @@
 :root{color-scheme:light dark;
 --bg:light-dark(#eef0f7,#090d26);--ink:light-dark(#0f1733,#eef1ff);--soft:light-dark(#525b7d,#a9b2d6);
 --paper:light-dark(#fffdf8,#141c4a);--line:light-dark(#dde1ee,#28316a);--chip:light-dark(#ffffff,#161f52);
---navy:#0b1a4f;--red:#e0283f;--mono:light-dark(#0b1a4f,#3d52b8);--blu:light-dark(#0b1a4f,#c3cdfa);--rule:light-dark(#e6e9f3,#232c63);
+--navy:#0b1a4f;--red:#e0283f;--amber:#b45309;--mono:light-dark(#0b1a4f,#3d52b8);--blu:light-dark(#0b1a4f,#c3cdfa);--rule:light-dark(#e6e9f3,#232c63);
 --shadow:0 18px 40px -20px rgba(10,20,70,.5)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0;-webkit-tap-highlight-color:transparent}
@@ -62,7 +62,7 @@ h2,h3{font-family:Newsreader,Georgia,serif;margin:0;line-height:1.08;text-wrap:b
 .sheetin{position:absolute;inset:0;border-radius:17px;background:var(--paper);display:flex;flex-direction:column;padding:22px 22px 18px;overflow:hidden}
 .fr .ftop{display:flex;justify-content:space-between;align-items:flex-start;gap:8px}
 .tag{background:var(--c);color:#fff;border-radius:999px;padding:5px 12px;font-size:13px;font-weight:700;white-space:nowrap}
-.tag.lead{background:var(--red)}
+.tag.lead{background:var(--navy)}
 .fr .pmk{width:48%;max-width:180px;transform:rotate(-8deg);margin:-8px -10px 0 0;flex:none}
 .fr .ghost{margin-top:10px;font:700 clamp(44px,12vw,62px)/.95 Newsreader,Georgia,serif;letter-spacing:-.02em;color:var(--c);opacity:.13;overflow-wrap:anywhere;max-height:2.9em;overflow:hidden}
 .fr .where{margin-top:auto;font-size:15px;font-weight:600;color:var(--soft)}
@@ -144,6 +144,7 @@ h2,h3{font-family:Newsreader,Georgia,serif;margin:0;line-height:1.08;text-wrap:b
 .bubSec .sec{border-bottom-color:var(--red)}
 .bubSec .sec h2::before{content:"";display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--red);margin-right:10px;vertical-align:4px;animation:pulse 2.4s ease-in-out infinite}
 @keyframes pulse{50%{opacity:.35}}
+.card.k-head .face{border-color:color-mix(in srgb,var(--red) 35%,var(--line))}
 .bubIntro{color:var(--soft);margin:0 2px 14px;font-size:15px}
 .bub{background:var(--paper);border-radius:16px;padding:18px;border-left:4px solid var(--red);box-shadow:0 4px 14px -10px rgba(10,20,70,.35)}
 .bub .m{font-size:13px;color:var(--soft);font-weight:600}
@@ -175,30 +176,30 @@ h2,h3{font-family:Newsreader,Georgia,serif;margin:0;line-height:1.08;text-wrap:b
 .tab{flex:none;min-height:40px;padding:0 13px;border-radius:999px;border:1px solid var(--line);background:var(--chip);font-size:14px;font-weight:600;display:inline-flex;align-items:center;gap:7px}
 .tab[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 .tab .k{width:9px;height:9px;border-radius:50%;flex:none}
-.tab .k.k-head{background:var(--blu);border-radius:2px}.tab .k.k-bub{background:var(--red)}.tab .k.k-margin{background:transparent;border:2px solid currentColor;width:10px;height:10px;box-sizing:border-box}
-.prog i.k-head{background:color-mix(in srgb,var(--blu) 26%,var(--line))}.prog i.k-head.done,.prog i.k-head.on{background:var(--blu)}
-.prog i.k-bub{background:color-mix(in srgb,var(--red) 28%,var(--line))}.prog i.k-bub.done,.prog i.k-bub.on{background:var(--red)}
+.tab .k.k-head{background:var(--red);border-radius:2px}.tab .k.k-bub{background:var(--amber)}.tab .k.k-margin{background:transparent;border:2px solid currentColor;width:10px;height:10px;box-sizing:border-box}
+.prog i.k-head{background:color-mix(in srgb,var(--red) 28%,var(--line))}.prog i.k-head.done,.prog i.k-head.on{background:var(--red)}
+.prog i.k-bub{background:color-mix(in srgb,var(--amber) 28%,var(--line))}.prog i.k-bub.done,.prog i.k-bub.on{background:var(--amber)}
 .prog i.on{transform:scaleY(1.6)}
 .progL{display:flex;gap:4px;margin:-6px 2px 12px;font-size:11px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--soft)}
 .progL span{overflow:hidden;white-space:nowrap;text-overflow:ellipsis;min-width:0}
-.card.k-bub .face{border-color:color-mix(in srgb,var(--red) 40%,var(--line))}
-.tag.hd{background:var(--mono)}.tag.bb{background:var(--red)}
-.tag.bb::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:#fff;margin-right:7px;vertical-align:1px}
+.card.k-bub .face{border-color:color-mix(in srgb,var(--amber) 40%,var(--line))}
+.tag.hd{background:var(--red)}.tag.bb{background:var(--amber)}
+.tag.hd::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:#fff;margin-right:7px;vertical-align:1px}
 .sig{display:flex;align-items:center;gap:8px;font-size:13px;flex-wrap:wrap}
 .sig b{font-weight:800}.sig span{color:var(--soft);font-weight:600}
-.sig.oncard{background:color-mix(in srgb,var(--red) 10%,var(--paper));border-radius:12px;padding:8px 12px;margin:0 0 12px}
+.sig.oncard{background:color-mix(in srgb,var(--amber) 10%,var(--paper));border-radius:12px;padding:8px 12px;margin:0 0 12px}
 .bars{display:inline-flex;align-items:flex-end;gap:3px}
-.bars i{width:6px;border-radius:2px;background:color-mix(in srgb,var(--red) 30%,var(--line))}
+.bars i{width:6px;border-radius:2px;background:color-mix(in srgb,var(--amber) 30%,var(--line))}
 .bars i:nth-child(1){height:8px}.bars i:nth-child(2){height:13px}.bars i:nth-child(3){height:18px}
-.bars i.on{background:var(--red)}
+.bars i.on{background:var(--amber)}
 .score{font-size:13px;margin:8px 0 0}
 .score .srow{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
 .score .seg{display:inline-flex;gap:3px}
-.score .seg i{width:18px;height:8px;border-radius:3px;background:color-mix(in srgb,var(--red) 22%,var(--line))}
-.score .seg i.on{background:var(--red)}
+.score .seg i{width:18px;height:8px;border-radius:3px;background:color-mix(in srgb,var(--amber) 22%,var(--line))}
+.score .seg i.on{background:var(--amber)}
 .score b{font-weight:800}.score .srow>span:last-child{color:var(--soft);font-weight:600}
 .score .ssub{color:var(--soft);font-weight:600;font-size:12px;margin-top:4px}
-.score.oncard{background:color-mix(in srgb,var(--red) 10%,var(--paper));border-radius:12px;padding:9px 12px;margin:0 0 12px}
+.score.oncard{background:color-mix(in srgb,var(--amber) 10%,var(--paper));border-radius:12px;padding:9px 12px;margin:0 0 12px}
 .cov{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .called{display:inline-flex;align-items:center;gap:6px;background:var(--red);color:#fff;border-radius:999px;padding:4px 10px;font-size:12px;font-weight:800;white-space:nowrap}
 .called svg{width:13px;height:13px}
@@ -206,19 +207,22 @@ h2,h3{font-family:Newsreader,Georgia,serif;margin:0;line-height:1.08;text-wrap:b
 @media(min-width:1000px){.jump{margin-top:0}}
 .jump button{min-height:44px;border-radius:12px;border:1px solid var(--line);background:var(--chip);font-size:13px;font-weight:700;padding:0 6px}
 .jump button.on{background:var(--mono);border-color:var(--mono);color:#fff}
+.jump button.on[data-jump=sHead]{background:var(--red);border-color:var(--red)}.jump button.on[data-jump=sBub]{background:var(--amber);border-color:var(--amber)}
 .sect{margin-top:26px;scroll-margin-top:136px}
 .sect .intro{color:var(--soft);margin:-2px 2px 14px;font-size:15px}
-.secB{border-bottom-color:var(--red)!important}
-.secB h2::before{content:"";display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--red);margin-right:10px;vertical-align:4px;animation:pulse 2.4s ease-in-out infinite}
+.secH{border-bottom-color:var(--red)!important}
+.secH h2::before{content:"";display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--red);margin-right:10px;vertical-align:4px;animation:pulse 1.6s ease-in-out infinite}
+.secB{border-bottom-color:var(--amber)!important}
+.secB h2::before{content:"";display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--amber);margin-right:10px;vertical-align:4px}
 .brief{list-style:none;margin:0;padding:0;background:var(--paper);border-radius:16px;box-shadow:0 4px 14px -10px rgba(10,20,70,.35);overflow:hidden}
 .hi{display:grid;grid-template-columns:30px minmax(0,1fr);gap:0 14px;padding:18px 18px 16px;border-top:1px solid var(--rule)}
 .hi:first-child{border-top:0}
 .hi.isCalled{background:color-mix(in srgb,var(--red) 6%,var(--paper))}
-.hi .num{font:700 30px/1 Newsreader,Georgia,serif;color:var(--blu)}
+.hi .num{font:700 30px/1 Newsreader,Georgia,serif;color:var(--red)}
 .hi .m{font-size:12px;font-weight:700;color:var(--soft);text-transform:uppercase;letter-spacing:.04em}
 .hi h3{font-size:clamp(20px,3vw,23px);margin:6px 0 8px}
 .hi .sum{margin:0 0 12px;font-size:16px;max-width:68ch}
-.hi .why{font-size:16.5px;border-left-color:var(--blu);margin-bottom:12px}
+.hi .why{font-size:16.5px;border-left-color:var(--red);margin-bottom:12px}
 .hi .called{margin-bottom:8px}
 .acts{display:flex;gap:8px;flex-wrap:wrap;align-items:center;border-top:1.5px dashed var(--line);padding-top:12px}
 .acts .from{flex:1 1 100px}
@@ -229,7 +233,7 @@ h2,h3{font-family:Newsreader,Georgia,serif;margin:0;line-height:1.08;text-wrap:b
 .track b{display:block;font:700 26px/1 Newsreader,Georgia,serif}.track b small{font-size:16px;opacity:.7}
 .track span{display:block;font-size:12px;opacity:.88;margin-top:4px;line-height:1.3}
 .bub2{background:var(--paper);border-radius:16px;padding:16px 16px 14px;box-shadow:0 4px 14px -10px rgba(10,20,70,.35);border:1.5px solid var(--line)}
-.bub2.s2,.bub2.s3{border-color:color-mix(in srgb,var(--red) 38%,var(--line))}
+.bub2.s2,.bub2.s3{border-color:color-mix(in srgb,var(--amber) 38%,var(--line))}
 .bhead{display:grid;grid-template-columns:minmax(0,1fr) 76px;gap:12px;align-items:start}
 .bhead .m{font-size:13px;color:var(--soft);font-weight:600;margin-bottom:6px}
 .bhead .fade{display:block;font-size:12px;color:var(--soft);margin-top:4px}
@@ -237,16 +241,16 @@ h2,h3{font-family:Newsreader,Georgia,serif;margin:0;line-height:1.08;text-wrap:b
 .mthumb .cmap{width:100%;height:100%;display:block}
 .bub2 h3{font-size:clamp(20px,3vw,23px);margin:8px 0 12px}
 .lbl{font-size:11px;font-weight:800;color:var(--soft);letter-spacing:.05em;text-transform:uppercase;margin-bottom:6px}
-.mom{list-style:none;margin:0 0 14px 5px;padding:0;border-left:2px solid color-mix(in srgb,var(--red) 35%,var(--line));display:flex;flex-direction:column;gap:8px}
+.mom{list-style:none;margin:0 0 14px 5px;padding:0;border-left:2px solid color-mix(in srgb,var(--amber) 35%,var(--line));display:flex;flex-direction:column;gap:8px}
 .mom li{display:flex;gap:10px;align-items:baseline;font-size:14px;margin-left:-8px}
-.mom li i{flex:none;width:12px;height:12px;border-radius:50%;background:var(--paper);border:2.5px solid var(--red);box-sizing:border-box;transform:translateY(1px)}
-.mom li:last-child i{background:var(--red)}
-.bub2 .why{border-left-color:var(--red);font-size:17px;margin-bottom:10px}
+.mom li i{flex:none;width:12px;height:12px;border-radius:50%;background:var(--paper);border:2.5px solid var(--amber);box-sizing:border-box;transform:translateY(1px)}
+.mom li:last-child i{background:var(--amber)}
+.bub2 .why{border-left-color:var(--amber);font-size:17px;margin-bottom:10px}
 .bub2 .sum{margin:0 0 12px;font-size:15.5px;max-width:68ch}
 .watch{display:flex;gap:10px;align-items:flex-start;background:var(--bg);border-radius:12px;padding:10px 12px;margin-bottom:12px;font-size:14.5px}
 .watch svg{width:18px;height:18px;flex:none;margin-top:2px}
-.btn.fol{border-color:var(--red);color:var(--red)}
-.btn.fol[aria-pressed=true]{background:var(--red);border-color:var(--red);color:#fff}
+.btn.fol{border-color:var(--amber);color:var(--amber)}
+.btn.fol[aria-pressed=true]{background:var(--amber);border-color:var(--amber);color:#fff}
 .bubs{display:flex;flex-direction:column;gap:14px}
 .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
 @media(min-width:700px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
@@ -315,6 +319,7 @@ h2,h3{font-family:Newsreader,Georgia,serif;margin:0;line-height:1.08;text-wrap:b
   <h3 id="abT">About The Margin</h3>
   <p>Small news from far away. Every few hours a Claude agent searches local papers and regional outlets in many languages for quirky, genuinely interesting stories that were reported but barely travelled, and adds the best to today's edition.</p>
   <p><b>Three sections.</b> <b>Headlines</b>: the big stories everyone is covering, briefly, with the angle most outlets missed. <b>Bubbling under</b>: reliable local or specialist reports that have not reached the big international outlets yet but have a clear path to becoming much bigger. <b>The Margin</b>: small, strange and true stories from local papers.</p>
+  <p><b>Colours:</b> red for Headlines (breaking now), amber for Bubbling under (heating up), navy for The Margin.</p>
   <p><b>The 0–5 bar</b> on a bubbling story is our estimate of how likely it is to become big international news; <b>signal</b> shows how much is building behind it right now. When one breaks through to the big outlets it moves up to Headlines with a <b>Called it</b> badge. Follow a bubbling story and the app tells you when that happens.</p>
   <p><b>Two ways to read:</b> flick through the postcards at the top (swipe or use the arrows, tap a card to turn it over), or scroll down for each section in full.</p>
   <p><b>Obscurity dots:</b> one means a few outlets picked it up; five means only the local paper had it.</p>
@@ -459,7 +464,7 @@ function momHTML(s){
 const folBtn = s => { const on = !!follows[s.id]; return s.id ? `<button class="btn fol" type="button" data-follow="${esc(s.id)}" aria-pressed="${on}">${icon.bell}<span>${on ? 'Following' : 'Follow'}</span></button>` : ''; };
 function cardHTML(x, i, cls){
   const s = x.s, k = keyOf(s, x.d), map = mapSVG(s), kind = x.k || 'margin';
-  const c = kind === 'bub' ? 'var(--red)' : 'var(--mono)';
+  const c = kind === 'bub' ? 'var(--amber)' : kind === 'head' ? 'var(--red)' : 'var(--mono)';
   const hint = `<span class="hint">${icon.turn}<span>Tap to turn over</span></span>`;
   let tag, left = hint, right = `${i + 1}/${items.length}`, extra = '', back = '';
   if (kind === 'head'){
@@ -528,7 +533,7 @@ function renderDeck(){
 
 /* ---------- full stories ---------- */
 function storyHTML(x, i){
-  const s = x.s, c = x.k === 'bub' ? 'var(--red)' : x.k === 'head' ? 'var(--navy)' : catColour(s.category), k = keyOf(s, x.d), lead = false;
+  const s = x.s, c = x.k === 'bub' ? 'var(--amber)' : x.k === 'head' ? 'var(--red)' : catColour(s.category), k = keyOf(s, x.d), lead = false;
   const inner = `<span class="stamp" aria-hidden="true"><span><b>${esc(abbr(s.country || s.region))}</b>${esc(x.k === 'head' ? 'Headline' : x.k === 'bub' ? 'Bubbling' : (s.category || ''))}</span></span>
     <div class="body">
       <div class="m"><span>${lead ? '<span class="kick">Lead dispatch · </span>' : ''}${esc(s.place)}${s.country ? ' · ' + esc(s.country) : ''}${s.date ? ' · ' + esc(fmt(s.date, {day:'numeric', month:'short'})) : ''}</span>${dots(s.obscurity)}</div>
@@ -584,7 +589,7 @@ function renderSections(){
   let out = '';
   if (heads.length){
     const shown = showAllHeads ? heads : heads.slice(0, 5);
-    out += `<section class="sect" id="sHead" aria-labelledby="hHead"><div class="sec"><h2 id="hHead">Headlines</h2><span>The briefing · ${heads.length}</span></div>
+    out += `<section class="sect" id="sHead" aria-labelledby="hHead"><div class="sec secH"><h2 id="hHead">Headlines</h2><span>The briefing · ${heads.length}</span></div>
       <p class="intro">What everyone is covering, in brief, with the angle most outlets missed.</p>
       <ol class="brief">${shown.map(headItem).join('')}</ol>
       ${heads.length > shown.length ? `<button class="more" type="button" data-act="moreheads">Show ${heads.length - shown.length} more headline${heads.length - shown.length === 1 ? '' : 's'}</button>` : ''}</section>`;
