@@ -166,7 +166,7 @@
     }
   ],
   "date": "2026-12-06",
-  "generatedAt": "2026-12-06T06:09:05Z",
+  "generatedAt": "2026-12-06T10:08:58Z",
   "headlines": [
     {
       "category": "Conflict",
@@ -178,7 +178,7 @@
         "CNN",
         "NYT"
       ],
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "headline": "Iran's Guards say five tankers blew up near Hormuz, a day after a US F-16 went down over the strait",
       "id": "hormuz-tankers-f16",
       "lat": 26.57,
@@ -187,28 +187,26 @@
       "place": "Strait of Hormuz",
       "region": "Middle East",
       "source": "Geo News / Reuters",
-      "summary": "The IRGC navy said on Saturday that five tankers it accused of smuggling crude exploded and caught fire during a ship-to-ship transfer, without naming the ships, and it also claimed to have seized an unmanned US vessel. Separately, three crew were taken to hospital after a tanker at anchor east of Fujairah was attacked, while the US is still investigating why an F-16 crashed near the strait on Friday; its pilot was rescued.",
+      "summary": "The IRGC navy said on Saturday that five tankers it accused of smuggling crude exploded and caught fire during a ship-to-ship transfer, without naming the ships, and it also claimed to have seized an unmanned US vessel. Three crew were taken to hospital after a tanker was attacked off Fujairah, the US is still investigating Friday's F-16 crash near the strait, and on Sunday the foreign ministers of Saudi Arabia, Iran, Qatar, Turkey, Pakistan and Egypt met at the Doha Forum to urge more diplomacy.",
       "url": "https://www.geo.tv/latest/694021-irans-guards-say-five-oil-tankers-explode-catch-fire-near-strait-of-hormuz"
     },
     {
-      "category": "Society",
-      "country": "United States",
+      "category": "Conflict",
+      "country": "Palestine",
       "coveredBy": [
         "Al Jazeera",
-        "Reuters",
-        "AP"
+        "BBC"
       ],
-      "date": "2026-12-05",
-      "headline": "US Army executes Fort Hood gunman Nidal Hasan by firing squad, its first execution since 1961",
-      "id": "nidal-hasan-execution",
-      "lat": 31.13,
-      "lon": -97.78,
-      "missed": "The military execution follows a wider return of the method: South Carolina carried out three firing-squad executions last year, as many as in the previous 47 years combined, and Idaho now lists it as its preferred method.",
-      "place": "Fort Hood, Texas",
-      "region": "Americas",
+      "date": "2026-12-06",
+      "headline": "Israel says it killed Hamas military chief Nafez Sabih in a strike on a Gaza City apartment block",
+      "id": "hamas-chief-sabih-killed",
+      "lat": 31.52,
+      "lon": 34.45,
+      "place": "Gaza City",
+      "region": "Middle East",
       "source": "Al Jazeera",
-      "summary": "Hasan, a former Army psychiatrist who killed 13 people at the Texas base in 2009, was shot by 14 volunteer soldiers, four with live rounds, and pronounced dead at 1:17pm local time while 55 victims and relatives watched. The Supreme Court refused to intervene twice, and President Trump had dropped a plan announced by Defence Secretary Pete Hegseth to livestream the execution after criticism from both parties and the UN.",
-      "url": "https://www.aljazeera.com/news/2026/12/5/us-executes-fort-hood-gunman-nidal-hasan-by-firing-squad"
+      "summary": "Netanyahu and Defence Minister Israel Katz said on Sunday that an overnight air strike on a residential building killed Sabih, who led Hamas's military wing after Mohammed Odeh was killed in May and is the fifth head of the wing killed since October 2023. A source at al-Shifa Hospital said at least four people died, and Gaza's health ministry says 1,739 of the more than 74,800 Palestinians killed in the war died during the ceasefire.",
+      "url": "https://aljazeera.com/news/2026/12/6/israel-says-it-killed-hamas-commander-nafez-sabih-in-gaza-attack"
     },
     {
       "category": "Politics",
@@ -218,7 +216,7 @@
         "AP"
       ],
       "date": "2026-12-06",
-      "headline": "Eisenkot's mandate runs out on Sunday as six Bennett defectors lift his party level with Likud",
+      "headline": "Eisenkot's mandate expires at midnight as he weighs declaring a minority 'emergency government'",
       "id": "israel-eisenkot-deadline",
       "lat": 31.78,
       "lon": 35.22,
@@ -226,7 +224,7 @@
       "place": "Jerusalem",
       "region": "Middle East",
       "source": "Al Jazeera",
-      "summary": "Six lawmakers who split from Naftali Bennett's party after he ruled out a minority government backed by the Arab-led Joint List are merging into Eisenkot's Yashar, taking it to 27 seats, the same as Likud, but his bloc remains well short of a 61-seat majority. Eisenkot, still waiting on United Torah Judaism over a conscription exemption, can ask President Herzog for up to 14 more days; otherwise the mandate can pass to another lawmaker, most likely caretaker prime minister Benjamin Netanyahu.",
+      "summary": "Gadi Eisenkot, whose Yashar party drew level with Likud on 27 seats after six Bennett defectors joined, held off on Saturday evening while United Torah Judaism's rabbis weigh a conscription-exemption deal. Reports say he may instead announce a temporary minority government that relies on the Arab-led Joint List abstaining in a confidence vote, or ask President Herzog for up to 14 more days.",
       "url": "https://www.aljazeera.com/news/2026/12/5/december-6-deadline-looms-for-israels-government-where-do-things-stand"
     },
     {
@@ -286,6 +284,25 @@
       "url": "https://www.koreatimes.co.kr/world/20261206/pakistan-says-all-attackers-are-dead-following-a-mining-camp-attack-that-killed-8-hostages"
     },
     {
+      "category": "Politics",
+      "country": "Gambia",
+      "coveredBy": [
+        "Al Jazeera",
+        "AP"
+      ],
+      "date": "2026-12-06",
+      "headline": "Barrow takes an early lead in Gambia's presidential count with half the vote in 8 of 53 constituencies",
+      "id": "gambia-presidential-vote",
+      "lat": 13.45,
+      "lon": -16.58,
+      "missed": "A 2020 draft constitution that would have imposed term limits failed in parliament, which is why Barrow can stand again.",
+      "place": "Banjul",
+      "region": "Africa",
+      "source": "Al Jazeera",
+      "summary": "Sheets posted by the electoral commission early on Sunday give Barrow 50.4% of 60,288 valid votes counted, ahead of Ousainou Darboe on 28.8% and Talib Ahmed Bensouda on 14%, with Barrow winning all three Banjul seats. Reuters reported that the final result in the single-round race, in which 1.14 million people were registered to vote, is expected on Sunday night.",
+      "url": "https://www.aljazeera.com/news/2026/12/5/polls-close-in-the-gambia-as-adama-barrow-seeks-third-term"
+    },
+    {
       "category": "Disaster",
       "country": "China",
       "coveredBy": [
@@ -302,28 +319,9 @@
       "source": "Reuters",
       "summary": "A semi-trailer's tyre caught fire late on Friday in the Jikeng tunnel on the Shenyang-Haikou Expressway, igniting a load of woven bags and plastics. State media say the driver unhitched his cab and drove off, leaving the blazing trailer to block a bus whose passengers made up most of the dead; five people, including both drivers, have been detained.",
       "url": "https://www.koreatimes.co.kr/world/20261205/truck-fire-in-china-kills-26-in-fujian-highway-tunnel-cctv-reports"
-    },
-    {
-      "category": "Politics",
-      "country": "Gambia",
-      "coveredBy": [
-        "Al Jazeera",
-        "AP"
-      ],
-      "date": "2026-12-05",
-      "headline": "Gambia awaits official results as President Barrow seeks a third term against six challengers",
-      "id": "gambia-presidential-vote",
-      "lat": 13.45,
-      "lon": -16.58,
-      "missed": "A 2020 draft constitution that would have imposed term limits failed in parliament, which is why Barrow can stand again.",
-      "place": "Banjul",
-      "region": "Africa",
-      "source": "Al Jazeera",
-      "summary": "Polls closed on Saturday with early signs of high turnout among more than 1.14 million registered voters, and the electoral commission is expected to declare results on Sunday. Barrow faces veteran opposition leader Ousainou Darboe and Isatou Touray, the first woman to run for president, in a first-past-the-post race.",
-      "url": "https://www.aljazeera.com/news/2026/12/5/polls-close-in-the-gambia-as-adama-barrow-seeks-third-term"
     }
   ],
-  "note": "Devotion in odd forms: desert skinks sharing one burrow and one toilet, a Dubai flyer chasing his 100th A380, and Kyrgyzstan paying epic reciters. Watchlist: Fiji's drought brings power rationing from 14 December, and Nauru starts HIV-testing arrivals from Fiji.",
+  "note": "Collectors and keepers: an Estonian philosopher's 1,400 toilet-paper wrappers, Finland's locked Stasi list opening to researchers, and Lagos data centres drinking groundwater nobody measures. Watchlist: Fiji's power rationing starts 14 December.",
   "stories": [
     {
       "category": "Animals",
@@ -437,6 +435,70 @@
       "summary": "Arun Rajagopal, 43, who has lived in the UAE for nearly 35 years, reached his 99th and 100th different A380 superjumbos on 2 December by flying Emirates to Birmingham, taking a bus to London and returning on the one Etihad A380 he had yet to board. He has logged 225 A380 flights and 59 inaugural A380 services since 2014, squeezing nearly 100 flights a year into 20 days of leave, weekends and public holidays, and pays his own way.",
       "url": "https://www.thenationalnews.com/news/uae/2026/12/02/dubai-flight-fan-plans-to-celebrate-eid-al-etihad-on-his-100th-a380/",
       "why": "Collecting individual airframes rather than routes or countries is plane-spotting at its most obsessive, and with the A380 no longer built, it is a collection with a finite end."
+    },
+    {
+      "category": "Culture",
+      "country": "Estonia",
+      "date": "2026-12-05",
+      "headline": "An Estonian philosopher's 1,400 toilet-paper wrappers from 70 countries go on show in Tartu",
+      "id": "tartu-toilet-paper-wrappers",
+      "lat": 58.38,
+      "lon": 26.72,
+      "obscurity": 4,
+      "place": "Tartu",
+      "region": "Europe",
+      "source": "ERR News",
+      "summary": "Philosopher Leo Luks has spent about 25 years collecting toilet-paper wrappers, starting with a colourful Lithuanian series, and now has more than 1,400 from 70 countries on display at the University of Tartu Library. Friends have lifted wrappers from hotel cleaning trolleys, Soviet-era ones are the rarest, and some Ukrainian wrappers mock the invader.",
+      "url": "https://news.err.ee/1610216494/tartu-exhibition-unwraps-estonian-philosopher-s-toilet-paper-collection",
+      "why": "The most disposable printed object in any home turns out to carry design, politics and history, and he is still hunting one wrapper from Nokia's Finnish factory."
+    },
+    {
+      "category": "History",
+      "country": "Finland",
+      "date": "2026-11-30",
+      "headline": "Finland lets researchers see its locked list of 18 suspected Stasi contacts, but not publish the names",
+      "id": "finland-tiitinen-list-research",
+      "lat": 60.17,
+      "lon": 24.94,
+      "obscurity": 3,
+      "place": "Helsinki",
+      "region": "Europe",
+      "source": "Yle News",
+      "summary": "Finland's security service Supo has approved the first three research permits for the 'Tiitinen list', 18 Finns suspected of contact with East Germany's Stasi that it received from West German intelligence in 1990. Researchers may read it only in a room at Supo headquarters, and the names stay secret because some may have had nothing to do with the Stasi.",
+      "url": "https://yle.fi/a/74-20259722",
+      "why": "A list named after the spy chief who locked it in his safe has shadowed Finnish politics for 36 years, and this is the first crack in the door."
+    },
+    {
+      "category": "Places",
+      "country": "Nigeria",
+      "date": "2026-12-04",
+      "headline": "Lagos is racing to triple its data centres while its water utility reaches under 10% of residents",
+      "id": "lagos-data-centres-groundwater",
+      "lat": 6.45,
+      "lon": 3.47,
+      "obscurity": 4,
+      "place": "Lekki, Lagos",
+      "region": "Africa",
+      "source": "Mongabay",
+      "summary": "Lagos holds nearly three-quarters of Nigeria's data-centre capacity and wants more than 250 MW by 2030, yet no operator discloses how much groundwater it uses and the state regulator says it has no database. The public utility served under 10% of about 20 million people, its plants ran at about 3% of capacity in 2025, and saltwater has crept into aquifers under the Lekki Peninsula.",
+      "url": "https://news.mongabay.com/2026/12/lagos-data-centers-tap-strained-aquifers-as-millions-struggle-for-clean-water/",
+      "why": "The cloud is quietly moving into one of the world's thirstiest megacities, and nobody is counting what it drinks."
+    },
+    {
+      "category": "Animals",
+      "country": "Guinea-Bissau",
+      "date": "2026-12-02",
+      "headline": "Godwits that breed in the Netherlands winter in Guinea-Bissau's rice paddies, where farmers' dikes keep them fed",
+      "id": "bissau-godwit-rice-polders",
+      "lat": 12.07,
+      "lon": -15.32,
+      "obscurity": 4,
+      "place": "Mansôa River Valley",
+      "region": "Africa",
+      "source": "Mongabay",
+      "summary": "Thousands of near-threatened black-tailed godwits arrive in the Mansôa valley each September, feeding in traditional dike-enclosed 'bolanha' rice polders and eating some of the rice before heading back to Europe around the turn of the year. When dikes fail and saltwater gets in, farmers may clear mangroves for new fields, so a local NGO working to save the paddies has secured €100,000 for a three-year expansion.",
+      "url": "https://news.mongabay.com/2026/12/in-guinea-bissau-saving-rice-fields-helps-sustain-vital-habitat-for-migratory-birds/",
+      "why": "A bird's survival on a 15,000 km flyway can hinge on whether a smallholder's mud wall holds back the sea."
     }
   ],
   "track": {
