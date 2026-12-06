@@ -1,0 +1,445 @@
+{
+ "bubbling": [
+  {
+   "bigScore": 3,
+   "category": "Environment",
+   "country": "Fiji",
+   "date": "2026-12-05",
+   "firstFlagged": "2026-12-05",
+   "headline": "Fiji will ration power across Viti Levu from 14 December as drought drains its main hydro dam",
+   "id": "fiji-monasavu-dam-critical",
+   "lat": -17.75,
+   "lon": 178.05,
+   "momentum": [
+    {
+     "date": "2026-12-04",
+     "text": "Minister warns Monasavu could hit critical level from mid-December"
+    },
+    {
+     "date": "2026-12-05",
+     "text": "EFL announces rationing across Viti Levu from 14 December in five blocks"
+    }
+   ],
+   "obscurity": 4,
+   "place": "Monasavu Dam, Viti Levu",
+   "region": "Oceania",
+   "signal": "high",
+   "source": "Fiji Sun",
+   "summary": "Energy Fiji Limited chief executive Fatiaki Gibson says planned outages will start on 14 December in five blocks across Viti Levu, with areas and times still to be published, because the El Niño dry spell has cut hydro output and forced heavier use of costly thermal generation. A minister had warned that Monasavu Dam could reach a critical level between mid-December and early January, and drought rules carry fines of up to $50,000.",
+   "url": "https://fijisun.com.fj/news/nation/power-rationing-across-viti-levu-from-december-14",
+   "watchFor": "The start of rationing on 14 December and whether EFL's published schedules hold or cuts deepen.",
+   "why": "Rationing on Fiji's main island over the holiday tourist peak, under a national state of disaster, could hit businesses and the economy and fuel a political row already under way; other drought-hit Pacific grids face similar strain."
+  },
+  {
+   "bigScore": 2,
+   "category": "Economy",
+   "country": "Kyrgyzstan",
+   "date": "2026-12-03",
+   "firstFlagged": "2026-12-05",
+   "headline": "Kyrgyzstan's central bank sold about $2.5bn propping up the som by mid-November, nearly triple 2025",
+   "id": "kyrgyz-som-interventions",
+   "lat": 42.87,
+   "lon": 74.59,
+   "momentum": [
+    {
+     "date": "2026-12-02",
+     "text": "National Bank sells $218m, one of its largest interventions of the year"
+    },
+    {
+     "date": "2026-12-03",
+     "text": "Data show reserves fell about $200m in October; 2026 sales near $2.5bn"
+    }
+   ],
+   "obscurity": 4,
+   "place": "Bishkek",
+   "region": "Asia",
+   "signal": "medium",
+   "source": "24.kg",
+   "summary": "National Bank data reported by 24.kg show gross reserves fell by about $200 million in October, after a $711.7 million drop in September, and the bank sold more than $600 million in three interventions in November and early December. Economist.kg tallies 2026 sales at about $2.5 billion across 14 interventions up to 18 November, against $853 million in eight interventions in all of 2025. The bank says it is smoothing temporary supply-and-demand imbalances rather than fixing the exchange rate.",
+   "url": "https://24.kg/en/article/kyrgyzstans-international-reserves-fall-by-nearly-dollar200-million-in-one-month",
+   "watchFor": "Further large National Bank dollar sales in December, or a sharp fall in the som.",
+   "why": "Selling on this scale steadily drains reserves; if the pressure behind it persists, it could end in a sharper adjustment of the som, which would ripple through a small, import-dependent economy."
+  },
+  {
+   "bigScore": 3,
+   "category": "Environment",
+   "country": "Australia",
+   "date": "2026-12-03",
+   "firstFlagged": "2026-12-05",
+   "headline": "South Australian grain growers warn of a 2027 mouse plague as their strongest bait permit nears expiry",
+   "id": "sa-mice-2027-plague-warning",
+   "lat": -33.68,
+   "lon": 136.92,
+   "momentum": [
+    {
+     "date": "2026-12-03",
+     "text": "Growers seek extension of ZP50 bait permit expiring 15 December"
+    }
+   ],
+   "obscurity": 3,
+   "place": "Eyre Peninsula, South Australia",
+   "region": "Oceania",
+   "signal": "medium",
+   "source": "ABC News (ABC Rural)",
+   "summary": "Grain Producers Australia says mice are a concern across nearly all of South Australia's cropping belt, including the Eyre and Yorke peninsulas, and an expected record harvest is leaving extra grain on the ground for them to eat. The emergency permit for ZP50, a 50 g/kg zinc phosphide bait that CSIRO's Steve Henry says cut numbers by 80% or more in over 80% of trials, expires on 15 December; growers have applied for an extension and the regulator has not yet decided.",
+   "url": "https://www.abc.net.au/news/2026-12-03/mice-emergency-bait-permit-ending/107451050",
+   "watchFor": "The regulator's decision on extending the ZP50 bait permit before it expires on 15 December.",
+   "why": "If numbers stay high through to sowing without the stronger bait, a 2027 plague could hit one of Australia's main grain regions; the regulator's decision in the next fortnight is the thing to watch."
+  },
+  {
+   "bigScore": 3,
+   "category": "Environment",
+   "country": "Northern Mariana Islands",
+   "date": "2026-11-30",
+   "firstFlagged": "2026-12-05",
+   "headline": "A Hawaii judge says the wildlife review behind a Marianas seabed-mining sale broke endangered species law",
+   "id": "marianas-seabed-mining-ruling",
+   "lat": 15.19,
+   "lon": 145.75,
+   "momentum": [
+    {
+     "date": "2026-11-30",
+     "text": "Judge rules wildlife review behind Marianas seabed sale broke the ESA"
+    }
+   ],
+   "obscurity": 4,
+   "place": "Northern Mariana Islands",
+   "region": "Oceania",
+   "signal": "medium",
+   "source": "Public Radio Guam (Isla Public Media)",
+   "summary": "On 25 November a US federal judge in Hawaii vacated the fisheries service's sign-off for selling rights to mine up to about 280,000 square kilometres of seabed near Guam and the Northern Marianas, finding it ignored the effects of mining itself. The ruling does not cancel the sale, set for 16 December; a sister sale off American Samoa went ahead on 19 November after a similar ruling, drawing a combined bid of $6 for about 125,000 square kilometres.",
+   "url": "https://www.islapublic.org/news/2026-11-30/judge-rules-marianas-seabed-mining-lease-assessment-violates-endangered-species-act",
+   "watchFor": "The Marianas lease sale on 16 December, and whether anyone bids or opponents return to court.",
+   "why": "Washington's first deep-sea mining lease sales are going ahead despite two court findings that their wildlife reviews were unlawful, which could set up a larger legal and regional fight over Pacific seabed mining if licences move towards actual extraction."
+  },
+  {
+   "bigScore": 1,
+   "category": "Environment",
+   "country": "Vanuatu",
+   "date": "2026-12-01",
+   "firstFlagged": "2026-12-05",
+   "headline": "Pacific water above 30C covered a record 8 million km² in 2025, a tuna-fisheries report warns",
+   "id": "pacific-30c-water-record",
+   "lat": -17.73,
+   "lon": 168.32,
+   "momentum": [
+    {
+     "date": "2026-12-01",
+     "text": "SPC report: water above 30C averaged a record 8 million km² in 2025"
+    }
+   ],
+   "obscurity": 4,
+   "place": "Western and central Pacific (report presented in Port Vila)",
+   "region": "Oceania",
+   "signal": "low",
+   "source": "PINA (PACNEWS)",
+   "summary": "A Pacific Community report prepared for the Western and Central Pacific Fisheries Commission, meeting in Port Vila until 5 December, found that waters warmer than 30C averaged a record 8 million km² in 2025. Heat content in the upper 300 metres was unusually high, though the broader warm pool above 29C stayed close to its long-term average.",
+   "url": "https://pina.com.fj/2026/12/01/pacific-warm-pool-reaches-record-size-as-ocean-heat-threatens-tuna-fisheries/",
+   "watchFor": "Whether tuna-commission decisions or next season's catch data show fleets shifting with the warm pool.",
+   "why": "The report ties the warm pool's position to where skipjack tuna and the purse-seine fleets chasing them concentrate; if record heat keeps redrawing that map, it could unsettle the access and quota talks many island economies depend on."
+  },
+  {
+   "bigScore": 3,
+   "category": "Health",
+   "country": "Nauru",
+   "date": "2026-12-06",
+   "firstFlagged": "2026-12-06",
+   "headline": "Nauru orders HIV tests for everyone arriving from Fiji, citing Fiji's national HIV emergency",
+   "id": "nauru-hiv-tests-fiji",
+   "lat": -0.55,
+   "lon": 166.92,
+   "momentum": [
+    {
+     "date": "2026-12-05",
+     "text": "Nauru gazettes HIV-test rule for arrivals from Fiji; AFP picks it up"
+    }
+   ],
+   "obscurity": 3,
+   "place": "Yaren",
+   "region": "Oceania",
+   "signal": "high",
+   "source": "The Fiji Times",
+   "summary": "New gazetted rules require arrivals from Fiji to show an HIV test from the past three months or be tested within 48 hours; it is unclear whether returning Nauruans are covered or what follows a positive result. Fiji government figures cited by the Fiji Times put adult prevalence at about 1 in 60, up from 1 in 167 five years ago, and 18 of 59 babies born with HIV last year died before their first birthday.",
+   "url": "https://www.fijitimes.com.fj/naoero-imposes-mandatory-hiv-testing-on-travellers-from-fiji/",
+   "watchFor": "Whether other Pacific governments adopt similar rules, or Fiji or UNAIDS formally objects.",
+   "why": "Screening travellers by origin is a step HIV agencies have long resisted; if other Pacific states copy Nauru, Fiji's epidemic could become a regional travel and diplomatic issue and dent its role as the Pacific's hub."
+  }
+ ],
+ "date": "2026-12-06",
+ "generatedAt": "2026-12-06T00:22:24Z",
+ "headlines": [
+  {
+   "category": "Conflict",
+   "country": "Qatar",
+   "coveredBy": [
+    "Al Jazeera",
+    "AP"
+   ],
+   "date": "2026-12-05",
+   "headline": "Iran's foreign minister tells the Doha Forum that US war aims have failed and only talks can end it",
+   "id": "us-iran-war-doha-forum",
+   "lat": 25.29,
+   "lon": 51.53,
+   "missed": "Qatari and Emirati officials quietly met US Vice President JD Vance at the White House on Thursday to try to restart talks, and Qatar's prime minister admitted mediation keeps stalling.",
+   "place": "Doha",
+   "region": "Middle East",
+   "source": "Al Jazeera",
+   "summary": "Abbas Araghchi said Washington had achieved none of regime change, surrender or Iran's break-up, and that distrust after broken agreements is the main obstacle to a deal. He said Iran would keep striking US targets in the region if attacked, but is not considering leaving the nuclear Non-Proliferation Treaty.",
+   "url": "https://www.aljazeera.com/news/2026/12/5/irans-araghchi-says-us-war-goals-have-failed-urges-negotiated-solution"
+  },
+  {
+   "category": "Conflict",
+   "country": "Indonesia",
+   "coveredBy": [
+    "Reuters",
+    "AP"
+   ],
+   "date": "2026-12-04",
+   "headline": "At least 62 killed in Indonesia's Papua after a false rumour that 18 Papuan students had died",
+   "id": "papua-riots-hoax",
+   "lat": -4.1,
+   "lon": 138.95,
+   "missed": "In Sorong, offices and schools were shut from 2 December and 88 people were arrested, and Malaysia's embassy told its citizens to avoid leaving through the city.",
+   "place": "Wamena, Highland Papua",
+   "region": "Asia",
+   "source": "ABC News / Reuters",
+   "summary": "Rioters targeted non-native Papuans in Wamena, where police say 39 died and dozens of buildings were torched, with unrest also in Sorong and Mimika. Police called the rumour of students killed in Sulawesi a hoax and arrested two people for spreading it; President Prabowo has ordered an investigation.",
+   "url": "https://www.abc.net.au/news/2026-12-04/62-people-killed-in-indonesia-papua-riots-independence-protests/107461336"
+  },
+  {
+   "category": "Conflict",
+   "country": "Saudi Arabia",
+   "coveredBy": [
+    "Reuters",
+    "Al Jazeera"
+   ],
+   "date": "2026-12-05",
+   "headline": "Houthis hit a Saudi Red Sea port pier and fire a missile at Riyadh as Yemen's war reignites",
+   "id": "houthis-farasan-riyadh",
+   "lat": 16.7,
+   "lon": 42.12,
+   "missed": "The Houthis have gained ground in Taiz and Lahij even though Yemen's government launched an offensive to retake territory about two months ago.",
+   "place": "Farasan Islands",
+   "region": "Middle East",
+   "source": "Reuters",
+   "summary": "The Saudi-led coalition says it destroyed a Houthi ballistic missile aimed at the Riyadh area and that another struck the pier at Farasan port, causing limited damage, and it has promised a response. Fighting has escalated since the Houthis seized ground on the Red Sea coast in September, unravelling a 2022 UN-brokered truce.",
+   "url": "https://www.brecorder.com/news/40452213/saudi-arabia-says-it-destroyed-ballistic-missile-launched-by-yemens-houthis-towards-riyadh-region"
+  },
+  {
+   "category": "Politics",
+   "country": "Israel",
+   "coveredBy": [
+    "Al Jazeera",
+    "AP"
+   ],
+   "date": "2026-12-05",
+   "headline": "Eisenkot's mandate to form Israel's next government expires at midnight without a 61-seat majority",
+   "id": "israel-eisenkot-deadline",
+   "lat": 31.78,
+   "lon": 35.22,
+   "missed": "Any deal with United Torah Judaism needs sign-off from two rabbis in their 90s, Dov Lando and Moshe Hillel Hirsch, who had already rejected two drafts.",
+   "place": "Jerusalem",
+   "region": "Middle East",
+   "source": "Al Jazeera",
+   "summary": "Gadi Eisenkot's bloc holds 48 of 120 seats after the October election and is courting United Torah Judaism and Ra'am, or else a minority 'national emergency government' that needs only more yes than no votes. If he fails, President Herzog can hand the mandate to another lawmaker, most likely Benjamin Netanyahu, who stays caretaker prime minister meanwhile.",
+   "url": "https://www.aljazeera.com/news/2026/12/5/december-6-deadline-looms-for-israels-government-where-do-things-stand"
+  },
+  {
+   "category": "Conflict",
+   "country": "Ukraine",
+   "coveredBy": [
+    "Al Jazeera",
+    "Reuters"
+   ],
+   "date": "2026-12-05",
+   "headline": "Russian strikes damage the Kaniv dam on the Dnipro and kill four as Ukraine pleads for Patriots",
+   "id": "kaniv-dam-strike",
+   "lat": 49.75,
+   "lon": 31.46,
+   "place": "Kaniv, Cherkasy region",
+   "region": "Europe",
+   "source": "Al Jazeera",
+   "summary": "Russia hit Kyiv and Cherkasy region overnight with ballistic missiles, 25 cruise missiles and 123 drones, according to President Zelenskyy, killing at least four people. The regional governor said the Kaniv dam was damaged and closed to traffic.",
+   "url": "https://www.aljazeera.com/news/2026/12/5/two-killed-and-at-least-11-wounded-in-russian-missile-attack-on-kyiv"
+  },
+  {
+   "category": "Conflict",
+   "country": "Pakistan",
+   "coveredBy": [
+    "AP",
+    "Reuters"
+   ],
+   "date": "2026-12-05",
+   "headline": "Eight hostages killed as militants storm the Reko Diq copper-gold mine in Pakistan",
+   "id": "reko-diq-mine-attack",
+   "lat": 29.13,
+   "lon": 62.07,
+   "missed": "Barrick had already slowed the project and pushed key work to mid-2027 because of the security situation, so the attack hits one of the West's biggest bets on new copper supply.",
+   "place": "Reko Diq, Chagai district",
+   "region": "Asia",
+   "source": "AP",
+   "summary": "Separatist gunmen attacked the Barrick-run mining camp in Balochistan and seized dozens of workers; an Australian, two South Africans and five Pakistanis were among the eight hostages killed. Pakistani forces killed all seven attackers in a rescue operation in which a soldier also died, and the Balochistan Liberation Front claimed responsibility.",
+   "url": "https://www.koreatimes.co.kr/world/20261206/pakistan-says-all-attackers-are-dead-following-a-mining-camp-attack-that-killed-8-hostages"
+  },
+  {
+   "category": "Politics",
+   "country": "Gambia",
+   "coveredBy": [
+    "Al Jazeera",
+    "AP"
+   ],
+   "date": "2026-12-05",
+   "headline": "Gambia awaits official results as President Barrow seeks a third term against six challengers",
+   "id": "gambia-presidential-vote",
+   "lat": 13.45,
+   "lon": -16.58,
+   "missed": "A 2020 draft constitution that would have imposed term limits failed in parliament, which is why Barrow can stand again.",
+   "place": "Banjul",
+   "region": "Africa",
+   "source": "Al Jazeera",
+   "summary": "Polls closed on Saturday with early signs of high turnout among more than 1.14 million registered voters, and the electoral commission is expected to declare results on Sunday. Barrow faces veteran opposition leader Ousainou Darboe and Isatou Touray, the first woman to run for president, in a first-past-the-post race.",
+   "url": "https://www.aljazeera.com/news/2026/12/5/polls-close-in-the-gambia-as-adama-barrow-seeks-third-term"
+  },
+  {
+   "category": "Disaster",
+   "country": "China",
+   "coveredBy": [
+    "Reuters",
+    "AP"
+   ],
+   "date": "2026-12-05",
+   "headline": "A burning trailer left in a Fujian motorway tunnel kills 26 people",
+   "id": "fujian-tunnel-fire",
+   "lat": 27.32,
+   "lon": 120.22,
+   "place": "Jikeng tunnel, Fuding",
+   "region": "Asia",
+   "source": "Reuters",
+   "summary": "A semi-trailer's tyre caught fire late on Friday in the Jikeng tunnel on the Shenyang-Haikou Expressway, igniting a load of woven bags and plastics. State media say the driver unhitched his cab and drove off, leaving the blazing trailer to block a bus whose passengers made up most of the dead; five people, including both drivers, have been detained.",
+   "url": "https://www.koreatimes.co.kr/world/20261205/truck-fire-in-china-kills-26-in-fujian-highway-tunnel-cctv-reports"
+  }
+ ],
+ "note": "Devotion in odd forms: desert skinks sharing one burrow and one toilet, a Dubai flyer chasing his 100th A380, and Kyrgyzstan paying epic reciters. Watchlist: Fiji's drought brings power rationing from 14 December, and Nauru starts HIV-testing arrivals from Fiji.",
+ "stories": [
+  {
+   "category": "Animals",
+   "country": "Australia",
+   "date": "2026-12-04",
+   "headline": "An Australian desert lizard raises its family in one burrow with a shared toilet, and dad fends off predators",
+   "id": "desert-skink-family-latrine",
+   "lat": -25.34,
+   "lead": true,
+   "lon": 131.04,
+   "obscurity": 4,
+   "place": "Uluru-Kata Tjuta National Park",
+   "region": "Oceania",
+   "source": "Mongabay",
+   "summary": "Great desert skinks, known as tjakura or mulyamiji, live as families of parents and young from this year and last in one burrow, with a communal latrine on top whose scat and tracks tell rangers who is home; unusually for a reptile, the father chases off predators. Nearly all of the roughly 20 remaining sites are looked after by Indigenous rangers under Australia's first Indigenous-led recovery plan for a threatened species. This year 141 rangers counted 401 active burrows, down from 700 in 2025, though heavy rain may have wiped out tracks.",
+   "url": "https://news.mongabay.com/2026/12/a-family-loving-desert-lizard-finds-protection-in-indigenous-led-conservation/",
+   "why": "It upends the picture of reptiles as solitary, uncaring parents, and the census works because rangers read the desert by the family toilet."
+  },
+  {
+   "category": "Animals",
+   "country": "Australia",
+   "date": "2026-12-04",
+   "headline": "Lord Howe shearwater chicks that swallow more than 5 g of plastic almost never come back to breed",
+   "id": "lord-howe-shearwater-plastic",
+   "lat": -31.55,
+   "lon": 159.08,
+   "obscurity": 4,
+   "place": "Lord Howe Island",
+   "region": "Oceania",
+   "source": "Mongabay",
+   "summary": "Researchers who have banded sable shearwater chicks on Lord Howe Island every year since 2010 found that only about a third of fledglings return to breed. Chicks that had eaten about 2 g of plastic were half as likely to return, and those with more than 5 g were virtually never seen again; one chick last year held 894 pieces.",
+   "url": "https://news.mongabay.com/2026/12/lost-seabird-chicks-that-ingest-plastic-less-likely-to-return-to-colony-to-breed/",
+   "why": "It turns swallowed plastic from a grim photo of one dead bird into a measurable gap in the next generation of a whole colony."
+  },
+  {
+   "category": "History",
+   "country": "China",
+   "date": "2026-12-05",
+   "headline": "The Silk Road's desert oases boomed because people engineered them, not because the climate turned wet",
+   "id": "tarim-oases-human-made",
+   "lat": 39.5,
+   "lon": 83,
+   "obscurity": 3,
+   "place": "Tarim Basin, Xinjiang",
+   "region": "Asia",
+   "source": "Arkeonews",
+   "summary": "Reconstructing 15,000 years of the Tarim Basin, where under 100 mm of rain falls a year, researchers found three phases of oasis growth: the first two followed natural climate, but the one from about 3,000 years ago was driven mainly by farming and irrigation. By about 2,100 years ago more than 300,000 people lived in over 20 kingdoms upstream of Lop Nur, before one of the driest spells in 11,700 years shrank the oases about 1,000 years ago.",
+   "url": "https://arkeonews.net/3000-year-old-human-made-oases-paved-the-way-for-the-ancient-silk-road/",
+   "why": "The great overland trade route ran through a largely human-made landscape, and its collapse shows how far engineering can, and cannot, outrun a drying climate."
+  },
+  {
+   "category": "Culture",
+   "country": "Kyrgyzstan",
+   "date": "2026-12-04",
+   "headline": "Kyrgyzstan will pay reciters of the Manas epic from the state budget from January",
+   "id": "kyrgyz-manaschi-state-pay",
+   "lat": 42.87,
+   "lon": 74.59,
+   "obscurity": 5,
+   "place": "Bishkek",
+   "region": "Asia",
+   "source": "24.kg",
+   "summary": "A Cabinet resolution signed by its chairman, Adylbek Kasymaliev, creates an official 'manaschi' status for performers of the Manas epic, with monetary compensation and a standard contract for those who hold it, from 1 January 2027. The Finance Ministry must find the money from 2027, but how many reciters will qualify, and for how much, has not been disclosed.",
+   "url": "https://24.kg/en/article/reciters-of-manas-epic-to-be-paid-from-state-budget-in-kyrgyzstan",
+   "why": "It turns reciting a national epic from memory into a state-recognised profession, on the same payroll logic as the theatre that stages it."
+  },
+  {
+   "category": "Animals",
+   "country": "India",
+   "date": "2026-12-03",
+   "headline": "Fishers report saltwater crocodiles off Tamil Nadu, a coast the species vanished from decades ago",
+   "id": "tamil-nadu-saltwater-crocs",
+   "lat": 12.19,
+   "lon": 79.95,
+   "obscurity": 4,
+   "place": "Marakkanam, Villupuram district",
+   "region": "Asia",
+   "source": "ETV Bharat",
+   "summary": "Fishers from Kadapakkam say they saw two saltwater crocodiles swimming in the sea off Marakkanam, which they describe as the first in the state's coastal waters in 36 years. The species once lived along the Tamil Nadu and Andhra Pradesh coasts before declining with habitat change and human pressure, and the fishers have asked the fisheries department to find and move the animals.",
+   "url": "https://www.etvbharat.com/en/offbeat/tamil-nadu-saltwater-crocodiles-spotted-off-marakkanam-fishers-raise-safety-concerns-enn26120306317",
+   "why": "If confirmed, the largest living reptile turning up off a coast where it was wiped out would be either a sign of lost range being reclaimed or of animals pushed far off course."
+  },
+  {
+   "category": "Mishaps",
+   "country": "United States",
+   "date": "2026-12-01",
+   "headline": "A cat taped into an Amazon return box rode nearly 1,000 km to Omaha and was driven home by a vet",
+   "id": "blueberry-cat-return-box",
+   "lat": 45.53,
+   "lon": -102.22,
+   "obscurity": 3,
+   "place": "Meadow, South Dakota",
+   "region": "Americas",
+   "source": "KFYR-TV",
+   "summary": "Rebekah Veal sealed a return parcel and dropped it at a shipping point in Belle Fourche, unaware that her cat Blueberry had climbed inside; about a day later UPS security rang to say workers in Omaha, Nebraska, had found him in the box. A cat-rescue group in Hettinger, North Dakota, spread the word and an Omaha vet heading there for Thanksgiving brought him back, apparently unruffled.",
+   "url": "https://www.kfyrtv.com/2026/12/01/blueberry-cat-travels-600-miles-accidental-delivery/",
+   "why": "Parcel networks are fast enough that a stowaway can cross three states in a day, and the rescue ran entirely on strangers and a viral post."
+  },
+  {
+   "category": "People",
+   "country": "United Arab Emirates",
+   "date": "2026-12-02",
+   "headline": "A Dubai aviation fan has now flown on 100 different A380s, fitting it all into annual leave and weekends",
+   "id": "dubai-a380-collector",
+   "lat": 25.2,
+   "lon": 55.27,
+   "obscurity": 4,
+   "place": "Dubai",
+   "region": "Middle East",
+   "source": "The National",
+   "summary": "Arun Rajagopal, 43, who has lived in the UAE for nearly 35 years, reached his 99th and 100th different A380 superjumbos on 2 December by flying Emirates to Birmingham, taking a bus to London and returning on the one Etihad A380 he had yet to board. He has logged 225 A380 flights and 59 inaugural A380 services since 2014, squeezing nearly 100 flights a year into 20 days of leave, weekends and public holidays, and pays his own way.",
+   "url": "https://www.thenationalnews.com/news/uae/2026/12/02/dubai-flight-fan-plans-to-celebrate-eid-al-etihad-on-his-100th-a380/",
+   "why": "Collecting individual airframes rather than routes or countries is plane-spotting at its most obsessive, and with the A380 no longer built, it is a collection with a finite end."
+  }
+ ],
+ "track": {
+  "avgLeadDays": null,
+  "flagged": 6,
+  "mainstream": 0,
+  "promoted": [],
+  "since": "2026-12-06"
+ }
+}
