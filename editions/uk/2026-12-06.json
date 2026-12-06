@@ -1,273 +1,256 @@
 {
- "date": "2026-12-06",
- "generatedAt": "2026-12-06T13:58:00Z",
- "note": "The first UK edition, put together by hand: a flu wave filling England's hospitals, two slow-burning public-service failures, and a Roman builder's footprint in Suffolk.",
- "headlines": [
-  {
-   "id": "nhs-flu-wave-record",
-   "headline": "Flu patients fill a record 3,834 hospital beds a day in England, more than double last year",
-   "place": "England",
-   "nation": "England",
-   "category": "Health",
-   "date": "2026-12-03",
-   "summary": "NHS England's first winter situation report shows an average of 3,834 flu patients in hospital each day last week, including 139 in critical care, the highest ever for this time of year. The NHS says it has given a record 17.4 million flu jabs so far, 1.2 million more than at this point last year.",
-   "missed": "Health leaders warn that Christmas travel and family gatherings could push cases higher still.",
-   "source": "ITV News",
-   "url": "https://www.itv.com/news/2026-12-03/thousands-fill-hospital-beds-as-huge-flu-wave-sweeps-england-nhs-leaders-warn",
-   "coveredBy": [
-    "ITV News",
-    "PA Media"
-   ],
-   "lat": 51.5,
-   "lon": -0.13,
-   "country": "United Kingdom",
-   "region": "Europe"
-  },
-  {
-   "id": "dwp-ai-cyber-attack",
-   "headline": "Burnham confirms the cyber attack that took DWP benefit services offline was AI-enabled",
-   "place": "Westminster",
-   "nation": "UK-wide",
-   "category": "Technology",
-   "date": "2026-11-30",
-   "summary": "The Prime Minister told the Liaison Committee that the speed and nature of the attack on the Department for Work and Pensions showed it used AI tools; online services for Universal Credit, state pensions and PIP were taken offline as a precaution. He said there was no evidence personal data was taken and payments are continuing, and ordered a cross-government review of cyber defences.",
-   "missed": "The DWP moved 600 extra staff onto phone lines while claimants were locked out of online accounts.",
-   "source": "ITV News",
-   "url": "https://www.itv.com/news/2026-11-30/cyber-attack-on-dwp-was-ai-enabled-burnham-says",
-   "coveredBy": [
-    "ITV News",
-    "The Independent",
-    "PA Media"
-   ],
-   "lat": 51.5,
-   "lon": -0.13,
-   "country": "United Kingdom",
-   "region": "Europe"
-  },
-  {
-   "id": "poundland-administration",
-   "headline": "Poundland collapses into administration, putting about 11,000 jobs and 600 shops at risk",
-   "place": "UK and Ireland",
-   "nation": "UK-wide",
-   "category": "Economy",
-   "date": "2026-11-25",
-   "summary": "The discount chain entered administration on 25 November after its owner, Gordon Brothers, failed to agree a rescue sale, and AlixPartners is now looking for buyers. Shops and warehouses stay open for now, but around 11,000 jobs across roughly 600 stores in the UK and Ireland are at risk before Christmas.",
-   "missed": "Poundland runs a distribution centre in the Prime Minister's own Makerfield constituency, and he had urged the owner to engage with bidders.",
-   "source": "ITV News",
-   "url": "https://www.itv.com/news/2026-11-25/poundland-collpases-into-administration-puttting-11000-jobs-at-risk",
-   "coveredBy": [
-    "ITV News",
-    "Reuters UK",
-    "PA Media"
-   ],
-   "lat": 51.5,
-   "lon": -0.13,
-   "country": "United Kingdom",
-   "region": "Europe"
-  },
-  {
-   "id": "net-migration-77000",
-   "headline": "Net migration falls to 77,000, the lowest since 1997 outside the Covid years",
-   "place": "Newport",
-   "nation": "UK-wide",
-   "category": "Society",
-   "date": "2026-11-26",
-   "summary": "ONS estimates show 738,000 people moved to the UK in the year to June 2026 and 661,000 left, down from net migration of 204,000 a year earlier. The fall is driven by fewer people from outside the EU arriving to work, study or seek asylum.",
-   "missed": "City AM points to an exodus of young Britons: about 661,000 people emigrated in the year.",
-   "source": "ITV News",
-   "url": "https://www.itv.com/news/2026-11-26/uk-net-migration-falls-to-77000-lowest-since-1997-excluding-covid-years",
-   "coveredBy": [
-    "ITV News",
-    "Reuters UK",
-    "PA Media"
-   ],
-   "lat": 51.57,
-   "lon": -3.0,
-   "country": "United Kingdom",
-   "region": "Europe"
-  },
-  {
-   "id": "huntingdon-train-verdict",
-   "headline": "Huntingdon train attacker found guilty of trying to murder 14 people",
-   "place": "Huntingdon, Cambridgeshire",
-   "nation": "England",
-   "category": "Society",
-   "date": "2026-11-26",
-   "summary": "A jury at Cambridge Crown Court convicted Anthony Williams, 33, of Peterborough, of all 14 counts of attempted murder, including ten people stabbed on a London-bound LNER train last November. The driver and a signaller stopped the train at Huntingdon, where armed police arrested him.",
-   "source": "ITV News",
-   "url": "https://www.itv.com/news/anglia/2026-11-26/train-knifeman-guilty-of-attempted-murder",
-   "coveredBy": [
-    "ITV News",
-    "PA Media",
-    "Reuters UK"
-   ],
-   "lat": 52.33,
-   "lon": -0.18,
-   "country": "United Kingdom",
-   "region": "Europe"
-  }
- ],
- "bubbling": [
-  {
-   "id": "teachers-pensions-tcs",
-   "headline": "Retired teachers report missing pensions after Tata took over the two-million-member scheme",
-   "place": "England and Wales",
-   "nation": "UK-wide",
-   "category": "Economy",
-   "date": "2026-12-04",
-   "summary": "Tata Consultancy Services took over the Teachers' Pension Scheme from Capita on 1 November under a £233m contract meant to fix years of poor service. Some retired teachers say payments have stopped and accounts are locked, unions call it a significant service failure, and the NASUWT has told the government to take urgent action.",
-   "why": "If December payments go astray for retirees across England and Wales, a contract the Department for Education owns becomes a national political problem.",
-   "source": "Schools Week",
-   "url": "https://schoolsweek.co.uk/pressure-mounts-on-powell-to-intervene-in-teachers-pensions-fiasco/",
-   "obscurity": 3,
-   "signal": "high",
-   "bigScore": 3,
-   "firstFlagged": "2026-12-06",
-   "watchFor": "Whether the Education Secretary intervenes, and whether December pension payments arrive on time.",
-   "momentum": [
+  "bubbling": [
     {
-     "date": "2026-11-29",
-     "text": "Retired teachers say payments stopped after the 1 November handover to TCS"
+      "bigScore": 3,
+      "category": "Economy",
+      "country": "United Kingdom",
+      "date": "2026-12-04",
+      "firstFlagged": "2026-12-06",
+      "headline": "Retired teachers report missing pensions after Tata took over the two-million-member scheme",
+      "id": "teachers-pensions-tcs",
+      "lat": 51.5,
+      "lon": -0.13,
+      "momentum": [
+        {
+          "date": "2026-11-29",
+          "text": "Retired teachers say payments stopped after the 1 November handover to TCS"
+        },
+        {
+          "date": "2026-12-03",
+          "text": "Unions press the Education Secretary to intervene"
+        },
+        {
+          "date": "2026-12-04",
+          "text": "NASUWT demands urgent government action on the pension \"breakdown\""
+        }
+      ],
+      "nation": "UK-wide",
+      "obscurity": 3,
+      "place": "England and Wales",
+      "region": "Europe",
+      "signal": "high",
+      "source": "Schools Week",
+      "summary": "Tata Consultancy Services took over the Teachers' Pension Scheme from Capita on 1 November under a £233m contract meant to fix years of poor service. Some retired teachers say payments have stopped and accounts are locked, unions call it a significant service failure, and the NASUWT has told the government to take urgent action.",
+      "url": "https://schoolsweek.co.uk/pressure-mounts-on-powell-to-intervene-in-teachers-pensions-fiasco/",
+      "watchFor": "Whether the Education Secretary intervenes, and whether December pension payments arrive on time.",
+      "why": "If December payments go astray for retirees across England and Wales, a contract the Department for Education owns becomes a national political problem."
     },
     {
-     "date": "2026-12-03",
-     "text": "Unions press the Education Secretary to intervene"
-    },
-    {
-     "date": "2026-12-04",
-     "text": "NASUWT demands urgent government action on the pension \"breakdown\""
+      "bigScore": 3,
+      "category": "Politics",
+      "country": "United Kingdom",
+      "date": "2026-12-04",
+      "firstFlagged": "2026-12-06",
+      "headline": "Northern Ireland still has no budget eight months into the year, and a union warns of January job losses",
+      "id": "stormont-budget-stalemate",
+      "lat": 54.6,
+      "lon": -5.83,
+      "momentum": [
+        {
+          "date": "2026-12-03",
+          "text": "First and deputy first ministers meet the PM in Glasgow"
+        },
+        {
+          "date": "2026-12-04",
+          "text": "Nipsa warns of public-sector job losses in January without a budget"
+        },
+        {
+          "date": "2026-12-04",
+          "text": "Finance minister says No 10 accepts a 'strategic intervention' is needed; talks run on"
+        }
+      ],
+      "nation": "Northern Ireland",
+      "obscurity": 3,
+      "place": "Stormont, Belfast",
+      "region": "Europe",
+      "signal": "high",
+      "source": "The Irish News (PA)",
+      "summary": "The power-sharing Executive has still not agreed a 2026-27 budget, so departments run on 95% of last year's spending and are expected to run out of money early in the new year. After Andy Burnham met the first and deputy first ministers in Glasgow on 3 December, the finance minister said No 10 now accepts a 'strategic intervention' is needed; options include a Treasury reserve claim and front-loading the £1.5bn offer, while a pending pay rise alone would cost about £500m this year.",
+      "url": "https://www.irishnews.com/news/northern-ireland/andy-burnham-aware-stormont-ministers-are-not-playing-chicken-on-budget-dup-leader-says-SR7BNP6KPJNXDIIQRCBICD4RTA/",
+      "watchFor": "The Executive's meeting early this week, and whether a reserve claim or re-profiled funding lands before Christmas.",
+      "why": "Without a deal, Westminster could end up setting Northern Ireland's budget over the heads of a sitting Executive, a rare and politically charged step."
     }
-   ],
-   "lat": 51.5,
-   "lon": -0.13,
-   "country": "United Kingdom",
-   "region": "Europe"
-  },
-  {
-   "id": "stormont-budget-stalemate",
-   "headline": "Northern Ireland still has no budget eight months into the year, and a union warns of January job losses",
-   "place": "Stormont, Belfast",
-   "nation": "Northern Ireland",
-   "category": "Politics",
-   "date": "2026-12-04",
-   "summary": "The power-sharing Executive has not agreed a 2026-27 budget, so departments are held to 95% of last year's spending. The first and deputy first ministers met Andy Burnham in Glasgow on 3 December; the Nipsa union says that without a deal January and February will bring a considerable loss of temporary and agency jobs and a recruitment freeze.",
-   "why": "Without a deal, Westminster could end up setting Northern Ireland's budget over the heads of a sitting Executive, a rare and politically charged step.",
-   "source": "UTV News",
-   "url": "https://www.itv.com/news/utv/2026-12-04/pms-intervention-shows-seriousness-of-stormont-budget-stalemate",
-   "obscurity": 3,
-   "signal": "high",
-   "bigScore": 3,
-   "firstFlagged": "2026-12-06",
-   "watchFor": "The Executive's budget meeting early next week, and whether a deal lands before mid-January.",
-   "momentum": [
+  ],
+  "date": "2026-12-06",
+  "generatedAt": "2026-12-06T14:00:08Z",
+  "headlines": [
     {
-     "date": "2026-12-03",
-     "text": "First and deputy first ministers meet the PM in Glasgow"
+      "category": "Society",
+      "country": "United Kingdom",
+      "coveredBy": [
+        "ITV News",
+        "PA Media"
+      ],
+      "date": "2026-12-06",
+      "headline": "An 11-year-old girl and two men die in separate Channel crossings in two days",
+      "id": "channel-crossing-deaths-dec",
+      "lat": 51.12,
+      "lon": 1.31,
+      "missed": "French police detained two Press Association journalists for more than an hour as they reported on boats launching from Hardelot-Plage.",
+      "nation": "England",
+      "place": "Dover, Kent",
+      "region": "Europe",
+      "source": "ITV News",
+      "summary": "A Turkish girl travelling with her mother and younger sibling died after being airlifted from a small boat on Friday, and two men were confirmed dead at Dover's Western Docks on Saturday after a Coastguard-led rescue. The deaths came as 303 people crossed on Friday, the first arrivals since 14 November; 24,286 have crossed this year, down 38%.",
+      "url": "https://www.itv.com/news/2026-12-05/girl-11-among-three-dead-in-channel-crossings-in-two-days"
     },
     {
-     "date": "2026-12-04",
-     "text": "Nipsa warns of public-sector job losses in January without a budget"
+      "category": "Health",
+      "country": "United Kingdom",
+      "coveredBy": [
+        "ITV News",
+        "PA Media"
+      ],
+      "date": "2026-12-03",
+      "headline": "Flu patients fill a record 3,834 hospital beds a day in England, more than double last year",
+      "id": "nhs-flu-wave-record",
+      "lat": 51.5,
+      "lon": -0.13,
+      "missed": "Health leaders warn that Christmas travel and family gatherings could push cases higher still.",
+      "nation": "England",
+      "place": "England",
+      "region": "Europe",
+      "source": "ITV News",
+      "summary": "NHS England's first winter situation report shows an average of 3,834 flu patients in hospital each day last week, including 139 in critical care, the highest ever for this time of year. The NHS says it has given a record 17.4 million flu jabs so far, 1.2 million more than at this point last year.",
+      "url": "https://www.itv.com/news/2026-12-03/thousands-fill-hospital-beds-as-huge-flu-wave-sweeps-england-nhs-leaders-warn"
+    },
+    {
+      "category": "Technology",
+      "country": "United Kingdom",
+      "coveredBy": [
+        "ITV News",
+        "The Independent",
+        "PA Media"
+      ],
+      "date": "2026-12-02",
+      "headline": "Burnham confirms the cyber attack that took DWP benefit services offline was AI-enabled",
+      "id": "dwp-ai-cyber-attack",
+      "lat": 51.5,
+      "lon": -0.13,
+      "missed": "Claimants who could not report changes during the outage will not be sanctioned, but sanctions processed before the attack still stand.",
+      "nation": "UK-wide",
+      "place": "Westminster",
+      "region": "Europe",
+      "source": "ITV News",
+      "summary": "The Prime Minister said the speed and nature of the attack on the Department for Work and Pensions showed it used AI tools, and ordered a cross-government review of cyber defences. The Universal Credit online platform came back on 2 December in a phased recovery, but new claimants still cannot verify identity online and the DWP says other services will return gradually.",
+      "url": "https://www.itv.com/news/2026-11-30/cyber-attack-on-dwp-was-ai-enabled-burnham-says"
+    },
+    {
+      "category": "Economy",
+      "country": "United Kingdom",
+      "coveredBy": [
+        "ITV News",
+        "Reuters UK",
+        "PA Media"
+      ],
+      "date": "2026-11-25",
+      "headline": "Poundland collapses into administration, putting about 11,000 jobs and 600 shops at risk",
+      "id": "poundland-administration",
+      "lat": 51.5,
+      "lon": -0.13,
+      "missed": "Poundland runs a distribution centre in the Prime Minister's own Makerfield constituency, and he had urged the owner to engage with bidders.",
+      "nation": "UK-wide",
+      "place": "UK and Ireland",
+      "region": "Europe",
+      "source": "ITV News",
+      "summary": "The discount chain entered administration on 25 November after its owner, Gordon Brothers, failed to agree a rescue sale, and AlixPartners is now looking for buyers. Shops and warehouses stay open for now, but around 11,000 jobs across roughly 600 stores in the UK and Ireland are at risk before Christmas.",
+      "url": "https://www.itv.com/news/2026-11-25/poundland-collpases-into-administration-puttting-11000-jobs-at-risk"
     }
-   ],
-   "lat": 54.6,
-   "lon": -5.83,
-   "country": "United Kingdom",
-   "region": "Europe"
+  ],
+  "note": "Sunday lunchtime top-up: three deaths in the Channel lead the day, the DWP's systems limp back, and Stormont's budget talks run through the weekend. No new Margin stories cleared the bar this run.",
+  "stories": [
+    {
+      "category": "History",
+      "country": "United Kingdom",
+      "date": "2026-12-04",
+      "headline": "A Roman builder's hobnailed shoe print survives in the bath-house floor of a Suffolk villa",
+      "id": "alpheton-roman-footprint",
+      "lat": 52.11,
+      "lead": true,
+      "lon": 0.72,
+      "nation": "England",
+      "obscurity": 5,
+      "place": "Alpheton, Suffolk",
+      "region": "Europe",
+      "source": "Suffolk County Council",
+      "summary": "Excavations at a 15-acre Roman villa complex near Alpheton found a hobnail shoe impression in the bath-house floor, left almost 2,000 years ago by someone who helped build it. The dig, run by UCL's field school with Suffolk County Council's Romans Unearthed project, also revealed the full bath house, a timber barn at least 35 by 14 metres with a large corn dryer, and an Iron Age coin hinting at activity up to 3,000 years ago. Among the 169 volunteers were local primary-school pupils, who found a Roman tile in a pit.",
+      "url": "https://www.suffolk.gov.uk/council-and-democracy/council-news/suffolk-roman-villa-reveals-2000-year-old-footprint-and-new-secrets",
+      "why": "Villas usually tell us about their owners; this is a trace of one of the anonymous workers who built it."
+    },
+    {
+      "category": "Culture",
+      "country": "United Kingdom",
+      "date": "2026-11-27",
+      "headline": "A knitting-holiday host won £100,000 to turn Fair Isle's shut 1892 kirk into a knitting workshop",
+      "id": "fair-isle-kirk-knitting",
+      "lat": 59.53,
+      "lon": -1.63,
+      "nation": "Scotland",
+      "obscurity": 5,
+      "place": "Fair Isle, Shetland",
+      "region": "Europe",
+      "source": "Shetland News",
+      "summary": "Marie Bruhat, who runs week-long knitting holidays on Fair Isle, won a £100,000 Pathways award in the Scottish Government-backed Scottish EDGE competition in Edinburgh. She plans to convert the island's C-listed former Church of Scotland kirk, built in 1892 and closed since 2019, into workshops, production space and a shop open to islanders and visitors. The prize will fund a mezzanine in the renovation's second phase, planned for next winter.",
+      "url": "https://shetnews.co.uk/2026/11/27/fair-isle-knitter-scoops-100k",
+      "why": "On the remote island that lent its name to one of the world's best-known knitting patterns, the old church is being saved by the craft itself."
+    },
+    {
+      "category": "History",
+      "country": "United Kingdom",
+      "date": "2026-11-28",
+      "headline": "Surveying for an Ireland–Britain power cable, archaeologists found a 175-metre medieval fish trap in Wales",
+      "id": "llanddulas-fish-trap-cable",
+      "lat": 53.29,
+      "lon": -3.64,
+      "nation": "Wales",
+      "obscurity": 4,
+      "place": "Llanddulas, Conwy",
+      "region": "Europe",
+      "source": "HeritageDaily",
+      "summary": "A walkover survey for the proposed MaresConnect electricity interconnector turned up an unrecorded stone fish trap in the intertidal zone at Llanddulas, with a 175-metre main arm, a 35-metre second arm and 151 timber posts. Radiocarbon dating of one post gives a date between 1453 and 1631. The trap is now protected by an exclusion zone, and if this landfall is chosen the cable would be drilled underneath it.",
+      "url": "https://www.heritagedaily.com/2026/11/centuries-old-fish-trap-identified-during-cable-project-in-north-wales/160194",
+      "why": "A 21st-century energy link between two islands will thread beneath a structure built to catch fish on the tide five centuries ago."
+    },
+    {
+      "category": "Culture",
+      "country": "United Kingdom",
+      "date": "2026-11-30",
+      "headline": "AI-written freedom-of-information requests are piling up on Shetland's council, and it isn't alone",
+      "id": "shetland-ai-foi-requests",
+      "lat": 60.15,
+      "lon": -1.15,
+      "nation": "Scotland",
+      "obscurity": 5,
+      "place": "Lerwick, Shetland",
+      "region": "Europe",
+      "source": "Shetland News",
+      "summary": "Shetland Islands Council's governance director told councillors that requests drafted with AI are becoming \"more and more of an issue\", a pattern she says other Scottish authorities share. Scotland's Information Commissioner warns such requests can be needlessly complex, hard to follow or contain wrong information. The council answered 291 of 354 requests (82%) within the 20-working-day legal limit last quarter, down from 87%, and remains under the commissioner's level-one intervention.",
+      "url": "https://www.shetnews.co.uk/2026/11/30/generated-foi-requests-becoming-issue/",
+      "why": "A tool that lets anyone write like a lawyer is quietly stress-testing transparency laws built for a world where asking took effort."
+    },
+    {
+      "category": "Science",
+      "country": "United Kingdom",
+      "date": "2026-11-26",
+      "headline": "For 30 years 'Lizzie' was hailed as one of the first reptiles. New scans show she had gills",
+      "id": "lizzie-not-a-reptile",
+      "lat": 55.9,
+      "lon": -3.64,
+      "nation": "Scotland",
+      "obscurity": 2,
+      "place": "West Lothian",
+      "region": "Europe",
+      "source": "ScienceDaily (American Museum of Natural History / University of Oxford)",
+      "summary": "Westlothiana lizziae, a 345-million-year-old skeleton found in Scotland in 1984, was described in 1990 as one of the earliest known reptiles. Synchrotron X-rays of its two crushed rock slabs have now revealed a primitive skull, bony internal gills and a fish-like mouth lined with thousands of tiny teeth, making it an older kind of animal, a stem tetrapod that probably lived in or near water. The study, led by the American Museum of Natural History and the University of Oxford, is published in Nature.",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261125045307.htm",
+      "why": "If claws and five-fingered limbs first evolved in animals that still had gills, the story of how vertebrates conquered land needs redrawing, and ancient footprints credited to early reptiles may have been made by something else."
+    }
+  ],
+  "track": {
+    "avgLeadDays": null,
+    "flagged": 2,
+    "mainstream": 0,
+    "promoted": [],
+    "since": "2026-12-06"
   }
- ],
- "stories": [
-  {
-   "category": "History",
-   "country": "United Kingdom",
-   "date": "2026-12-04",
-   "headline": "A Roman builder's hobnailed shoe print survives in the bath-house floor of a Suffolk villa",
-   "id": "alpheton-roman-footprint",
-   "lat": 52.11,
-   "lon": 0.72,
-   "obscurity": 5,
-   "place": "Alpheton, Suffolk",
-   "region": "Europe",
-   "source": "Suffolk County Council",
-   "summary": "Excavations at a 15-acre Roman villa complex near Alpheton found a hobnail shoe impression in the bath-house floor, left almost 2,000 years ago by someone who helped build it. The dig, run by UCL's field school with Suffolk County Council's Romans Unearthed project, also revealed the full bath house, a timber barn at least 35 by 14 metres with a large corn dryer, and an Iron Age coin hinting at activity up to 3,000 years ago. Among the 169 volunteers were local primary-school pupils, who found a Roman tile in a pit.",
-   "url": "https://www.suffolk.gov.uk/council-and-democracy/council-news/suffolk-roman-villa-reveals-2000-year-old-footprint-and-new-secrets",
-   "why": "Villas usually tell us about their owners; this is a trace of one of the anonymous workers who built it.",
-   "nation": "England",
-   "lead": true
-  },
-  {
-   "category": "Culture",
-   "country": "United Kingdom",
-   "date": "2026-11-27",
-   "headline": "A knitting-holiday host won £100,000 to turn Fair Isle's shut 1892 kirk into a knitting workshop",
-   "id": "fair-isle-kirk-knitting",
-   "obscurity": 5,
-   "place": "Fair Isle, Shetland",
-   "region": "Europe",
-   "source": "Shetland News",
-   "summary": "Marie Bruhat, who runs week-long knitting holidays on Fair Isle, won a £100,000 Pathways award in the Scottish Government-backed Scottish EDGE competition in Edinburgh. She plans to convert the island's C-listed former Church of Scotland kirk, built in 1892 and closed since 2019, into workshops, production space and a shop open to islanders and visitors. The prize will fund a mezzanine in the renovation's second phase, planned for next winter.",
-   "url": "https://shetnews.co.uk/2026/11/27/fair-isle-knitter-scoops-100k",
-   "why": "On the remote island that lent its name to one of the world's best-known knitting patterns, the old church is being saved by the craft itself.",
-   "lat": 59.53,
-   "lon": -1.63,
-   "nation": "Scotland"
-  },
-  {
-   "category": "History",
-   "country": "United Kingdom",
-   "date": "2026-11-28",
-   "headline": "Surveying for an Ireland–Britain power cable, archaeologists found a 175-metre medieval fish trap in Wales",
-   "id": "llanddulas-fish-trap-cable",
-   "lat": 53.29,
-   "lon": -3.64,
-   "obscurity": 4,
-   "place": "Llanddulas, Conwy",
-   "region": "Europe",
-   "source": "HeritageDaily",
-   "summary": "A walkover survey for the proposed MaresConnect electricity interconnector turned up an unrecorded stone fish trap in the intertidal zone at Llanddulas, with a 175-metre main arm, a 35-metre second arm and 151 timber posts. Radiocarbon dating of one post gives a date between 1453 and 1631. The trap is now protected by an exclusion zone, and if this landfall is chosen the cable would be drilled underneath it.",
-   "url": "https://www.heritagedaily.com/2026/11/centuries-old-fish-trap-identified-during-cable-project-in-north-wales/160194",
-   "why": "A 21st-century energy link between two islands will thread beneath a structure built to catch fish on the tide five centuries ago.",
-   "nation": "Wales"
-  },
-  {
-   "category": "Culture",
-   "country": "United Kingdom",
-   "date": "2026-11-30",
-   "headline": "AI-written freedom-of-information requests are piling up on Shetland's council, and it isn't alone",
-   "id": "shetland-ai-foi-requests",
-   "obscurity": 5,
-   "place": "Lerwick, Shetland",
-   "region": "Europe",
-   "source": "Shetland News",
-   "summary": "Shetland Islands Council's governance director told councillors that requests drafted with AI are becoming \"more and more of an issue\", a pattern she says other Scottish authorities share. Scotland's Information Commissioner warns such requests can be needlessly complex, hard to follow or contain wrong information. The council answered 291 of 354 requests (82%) within the 20-working-day legal limit last quarter, down from 87%, and remains under the commissioner's level-one intervention.",
-   "url": "https://www.shetnews.co.uk/2026/11/30/generated-foi-requests-becoming-issue/",
-   "why": "A tool that lets anyone write like a lawyer is quietly stress-testing transparency laws built for a world where asking took effort.",
-   "lat": 60.15,
-   "lon": -1.15,
-   "nation": "Scotland"
-  },
-  {
-   "category": "Science",
-   "country": "United Kingdom",
-   "date": "2026-11-26",
-   "headline": "For 30 years 'Lizzie' was hailed as one of the first reptiles. New scans show she had gills",
-   "id": "lizzie-not-a-reptile",
-   "obscurity": 2,
-   "place": "West Lothian",
-   "region": "Europe",
-   "source": "ScienceDaily (American Museum of Natural History / University of Oxford)",
-   "summary": "Westlothiana lizziae, a 345-million-year-old skeleton found in Scotland in 1984, was described in 1990 as one of the earliest known reptiles. Synchrotron X-rays of its two crushed rock slabs have now revealed a primitive skull, bony internal gills and a fish-like mouth lined with thousands of tiny teeth, making it an older kind of animal, a stem tetrapod that probably lived in or near water. The study, led by the American Museum of Natural History and the University of Oxford, is published in Nature.",
-   "url": "https://www.sciencedaily.com/releases/2026/11/261125045307.htm",
-   "why": "If claws and five-fingered limbs first evolved in animals that still had gills, the story of how vertebrates conquered land needs redrawing, and ancient footprints credited to early reptiles may have been made by something else.",
-   "lat": 55.9,
-   "lon": -3.64,
-   "nation": "Scotland"
-  }
- ],
- "track": {
-  "since": "2026-12-06",
-  "flagged": 2,
-  "mainstream": 0,
-  "avgLeadDays": null,
-  "promoted": []
- }
 }
