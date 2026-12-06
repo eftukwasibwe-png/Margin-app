@@ -36,7 +36,7 @@
       "country": "Kyrgyzstan",
       "date": "2026-12-03",
       "firstFlagged": "2026-12-05",
-      "headline": "Kyrgyzstan's central bank sold about $2.5bn propping up the som by mid-November, nearly triple 2025",
+      "headline": "Kyrgyzstan's central bank has sold $2.7bn propping up the som this year, over three times 2025's total",
       "id": "kyrgyz-som-interventions",
       "lat": 42.87,
       "lon": 74.59,
@@ -55,7 +55,7 @@
       "region": "Asia",
       "signal": "medium",
       "source": "24.kg",
-      "summary": "National Bank data reported by 24.kg show gross reserves fell by about $200 million in October, after a $711.7 million drop in September, and the bank sold more than $600 million in three interventions in November and early December. Economist.kg tallies 2026 sales at about $2.5 billion across 14 interventions up to 18 November, against $853 million in eight interventions in all of 2025. The bank says it is smoothing temporary supply-and-demand imbalances rather than fixing the exchange rate.",
+      "summary": "Economist.kg calculates that the National Bank sold about $2.72 billion in 15 interventions between 19 January and 1 December, all of them dollar sales, against $853 million in eight interventions in 2025. The latest, $218 million on 1 December, was the year's second largest, and 24.kg reports gross reserves fell by about $200 million in October after a $711.7 million drop in September. The bank says it is smoothing temporary imbalances rather than fixing the rate.",
       "url": "https://24.kg/en/article/kyrgyzstans-international-reserves-fall-by-nearly-dollar200-million-in-one-month",
       "watchFor": "Further large National Bank dollar sales in December, or a sharp fall in the som.",
       "why": "Selling on this scale steadily drains reserves; if the pressure behind it persists, it could end in a sharper adjustment of the som, which would ripple through a small, import-dependent economy."
@@ -139,7 +139,7 @@
       "why": "The report ties the warm pool's position to where skipjack tuna and the purse-seine fleets chasing them concentrate; if record heat keeps redrawing that map, it could unsettle the access and quota talks many island economies depend on."
     },
     {
-      "bigScore": 3,
+      "bigScore": 4,
       "category": "Health",
       "country": "Nauru",
       "date": "2026-12-06",
@@ -152,6 +152,10 @@
         {
           "date": "2026-12-05",
           "text": "Nauru gazettes HIV-test rule for arrivals from Fiji; AFP picks it up"
+        },
+        {
+          "date": "2026-12-05",
+          "text": "WHO and UNAIDS jointly warn travel-linked HIV testing is ineffective and stigmatising"
         }
       ],
       "obscurity": 3,
@@ -159,14 +163,14 @@
       "region": "Oceania",
       "signal": "high",
       "source": "The Fiji Times",
-      "summary": "New gazetted rules require arrivals from Fiji to show an HIV test from the past three months or be tested within 48 hours; it is unclear whether returning Nauruans are covered or what follows a positive result. Fiji government figures cited by the Fiji Times put adult prevalence at about 1 in 60, up from 1 in 167 five years ago, and 18 of 59 babies born with HIV last year died before their first birthday.",
+      "summary": "New gazetted rules require arrivals from Fiji to show an HIV test from the past three months or be tested within 48 hours; it is unclear whether returning Nauruans are covered or what follows a positive result. WHO and UNAIDS responded with a joint statement saying travel-linked mandatory testing is not effective and could deepen stigma, while Fiji's own figures put adult prevalence at about 1 in 60.",
       "url": "https://www.fijitimes.com.fj/naoero-imposes-mandatory-hiv-testing-on-travellers-from-fiji/",
-      "watchFor": "Whether other Pacific governments adopt similar rules, or Fiji or UNAIDS formally objects.",
+      "watchFor": "Whether Nauru amends the rule after the WHO-UNAIDS criticism, other Pacific states copy it, or Fiji formally objects.",
       "why": "Screening travellers by origin is a step HIV agencies have long resisted; if other Pacific states copy Nauru, Fiji's epidemic could become a regional travel and diplomatic issue and dent its role as the Pacific's hub."
     }
   ],
   "date": "2026-12-06",
-  "generatedAt": "2026-12-06T10:08:58Z",
+  "generatedAt": "2026-12-06T14:09:42Z",
   "headlines": [
     {
       "category": "Conflict",
@@ -179,7 +183,7 @@
         "NYT"
       ],
       "date": "2026-12-06",
-      "headline": "Iran's Guards say five tankers blew up near Hormuz, a day after a US F-16 went down over the strait",
+      "headline": "Iran says five tankers blew up near Hormuz as early signs point to friendly fire in a US F-16 loss",
       "id": "hormuz-tankers-f16",
       "lat": 26.57,
       "lon": 56.25,
@@ -187,8 +191,27 @@
       "place": "Strait of Hormuz",
       "region": "Middle East",
       "source": "Geo News / Reuters",
-      "summary": "The IRGC navy said on Saturday that five tankers it accused of smuggling crude exploded and caught fire during a ship-to-ship transfer, without naming the ships, and it also claimed to have seized an unmanned US vessel. Three crew were taken to hospital after a tanker was attacked off Fujairah, the US is still investigating Friday's F-16 crash near the strait, and on Sunday the foreign ministers of Saudi Arabia, Iran, Qatar, Turkey, Pakistan and Egypt met at the Doha Forum to urge more diplomacy.",
+      "summary": "The IRGC navy said on Saturday that five tankers it accused of smuggling crude exploded and caught fire during a ship-to-ship transfer, without naming the ships, after UKMTO counted at least four vessels targeted off the UAE in two days. Sources told ABC News that initial indications point to friendly fire in Friday's F-16 crash near Oman, whose pilot was rescued, and on Sunday the foreign ministers of Saudi Arabia, Iran, Qatar, Turkey, Pakistan and Egypt met at the Doha Forum to urge more diplomacy.",
       "url": "https://www.geo.tv/latest/694021-irans-guards-say-five-oil-tankers-explode-catch-fire-near-strait-of-hormuz"
+    },
+    {
+      "category": "Politics",
+      "country": "Israel",
+      "coveredBy": [
+        "Al Jazeera",
+        "AP"
+      ],
+      "date": "2026-12-06",
+      "headline": "Eisenkot set to tell Herzog he has formed a government as his mandate runs out at midnight",
+      "id": "israel-eisenkot-deadline",
+      "lat": 31.78,
+      "lon": 35.22,
+      "missed": "Any deal with United Torah Judaism needs sign-off from two rabbis in their 90s, Dov Lando and Moshe Hillel Hirsch, who had already rejected two drafts.",
+      "place": "Jerusalem",
+      "region": "Middle East",
+      "source": "Al Jazeera",
+      "summary": "Hebrew media report that Yashar leader Gadi Eisenkot will declare success on Sunday rather than seek a 14-day extension, even though United Torah Judaism's rabbis have still not ruled on a conscription-exemption deal. With UTJ's seven seats he would hold 54 of the Knesset's 120, without them 47, so either way he needs the Arab-led Joint List and Ra'am to back him or abstain, and he would have until Wednesday to swear in a government.",
+      "url": "https://www.aljazeera.com/news/2026/12/5/december-6-deadline-looms-for-israels-government-where-do-things-stand"
     },
     {
       "category": "Conflict",
@@ -207,25 +230,6 @@
       "source": "Al Jazeera",
       "summary": "Netanyahu and Defence Minister Israel Katz said on Sunday that an overnight air strike on a residential building killed Sabih, who led Hamas's military wing after Mohammed Odeh was killed in May and is the fifth head of the wing killed since October 2023. A source at al-Shifa Hospital said at least four people died, and Gaza's health ministry says 1,739 of the more than 74,800 Palestinians killed in the war died during the ceasefire.",
       "url": "https://aljazeera.com/news/2026/12/6/israel-says-it-killed-hamas-commander-nafez-sabih-in-gaza-attack"
-    },
-    {
-      "category": "Politics",
-      "country": "Israel",
-      "coveredBy": [
-        "Al Jazeera",
-        "AP"
-      ],
-      "date": "2026-12-06",
-      "headline": "Eisenkot's mandate expires at midnight as he weighs declaring a minority 'emergency government'",
-      "id": "israel-eisenkot-deadline",
-      "lat": 31.78,
-      "lon": 35.22,
-      "missed": "Any deal with United Torah Judaism needs sign-off from two rabbis in their 90s, Dov Lando and Moshe Hillel Hirsch, who had already rejected two drafts.",
-      "place": "Jerusalem",
-      "region": "Middle East",
-      "source": "Al Jazeera",
-      "summary": "Gadi Eisenkot, whose Yashar party drew level with Likud on 27 seats after six Bennett defectors joined, held off on Saturday evening while United Torah Judaism's rabbis weigh a conscription-exemption deal. Reports say he may instead announce a temporary minority government that relies on the Arab-led Joint List abstaining in a confidence vote, or ask President Herzog for up to 14 more days.",
-      "url": "https://www.aljazeera.com/news/2026/12/5/december-6-deadline-looms-for-israels-government-where-do-things-stand"
     },
     {
       "category": "Conflict",
@@ -291,7 +295,7 @@
         "AP"
       ],
       "date": "2026-12-06",
-      "headline": "Barrow takes an early lead in Gambia's presidential count with half the vote in 8 of 53 constituencies",
+      "headline": "Barrow leads Gambia's presidential count, ahead in nine of the first 12 constituencies",
       "id": "gambia-presidential-vote",
       "lat": 13.45,
       "lon": -16.58,
@@ -299,7 +303,7 @@
       "place": "Banjul",
       "region": "Africa",
       "source": "Al Jazeera",
-      "summary": "Sheets posted by the electoral commission early on Sunday give Barrow 50.4% of 60,288 valid votes counted, ahead of Ousainou Darboe on 28.8% and Talib Ahmed Bensouda on 14%, with Barrow winning all three Banjul seats. Reuters reported that the final result in the single-round race, in which 1.14 million people were registered to vote, is expected on Sunday night.",
+      "summary": "Partial electoral commission results on Sunday put President Adama Barrow ahead in nine of the first 12 constituencies and his veteran rival Ousainou Darboe in three, including Kombo East and Kiang West. Earlier sheets covering eight seats gave Barrow 50.4% to Darboe's 28.8% and Talib Ahmed Bensouda's 14%, and Reuters reported the final result of the single-round race is expected on Sunday night.",
       "url": "https://www.aljazeera.com/news/2026/12/5/polls-close-in-the-gambia-as-adama-barrow-seeks-third-term"
     },
     {
@@ -321,7 +325,7 @@
       "url": "https://www.koreatimes.co.kr/world/20261205/truck-fire-in-china-kills-26-in-fujian-highway-tunnel-cctv-reports"
     }
   ],
-  "note": "Collectors and keepers: an Estonian philosopher's 1,400 toilet-paper wrappers, Finland's locked Stasi list opening to researchers, and Lagos data centres drinking groundwater nobody measures. Watchlist: Fiji's power rationing starts 14 December.",
+  "note": "Collectors and keepers still lead the Margin: an Estonian philosopher's 1,400 toilet-paper wrappers and Finland's locked Stasi list. On the watchlist, WHO and UNAIDS have now rebuked Nauru's HIV tests for Fiji travellers, and Fiji's power rationing starts 14 December.",
   "stories": [
     {
       "category": "Animals",
