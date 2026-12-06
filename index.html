@@ -269,6 +269,59 @@ h2,h3{font-family:Newsreader,Georgia,serif;margin:0;line-height:1.08;text-wrap:b
 @media(max-width:380px){.brand span{font-size:17px}.pill{padding:0 10px}.fbot .hint span{display:none}}
 @media(max-height:700px){.deck{min-height:380px}.fr .ghost{display:none}.fr h2{font-size:24px}}
 @media(prefers-reduced-motion:reduce){.card,.inner,.sheet,.veil{transition:none!important}.bubSec .sec h2::before,.cmap .halo{animation:none}}
+
+/* ---------- UK page + bottom bar ---------- */
+body{padding-bottom:calc(72px + env(safe-area-inset-bottom))}
+.toast{bottom:calc(86px + env(safe-area-inset-bottom))}
+.bnav{position:fixed;left:0;right:0;bottom:0;z-index:9;display:flex;justify-content:center;background:var(--paper);border-top:1px solid var(--line);padding:4px 8px calc(6px + env(safe-area-inset-bottom));box-shadow:0 -8px 20px -14px rgba(10,20,70,.4)}
+.bnav button{flex:1;max-width:150px;min-height:56px;border:0;background:none;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;font-size:11.5px;font-weight:700;color:var(--soft)}
+.bnav .ico{display:flex;padding:3px 18px;border-radius:999px}
+.bnav svg{width:22px;height:22px}
+.bnav button[aria-current=page]{color:var(--blu)}
+.bnav button[aria-current=page] .ico{background:color-mix(in srgb,var(--blu) 15%,transparent)}
+.ukv{max-width:760px;margin:0 auto;padding:4px max(4vw,14px) 24px}
+.ukBan{position:relative;overflow:hidden;background:var(--navy);color:#fff;border-radius:18px;padding:16px 18px 18px}
+.ukBan .bg{position:absolute;right:-18px;top:-30px;width:150px;height:274px;fill:#fff;opacity:.16}
+.ukBan .kick{position:relative;font-weight:800;font-size:13px;letter-spacing:.08em;opacity:.85}
+.ukBan h1{position:relative;font:700 46px/1.05 Newsreader,Georgia,serif;margin:10px 0 4px;letter-spacing:-.01em}
+.ukBan p{position:relative;margin:0;font-size:14.5px;opacity:.88}
+.ukCard{background:var(--paper);border:1.5px solid var(--line);border-radius:16px;box-shadow:0 4px 14px -10px rgba(10,20,70,.35)}
+.ukMap{margin-top:14px;padding:16px 16px 12px}
+.ukMap .mh{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+.ukMap h2{font-size:24px}.ukMap .mh span{font-size:13px;color:var(--soft);font-weight:600}
+.ukBig{display:block;height:340px;width:190px;margin:8px auto 0;overflow:visible}
+.ukland{fill:var(--blu);fill-opacity:.09;stroke:var(--blu);stroke-opacity:.38;stroke-width:1.2px;vector-effect:non-scaling-stroke;stroke-linejoin:round}
+.ukBig circle{stroke:var(--paper);stroke-width:1.6px;vector-effect:non-scaling-stroke}
+.legend{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;font-size:12.5px;font-weight:700;color:var(--soft);padding-top:8px}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;vertical-align:-1px}
+.ukv .chips{padding:14px 0 2px}
+.ukv .sect{margin-top:22px}
+.ukHeads{list-style:none;margin:0;padding:0}
+.ukHeads li{display:grid;grid-template-columns:34px minmax(0,1fr);gap:12px;padding:14px 2px;border-bottom:1px solid var(--line)}
+.ukHeads .num{font:700 30px/1 Newsreader,Georgia,serif;color:var(--red)}
+.ukm{font-size:13px;font-weight:600;color:var(--soft)}.ukm b{color:var(--ink);font-weight:800}
+.ukHeads h3{font-size:20px;margin:4px 0 6px}
+.ukv .sum{margin:0 0 10px;font-size:15.5px;max-width:68ch}
+.ukv .why{font-size:16.5px;margin-bottom:12px}
+.ukacts{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.ukacts .from{flex:1 1 150px}
+.ukBubs{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:2px 2px 12px;scrollbar-width:thin}
+.ukBubs>article{flex:none;width:min(330px,84vw);scroll-snap-align:start;padding:16px;border-color:color-mix(in srgb,var(--amber) 35%,var(--line));display:flex;flex-direction:column}
+.ukBubs h3{font-size:20px;margin:10px 0 8px}
+.ukBubs .ukacts{margin-top:auto}
+.ukbar{display:flex;align-items:center;gap:8px;margin:0 0 12px;font-size:12.5px;font-weight:700;color:var(--soft)}
+.ukbar .seg{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:3px;flex:1}
+.ukbar .seg i{height:7px;border-radius:4px;background:color-mix(in srgb,var(--amber) 22%,var(--line))}.ukbar .seg i.on{background:var(--amber)}
+.ukbar b{color:var(--ink)}
+.ukMar{display:flex;flex-direction:column;gap:12px}
+.ukMar>article{padding:16px;display:grid;grid-template-columns:minmax(0,1fr) 54px;gap:4px 14px;align-items:start}
+.ukMar h3{font-size:20px;margin:5px 0 8px}
+.ukMar .ukacts{grid-column:1/-1}
+.ukMar .body{grid-column:1/-1}
+.ukmini{width:54px;height:98px;overflow:visible}
+.ukmini circle{fill:var(--red);stroke:var(--paper);stroke-width:5px}
+.ukTag{display:inline-block;color:#fff;border-radius:999px;padding:3px 10px;font-size:12px;font-weight:700;margin-right:6px}
+.ukEmpty{padding:28px 6px;color:var(--soft)}.ukEmpty h2{color:var(--ink);font-size:26px;margin-bottom:6px}
+@media(min-width:1000px){.ukBig{height:420px;width:236px}}
 </style>
 </head>
 <body>
@@ -287,7 +340,7 @@ h2,h3{font-family:Newsreader,Georgia,serif;margin:0;line-height:1.08;text-wrap:b
   </div>
 </header>
 
-<main class="wrap layout">
+<main class="wrap layout" id="worldView">
   <section class="deckSec" id="deckSec" aria-label="Postcards">
     <div class="tabs" id="tabs" role="toolbar" aria-label="Show postcards from"></div>
     <div class="dhead"><h2 id="deckT">Today's postcards</h2><span id="deckN"></span></div>
@@ -314,6 +367,15 @@ h2,h3{font-family:Newsreader,Georgia,serif;margin:0;line-height:1.08;text-wrap:b
   </section>
 </main>
 
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><symbol id="ukShape" viewBox="0 0 164 300"><path d="M90 255L80 261L76 261L70 256L64 256L67 254L62 251L58 251L54 254L49 251L48 247L50 244L62 238L66 235L69 229L67 227L67 218L57 221L64 212L71 207L78 206L80 206L83 208L82 204L84 203L86 207L89 207L86 206L84 201L86 195L84 194L84 190L86 188L87 182L82 184L75 174L75 171L77 165L80 162L84 160L76 160L69 165L66 165L64 163L60 166L55 163L53 168L50 163L49 159L51 159L57 145L54 139L54 134L55 133L59 132L54 129L55 126L53 130L48 134L48 129L52 124L46 130L46 135L43 148L41 150L39 149L41 141L43 136L42 136L43 124L49 109L41 116L38 115L36 111L33 110L40 106L38 105L42 99L43 96L38 90L42 87L41 86L40 83L42 77L49 77L45 72L46 67L52 67L50 63L52 58L57 60L60 58L61 60L80 56L84 56L81 65L68 75L68 78L71 79L66 86L80 82L84 83L100 82L103 85L105 89L101 95L97 106L93 112L90 116L80 120L86 119L90 122L90 124L85 125L79 130L72 128L75 130L84 132L87 130L91 130L99 133L107 143L114 167L123 173L133 184L131 187L136 198L130 195L123 195L129 196L138 206L140 211L135 218L139 221L143 216L152 217L157 219L162 225L163 231L160 241L156 245L154 245L155 248L154 250L150 249L146 252L149 253L149 256L141 259L143 258L145 261L149 262L157 262L157 267L151 271L150 274L147 274L137 279L131 277L121 279L111 275L112 277L109 279L101 280L102 283L100 284L95 282L94 284L88 280L85 280L78 283L74 294L72 294L65 290L56 292L52 296L50 299L48 300L45 298L42 299L41 297L42 295L46 294L54 286L59 278L60 273L63 271L65 267L71 266L82 266L94 251L90 255ZM65 206L67 207L67 208L62 212L59 208L59 204L63 204L65 206ZM112 2L115 5L117 5L113 21L112 20L112 12L110 12L107 9L112 8L110 4L108 3L112 0L113 0L112 2ZM84 45L89 47L88 49L79 46L80 42L84 43L84 45ZM50 146L46 145L45 141L47 139L49 139L50 146ZM39 121L30 122L33 117L30 114L31 113L34 112L39 117L39 121ZM33 133L34 140L30 142L30 137L27 139L28 136L33 133ZM36 136L35 136L34 134L37 131L36 129L40 127L36 136ZM32 64L30 69L26 71L29 72L28 73L20 81L18 79L21 76L18 74L19 72L17 71L17 69L18 68L23 69L22 65L31 60L32 64ZM33 88L33 94L41 95L36 101L35 101L35 97L30 97L28 93L24 92L23 90L24 88L26 88L25 86L29 85L29 83L31 84L33 88ZM16 83L17 84L16 87L10 85L11 84L16 83ZM15 99L13 99L12 92L14 92L15 99ZM32 185L25 186L24 182L22 181L18 176L14 184L9 183L5 181L0 174L7 170L4 167L10 165L13 158L15 156L17 158L20 154L28 152L33 153L40 164L37 169L42 169L44 173L44 175L41 172L41 176L43 177L42 180L38 180L35 186L32 185ZM117 281L114 284L108 282L112 279L117 281Z"/></symbol></defs></svg>
+<section class="ukv" id="ukView" aria-label="UK edition" hidden></section>
+<nav class="bnav" id="bnav" aria-label="Main">
+  <button type="button" data-tab="world"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.2 3 14.8 0 18M12 3c-3 3.2-3 14.8 0 18"/></svg></span>World</button>
+  <button type="button" data-tab="uk"><span class="ico"><svg viewBox="0 0 164 300" style="width:13px" aria-hidden="true" fill="currentColor"><use href="#ukShape"/></svg></span>UK</button>
+  <button type="button" data-tab="saved"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg></span>Saved</button>
+  <button type="button" data-tab="eds"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 9h18M8 2v4M16 2v4"/></svg></span>Editions</button>
+</nav>
 <div class="veil" id="veil"></div>
 <section class="sheet" id="edSheet" role="dialog" aria-modal="true" aria-labelledby="edT"><div class="grab"></div><h3 id="edT">Editions</h3><div id="edList"></div></section>
 <section class="sheet" id="aboutSheet" role="dialog" aria-modal="true" aria-labelledby="abT"><div class="grab"></div>
@@ -325,6 +387,7 @@ h2,h3{font-family:Newsreader,Georgia,serif;margin:0;line-height:1.08;text-wrap:b
   <p><b>Two ways to read:</b> flick through the postcards at the top (swipe or use the arrows, tap a card to turn it over), or scroll down for each section in full.</p>
   <p><b>Obscurity dots:</b> one means a few outlets picked it up; five means only the local paper had it.</p>
   <p><b>Notifications</b> (Android app): tap the bell to switch them on. The Margin then checks for news in the background and sends you the latest story from Headlines, Bubbling under and The Margin when something new arrives. Android decides how often background checks run, usually every few hours for an app you open often. Tap the bell again any time to see the latest notification now.</p>
+  <p><b>UK page:</b> tap <b>UK</b> in the bar at the bottom for a British edition with the same three sections and the same rules, applied to UK stories: Headlines from the big UK outlets, Bubbling under from local and trade press, and The Margin from local papers. Filter by nation and see every story on the map.</p>
   <p>Real, recent, checkable. Every story links to its original source.</p>
 </section>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
@@ -645,7 +708,7 @@ function checkFollows(){
 }
 function toggleFollow(id){
   if (follows[id]) { delete follows[id]; toast('Stopped following'); }
-  else { const s = bubsOf(cur).find(b => b.id === id); if (!s) return; follows[id] = {headline: s.headline, signal: sigN(s), since: new Date().toISOString()}; toast("Following. You'll hear if it breaks through"); }
+  else { const s = bubsOf(cur).find(b => b.id === id) || bubsOf(ukCur).find(b => b.id === id); if (!s) return; follows[id] = {headline: s.headline, signal: sigN(s), since: new Date().toISOString()}; toast("Following. You'll hear if it breaks through"); }
   ls.set('margin.follow', follows);
   document.querySelectorAll('[data-follow]').forEach(b => { if (b.dataset.follow === id){ const on = !!follows[id]; b.setAttribute('aria-pressed', on); b.querySelector('span').textContent = on ? 'Following' : 'Follow'; } });
 }
@@ -657,7 +720,7 @@ function openCard(kind, j){
 
 /* ---------- chrome ---------- */
 function renderChrome(){
-  $('#savedBtn').setAttribute('aria-pressed', mode === 'saved');
+  $('#savedBtn').setAttribute('aria-pressed', mode === 'saved'); syncNav();
   $('#dateLbl').textContent = mode === 'saved' ? 'Saved' : (cur ? (index[0]?.date === cur.date ? 'Today' : fmt(cur.date, {day:'numeric', month:'short'})) : '…');
   $('#deckT').textContent = mode === 'saved' ? 'Saved postcards' : (cur && index[0]?.date !== cur.date ? fmt(cur.date, {weekday:'long', day:'numeric', month:'long'}) : "Today's postcards");
   $('#edList').innerHTML = index.map(e => `<button class="ed" type="button" data-ed="${esc(e.date)}" aria-current="${e.date === cur?.date && mode === 'edition'}"><span class="d">${esc(fmt(e.date, {weekday:'short', day:'numeric', month:'short'}))}</span><span class="l">${esc(e.lead || (e.count ? e.count + ' stories' : ''))}</span></button>`).join('') || '<p>No editions yet.</p>';
@@ -717,7 +780,7 @@ function syncSaveButtons(k){ const on = !!saved[k]; document.querySelectorAll('[
 function toggleSave(k){
   const next = {...saved};
   if (next[k]) { delete next[k]; toast('Removed from saved'); }
-  else { const x = allItems.find(x => keyOf(x.s, x.d) === k) || items.find(x => keyOf(x.s, x.d) === k); if (!x) return; next[k] = {story: x.s, edition: x.d || '', kind: x.k || 'margin', savedAt: new Date().toISOString()}; toast('Saved'); }
+  else { const x = allItems.find(x => keyOf(x.s, x.d) === k) || items.find(x => keyOf(x.s, x.d) === k) || ukItems.find(x => keyOf(x.s, x.d) === k); if (!x) return; next[k] = {story: x.s, edition: x.d || '', kind: x.k || 'margin', savedAt: new Date().toISOString()}; toast('Saved'); }
   saved = next; persistSaved();
   if (mode === 'saved') render(true); else syncSaveButtons(k);
 }
@@ -725,7 +788,10 @@ function setMode(m){ mode = m; region = 'All'; sect = 'all'; history.replaceStat
 
 document.addEventListener('click', e => {
   const t = e.target.closest('button'); if (!t) return;
-  if (t.dataset.region){ region = t.dataset.region; renderSections(); }
+  if (t.dataset.tab){ const k = t.dataset.tab; if (k === 'eds') sheet($('#edSheet')); else if (k === 'saved'){ if (tab === 'uk') setTab('world'); if (mode !== 'saved') setMode('saved'); syncNav(); } else { if (k === 'world' && mode === 'saved') setMode('edition'); setTab(k); } }
+  else if (t.dataset.nation){ nation = t.dataset.nation; renderUK(); }
+  else if (t.dataset.ushare != null){ share(ukItems[Number(t.dataset.ushare)]); }
+  else if (t.dataset.region){ region = t.dataset.region; renderSections(); }
   else if (t.dataset.sect){ sect = t.dataset.sect; render(false); }
   else if (t.dataset.open){ const [k, j] = t.dataset.open.split(':'); openCard(k, Number(j)); }
   else if (t.dataset.xshare){ const [k, j] = t.dataset.xshare.split(':'); const s = listOf(k)[Number(j)]; if (s) share({s}); }
@@ -749,8 +815,8 @@ $('#nextBtn').onclick = () => go(1);
 $('#flipBtn').onclick = () => flip();
 $('#dateBtn').onclick = () => sheet($('#edSheet'));
 $('#infoBtn').onclick = () => sheet($('#aboutSheet'));
-$('#savedBtn').onclick = () => setMode(mode === 'saved' ? 'edition' : 'saved');
-$('#home').onclick = () => { if (index[0]) openEdition(index[0].date); };
+$('#savedBtn').onclick = () => { if (tab === 'uk') setTab('world'); setMode(mode === 'saved' ? 'edition' : 'saved'); };
+$('#home').onclick = () => { if (index[0]) openEdition(index[0].date).then(() => { if (tab === 'uk') renderUK(); }); };
 document.addEventListener('keydown', e => {
   if (e.target.closest('input,textarea,select')) return;
   if (e.key === 'Escape' && openSheet) return sheet(null);
@@ -799,12 +865,93 @@ function setupNotifications(){
   if (Notification.permission === 'granted') navigator.serviceWorker.ready.then(registerSync).catch(() => {});
 }
 
+
+/* ---------- UK page ---------- */
+const NATIONS = ['All UK', 'England', 'Scotland', 'Wales', 'Northern Ireland'];
+let tab = ls.get('margin.tab', 'world') === 'uk' ? 'uk' : 'world';
+let ukIndex = [], ukCache = {}, ukCur = null, nation = 'All UK', ukItems = [], ukReady = false;
+let getUK = async () => null;
+const natOf = s => { const n = String(s?.nation || '').trim(); return NATIONS.includes(n) ? n : 'UK-wide'; };
+const natOk = s => nation === 'All UK' || natOf(s) === nation;
+const ukXY = s => { const la = Number(s?.lat), lo = Number(s?.lon); if (s?.lat == null || s?.lon == null || !isFinite(la) || !isFinite(lo) || la < 49.6 || la > 61.2 || lo < -8.9 || lo > 2.2) return null; return [+((lo + 8.15) * 16.452).toFixed(1), +((60.61 - la) * 28.33).toFixed(1)]; };
+const ukMini = s => { const p = ukXY(s); return `<svg class="ukmini" viewBox="0 0 164 300" aria-hidden="true"><use href="#ukShape" class="ukland"/>${p ? `<circle cx="${p[0]}" cy="${p[1]}" r="13"/>` : ''}</svg>`; };
+const ukWhere = s => [s.place, natOf(s) !== 'UK-wide' && s.place !== natOf(s) ? natOf(s) : ''].filter(Boolean).map(esc).join(', ');
+function ukActs(x, i, kind){
+  const k = keyOf(x.s, x.d);
+  return `<div class="ukacts">${fromLine(x.s)}${kind === 'bub' ? folBtn(x.s) : saveBtn(k)}<button class="btn" type="button" data-ushare="${i}" aria-label="Share story">${icon.share}</button></div>`;
+}
+function syncNav(){
+  const cur3 = tab === 'uk' ? 'uk' : mode === 'saved' ? 'saved' : 'world';
+  document.querySelectorAll('#bnav [data-tab]').forEach(b => { if (b.dataset.tab === cur3) b.setAttribute('aria-current', 'page'); else b.removeAttribute('aria-current'); });
+}
+function setTab(t){
+  tab = t === 'uk' ? 'uk' : 'world'; ls.set('margin.tab', tab);
+  $('#worldView').hidden = tab === 'uk'; $('#ukView').hidden = tab !== 'uk';
+  if (tab === 'uk') { history.replaceState(null, '', '#uk'); renderUK(); }
+  else if (cur) history.replaceState(null, '', mode === 'saved' ? '#saved' : '#e-' + cur.date);
+  syncNav(); scrollTo({top: 0});
+}
+let ukSeq = 0;
+async function renderUK(){
+  if (tab !== 'uk') return;
+  const v = $('#ukView'), seq = ++ukSeq;
+  const want = cur?.date && ukIndex.some(e => e.date === cur.date) ? cur.date : ukIndex[0]?.date;
+  const e = want ? await getUK(want) : null;
+  if (seq !== ukSeq) return;
+  ukCur = e;
+  const ban = (sub) => `<header class="ukBan"><svg class="bg" viewBox="0 0 164 300" aria-hidden="true"><use href="#ukShape"/></svg><div class="kick">THE MARGIN · UK</div><h1>Britain</h1><p>${sub}</p></header>`;
+  if (!e){
+    v.innerHTML = ban('The UK desk') + `<div class="ukEmpty"><h2>${ukReady ? 'The UK desk is filing its first edition' : 'Fetching the UK edition…'}</h2>${ukReady ? 'British headlines, stories bubbling under and small news from local papers land here shortly. Pull down or come back in a few minutes.' : ''}</div>`;
+    ukItems = []; return;
+  }
+  const d = e.date, H = headsOf(e), B = bubsOf(e), M = leadFirst(storiesOf(e));
+  const h = H.filter(natOk), b = B.filter(natOk), m = M.filter(natOk);
+  ukItems = [...h.map(s => ({s, d, k: 'head'})), ...b.map(s => ({s, d, k: 'bub'})), ...m.map(s => ({s, d, k: 'margin'}))];
+  const idx = x => ukItems.indexOf(x);
+  const g = e.generatedAt ? new Date(e.generatedAt) : null;
+  const when = g && !isNaN(g) ? 'Updated ' + g.toLocaleTimeString('en-GB', {hour: '2-digit', minute: '2-digit'}) : '';
+  const latest = ukIndex[0]?.date === d;
+  const sub = `${esc(fmt(d, {weekday: 'long', day: 'numeric', month: 'long'}))}${latest ? '' : ' (latest UK edition for this day)'} · ${H.length} headline${H.length === 1 ? '' : 's'}, ${B.length} bubbling, ${M.length} from the margins`;
+  const dot = (s, c, r) => { const p = ukXY(s); return p ? `<circle cx="${p[0]}" cy="${p[1]}" r="${r}" fill="${c}"><title>${esc(s.place || '')}: ${esc(s.headline)}</title></circle>` : ''; };
+  const dotsH = [...m.map(s => dot(s, 'var(--mono)', 4)), ...b.map(s => dot(s, 'var(--amber)', 4.2)), ...h.map(s => dot(s, 'var(--red)', 4.6))].join('');
+  const cnt = () => NATIONS.map(x => [x, x === 'All UK' ? H.length + B.length + M.length : [...H, ...B, ...M].filter(s => natOf(s) === x).length]);
+  let out = ban(sub);
+  out += `<section class="ukCard ukMap" aria-label="Today on the map"><div class="mh"><h2>Today on the map</h2><span>${esc(when)}</span></div>
+    <svg class="ukBig" viewBox="0 0 164 300" role="img" aria-label="Map of today's UK stories${nation === 'All UK' ? '' : ' in ' + esc(nation)}"><use href="#ukShape" class="ukland"/>${dotsH}</svg>
+    <div class="legend"><span><i style="background:var(--red)"></i>Headlines</span><span><i style="background:var(--amber)"></i>Bubbling</span><span><i style="background:var(--mono)"></i>Margin</span></div></section>`;
+  out += `<div class="chips" role="toolbar" aria-label="Filter by nation">${cnt().map(([x, n]) => `<button class="chip" type="button" data-nation="${esc(x)}" aria-pressed="${x === nation}">${esc(x === 'Northern Ireland' ? 'N. Ireland' : x)}${x === 'All UK' ? '' : ' ' + n}</button>`).join('')}</div>`;
+  const none = what => `<p class="empty">No ${esc(nation)} ${what} in this edition.</p>`;
+  if (H.length) out += `<section class="sect"><div class="sec secH"><h2>Headlines</h2><span>What Britain is reading</span></div>
+    <ol class="ukHeads">${h.map(s => { const x = ukItems.find(y => y.s === s), cv = covLine(s); return `<li><span class="num">${H.indexOf(s) + 1}</span><div>
+      ${calledHTML(s)}<div class="ukm"><b>${esc(s.category || '')}</b>${s.place ? ' · ' + ukWhere(s) : ''}</div>
+      <h3>${esc(s.headline)}</h3><p class="sum">${esc(s.summary)}</p>
+      ${s.missed ? `<p class="why" style="--c:var(--red)"><small>What the headlines missed</small>${esc(s.missed)}</p>` : ''}
+      ${cv ? `<div class="ukm" style="margin-bottom:8px">${esc(cv)}</div>` : ''}${ukActs(x, idx(x), 'head')}</div></li>`; }).join('') || none('headlines')}</ol></section>`;
+  if (B.length) out += `<section class="sect"><div class="sec secB"><h2>Bubbling under</h2><span>${b.length > 1 ? 'Swipe ›' : 'Watchlist'}</span></div>
+    <p class="intro">Reported by reliable local or trade outlets, not yet by the national ones, with a clear path to the front pages.</p>
+    <div class="ukBubs">${b.map(s => { const x = ukItems.find(y => y.s === s), n = scoreOf(s); return `<article class="ukCard">
+      <div class="ukm"><span class="ukTag" style="background:var(--amber)">${esc(s.category || 'Watch')}</span>${ukWhere(s)}</div>
+      <h3>${esc(s.headline)}</h3>
+      ${n != null ? `<div class="ukbar" role="img" aria-label="Chance it goes national: ${n} out of 5"><span class="seg" aria-hidden="true">${[1,2,3,4,5].map(j => `<i class="${j <= n ? 'on' : ''}"></i>`).join('')}</span><b>${n}/5</b><span>to go national</span></div>` : ''}
+      <p class="sum">${esc(s.summary)}</p>
+      ${s.why ? `<p class="why" style="--c:var(--amber)"><small>Why it could get big</small>${esc(s.why)}</p>` : ''}
+      ${watchHTML(s)}${ukActs(x, idx(x), 'bub')}</article>`; }).join('') || none('watchlist stories')}</div></section>`;
+  out += `<section class="sect"><div class="sec"><h2>The Margin</h2><span>From the local papers</span></div>
+    <div class="ukMar">${m.map(s => { const x = ukItems.find(y => y.s === s); return `<article class="ukCard" style="--c:${catColour(s.category)}">
+      <div><div class="ukm"><b style="color:${catColour(s.category)}">${esc(s.category || 'Dispatch')}</b> · ${ukWhere(s)}${s.date ? ' · ' + esc(fmt(s.date, {day: 'numeric', month: 'short'})) : ''}</div>
+      <h3>${esc(s.headline)}</h3></div>${ukMini(s)}
+      <div class="body"><p class="sum">${esc(s.summary)}</p>${s.why ? `<p class="why"><small>Why it's here</small>${esc(s.why)}</p>` : ''}</div>
+      ${ukActs(x, idx(x), 'margin')}</article>`; }).join('') || none('Margin stories')}</div></section>`;
+  if (e.note) out += `<p class="note">${esc(e.note)}</p>`;
+  v.innerHTML = out;
+}
+
 /* ---------- data: claude.ai database or JSON files ---------- */
 let getEdition = async () => null;
 async function openEdition(date){
   const e = await getEdition(date); if (!e) { toast("Couldn't load that edition"); return false; }
   cur = e; mode = 'edition'; region = 'All'; sect = 'all'; showAllHeads = false;
-  history.replaceState(null, '', '#e-' + date); render('restore'); scrollTo({top: 0});
+  history.replaceState(null, '', tab === 'uk' ? '#uk' : '#e-' + date); render('restore'); scrollTo({top: 0}); if (tab === 'uk') renderUK();
   return true;
 }
 async function startFromHash(){
@@ -838,6 +985,13 @@ if (inClaude){
         if (mode === 'edition' && cur && size(cur) !== before) { render(true); toast('Fresh stories just arrived'); } else renderChrome();
       }
     }, err => { clearTimeout(timer); msg("Couldn't load the dispatches", 'The store answered with an error (' + (err?.code || 'unknown') + ').'); });
+    db.collection('uk-editions').orderBy('date', 'desc').limit(60).onSnapshot(snap => {
+      ukCache = {}; for (const d of snap.docs){ const v = d.data(); const date = v?.date || d.id; if (/^\d{4}-\d{2}-\d{2}$/.test(date)) ukCache[date] = {...v, date}; }
+      ukIndex = Object.values(ukCache).sort((a,b) => b.date.localeCompare(a.date)).map(e => ({date: e.date}));
+      getUK = async d => ukCache[d] || null;
+      if (!snap.metadata.fromCache) ukReady = true;
+      renderUK();
+    }, () => { ukReady = true; ukIndex = []; renderUK(); });
     const user = await claude.use('user'), uid = user ? await user.id() : null;
     if (uid){
       const ref = db.collection('data/users/' + uid).doc('saved');
@@ -870,12 +1024,25 @@ if (inClaude){
       }
     } catch { if (!quiet || !cur) msg('The post is running late', "Couldn't reach the dispatches. Check your connection."); }
   };
+  getUK = async d => { if (!ukCache[d]) { try { ukCache[d] = {...await getJSON('editions/uk/' + encodeURIComponent(d) + '.json'), date: d}; } catch { return null; } } return ukCache[d]; };
+  const ukRefresh = async () => {
+    try {
+      const j = await getJSON('editions/uk/index.json');
+      const list = (Array.isArray(j.editions) ? j.editions : []).filter(e => /^\d{4}-\d{2}-\d{2}$/.test(e?.date)).sort((a,b) => b.date.localeCompare(a.date));
+      const sig = l => l.map(e => e.date + (e.updated || '')).join('|');
+      if (sig(list) !== sig(ukIndex)) { for (const e of list) { const o = ukIndex.find(x => x.date === e.date); if (o && o.updated !== e.updated) delete ukCache[e.date]; } ukIndex = list; ukReady = true; renderUK(); }
+      else if (!ukReady) { ukReady = true; renderUK(); }
+    } catch { if (!ukReady) { ukReady = true; renderUK(); } }
+  };
+  ukRefresh();
+  setInterval(() => { if (document.visibilityState === 'visible') ukRefresh(); }, 5 * 60 * 1000);
   refresh(false);
   setInterval(() => { if (document.visibilityState === 'visible') refresh(true); }, 5 * 60 * 1000);
   document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') refresh(true); });
   if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
   setupNotifications();
 }
+setTab(location.hash === '#uk' ? 'uk' : tab);
 }
 </script>
 </body>

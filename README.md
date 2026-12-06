@@ -13,6 +13,8 @@ sw.js                  offline support: caches the app and every edition you've 
 icons/                 app icons (standard + maskable for Android)
 editions/index.json    list of editions, newest first
 editions/YYYY-MM-DD.json  one file per day's edition
+editions/uk/index.json  list of UK editions, newest first
+editions/uk/YYYY-MM-DD.json  one file per day's UK edition (same format, plus "nation" on every item)
 ```
 
 The daily agent writes `editions/<date>.json` and adds an entry to `editions/index.json`. The app picks up new editions whenever you open it or tap **Refresh**.
@@ -75,3 +77,7 @@ Each edition has three sections: `headlines` (the big stories everyone is coveri
 ```
 
 Every item carries `lat`/`lon`, which the app uses to draw the country outline with a red dot on postcards, watchlist cards and Margin tiles.
+
+## UK page
+
+The **UK** tab in the bottom bar shows a British edition with the same three sections and rules, applied to UK stories. A separate UK editor writes `editions/uk/<date>.json` and `editions/uk/index.json` (and `uk-editions/<date>` in the claude.ai database). Every UK item also carries `"nation"`: `England`, `Scotland`, `Wales`, `Northern Ireland` or `UK-wide`, which drives the nation filter. Map dots use `lat`/`lon` as usual.
