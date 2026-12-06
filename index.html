@@ -226,7 +226,7 @@ h2,h3{font-family:Newsreader,Georgia,serif;margin:0;line-height:1.08;text-wrap:b
 .hi .called{margin-bottom:8px}
 .acts{display:flex;gap:8px;flex-wrap:wrap;align-items:center;border-top:1.5px dashed var(--line);padding-top:12px}
 .acts .from{flex:1 1 100px}
-.k-bub .letter .why{margin-bottom:14px}
+.k-bub .letter .why{margin-bottom:4px}
 .acts .from .cv{display:block;font-size:12px;margin-top:2px}
 .more{width:100%;min-height:46px;margin-top:10px;border-radius:14px;border:1.5px solid var(--line);background:transparent;font-weight:700;font-size:14px}
 .track{background:var(--navy);color:#fff;border-radius:16px;padding:14px 16px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-bottom:14px}
@@ -498,9 +498,8 @@ function cardHTML(x, i, cls){
       <div class="bt"><span><span class="sw"></span>${esc(s.category || '')}${s.region ? ' · ' + esc(s.region) : ''}</span><span>${s.date ? fmt(s.date, {day:'numeric', month:'short'}) : ''}</span></div>
       <div class="letter">
         <h3>${esc(s.headline)}</h3>
-        ${kind === 'bub' ? back : ''}
         <p class="sum">${esc(s.summary)}</p>
-        ${kind !== 'bub' ? back : after}
+        ${back}${kind === 'bub' ? after : ''}
       </div>
       <div class="addr" style="${kind === 'bub' ? 'grid-template-columns:minmax(0,1fr) auto auto' : ''}">${fromLine(s)}${acts}</div>
     </div></section>
@@ -565,8 +564,8 @@ function bubItem(s, j){
     ${scoreHTML(s)}
     <h3>${esc(s.headline)}</h3>
     ${momHTML(s)}
-    ${s.why ? `<p class="why"><small>Why it could get big</small>${esc(s.why)}</p>` : ''}
     <p class="sum">${esc(s.summary)}</p>
+    ${s.why ? `<p class="why"><small>Why it could get big</small>${esc(s.why)}</p>` : ''}
     ${watchHTML(s)}
     <div class="acts">${fromLine(s)}${folBtn(s)}<button class="btn" type="button" data-open="bub:${j}" aria-label="View as postcard">${icon.card}</button><button class="btn" type="button" data-xshare="bub:${j}" aria-label="Share story">${icon.share}</button></div>
   </article>`;
