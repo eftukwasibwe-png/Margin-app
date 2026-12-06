@@ -170,7 +170,7 @@
     }
   ],
   "date": "2026-12-06",
-  "generatedAt": "2026-12-06T18:14:29Z",
+  "generatedAt": "2026-12-06T22:09:38Z",
   "headlines": [
     {
       "category": "Conflict",
@@ -178,12 +178,13 @@
       "coveredBy": [
         "Reuters",
         "AP",
+        "AFP",
         "Al Jazeera",
         "CNN",
         "NYT"
       ],
       "date": "2026-12-06",
-      "headline": "Iran says five tankers blew up near Hormuz as early signs point to friendly fire in a US F-16 loss",
+      "headline": "Iran says two more tankers hit mines near Hormuz as early signs point to friendly fire in a US F-16 loss",
       "id": "hormuz-tankers-f16",
       "lat": 26.57,
       "lon": 56.25,
@@ -191,27 +192,28 @@
       "place": "Strait of Hormuz",
       "region": "Middle East",
       "source": "Geo News / Reuters",
-      "summary": "The IRGC navy said on Saturday that five tankers it accused of smuggling crude exploded and caught fire during a ship-to-ship transfer, without naming the ships, after UKMTO counted at least four vessels targeted off the UAE in two days. Sources told ABC News that initial indications point to friendly fire in Friday's F-16 crash near Oman, whose pilot was rescued, and on Sunday the foreign ministers of Saudi Arabia, Iran, Qatar, Turkey, Pakistan and Egypt met at the Doha Forum to urge more diplomacy.",
+      "summary": "Iran's Revolutionary Guards and army said on Sunday that two more tankers struck naval mines and caught fire, one in the southern Strait of Hormuz and one in the western Sea of Oman, a day after the IRGC said five tankers it accused of smuggling crude exploded during a ship-to-ship transfer. Sources told ABC News that initial indications point to friendly fire in Friday's F-16 crash near Oman, whose pilot was rescued, while the US says it has cleared mines from the main shipping routes.",
       "url": "https://www.geo.tv/latest/694021-irans-guards-say-five-oil-tankers-explode-catch-fire-near-strait-of-hormuz"
     },
     {
       "category": "Politics",
       "country": "Israel",
       "coveredBy": [
+        "BBC",
         "Al Jazeera",
         "AP"
       ],
       "date": "2026-12-06",
-      "headline": "Eisenkot races Israel's midnight deadline to declare a government as UTJ rabbis hold back a verdict",
+      "headline": "Eisenkot tells Herzog he has formed Israel's next government, hours before the midnight deadline",
       "id": "israel-eisenkot-deadline",
       "lat": 31.78,
       "lon": 35.22,
-      "missed": "Any deal with United Torah Judaism needs sign-off from two rabbis in their 90s, Dov Lando and Moshe Hillel Hirsch, who had already rejected two drafts.",
+      "missed": "Eisenkot still hopes to widen the coalition with United Torah Judaism, but any deal needs sign-off from two rabbis in their 90s, Dov Lando and Moshe Hillel Hirsch, who had already rejected two drafts.",
       "place": "Jerusalem",
       "region": "Middle East",
-      "source": "Al Jazeera",
-      "summary": "Six lawmakers who broke away from Naftali Bennett's B'Yachad have joined Eisenkot's Yashar, and Israeli media say he will declare a government with 47 seats if United Torah Judaism's rabbis, whose meeting on his conscription plan ended without a decision, have not answered. He must notify President Herzog by 23:59 local time (21:59 GMT) on Sunday and then has a week to win a Knesset confidence vote, where more votes for than against would suffice, so abstentions by UTJ or Arab-led parties could carry him.",
-      "url": "https://www.aljazeera.com/news/2026/12/6/israeli-ultra-orthodox-leaders-discuss-eisenkots-coalition-proposal"
+      "source": "BBC (via Yahoo News)",
+      "summary": "Yashar leader Gadi Eisenkot told President Isaac Herzog on Sunday evening that he had formed Israel's 38th government, less than three hours before his mandate expired, after six lawmakers who broke from Bennett's B'Yachad joined him. He must still win a Knesset confidence vote before being sworn in, and Netanyahu said Eisenkot was knowingly choosing a minority government.",
+      "url": "https://www.yahoo.com/news/world/articles/eisenkot-tells-israel-president-ready-204619606.html"
     },
     {
       "category": "Conflict",
@@ -326,7 +328,7 @@
       "url": "https://www.koreatimes.co.kr/world/20261205/truck-fire-in-china-kills-26-in-fujian-highway-tunnel-cctv-reports"
     }
   ],
-  "note": "Collectors and keepers still lead the Margin: an Estonian philosopher's 1,400 toilet-paper wrappers and Finland's locked Stasi list. On the watchlist, WHO and UNAIDS have now rebuked Nauru's HIV tests for Fiji travellers, and Fiji's power rationing starts 14 December.",
+  "note": "December heat stopped Okinawa's NAHA Marathon mid-race for the first time, while a wartime ice recipe returns as 'super ice'. The watchlist holds steady ahead of Fiji's power rationing on 14 December and a bait-permit deadline in South Australia.",
   "stories": [
     {
       "category": "Animals",
@@ -504,6 +506,54 @@
       "summary": "Thousands of near-threatened black-tailed godwits arrive in the Mansôa valley each September, feeding in traditional dike-enclosed 'bolanha' rice polders and eating some of the rice before heading back to Europe around the turn of the year. When dikes fail and saltwater gets in, farmers may clear mangroves for new fields, so a local NGO working to save the paddies has secured €100,000 for a three-year expansion.",
       "url": "https://news.mongabay.com/2026/12/in-guinea-bissau-saving-rice-fields-helps-sustain-vital-habitat-for-migratory-birds/",
       "why": "A bird's survival on a 15,000 km flyway can hinge on whether a smallholder's mud wall holds back the sea."
+    },
+    {
+      "category": "Mishaps",
+      "country": "Japan",
+      "date": "2026-12-06",
+      "headline": "Okinawa's NAHA Marathon was halted mid-race for heat for the first time in 40 years, in December",
+      "id": "naha-marathon-heat-stop",
+      "lat": 26.21,
+      "lon": 127.68,
+      "obscurity": 4,
+      "place": "Naha, Okinawa",
+      "region": "Asia",
+      "source": "QAB (Ryukyu Asahi Broadcasting)",
+      "summary": "Organisers stopped the 40th NAHA Marathon at 12:45 on 6 December after the WBGT heat index crossed their safety threshold, with Naha near 28C and medical teams stretched by runners with heat symptoms. All 28,522 starters were affected; those past the 21.97 km halfway mark get a finisher's medal and a certificate with their halfway time.",
+      "url": "https://www.qab.co.jp/news/20261206314993.html",
+      "why": "A winter race in the subtropics was meant to dodge the heat; when December itself becomes the danger, event calendars across warm regions will have to be rethought."
+    },
+    {
+      "category": "Science",
+      "country": "Israel",
+      "date": "2026-12-01",
+      "headline": "Ice glued with a designer protein is about 10 times stronger than plain ice, reviving a wartime idea",
+      "id": "biopykrete-super-ice",
+      "lat": 31.9,
+      "lon": 34.81,
+      "obscurity": 3,
+      "place": "Rehovot",
+      "region": "Middle East",
+      "source": "Hebrew University of Jerusalem (via ScienceDaily)",
+      "summary": "Hebrew University researchers updated Pykrete, the Second World War mix of ice and wood pulp, by freezing water with cellulose nanocrystals and an engineered protein that grips ice at one end and cellulose at the other. The resulting 'BioPykrete' was roughly 10 times stronger than ordinary ice, comparable to standard concrete in compression, and absorbed about 70 times more energy before breaking.",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261129014726.htm",
+      "why": "A material once dreamed up for aircraft-carrier icebergs could end up as a building material in the polar regions, where the raw ingredient is lying everywhere."
+    },
+    {
+      "category": "People",
+      "country": "Spain",
+      "date": "2026-12-02",
+      "headline": "A Galician hamlet of five people runs a handmade Christmas fair and tells Vigo to keep its lights",
+      "id": "carralcova-handmade-christmas",
+      "lat": 42.65,
+      "lon": -7.37,
+      "obscurity": 4,
+      "place": "Carralcova, O Incio, Lugo",
+      "region": "Europe",
+      "source": "Informativos Telecinco (Galicia)",
+      "summary": "Carralcova, which had about 50 residents not long ago and now has five in two lived-in houses, has opened its recycled-material Christmas display, including a cardboard model of the village and its Romanesque church. Around 30 visitors braved the rain this year, after about 70 came to last year's dinner, and donations bought a 5-metre tree.",
+      "url": "https://www.telecinco.es/noticias/galicia/20261202/navidad-cuento-aldea-incio-lugo-conquista-visitantes-vigo-nieve_18_020822261.html",
+      "why": "Decorations nodding to the places villagers emigrated to, from a Catalan caga tió onwards, turn a dying hamlet's Christmas into a small map of rural Spain's emptying."
     }
   ],
   "track": {
