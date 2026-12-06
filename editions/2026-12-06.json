@@ -170,7 +170,7 @@
     }
   ],
   "date": "2026-12-06",
-  "generatedAt": "2026-12-06T14:09:42Z",
+  "generatedAt": "2026-12-06T18:14:29Z",
   "headlines": [
     {
       "category": "Conflict",
@@ -202,7 +202,7 @@
         "AP"
       ],
       "date": "2026-12-06",
-      "headline": "Eisenkot set to tell Herzog he has formed a government as his mandate runs out at midnight",
+      "headline": "Eisenkot races Israel's midnight deadline to declare a government as UTJ rabbis hold back a verdict",
       "id": "israel-eisenkot-deadline",
       "lat": 31.78,
       "lon": 35.22,
@@ -210,8 +210,8 @@
       "place": "Jerusalem",
       "region": "Middle East",
       "source": "Al Jazeera",
-      "summary": "Hebrew media report that Yashar leader Gadi Eisenkot will declare success on Sunday rather than seek a 14-day extension, even though United Torah Judaism's rabbis have still not ruled on a conscription-exemption deal. With UTJ's seven seats he would hold 54 of the Knesset's 120, without them 47, so either way he needs the Arab-led Joint List and Ra'am to back him or abstain, and he would have until Wednesday to swear in a government.",
-      "url": "https://www.aljazeera.com/news/2026/12/5/december-6-deadline-looms-for-israels-government-where-do-things-stand"
+      "summary": "Six lawmakers who broke away from Naftali Bennett's B'Yachad have joined Eisenkot's Yashar, and Israeli media say he will declare a government with 47 seats if United Torah Judaism's rabbis, whose meeting on his conscription plan ended without a decision, have not answered. He must notify President Herzog by 23:59 local time (21:59 GMT) on Sunday and then has a week to win a Knesset confidence vote, where more votes for than against would suffice, so abstentions by UTJ or Arab-led parties could carry him.",
+      "url": "https://www.aljazeera.com/news/2026/12/6/israeli-ultra-orthodox-leaders-discuss-eisenkots-coalition-proposal"
     },
     {
       "category": "Conflict",
@@ -291,20 +291,21 @@
       "category": "Politics",
       "country": "Gambia",
       "coveredBy": [
+        "Reuters",
         "Al Jazeera",
         "AP"
       ],
       "date": "2026-12-06",
-      "headline": "Barrow leads Gambia's presidential count, ahead in nine of the first 12 constituencies",
+      "headline": "Barrow wins a third term as Gambia's president with about 39% of the vote, provisional results show",
       "id": "gambia-presidential-vote",
       "lat": 13.45,
       "lon": -16.58,
       "missed": "A 2020 draft constitution that would have imposed term limits failed in parliament, which is why Barrow can stand again.",
       "place": "Banjul",
       "region": "Africa",
-      "source": "Al Jazeera",
-      "summary": "Partial electoral commission results on Sunday put President Adama Barrow ahead in nine of the first 12 constituencies and his veteran rival Ousainou Darboe in three, including Kombo East and Kiang West. Earlier sheets covering eight seats gave Barrow 50.4% to Darboe's 28.8% and Talib Ahmed Bensouda's 14%, and Reuters reported the final result of the single-round race is expected on Sunday night.",
-      "url": "https://www.aljazeera.com/news/2026/12/5/polls-close-in-the-gambia-as-adama-barrow-seeks-third-term"
+      "source": "Reuters (via Devdiscourse)",
+      "summary": "Provisional results on Sunday gave President Adama Barrow roughly 39% against more than 34% for former vice-president Ousainou Darboe, the strongest of his six challengers in the single-round vote. Barrow, who took power a decade ago by defeating Yahya Jammeh, told Reuters on 2 December he would revive a presidential term limit if re-elected, and he could now stay in office until 2032.",
+      "url": "https://www.devdiscourse.com/article/international/4017370-gambias-barrow-wins-election-for-third-term-provisional-results-show"
     },
     {
       "category": "Disaster",
