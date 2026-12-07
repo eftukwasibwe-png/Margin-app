@@ -1,0 +1,218 @@
+{
+  "bubbling": [
+    {
+      "bigScore": 2,
+      "category": "Society",
+      "country": "Kenya",
+      "date": "2026-11-24",
+      "firstFlagged": "2026-12-08",
+      "headline": "Over 1,300 of 3,300 people making way for Turkana oil were still awaiting compensation as drilling began",
+      "id": "lokichar-oil-compensation",
+      "lang": "Swahili",
+      "lat": 2.38,
+      "lon": 35.65,
+      "momentum": [
+        {
+          "date": "2026-11-24",
+          "text": "Taifa Leo: Gulf Energy says 1,300+ of 3,300 affected residents not yet reached"
+        },
+        {
+          "date": "2026-11-24",
+          "text": "Friends of Lake Turkana says house payouts ignore communal land value"
+        }
+      ],
+      "nation": "Rift Valley",
+      "obscurity": 4,
+      "place": "Lokichar, Turkana",
+      "region": "Africa",
+      "signal": "medium",
+      "source": "Taifa Leo",
+      "summary": "As crude production starts in Turkana's South Lokichar basin, about 3,300 people are due to move for the project, and Gulf Energy said more than 1,300 had not yet been reached for compensation. Payments range from KSh 1.5-2.8 million for some houses to KSh 1,500-5,000 for those without verifiable structures, and herders fear being pushed onto bandit-prone grazing land.",
+      "url": "https://taifaleo.nation.co.ke/habari/habari-za-kaunti/familia-zalilia-fidia-na-hatima-yao-uchimbaji-mafuta-ukianza-turkana/",
+      "watchFor": "A court petition or NLC statement on unpaid households or communal-land compensation in South Lokichar.",
+      "why": "Kenya's first commercial oil is a national story; a dispute over communal land and grazing compensation could become its first big test, drawing in the National Land Commission or the courts."
+    },
+    {
+      "bigScore": 1,
+      "category": "Politics",
+      "country": "Kenya",
+      "date": "2026-12-05",
+      "firstFlagged": "2026-12-08",
+      "headline": "Kilifi strikes more than KSh 1 billion of unverifiable pending bills off its books",
+      "id": "kilifi-fake-pending-bills",
+      "lat": -3.22,
+      "lon": 40.12,
+      "momentum": [
+        {
+          "date": "2026-12-05",
+          "text": "Governor tells assembly audit found KSh 1bn+ in bills that cannot be ascertained"
+        }
+      ],
+      "nation": "Coast",
+      "obscurity": 4,
+      "place": "Malindi, Kilifi",
+      "region": "Africa",
+      "signal": "low",
+      "source": "The Star",
+      "summary": "Governor Gideon Mung'aro told the county assembly in Malindi that an audit found more than KSh 1 billion of the county's estimated KSh 7 billion in pending bills could not be substantiated, and those claims were removed. The county says it will pay only verified suppliers and contractors.",
+      "url": "https://www.the-star.co.ke/counties/coast/2026-12-05-kilifi-county-now-identifies-sh1bn-in-fake-pending-bills",
+      "watchFor": "An Auditor-General or EACC follow-up, named suppliers, or another county announcing a similar purge.",
+      "why": "Pending bills are a national sore point; if Kilifi's purge prompts the Auditor-General, anti-graft investigators or other counties to run similar checks, padded claims could become a national accountability story."
+    },
+    {
+      "bigScore": 2,
+      "category": "Economy",
+      "country": "Kenya",
+      "date": "2026-12-06",
+      "firstFlagged": "2026-12-08",
+      "headline": "Uganda ties every parcel on Nairobi-Kampala buses and trucks to an importer's tax number",
+      "id": "uganda-nairobi-cargo-rules",
+      "lat": -1.28,
+      "lon": 36.83,
+      "momentum": [
+        {
+          "date": "2026-12-06",
+          "text": "URA public notice sets new clearance rules for consolidated cargo from Nairobi"
+        }
+      ],
+      "nation": "Nairobi",
+      "obscurity": 3,
+      "place": "Nairobi",
+      "region": "Africa",
+      "signal": "medium",
+      "source": "Kenyans.co.ke",
+      "summary": "A Uganda Revenue Authority notice requires consolidated cargo from Nairobi to be linked to each importer's tax identification number, with traders able to pay taxes in Nairobi where URA officers inspect and seal vehicles. Flagged goods face physical checks by URA, Uganda's standards bureau and its agriculture ministry.",
+      "url": "https://www.kenyans.co.ke/news/130047-uganda-introduces-new-checks-goods-leaving-nairobi-kampala",
+      "watchFor": "Trader protests in Nairobi, border delays, or a Kenyan trade ministry response to the URA rules.",
+      "why": "Kenya overhauled its own consolidated-cargo rules after protests by small traders; extra costs or delays on the Nairobi-Kampala route could revive those protests and become a cross-border trade dispute."
+    }
+  ],
+  "date": "2026-12-08",
+  "generatedAt": "2026-12-07T23:13:40Z",
+  "headlines": [
+    {
+      "category": "Society",
+      "country": "Kenya",
+      "coveredBy": [
+        "KBC",
+        "Capital FM News",
+        "The Star"
+      ],
+      "date": "2026-12-07",
+      "headline": "Ruto pledges full state funding for university, KMTC and TVET students from January, plus 20,000 teachers",
+      "id": "ruto-free-tertiary-teachers",
+      "lat": -0.54,
+      "lon": 37.46,
+      "missed": "Publishers say the state still owes them about KSh 7 billion for Grade 11 textbooks, and only 30% of roughly 1.02 million books needed had been printed by late November.",
+      "nation": "Eastern",
+      "place": "Embu",
+      "region": "Africa",
+      "source": "KBC",
+      "summary": "On his Mount Kenya tour, President William Ruto said in Embu that the state will fully fund tuition and upkeep for university, KMTC and TVET students from January 2027, after MPs passed the Tertiary Education, Placement and Funding Bill. A day earlier in Kenol, Murang'a, he promised to hire 20,000 more teachers this month, starting with those paid by school boards.",
+      "url": "https://www.kbc.co.ke/ruto-govt-to-fully-fund-university-kmtc-and-tvet-education-from-january/"
+    },
+    {
+      "category": "Economy",
+      "country": "Kenya",
+      "coveredBy": [
+        "The Star",
+        "Nation",
+        "The Standard"
+      ],
+      "date": "2026-12-07",
+      "headline": "MPs clash over a public debt of about KSh 13.1 trillion as opposition warns it could hit KSh 15 trillion",
+      "id": "debt-row-parliament",
+      "lat": -1.29,
+      "lon": 36.82,
+      "missed": "Oundo also flagged commitment fees paid on loans not yet drawn down, including KSh 86.78 million on the Mwache Dam project.",
+      "nation": "Kenya-wide",
+      "place": "Nairobi",
+      "region": "Africa",
+      "source": "The Star",
+      "summary": "Funyula MP Wilberforce Oundo told the National Assembly that borrowing has averaged about KSh 1.3 trillion a year over the past four years, against roughly KSh 130 billion a year over the previous six decades. Majority Leader Kimani Ichung'wah defended the strategy, crediting the Treasury with avoiding default and blaming deficits on Parliament's own budget decisions.",
+      "url": "https://www.the-star.co.ke/news/2026-12-07-sh131-trillion-debt-sparks-fresh-row-in-parliament"
+    },
+    {
+      "category": "Politics",
+      "country": "Kenya",
+      "coveredBy": [
+        "The Star",
+        "KBC"
+      ],
+      "date": "2026-12-07",
+      "headline": "Government allies tell opposition to stop pressuring IEBC over a disputed election-technology contract",
+      "id": "iebc-miru-tender-row",
+      "lat": -1.29,
+      "lon": 36.82,
+      "missed": "The contract covers the system for voter registration, biometric identification and electronic results transmission, and Gachagua has threatened protests at IEBC offices in January.",
+      "nation": "Kenya-wide",
+      "place": "Nairobi",
+      "region": "Africa",
+      "source": "The Star",
+      "summary": "Health CS Aden Duale and Youth CS Salim Mvurya urged the opposition to leave the electoral commission alone after Rigathi Gachagua and Kalonzo Musyoka demanded that IEBC suspend a planned technology contract with South Korea's Miru Systems. IEBC chair Erastus Ethekon told senators on 3 December that the procurement was lawful and had faced eight legal challenges.",
+      "url": "https://www.the-star.co.ke/counties/north-eastern/2026-12-07-stop-intimidating-iebc-focus-on-voters-duale-to-opposition"
+    }
+  ],
+  "note": "Our first Kenya edition: Ruto's free-tertiary pledge, a parliamentary row over debt and a fight over election technology lead. In the margins, Kilifi adults race the end of 8-4-4 and Kenya plays street baseball in Puerto Rico.",
+  "stories": [
+    {
+      "category": "People",
+      "country": "Kenya",
+      "date": "2026-12-02",
+      "headline": "153,000 young Kilifi adults lack a KCSE certificate, and a rescue drive begins just as 8-4-4 exams wind down",
+      "id": "kilifi-kcse-last-chance",
+      "lat": -3.63,
+      "lead": true,
+      "lon": 39.85,
+      "nation": "Coast",
+      "obscurity": 4,
+      "place": "Kilifi",
+      "region": "Africa",
+      "source": "The Star",
+      "summary": "Unicef research found that more than 153,000 people under 35 in Kilifi have no KCSE certificate, because they never reached secondary school or dropped out before the exams. A Mastercard Foundation-funded programme run by the Kenya Red Cross aims to enrol 140,000 of them at 42 county TVET centres from January 2027. A Red Cross coordinator notes that next year marks the end of KCSE under the 8-4-4 system.",
+      "url": "https://www.the-star.co.ke/counties/coast/2026-12-02-alarm-as-153k-youth-lack-kcse-certificates-in-kilifi",
+      "why": "A generation's missing certificate is being chased just as the exam that defined it is phased out."
+    },
+    {
+      "category": "People",
+      "country": "Kenya",
+      "date": "2026-12-07",
+      "headline": "Kenya, ranked 10th at five-a-side Baseball5, opens its World Cup against France, a side it beat in 2022",
+      "id": "kenya-baseball5-world-cup",
+      "lat": -1.29,
+      "lon": 36.82,
+      "nation": "Kenya-wide",
+      "obscurity": 4,
+      "place": "Nairobi",
+      "region": "Africa",
+      "source": "The Star",
+      "summary": "Kenya is ranked 10th in Baseball5, a mixed-gender five-a-side form of the game, and faces second-ranked France at the World Cup in Carolina, Puerto Rico, having beaten the French at the 2022 edition in Mexico City. The eight-player squad is led by the Kenya Softball Federation, and a Kenyan team placed fourth at the 2026 Youth Olympic Games in Dakar.",
+      "url": "https://www.the-star.co.ke/sports/2026-12-07-kenya-chase-opening-upset-against-france-as-baseball5-world-cup-begins",
+      "why": "A little-known urban version of baseball has quietly put Kenya in the world's top ten."
+    },
+    {
+      "category": "Culture",
+      "country": "Kenya",
+      "date": "2026-12-05",
+      "headline": "Kenya's festive fireworks get a curfew and a size limit: shells of no more than four inches in towns",
+      "id": "fireworks-four-inch-cap",
+      "lat": -4.04,
+      "lon": 39.67,
+      "nation": "Coast",
+      "obscurity": 4,
+      "place": "Mombasa",
+      "region": "Africa",
+      "source": "The Star",
+      "summary": "Mining Cabinet Secretary Hassan Joho has ordered that festive fireworks be set off only at authorised venues between 7pm and 11pm, with shells in built-up areas capped at four inches unless the Inspectorate of Explosives grants an exemption. One dealer says it stocks more than 5,000 varieties, from KSh 10, and plans displays in five cities.",
+      "url": "https://www.the-star.co.ke/counties/coast/2026-12-05-joho-restricts-festive-fireworks-displays-to-authorised-venues",
+      "why": "Fireworks have grown big enough in Kenya's festive season to need a curfew, policed through the explosives regulator."
+    }
+  ],
+  "track": {
+    "avgLeadDays": null,
+    "flagged": 3,
+    "mainstream": 0,
+    "promoted": [],
+    "since": "2026-12-08"
+  }
+}
