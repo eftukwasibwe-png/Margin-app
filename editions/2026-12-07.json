@@ -204,8 +204,8 @@
       }
     ],
     "basedOn": {
-      "uk": "2026-12-07T14:05:54Z",
-      "world": "2026-12-07T14:21:08Z"
+      "uk": "2026-12-07T20:00:27Z",
+      "world": "2026-12-07T18:41:15Z"
     },
     "callRate": {
       "made": 0,
@@ -283,7 +283,7 @@
       "hubs": [
         {
           "ed": "world",
-          "headline": "Houthi drone hits Riyadh's Faisaliah Tower as tanker attacks spread around the Strait of Hormuz",
+          "headline": "Houthi drone hits Riyadh tower and tankers burn near Hormuz as Yemen's army claims 507 strikes on Houthis",
           "id": "riyadh-faisaliah-hormuz-tankers",
           "short": "Hormuz tankers"
         },
@@ -402,8 +402,8 @@
           ],
           "sec": "bub",
           "short": "Stormont budget",
-          "source": "BBC News NI (via Yahoo News)",
-          "url": "https://www.yahoo.com/news/politics/articles/executive-last-days-budget-negotiations-120433973.html"
+          "source": "PA Media (via Lynn News)",
+          "url": "https://www.lynnnews.co.uk/national/stormont-facing-critical-week-with-revised-budget-offer-imminent-o-neill-175231/"
         },
         {
           "category": "Economy",
@@ -475,7 +475,7 @@
         }
       ]
     },
-    "generatedAt": "2026-12-07T14:32:13Z",
+    "generatedAt": "2026-12-07T20:31:58Z",
     "moved": [],
     "v": 1,
     "week": {
@@ -484,7 +484,7 @@
         "MONEY": 11,
         "PEOPLE": 2,
         "SUPPLY": 9,
-        "TECH": 10
+        "TECH": 11
       },
       "days": 2,
       "prevTop": null,
@@ -495,7 +495,7 @@
         "anchor": "energy",
         "category": "Conflict",
         "ed": "world",
-        "headline": "Houthi drone hits Riyadh's Faisaliah Tower as tanker attacks spread around the Strait of Hormuz",
+        "headline": "Houthi drone hits Riyadh tower and tankers burn near Hormuz as Yemen's army claims 507 strikes on Houthis",
         "id": "riyadh-faisaliah-hormuz-tankers",
         "place": "Riyadh",
         "route": [
@@ -652,6 +652,34 @@
         "short": "Streaming fee",
         "source": "ITV News",
         "url": "https://www.itv.com/news/2026-12-06/backlash-continues-over-proposal-to-extend-bbc-licence-fee-to-streaming-users"
+      },
+      {
+        "anchor": "tech",
+        "category": "Mishaps",
+        "ed": "world",
+        "headline": "Scan the help sticker on some UK Xerox printers and you now land on a Chinese-language adult site",
+        "id": "xerox-qr-labels-adult-site",
+        "place": "United Kingdom",
+        "route": [
+          {
+            "node": "The story: printer QR stickers misdirect",
+            "source": "PC Gamer",
+            "str": "s",
+            "type": "TECH",
+            "url": "https://www.pcgamer.com/hardware/qr-codes-on-some-xerox-printers-redirect-to-a-porn-site-xerox-understandably-switching-them-out/",
+            "why": "Xerox says the old support domain lapsed and advises customers not to use the QR codes on legacy labels."
+          },
+          {
+            "node": "QR codes you scan with your phone",
+            "str": "a",
+            "type": "YOU",
+            "why": "Phone & tech is one of your anchors."
+          }
+        ],
+        "sec": "margin",
+        "short": "Xerox QR stickers",
+        "source": "BleepingComputer",
+        "url": "https://bleepingcomputer.com/news/security/xerox-replacing-uk-printer-qr-labels-after-old-domain-serves-porn/"
       },
       {
         "anchor": "tech",
@@ -821,7 +849,7 @@
       }
     ]
   },
-  "generatedAt": "2026-12-07T18:10:06Z",
+  "generatedAt": "2026-12-07T18:41:15Z",
   "headlines": [
     {
       "category": "Conflict",
@@ -962,7 +990,7 @@
       "url": "https://www.aljazeera.com/news/2026/12/6/five-children-killed-as-landslide-buries-family-home-in-ecuador"
     }
   ],
-  "note": "A quiet midday: nothing new cleared the bar, so the day's nine stand, from AlUla's Roman-era boy to the Cook Islands' last cinema. On the watchlist, Fiji's power rationing starts in a week and the Marianas seabed sale on 16 December.",
+  "note": "Two late additions widen the map: an Alsace town staking its 1521 Christmas-tree claim in candy canes, and UK printer stickers betrayed by a lapsed web domain. The watchlist holds steady, with Fiji's power rationing a week away.",
   "stories": [
     {
       "category": "Mishaps",
@@ -1108,6 +1136,38 @@
       "summary": "The Empire Cinema, described as the Cook Islands' last operating picture house, closed its doors on 31 May after costly corrosion from salty sea mist damaged its digital projection system. Falling attendance since Covid, competition from streaming and a lease nearing its end sealed its fate, Cook Islands News reports in a look back at decades of island film nights.",
       "url": "https://www.cookislandsnews.com/internal/features/entertainment/weekend/memory-lane/curtain-falls-on-cook-islands-last-operating-movie-theatre/",
       "why": "A whole country's last big screen was beaten not only by streaming but by the salt in the ocean air."
+    },
+    {
+      "category": "Culture",
+      "country": "France",
+      "date": "2026-12-07",
+      "headline": "A town that calls itself the Christmas tree's capital since 1521 hung 8,300 candy canes on one tree",
+      "id": "selestat-candy-cane-tree",
+      "lat": 48.26,
+      "lon": 7.45,
+      "obscurity": 4,
+      "place": "Sélestat, Alsace",
+      "region": "Europe",
+      "source": "3News (citing Dernières Nouvelles d'Alsace)",
+      "summary": "Volunteers in Sélestat hung 8,300 candy canes on a single tree on Saturday during Les 24 Heures de Sélestat, a Téléthon charity relay run by the Helfa association, beating the town's own target of 8,000. The record Guinness still lists is 6,425, set by an Ohio group in November 2018, so Sélestat's mark stays a claim until it is certified.",
+      "url": "https://3news.com/news/odd-but-true/selestat-candy-cane-christmas-tree-record",
+      "why": "A town that has built its identity on a 16th-century claim to the Christmas tree is now defending it against Ohio, one sweet at a time."
+    },
+    {
+      "category": "Mishaps",
+      "country": "United Kingdom",
+      "date": "2026-12-01",
+      "headline": "Scan the help sticker on some UK Xerox printers and you now land on a Chinese-language adult site",
+      "id": "xerox-qr-labels-adult-site",
+      "lat": 51.51,
+      "lon": -0.13,
+      "obscurity": 2,
+      "place": "United Kingdom",
+      "region": "Europe",
+      "source": "BleepingComputer",
+      "summary": "QR codes on older Xerox service labels point to arenagroupservice.net, a legacy support domain that was allowed to lapse; an anonymous new owner registered it on 12 October 2026 and it now serves adult content. Xerox says none of its systems were compromised, has told customers not to scan the old codes and has started replacing the labels; one affected organisation alone runs a couple of hundred of the printers.",
+      "url": "https://bleepingcomputer.com/news/security/xerox-replacing-uk-printer-qr-labels-after-old-domain-serves-porn/",
+      "why": "Every printed QR code is a quiet promise that a web address will stay in safe hands, and nobody tracks how many of those promises are expiring."
     }
   ],
   "track": {
