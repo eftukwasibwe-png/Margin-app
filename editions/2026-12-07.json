@@ -849,7 +849,7 @@
       }
     ]
   },
-  "generatedAt": "2026-12-07T18:41:15Z",
+  "generatedAt": "2026-12-07T22:09:55Z",
   "headlines": [
     {
       "category": "Conflict",
@@ -914,6 +914,47 @@
       "url": "https://www.spokesman.com/stories/2026/dec/06/israeli-military-kills-chief-of-hamas-armed-wing-i/"
     },
     {
+      "category": "Conflict",
+      "country": "Somalia",
+      "coveredBy": [
+        "Al Jazeera",
+        "Reuters",
+        "AFP",
+        "AP"
+      ],
+      "date": "2026-12-07",
+      "headline": "Dozens killed as forces of an ousted regional leader try to seize Somalia's Baidoa for a second day",
+      "id": "somalia-baidoa-clashes",
+      "lat": 3.12,
+      "lon": 43.65,
+      "missed": "Baidoa, the de facto capital of South West state, is a major aid hub sheltering more than half a million displaced people.",
+      "place": "Baidoa",
+      "region": "Africa",
+      "source": "Al Jazeera",
+      "summary": "Fighters loyal to Abdiaziz Hassan Mohamed Laftagareen, removed as head of South West state by federal troops in March, attacked Baidoa again on Monday after fighting began on Sunday. Death tolls ranged from about 20 to nearly 80, with Reuters citing at least 40, and an army officer said about 70 wounded soldiers were flown to Mogadishu.",
+      "url": "https://www.aljazeera.com/news/2026/12/7/dozens-reported-killed-in-second-day-of-clashes-in-somalia"
+    },
+    {
+      "category": "Conflict",
+      "country": "Pakistan",
+      "coveredBy": [
+        "Al Jazeera",
+        "AP",
+        "Reuters"
+      ],
+      "date": "2026-12-07",
+      "headline": "Pakistan blames India for a car-bomb raid on Barrick's Reko Diq mine camp that killed eight",
+      "id": "pakistan-reko-diq-attack-india",
+      "lat": 29.08,
+      "lon": 62.05,
+      "missed": "Barrick has suspended all operations at the copper-gold project with no timeline for restarting, and Afghanistan has rejected claims the attackers trained on its soil.",
+      "place": "Chagai district, Balochistan",
+      "region": "Asia",
+      "source": "Al Jazeera",
+      "summary": "Interior Minister Mohsin Naqvi said a vehicle carrying 2,000kg of explosives blew up by the camp early on Saturday before gunmen stormed it, killing seven civilians, including an Australian and two South Africans, and a soldier; all seven attackers died and 19 of 23 hostages were freed. The Balochistan Liberation Front claimed the attack, but Naqvi blamed India's intelligence service, which New Delhi called baseless.",
+      "url": "https://www.aljazeera.com/news/2026/12/7/pakistan-says-huge-car-bomb-used-in-mine-attack-blames-india"
+    },
+    {
       "category": "Politics",
       "country": "Lebanon",
       "coveredBy": [
@@ -952,42 +993,23 @@
       "url": "https://www.aljazeera.com/news/2026/12/6/who-warns-violence-in-drc-making-it-nearly-impossible-to-contain-ebola"
     },
     {
-      "category": "Politics",
-      "country": "The Gambia",
-      "coveredBy": [
-        "Al Jazeera",
-        "AP"
-      ],
-      "date": "2026-12-06",
-      "headline": "Gambia's Adama Barrow wins a third term with about 39% of the vote, ahead of Ousainou Darboe",
-      "id": "gambia-barrow-third-term",
-      "lat": 13.45,
-      "lon": -16.58,
-      "missed": "Spanish authorities say more than 29,000 people, mostly from The Gambia and Senegal, have reached the Canary Islands this year, a measure of the youth frustration behind the vote.",
-      "place": "Banjul",
-      "region": "Africa",
-      "source": "Al Jazeera",
-      "summary": "Electoral commission results on Sunday gave the incumbent about 39% against 34% for the United Democratic Party's Ousainou Darboe, after Saturday's vote cast with marbles dropped into drums. Barrow had pledged a two-term limit, but his attempts to rewrite the 1997 constitution failed in parliament in 2020 and 2025.",
-      "url": "https://www.aljazeera.com/news/2026/12/6/the-gambias-incumbent-barrow-re-elected-for-third-presidential-term"
-    },
-    {
-      "category": "Climate",
-      "country": "Ecuador",
+      "category": "Conflict",
+      "country": "Nigeria",
       "coveredBy": [
         "Al Jazeera",
         "AFP"
       ],
-      "date": "2026-12-06",
-      "headline": "Landslide kills five children in Ecuador as El Niño rains bring deadly floods to the coast",
-      "id": "ecuador-el-nino-floods",
-      "lat": -0.25,
-      "lon": -79.17,
-      "missed": "IOM figures show affected homes have risen sixfold in 45 days, to more than 38,000, with over 4,000 more people hit each day.",
-      "place": "Santo Domingo de los Tsáchilas",
-      "region": "Americas",
+      "date": "2026-12-07",
+      "headline": "Death toll from coordinated village attacks in Nigeria's Plateau state rises to 98, with 11 missing",
+      "id": "nigeria-plateau-attacks",
+      "lat": 9.53,
+      "lon": 8.9,
+      "missed": "More than 1,000 houses, churches and food barns were destroyed and many families have been displaced, weeks before Nigeria's 16 January election.",
+      "place": "Barkin Ladi, Plateau State",
+      "region": "Africa",
       "source": "Al Jazeera",
-      "summary": "A landslide buried a family home in Nuevo Israel, Santo Domingo de los Tsáchilas province, on Saturday night, killing five children, while at least three people died when a stream burst its banks in San Vicente, Manabí. Severe weather has killed 45 people in Ecuador since 29 August, and authorities link El Niño to more than 2,500 floods, landslides and other incidents.",
-      "url": "https://www.aljazeera.com/news/2026/12/6/five-children-killed-as-landslide-buries-family-home-in-ecuador"
+      "summary": "Attacks on communities in Barkin Ladi local government area from Thursday to Friday killed at least 98 people, who were buried in a mass grave, and one family in Gindiri Akwati lost nine members. It is not yet clear who carried out the killings, and Governor Caleb Mutfwang has banned motorcycle travel after 5pm and petrol sales in jerrycans.",
+      "url": "https://www.aljazeera.com/news/2026/12/7/death-toll-in-central-nigeria-village-attacks-rises-to-98"
     }
   ],
   "note": "Two late additions widen the map: an Alsace town staking its 1521 Christmas-tree claim in candy canes, and UK printer stickers betrayed by a lapsed web domain. The watchlist holds steady, with Fiji's power rationing a week away.",
