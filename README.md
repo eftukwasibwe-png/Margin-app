@@ -81,3 +81,23 @@ Every item carries `lat`/`lon`, which the app uses to draw the country outline w
 ## UK page
 
 The **UK** tab in the bottom bar shows a British edition with the same three sections and rules, applied to UK stories. A separate UK editor writes `editions/uk/<date>.json` and `editions/uk/index.json` (and `uk-editions/<date>` in the claude.ai database). Every UK item also carries `"nation"`: `England`, `Scotland`, `Wales`, `Northern Ireland` or `UK-wide`, which drives the nation filter. Map dots use `lat`/`lon` as usual.
+
+## Degrees page
+
+The **Degrees** tab in the bottom bar shows how far each story is from you, like six degrees of Kevin Bacon for the news. **To you** traces stories link by link to your anchors (London, weekly shop, energy bills, Tube commute, pension, phone & tech); **To the headlines** traces small stories to today's front page. A network at the top shows the whole edition on rings of 1° to 5°; tap a dot (or a chip) to see its route as a vertical thread. The panels from "Today at a glance" down only appear when the selected route is 2 links or fewer.
+
+A separate Degrees editor writes a `degrees` block into the world edition (`editions/<date>.json` and the claude.ai `editions/<date>` document) a little after each edition update, and adds `"degrees": "<its generatedAt>"` to that date's entry in `editions/index.json`. Every story in it carries its own headline, so it never depends on the other lists staying unchanged.
+
+```json
+"degrees": {
+  "v": 1, "generatedAt": "...", "basedOn": {"world": "<edition generatedAt>", "uk": "<UK edition generatedAt>"},
+  "anchors": [{"id": "shop", "label": "Weekly shop", "end": "Your weekly shop"}],
+  "you": [{"id", "ed": "world|uk", "sec": "head|bub|margin", "headline", "place", "category", "source", "url", "short",
+           "anchor": "<anchor id>", "route": [{"node", "type": "SUPPLY|MONEY|TECH|PEOPLE|LAW|CLIMATE|YOU", "str": "s|l|a", "why", "source", "url"}]}],
+  "front": {"hubs": [{"id", "ed", "headline", "short"}], "stories": [{..., "hub": "<hub id>", "route": [...]}], "far": [{...story fields}]},
+  "week": {"days", "counts": {"MONEY": 9}, "prevTop", "topAnchor"},
+  "moved": [{"headline", "flagged", "date", "bigScore", "ed"}], "callRate": {"rated", "made"}
+}
+```
+
+`route[0]` is the story itself; the route's length is its number of degrees (at most 5). `str` is `s` for a sourced fact (solid line, needs `url`), `l` for likely but not certain (dashed), and `a` for the last hop to one of your anchors.

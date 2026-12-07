@@ -170,6 +170,589 @@
     }
   ],
   "date": "2026-12-06",
+  "degrees": {
+    "anchors": [
+      {
+        "end": "Living in London",
+        "id": "london",
+        "label": "London"
+      },
+      {
+        "end": "Your weekly shop",
+        "id": "shop",
+        "label": "Weekly shop"
+      },
+      {
+        "end": "Your energy bills",
+        "id": "energy",
+        "label": "Energy bills"
+      },
+      {
+        "end": "Your Tube commute",
+        "id": "commute",
+        "label": "Tube commute"
+      },
+      {
+        "end": "Your pension",
+        "id": "pension",
+        "label": "Pension"
+      },
+      {
+        "end": "Your phone and laptop",
+        "id": "tech",
+        "label": "Phone & tech"
+      }
+    ],
+    "basedOn": {
+      "uk": "2026-12-06T20:05:51Z",
+      "world": "2026-12-06T22:09:38Z"
+    },
+    "callRate": null,
+    "front": {
+      "far": [
+        {
+          "category": "Culture",
+          "ed": "uk",
+          "headline": "A knitting-holiday host won £100,000 to turn Fair Isle's shut 1892 kirk into a knitting workshop",
+          "id": "fair-isle-kirk-knitting",
+          "place": "Fair Isle, Shetland",
+          "sec": "margin",
+          "short": "Fair Isle kirk",
+          "source": "Shetland News",
+          "url": "https://shetnews.co.uk/2026/11/27/fair-isle-knitter-scoops-100k"
+        },
+        {
+          "category": "Science",
+          "ed": "uk",
+          "headline": "For 30 years 'Lizzie' was hailed as one of the first reptiles. New scans show she had gills",
+          "id": "lizzie-not-a-reptile",
+          "place": "West Lothian",
+          "sec": "margin",
+          "short": "Lizzie the fossil",
+          "source": "ScienceDaily (American Museum of Natural History / University of Oxford)",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261125045307.htm"
+        },
+        {
+          "category": "Animals",
+          "ed": "world",
+          "headline": "An Australian desert lizard raises its family in one burrow with a shared toilet, and dad fends off predators",
+          "id": "desert-skink-family-latrine",
+          "place": "Uluru-Kata Tjuta National Park",
+          "sec": "margin",
+          "short": "Desert skinks",
+          "source": "Mongabay",
+          "url": "https://news.mongabay.com/2026/12/a-family-loving-desert-lizard-finds-protection-in-indigenous-led-conservation/"
+        },
+        {
+          "category": "History",
+          "ed": "world",
+          "headline": "The Silk Road's desert oases boomed because people engineered them, not because the climate turned wet",
+          "id": "tarim-oases-human-made",
+          "place": "Tarim Basin, Xinjiang",
+          "sec": "margin",
+          "short": "Silk Road oases",
+          "source": "Arkeonews",
+          "url": "https://arkeonews.net/3000-year-old-human-made-oases-paved-the-way-for-the-ancient-silk-road/"
+        }
+      ],
+      "hubs": [
+        {
+          "ed": "world",
+          "headline": "Iran says two more tankers hit mines near Hormuz as early signs point to friendly fire in a US F-16 loss",
+          "id": "hormuz-tankers-f16",
+          "short": "Hormuz tankers"
+        },
+        {
+          "ed": "uk",
+          "headline": "Burnham confirms the cyber attack that took DWP benefit services offline was AI-enabled",
+          "id": "dwp-ai-cyber-attack",
+          "short": "DWP attack"
+        },
+        {
+          "ed": "world",
+          "headline": "Eight hostages killed as militants storm the Reko Diq copper-gold mine in Pakistan",
+          "id": "reko-diq-mine-attack",
+          "short": "Reko Diq"
+        }
+      ],
+      "stories": [
+        {
+          "category": "Environment",
+          "ed": "world",
+          "headline": "Fiji will ration power across Viti Levu from 14 December as drought drains its main hydro dam",
+          "hub": "hormuz-tankers-f16",
+          "id": "fiji-monasavu-dam-critical",
+          "place": "Monasavu Dam, Viti Levu",
+          "route": [
+            {
+              "node": "The story: Fiji rations power",
+              "source": "Fiji Sun",
+              "str": "s",
+              "type": "SUPPLY",
+              "url": "https://fijisun.com.fj/news/nation/power-rationing-across-viti-levu-from-december-14",
+              "why": "With the dam low, Fiji leans harder on costly diesel and fuel-oil power stations."
+            },
+            {
+              "node": "Fiji’s diesel generators",
+              "source": "Fiji Sun",
+              "str": "s",
+              "type": "MONEY",
+              "url": "https://fijisun.com.fj/news/nation/efl-warns-fiji-could-face-power-rationing-from-june",
+              "why": "Fiji’s power company links its soaring fuel costs to the global energy crisis."
+            },
+            {
+              "node": "World oil prices",
+              "source": "US EIA",
+              "str": "s",
+              "type": "MONEY",
+              "url": "https://www.eia.gov/todayinenergy/detail.php?id=65504",
+              "why": "Disruption at Hormuz, the world’s main oil chokepoint, can push up world energy prices."
+            }
+          ],
+          "sec": "bub",
+          "short": "Fiji power cuts",
+          "source": "Fiji Sun",
+          "url": "https://fijisun.com.fj/news/nation/power-rationing-across-viti-levu-from-december-14"
+        },
+        {
+          "category": "Culture",
+          "ed": "uk",
+          "headline": "AI-written freedom-of-information requests are piling up on Shetland's council, and it isn't alone",
+          "hub": "dwp-ai-cyber-attack",
+          "id": "shetland-ai-foi-requests",
+          "place": "Lerwick, Shetland",
+          "route": [
+            {
+              "node": "The story: AI-written requests in Shetland",
+              "source": "Shetland News",
+              "str": "s",
+              "type": "TECH",
+              "url": "https://www.shetnews.co.uk/2026/11/30/generated-foi-requests-becoming-issue/",
+              "why": "The council says more and more of the requests reaching it are drafted with AI tools."
+            },
+            {
+              "node": "AI turned on public bodies",
+              "source": "ITV News",
+              "str": "s",
+              "type": "TECH",
+              "url": "https://www.itv.com/news/2026-11-30/cyber-attack-on-dwp-was-ai-enabled-burnham-says",
+              "why": "The Prime Minister said the attack on DWP used AI tools."
+            }
+          ],
+          "sec": "margin",
+          "short": "Shetland FOIs",
+          "source": "Shetland News",
+          "url": "https://www.shetnews.co.uk/2026/11/30/generated-foi-requests-becoming-issue/"
+        },
+        {
+          "category": "Economy",
+          "ed": "uk",
+          "headline": "Retired teachers report missing pensions after Tata took over the two-million-member scheme",
+          "hub": "dwp-ai-cyber-attack",
+          "id": "teachers-pensions-tcs",
+          "place": "England and Wales",
+          "route": [
+            {
+              "node": "The story: Teachers’ Pensions trouble",
+              "source": "Schools Week",
+              "str": "s",
+              "type": "TECH",
+              "url": "https://schoolsweek.co.uk/pressure-mounts-on-powell-to-intervene-in-teachers-pensions-fiasco/",
+              "why": "The problems began after Tata Consultancy Services took over running the scheme from Capita."
+            },
+            {
+              "node": "Public-sector IT",
+              "str": "l",
+              "type": "TECH",
+              "why": "Government services lean on a handful of big IT and outsourcing firms."
+            },
+            {
+              "node": "Government digital services",
+              "source": "ITV News",
+              "str": "s",
+              "type": "TECH",
+              "url": "https://www.itv.com/news/2026-11-30/cyber-attack-on-dwp-was-ai-enabled-burnham-says",
+              "why": "DWP had to take benefit services offline after the attack."
+            }
+          ],
+          "sec": "bub",
+          "short": "Teachers’ Pensions",
+          "source": "Schools Week",
+          "url": "https://schoolsweek.co.uk/pressure-mounts-on-powell-to-intervene-in-teachers-pensions-fiasco/"
+        },
+        {
+          "category": "Environment",
+          "ed": "world",
+          "headline": "A Hawaii judge says the wildlife review behind a Marianas seabed-mining sale broke endangered species law",
+          "hub": "reko-diq-mine-attack",
+          "id": "marianas-seabed-mining-ruling",
+          "place": "Northern Mariana Islands",
+          "route": [
+            {
+              "node": "The story: Marianas seabed-mining ruling",
+              "source": "E&E News",
+              "str": "s",
+              "type": "SUPPLY",
+              "url": "https://www.eenews.net/articles/feds-wade-closer-to-mineral-lease-in-us-waters/",
+              "why": "The seabed there is being opened up for its battery metals, part of a US push for critical minerals."
+            },
+            {
+              "node": "The rush for critical metals",
+              "str": "l",
+              "type": "SUPPLY",
+              "why": "Copper from Reko Diq is part of the same global scramble for metals for batteries and grids."
+            }
+          ],
+          "sec": "bub",
+          "short": "Seabed mining ruling",
+          "source": "Public Radio Guam (Isla Public Media)",
+          "url": "https://www.islapublic.org/news/2026-11-30/judge-rules-marianas-seabed-mining-lease-assessment-violates-endangered-species-act"
+        }
+      ]
+    },
+    "generatedAt": "2026-12-07T00:10:18Z",
+    "moved": [],
+    "v": 1,
+    "week": {
+      "counts": {
+        "MONEY": 6,
+        "PEOPLE": 1,
+        "SUPPLY": 5,
+        "TECH": 5
+      },
+      "days": 1,
+      "prevTop": null,
+      "topAnchor": "tech"
+    },
+    "you": [
+      {
+        "anchor": "energy",
+        "category": "Conflict",
+        "ed": "world",
+        "headline": "Iran says two more tankers hit mines near Hormuz as early signs point to friendly fire in a US F-16 loss",
+        "id": "hormuz-tankers-f16",
+        "place": "Strait of Hormuz",
+        "route": [
+          {
+            "node": "The story: tankers hit near Hormuz",
+            "source": "US EIA",
+            "str": "s",
+            "type": "SUPPLY",
+            "url": "https://www.eia.gov/todayinenergy/detail.php?id=65504",
+            "why": "About a fifth of the world’s oil passes through the strait, and disruption there can push up world energy prices."
+          },
+          {
+            "node": "Oil and gas prices",
+            "source": "Ofgem",
+            "str": "s",
+            "type": "MONEY",
+            "url": "https://www.ofgem.gov.uk/blog/wholesale-energy-costs-and-your-bills",
+            "why": "Britain’s price cap follows wholesale energy costs, and gas sets the power price most of the time."
+          },
+          {
+            "node": "The energy price cap",
+            "str": "a",
+            "type": "YOU",
+            "why": "Energy bills are one of your anchors."
+          }
+        ],
+        "sec": "head",
+        "short": "Hormuz tankers",
+        "source": "Geo News / Reuters",
+        "url": "https://www.geo.tv/latest/694021-irans-guards-say-five-oil-tankers-explode-catch-fire-near-strait-of-hormuz"
+      },
+      {
+        "anchor": "tech",
+        "category": "Conflict",
+        "ed": "world",
+        "headline": "Eight hostages killed as militants storm the Reko Diq copper-gold mine in Pakistan",
+        "id": "reko-diq-mine-attack",
+        "place": "Reko Diq, Chagai district",
+        "route": [
+          {
+            "node": "The story: attack at Reko Diq",
+            "source": "Dawn",
+            "str": "s",
+            "type": "SUPPLY",
+            "url": "https://www.dawn.com/news/1957387",
+            "why": "Reko Diq is one of the world’s largest undeveloped copper deposits, due to start producing by the end of 2028."
+          },
+          {
+            "node": "Future copper supply",
+            "str": "l",
+            "type": "TECH",
+            "why": "Copper wiring runs through phones, laptops and the grids that charge them."
+          },
+          {
+            "node": "Your devices and chargers",
+            "str": "a",
+            "type": "YOU",
+            "why": "Phone & tech is one of your anchors."
+          }
+        ],
+        "sec": "head",
+        "short": "Reko Diq attack",
+        "source": "AP",
+        "url": "https://www.koreatimes.co.kr/world/20261206/pakistan-says-all-attackers-are-dead-following-a-mining-camp-attack-that-killed-8-hostages"
+      },
+      {
+        "anchor": "tech",
+        "category": "Environment",
+        "ed": "world",
+        "headline": "A Hawaii judge says the wildlife review behind a Marianas seabed-mining sale broke endangered species law",
+        "id": "marianas-seabed-mining-ruling",
+        "place": "Northern Mariana Islands",
+        "route": [
+          {
+            "node": "The story: Marianas seabed-mining ruling",
+            "source": "E&E News",
+            "str": "s",
+            "type": "SUPPLY",
+            "url": "https://www.eenews.net/articles/feds-wade-closer-to-mineral-lease-in-us-waters/",
+            "why": "The seabed nodules there are rich in battery metals such as cobalt and nickel."
+          },
+          {
+            "node": "Battery metals",
+            "str": "l",
+            "type": "TECH",
+            "why": "Cobalt and nickel go into the rechargeable batteries in phones and laptops."
+          },
+          {
+            "node": "Batteries in your devices",
+            "str": "a",
+            "type": "YOU",
+            "why": "Phone & tech is one of your anchors."
+          }
+        ],
+        "sec": "bub",
+        "short": "Seabed mining ruling",
+        "source": "Public Radio Guam (Isla Public Media)",
+        "url": "https://www.islapublic.org/news/2026-11-30/judge-rules-marianas-seabed-mining-lease-assessment-violates-endangered-species-act"
+      },
+      {
+        "anchor": "shop",
+        "category": "Environment",
+        "ed": "world",
+        "headline": "Pacific water above 30C covered a record 8 million km² in 2025, a tuna-fisheries report warns",
+        "id": "pacific-30c-water-record",
+        "place": "Western and central Pacific (report presented in Port Vila)",
+        "route": [
+          {
+            "node": "The story: record-warm Pacific water",
+            "source": "WCPFC",
+            "str": "s",
+            "type": "SUPPLY",
+            "url": "https://meetings.wcpfc.int/file/21521/download",
+            "why": "The western and central Pacific supplies about half of the world’s tuna catch."
+          },
+          {
+            "node": "World tuna supply",
+            "str": "l",
+            "type": "MONEY",
+            "why": "Heat that moves the fish could change catches, and the price of tinned tuna."
+          },
+          {
+            "node": "Tins of tuna",
+            "str": "a",
+            "type": "YOU",
+            "why": "Your weekly shop is one of your anchors."
+          }
+        ],
+        "sec": "bub",
+        "short": "Record-warm Pacific",
+        "source": "PINA (PACNEWS)",
+        "url": "https://pina.com.fj/2026/12/01/pacific-warm-pool-reaches-record-size-as-ocean-heat-threatens-tuna-fisheries/"
+      },
+      {
+        "anchor": "energy",
+        "category": "History",
+        "ed": "uk",
+        "headline": "Surveying for an Ireland–Britain power cable, archaeologists found a 175-metre medieval fish trap in Wales",
+        "id": "llanddulas-fish-trap-cable",
+        "place": "Llanddulas, Conwy",
+        "route": [
+          {
+            "node": "The story: a medieval fish trap in Wales",
+            "source": "MaresConnect",
+            "str": "s",
+            "type": "SUPPLY",
+            "url": "https://maresconnect.ie/home-5/the-interconnector/",
+            "why": "The survey was for MaresConnect, a planned 750MW power cable between Wales and Ireland."
+          },
+          {
+            "node": "Power cables to other countries",
+            "source": "GOV.UK",
+            "str": "s",
+            "type": "MONEY",
+            "url": "https://www.gov.uk/government/publications/next-steps-for-electricity-interconnection-in-great-britain",
+            "why": "Interconnectors let Britain import power when it is cheaper abroad, which helps keep costs down."
+          },
+          {
+            "node": "Britain’s electricity costs",
+            "str": "a",
+            "type": "YOU",
+            "why": "Energy bills are one of your anchors."
+          }
+        ],
+        "sec": "margin",
+        "short": "Welsh fish trap",
+        "source": "HeritageDaily",
+        "url": "https://www.heritagedaily.com/2026/11/centuries-old-fish-trap-identified-during-cable-project-in-north-wales/160194"
+      },
+      {
+        "anchor": "commute",
+        "category": "Health",
+        "ed": "uk",
+        "headline": "Flu patients fill a record 3,834 hospital beds a day in England, more than double last year",
+        "id": "nhs-flu-wave-record",
+        "place": "England",
+        "route": [
+          {
+            "node": "The story: a record flu wave",
+            "source": "nidirect",
+            "str": "s",
+            "type": "PEOPLE",
+            "url": "https://www.nidirect.gov.uk/node/2381",
+            "why": "Flu spreads in droplets from coughs and sneezes that reach people standing close by."
+          },
+          {
+            "node": "Crowded trains",
+            "str": "a",
+            "type": "YOU",
+            "why": "Your Tube commute is one of your anchors."
+          }
+        ],
+        "sec": "head",
+        "short": "Record flu",
+        "source": "ITV News",
+        "url": "https://www.itv.com/news/2026-12-03/thousands-fill-hospital-beds-as-huge-flu-wave-sweeps-england-nhs-leaders-warn"
+      },
+      {
+        "anchor": "tech",
+        "category": "Technology",
+        "ed": "uk",
+        "headline": "Burnham confirms the cyber attack that took DWP benefit services offline was AI-enabled",
+        "id": "dwp-ai-cyber-attack",
+        "place": "Westminster",
+        "route": [
+          {
+            "node": "The story: an AI-enabled attack on DWP",
+            "source": "ITV News",
+            "str": "s",
+            "type": "TECH",
+            "url": "https://www.itv.com/news/2026-11-30/cyber-attack-on-dwp-was-ai-enabled-burnham-says",
+            "why": "The Prime Minister said the attack used AI tools, and ordered a review of cyber defences."
+          },
+          {
+            "node": "Online accounts and services",
+            "str": "a",
+            "type": "YOU",
+            "why": "Phone & tech is one of your anchors."
+          }
+        ],
+        "sec": "head",
+        "short": "DWP cyber attack",
+        "source": "ITV News",
+        "url": "https://www.itv.com/news/2026-11-30/cyber-attack-on-dwp-was-ai-enabled-burnham-says"
+      },
+      {
+        "anchor": "tech",
+        "category": "Politics",
+        "ed": "uk",
+        "headline": "Backlash grows over reports the £180 licence fee could be charged to Netflix and Prime Video users",
+        "id": "licence-fee-streaming-backlash",
+        "place": "Westminster",
+        "route": [
+          {
+            "node": "The story: a licence fee for streaming",
+            "source": "ITV News",
+            "str": "s",
+            "type": "MONEY",
+            "url": "https://www.itv.com/news/2026-12-06/backlash-continues-over-proposal-to-extend-bbc-licence-fee-to-streaming-users",
+            "why": "Ministers are reported to be weighing a charge on people who only watch streaming services."
+          },
+          {
+            "node": "Streaming at home",
+            "str": "a",
+            "type": "YOU",
+            "why": "Phone & tech is one of your anchors."
+          }
+        ],
+        "sec": "head",
+        "short": "Licence fee",
+        "source": "ITV News",
+        "url": "https://www.itv.com/news/2026-12-06/backlash-continues-over-proposal-to-extend-bbc-licence-fee-to-streaming-users"
+      },
+      {
+        "anchor": "pension",
+        "category": "Economy",
+        "ed": "uk",
+        "headline": "Retired teachers report missing pensions after Tata took over the two-million-member scheme",
+        "id": "teachers-pensions-tcs",
+        "place": "England and Wales",
+        "route": [
+          {
+            "node": "The story: Teachers’ Pensions trouble",
+            "source": "Schools Week",
+            "str": "s",
+            "type": "MONEY",
+            "url": "https://schoolsweek.co.uk/pressure-mounts-on-powell-to-intervene-in-teachers-pensions-fiasco/",
+            "why": "Some retired teachers say payments stopped after Tata took over running the scheme from Capita."
+          },
+          {
+            "node": "Outsourced pension administration",
+            "str": "l",
+            "type": "MONEY",
+            "why": "Many large pension schemes pay outside firms to run payments and records."
+          },
+          {
+            "node": "Pension schemes",
+            "str": "a",
+            "type": "YOU",
+            "why": "Your pension is one of your anchors."
+          }
+        ],
+        "sec": "bub",
+        "short": "Teachers’ Pensions",
+        "source": "Schools Week",
+        "url": "https://schoolsweek.co.uk/pressure-mounts-on-powell-to-intervene-in-teachers-pensions-fiasco/"
+      },
+      {
+        "anchor": "tech",
+        "category": "Culture",
+        "ed": "uk",
+        "headline": "AI-written freedom-of-information requests are piling up on Shetland's council, and it isn't alone",
+        "id": "shetland-ai-foi-requests",
+        "place": "Lerwick, Shetland",
+        "route": [
+          {
+            "node": "The story: AI-written requests in Shetland",
+            "source": "Shetland News",
+            "str": "s",
+            "type": "TECH",
+            "url": "https://www.shetnews.co.uk/2026/11/30/generated-foi-requests-becoming-issue/",
+            "why": "The council says more and more of the requests reaching it are drafted with AI tools."
+          },
+          {
+            "node": "AI chatbots",
+            "str": "l",
+            "type": "TECH",
+            "why": "The same chatbots are a tap away on most phones and laptops."
+          },
+          {
+            "node": "Apps on your phone",
+            "str": "a",
+            "type": "YOU",
+            "why": "Phone & tech is one of your anchors."
+          }
+        ],
+        "sec": "margin",
+        "short": "Shetland FOIs",
+        "source": "Shetland News",
+        "url": "https://www.shetnews.co.uk/2026/11/30/generated-foi-requests-becoming-issue/"
+      }
+    ]
+  },
   "generatedAt": "2026-12-06T22:09:38Z",
   "headlines": [
     {

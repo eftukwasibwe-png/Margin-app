@@ -322,6 +322,89 @@ body{padding-bottom:calc(72px + env(safe-area-inset-bottom))}
 .ukTag{display:inline-block;color:#fff;border-radius:999px;padding:3px 10px;font-size:12px;font-weight:700;margin-right:6px}
 .ukEmpty{padding:28px 6px;color:var(--soft)}.ukEmpty h2{color:var(--ink);font-size:26px;margin-bottom:6px}
 @media(min-width:1000px){.ukBig{height:420px;width:236px}}
+/* ---------- Degrees page ---------- */
+.degv .dgBan{position:relative;overflow:hidden;background:var(--navy);color:#fff;border-radius:18px;padding:16px 18px 16px}
+.dgBan .bg{position:absolute;right:-26px;top:-24px;width:170px;height:170px;opacity:.16}
+.dgBan .kick{position:relative;font-weight:800;font-size:13px;letter-spacing:.08em;opacity:.85}
+.dgBan h1{position:relative;font:700 46px/1.05 Newsreader,Georgia,serif;margin:10px 0 4px;letter-spacing:-.01em}
+.dgBan p{position:relative;margin:0;font-size:14.5px;opacity:.88}
+.dgSw{position:relative;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px;margin-top:14px;background:rgba(255,255,255,.12);border-radius:999px;padding:4px}
+.dgSw button{min-height:42px;border:0;border-radius:999px;background:transparent;color:#fff;font:800 14px "Public Sans",sans-serif;display:flex;align-items:center;justify-content:center;gap:7px}
+.dgSw button[aria-pressed=true]{background:#fff;color:#0b1a4f}
+.dgSw button[aria-pressed=true]::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--red)}
+.dgCard{background:var(--paper);border:1.5px solid var(--line);border-radius:16px;box-shadow:0 4px 14px -10px rgba(10,20,70,.35);padding:16px;margin-top:14px}
+.dgCard>.mh{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+.dgCard h2,.dgH{font:700 23px/1.12 Newsreader,Georgia,serif;margin:0}
+.dgCard .mh span,.dgSub{font-size:13px;font-weight:600;color:var(--soft)}
+.dgNet{display:block;width:100%;max-width:460px;height:auto;margin:6px auto 0;font-family:"Public Sans",sans-serif;overflow:visible}
+.dgNet .ring{fill:none;stroke:var(--ink);stroke-opacity:.13;stroke-dasharray:1 4}
+.dgNet .e{stroke:var(--ink);stroke-opacity:.32;stroke-width:1}
+.dgNet .n{fill:var(--ink)}
+.dgNet .lab{font-size:10px;font-weight:800;letter-spacing:.06em;fill:var(--soft)}
+.dgNet .rl{font-size:10px;font-weight:700;fill:var(--soft);paint-order:stroke;stroke:var(--paper);stroke-width:4px}
+.dgNet .halo{fill:var(--ink);fill-opacity:.08;stroke:var(--ink);stroke-width:1.2}
+.dgNet .hit{fill:#fff;fill-opacity:0;cursor:pointer}
+.dgNet .hit:focus{outline:none}
+.dgChips{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.dgChips button{min-height:36px;padding:0 12px;border-radius:999px;border:1.5px solid var(--line);background:var(--chip);color:var(--ink);font:700 13px "Public Sans",sans-serif;display:flex;align-items:center;gap:6px}
+.dgChips button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.dgChips button[aria-pressed=true] i{box-shadow:0 0 0 2px var(--bg)}
+.dgCard>.mh span{white-space:nowrap}
+.dgChips i,.dgLeg i{display:inline-block;width:8px;height:8px;border-radius:50%;flex:none}
+.dgLeg{display:flex;gap:6px 14px;justify-content:center;flex-wrap:wrap;margin-top:12px;font-size:12px;font-weight:700;color:var(--soft)}
+.dgLeg span{display:flex;align-items:center;gap:6px}
+.dgLeg .dk{width:9px;height:9px;background:var(--ink)}
+.dgHead{display:flex;gap:12px;justify-content:space-between;align-items:flex-start}
+.dgTag{display:inline-block;color:#fff;border-radius:999px;padding:2px 9px;font-size:11px;font-weight:800;letter-spacing:.04em;margin-right:8px}
+.dgM{font-size:12.5px;font-weight:600;color:var(--soft)}
+.dgHead h3{font:700 20px/1.15 Newsreader,Georgia,serif;margin:7px 0 0}
+.dgBadge{flex:none;text-align:center;color:#fff;border-radius:12px;padding:6px 10px 7px;min-width:66px}
+.dgBadge b{display:block;font:700 28px/1 Newsreader,Georgia,serif}
+.dgBadge small{display:block;font-size:9.5px;font-weight:800;letter-spacing:.06em;margin-top:2px;line-height:1.25}
+.dgThr{list-style:none;margin:16px 0 0;padding:0}
+.dgThr li{display:grid;grid-template-columns:30px minmax(0,1fr);column-gap:12px}
+.dgThr .rail{display:flex;flex-direction:column;align-items:center}
+.dgThr .num{flex:none;width:30px;height:30px;border-radius:50%;border:2.5px solid;display:flex;align-items:center;justify-content:center;font:800 12px/1 "Public Sans",sans-serif;background:var(--paper)}
+.dgThr .ln{flex:1;width:0;border-left-width:2.5px;margin-top:3px}
+.dgThr .tx{padding:5px 0 14px}
+.dgThr h4{font:700 17px/1.2 Newsreader,Georgia,serif;margin:0}
+.dgThr .ty{display:flex;align-items:center;gap:8px;margin-top:8px;font-size:12px;font-weight:700;color:var(--soft)}
+.dgThr .ty b{color:#fff;border-radius:999px;padding:2px 9px;font-size:11px;font-weight:800;letter-spacing:.04em}
+.dgThr p{margin:5px 0 0;font-size:14.5px}
+.dgThr a{font-size:12.5px;font-weight:700;color:var(--blu)}
+.dgThr .end{align-items:center}
+.dgThr .end .dot{width:30px;height:30px;border-radius:50%;background:var(--red);box-shadow:0 0 0 4px color-mix(in srgb,var(--red) 22%,transparent)}
+.dgThr .end small{display:block;font-size:11.5px;font-weight:800;letter-spacing:.06em;color:var(--red)}
+.dgThr .end h4{font-size:18px;margin-top:2px}
+.dgFar{margin:14px 0 0;padding:12px 14px;border:1.5px dashed var(--soft);border-radius:12px;font-size:14.5px}
+.dgFoot{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-top:14px;padding-top:12px;border-top:1px solid var(--line);font-size:12px;font-weight:600;color:var(--soft)}
+.dgFoot .k{display:flex;gap:14px}.dgFoot .k span{display:flex;align-items:center;gap:6px}
+.dgFoot .k i{width:20px;border-top:2.5px solid var(--soft)}.dgFoot .k i.d{border-top-style:dashed}
+.dgFoot a{font-size:13px;font-weight:700;color:var(--blu)}
+.dgGl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:8px}
+.dgTile{background:var(--paper);border:1.5px solid var(--line);border-radius:14px;padding:12px 10px;text-align:left;display:flex;flex-direction:column;gap:2px;min-height:104px;font:inherit;color:inherit}
+.dgTile small{font-size:10.5px;font-weight:800;letter-spacing:.07em;color:var(--soft)}
+.dgTile b{font:700 30px/1.05 Newsreader,Georgia,serif}
+.dgTile span{font-size:13px;font-weight:700;line-height:1.3}
+.dgTile em{font-style:normal;font-size:11.5px;color:var(--soft);font-weight:600}
+.dgMix{display:flex;gap:3px;height:14px;margin-top:12px}.dgMix i{border-radius:2px}.dgMix i:first-child{border-radius:7px 2px 2px 7px}.dgMix i:last-child{border-radius:2px 7px 7px 2px}
+.dgMixL{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:10px;font-size:12px;font-weight:700}.dgMixL span{display:flex;align-items:center;gap:5px}.dgMixL i{width:8px;height:8px;border-radius:50%}
+.dgNote{font-size:14px;margin:12px 0 0;padding-top:10px;border-top:1px solid var(--line)}
+.dgAnc{background:color-mix(in srgb,var(--blu) 13%,var(--paper));border-radius:16px;padding:14px 16px;margin-top:14px}
+.dgAnc .mh{display:flex;justify-content:space-between;align-items:baseline}
+.dgAnc .mh span{font-size:12px;font-weight:700;color:var(--blu)}
+.dgAnc p{margin:2px 0 0;font-size:13px;color:var(--soft)}
+.dgAnc .row{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.dgAnc button{min-height:36px;padding:0 13px;border-radius:999px;border:1px solid var(--line);background:var(--paper);color:var(--ink);font:600 13px "Public Sans",sans-serif}
+.dgAnc button[aria-pressed=false]{background:transparent;color:var(--soft);text-decoration:line-through;border-style:dashed}
+.dgMv{list-style:none;margin:10px 0 0;padding:0}
+.dgMv li{display:grid;grid-template-columns:44px minmax(0,1fr);gap:12px;padding:12px 0;border-top:1px solid var(--line)}
+.dgMv .day{text-align:center}.dgMv .day small{display:block;font-size:10.5px;font-weight:800;letter-spacing:.07em;color:var(--soft)}.dgMv .day b{font:700 22px/1.1 Newsreader,Georgia,serif;color:var(--red)}
+.dgMv h4{font:700 17px/1.2 Newsreader,Georgia,serif;margin:0}
+.dgMv .m{font-size:12.5px;font-weight:600;color:var(--soft);margin-top:4px}.dgMv .m b{color:var(--amber)}
+.dgArrow{display:flex;align-items:center;gap:8px}.dgArrow i{width:10px;height:10px;border-radius:50%}
+.dgEmpty{padding:26px 4px;color:var(--soft)}.dgEmpty h2{color:var(--ink);font:700 26px/1.1 Newsreader,Georgia,serif;margin:0 0 6px}
+.degv .foot{margin-top:16px}
 </style>
 </head>
 <body>
@@ -370,9 +453,11 @@ body{padding-bottom:calc(72px + env(safe-area-inset-bottom))}
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><symbol id="ukShape" viewBox="0 0 164 300"><path d="M90 255L80 261L76 261L70 256L64 256L67 254L62 251L58 251L54 254L49 251L48 247L50 244L62 238L66 235L69 229L67 227L67 218L57 221L64 212L71 207L78 206L80 206L83 208L82 204L84 203L86 207L89 207L86 206L84 201L86 195L84 194L84 190L86 188L87 182L82 184L75 174L75 171L77 165L80 162L84 160L76 160L69 165L66 165L64 163L60 166L55 163L53 168L50 163L49 159L51 159L57 145L54 139L54 134L55 133L59 132L54 129L55 126L53 130L48 134L48 129L52 124L46 130L46 135L43 148L41 150L39 149L41 141L43 136L42 136L43 124L49 109L41 116L38 115L36 111L33 110L40 106L38 105L42 99L43 96L38 90L42 87L41 86L40 83L42 77L49 77L45 72L46 67L52 67L50 63L52 58L57 60L60 58L61 60L80 56L84 56L81 65L68 75L68 78L71 79L66 86L80 82L84 83L100 82L103 85L105 89L101 95L97 106L93 112L90 116L80 120L86 119L90 122L90 124L85 125L79 130L72 128L75 130L84 132L87 130L91 130L99 133L107 143L114 167L123 173L133 184L131 187L136 198L130 195L123 195L129 196L138 206L140 211L135 218L139 221L143 216L152 217L157 219L162 225L163 231L160 241L156 245L154 245L155 248L154 250L150 249L146 252L149 253L149 256L141 259L143 258L145 261L149 262L157 262L157 267L151 271L150 274L147 274L137 279L131 277L121 279L111 275L112 277L109 279L101 280L102 283L100 284L95 282L94 284L88 280L85 280L78 283L74 294L72 294L65 290L56 292L52 296L50 299L48 300L45 298L42 299L41 297L42 295L46 294L54 286L59 278L60 273L63 271L65 267L71 266L82 266L94 251L90 255ZM65 206L67 207L67 208L62 212L59 208L59 204L63 204L65 206ZM112 2L115 5L117 5L113 21L112 20L112 12L110 12L107 9L112 8L110 4L108 3L112 0L113 0L112 2ZM84 45L89 47L88 49L79 46L80 42L84 43L84 45ZM50 146L46 145L45 141L47 139L49 139L50 146ZM39 121L30 122L33 117L30 114L31 113L34 112L39 117L39 121ZM33 133L34 140L30 142L30 137L27 139L28 136L33 133ZM36 136L35 136L34 134L37 131L36 129L40 127L36 136ZM32 64L30 69L26 71L29 72L28 73L20 81L18 79L21 76L18 74L19 72L17 71L17 69L18 68L23 69L22 65L31 60L32 64ZM33 88L33 94L41 95L36 101L35 101L35 97L30 97L28 93L24 92L23 90L24 88L26 88L25 86L29 85L29 83L31 84L33 88ZM16 83L17 84L16 87L10 85L11 84L16 83ZM15 99L13 99L12 92L14 92L15 99ZM32 185L25 186L24 182L22 181L18 176L14 184L9 183L5 181L0 174L7 170L4 167L10 165L13 158L15 156L17 158L20 154L28 152L33 153L40 164L37 169L42 169L44 173L44 175L41 172L41 176L43 177L42 180L38 180L35 186L32 185ZM117 281L114 284L108 282L112 279L117 281Z"/></symbol></defs></svg>
 <section class="ukv" id="ukView" aria-label="UK edition" hidden></section>
+<section class="ukv degv" id="degView" aria-label="Degrees" hidden></section>
 <nav class="bnav" id="bnav" aria-label="Main">
   <button type="button" data-tab="world"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.2 3 14.8 0 18M12 3c-3 3.2-3 14.8 0 18"/></svg></span>World</button>
   <button type="button" data-tab="uk"><span class="ico"><svg viewBox="0 0 164 300" style="width:13px" aria-hidden="true" fill="currentColor"><use href="#ukShape"/></svg></span>UK</button>
+  <button type="button" data-tab="deg"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M4 7l7 2 8-4M11 9l-5 9M11 9l3 7 6-3M14 16l-8 2M4 7l2 11"/><circle cx="4" cy="7" r="1.8" fill="currentColor" stroke="none"/><circle cx="11" cy="9" r="2.6" fill="#e0283f" stroke="none"/><circle cx="19" cy="5" r="1.6" fill="currentColor" stroke="none"/><circle cx="6" cy="18" r="2" fill="currentColor" stroke="none"/><circle cx="14" cy="16" r="1.6" fill="currentColor" stroke="none"/><circle cx="20" cy="13" r="1.4" fill="currentColor" stroke="none"/></svg></span>Degrees</button>
   <button type="button" data-tab="saved"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg></span>Saved</button>
   <button type="button" data-tab="eds"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 9h18M8 2v4M16 2v4"/></svg></span>Editions</button>
 </nav>
@@ -388,6 +473,7 @@ body{padding-bottom:calc(72px + env(safe-area-inset-bottom))}
   <p><b>Obscurity dots:</b> one means a few outlets picked it up; five means only the local paper had it.</p>
   <p><b>Notifications</b> (Android app): tap the bell to switch them on. The Margin then checks for news in the background and sends you the latest story from Headlines, Bubbling under and The Margin when something new arrives. Android decides how often background checks run, usually every few hours for an app you open often. Tap the bell again any time to see the latest notification now.</p>
   <p><b>UK page:</b> tap <b>UK</b> in the bar at the bottom for a British edition with the same three sections and the same rules, applied to UK stories: Headlines from the big UK outlets, Bubbling under from local and trade press, and The Margin from local papers. Filter by nation and see every story on the map.</p>
+  <p><b>Degrees:</b> tap <b>Degrees</b> in the bar at the bottom to see how far each story is from you, like six degrees of Kevin Bacon for the news. <b>To you</b> traces each story, link by link, to one of your anchors (where you live, your weekly shop, your commute and so on); <b>To the headlines</b> traces small stories to today's front page. Tap any dot on the network to see its route. Solid lines are sourced facts; dashed lines are likely, not certain. Stories with no honest route in five links stay unconnected.</p>
   <p>Real, recent, checkable. Every story links to its original source.</p>
 </section>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
@@ -725,6 +811,7 @@ function renderChrome(){
   $('#deckT').textContent = mode === 'saved' ? 'Saved postcards' : (cur && index[0]?.date !== cur.date ? fmt(cur.date, {weekday:'long', day:'numeric', month:'long'}) : "Today's postcards");
   $('#edList').innerHTML = index.map(e => `<button class="ed" type="button" data-ed="${esc(e.date)}" aria-current="${e.date === cur?.date && mode === 'edition'}"><span class="d">${esc(fmt(e.date, {weekday:'short', day:'numeric', month:'short'}))}</span><span class="l">${esc(e.lead || (e.count ? e.count + ' stories' : ''))}</span></button>`).join('') || '<p>No editions yet.</p>';
   const g = cache[index[0]?.date]?.generatedAt;
+  if (tab === 'deg') renderDeg();
   $('#ran').textContent = g ? 'Latest edition filed ' + new Date(g).toLocaleString('en-GB', {dateStyle:'medium', timeStyle:'short'}) + '. Every story links to its original source.' : '';
 }
 function render(keepPos){
@@ -788,7 +875,7 @@ function setMode(m){ mode = m; region = 'All'; sect = 'all'; history.replaceStat
 
 document.addEventListener('click', e => {
   const t = e.target.closest('button'); if (!t) return;
-  if (t.dataset.tab){ const k = t.dataset.tab; if (k === 'eds') sheet($('#edSheet')); else if (k === 'saved'){ if (tab === 'uk') setTab('world'); if (mode !== 'saved') setMode('saved'); syncNav(); } else { if (k === 'world' && mode === 'saved') setMode('edition'); setTab(k); } }
+  if (t.dataset.tab){ const k = t.dataset.tab; if (k === 'eds') sheet($('#edSheet')); else if (k === 'saved'){ if (tab !== 'world') setTab('world'); if (mode !== 'saved') setMode('saved'); syncNav(); } else { if (k === 'world' && mode === 'saved') setMode('edition'); setTab(k); } }
   else if (t.dataset.nation){ nation = t.dataset.nation; renderUK(); }
   else if (t.dataset.ushare != null){ share(ukItems[Number(t.dataset.ushare)]); }
   else if (t.dataset.region){ region = t.dataset.region; renderSections(); }
@@ -815,12 +902,12 @@ $('#nextBtn').onclick = () => go(1);
 $('#flipBtn').onclick = () => flip();
 $('#dateBtn').onclick = () => sheet($('#edSheet'));
 $('#infoBtn').onclick = () => sheet($('#aboutSheet'));
-$('#savedBtn').onclick = () => { if (tab === 'uk') setTab('world'); setMode(mode === 'saved' ? 'edition' : 'saved'); };
+$('#savedBtn').onclick = () => { if (tab !== 'world') setTab('world'); setMode(mode === 'saved' ? 'edition' : 'saved'); };
 $('#home').onclick = () => { if (index[0]) openEdition(index[0].date).then(() => { if (tab === 'uk') renderUK(); }); };
 document.addEventListener('keydown', e => {
   if (e.target.closest('input,textarea,select')) return;
   if (e.key === 'Escape' && openSheet) return sheet(null);
-  if (openSheet) return;
+  if (openSheet || tab !== 'world') return;
   if (e.key === 'ArrowRight') go(1);
   else if (e.key === 'ArrowLeft') go(-1);
   else if (e.key === ' ' && !e.target.closest('button,a')) { e.preventDefault(); flip(); }
@@ -868,7 +955,7 @@ function setupNotifications(){
 
 /* ---------- UK page ---------- */
 const NATIONS = ['All UK', 'England', 'Scotland', 'Wales', 'Northern Ireland'];
-let tab = ls.get('margin.tab', 'world') === 'uk' ? 'uk' : 'world';
+let tab = ['uk', 'deg'].includes(ls.get('margin.tab', 'world')) ? ls.get('margin.tab', 'world') : 'world';
 let ukIndex = [], ukCache = {}, ukCur = null, nation = 'All UK', ukItems = [], ukReady = false;
 let getUK = async () => null;
 const natOf = s => { const n = String(s?.nation || '').trim(); return NATIONS.includes(n) ? n : 'UK-wide'; };
@@ -881,13 +968,14 @@ function ukActs(x, i, kind){
   return `<div class="ukacts">${fromLine(x.s)}${kind === 'bub' ? folBtn(x.s) : saveBtn(k)}<button class="btn" type="button" data-ushare="${i}" aria-label="Share story">${icon.share}</button></div>`;
 }
 function syncNav(){
-  const cur3 = tab === 'uk' ? 'uk' : mode === 'saved' ? 'saved' : 'world';
+  const cur3 = tab !== 'world' ? tab : mode === 'saved' ? 'saved' : 'world';
   document.querySelectorAll('#bnav [data-tab]').forEach(b => { if (b.dataset.tab === cur3) b.setAttribute('aria-current', 'page'); else b.removeAttribute('aria-current'); });
 }
 function setTab(t){
-  tab = t === 'uk' ? 'uk' : 'world'; ls.set('margin.tab', tab);
-  $('#worldView').hidden = tab === 'uk'; $('#ukView').hidden = tab !== 'uk';
+  tab = t === 'uk' || t === 'deg' ? t : 'world'; ls.set('margin.tab', tab);
+  $('#worldView').hidden = tab !== 'world'; $('#ukView').hidden = tab !== 'uk'; $('#degView').hidden = tab !== 'deg';
   if (tab === 'uk') { history.replaceState(null, '', '#uk'); renderUK(); }
+  else if (tab === 'deg') { history.replaceState(null, '', '#degrees'); renderDeg(); }
   else if (cur) history.replaceState(null, '', mode === 'saved' ? '#saved' : '#e-' + cur.date);
   syncNav(); scrollTo({top: 0});
 }
@@ -946,12 +1034,209 @@ async function renderUK(){
   v.innerHTML = out;
 }
 
+
+/* ---------- Degrees page: how far each story is from you, and from the headlines ---------- */
+const DT = {SUPPLY:'#0f766e', MONEY:'#6d28d9', TECH:'#475569', PEOPLE:'#be185d', LAW:'#1d4ed8', CLIMATE:'#15803d', YOU:'#c81e33'};
+const DTN = {SUPPLY:'Supply', MONEY:'Money', TECH:'Tech', PEOPLE:'People', LAW:'Law', CLIMATE:'Climate', YOU:'You'};
+const DSEC = {head: {t:'HEADLINE', c:'var(--red)', r:7}, bub: {t:'BUBBLING UNDER', c:'var(--amber)', r:6.2}, margin: {t:'THE MARGIN', c:'var(--blu)', r:5.4}};
+const DSTR = {s: 'Sourced fact', l: 'Likely, not certain', a: 'From your anchors'};
+const DEG_ROOM = 2;
+let degMode = ls.get('margin.deg.mode', 'you') === 'front' ? 'front' : 'you';
+let degSel = {you: null, front: null}, degHidden = ls.get('margin.deg.hidden', []), degSeq = 0, degEd = null;
+if (!Array.isArray(degHidden)) degHidden = [];
+const dgType = t => DT[t] ? t : 'TECH';
+const dgSec = s => DSEC[s] ? s : 'margin';
+const dgRoute = x => (Array.isArray(x?.route) ? x.route : []).filter(h => h && h.node).slice(0, 5);
+const dgClip = (t, n) => { t = String(t || ''); return t.length > n ? t.slice(0, n - 1).trimEnd() + '…' : t; };
+const DC = 170, DHUB = 20, DSTP = 22.8, DRr = d => DHUB + d * DSTP;
+const DP = (r, a) => { const t = a * Math.PI / 180; return [+(DC + r * Math.cos(t)).toFixed(1), +(DC + r * Math.sin(t)).toFixed(1)]; };
+const DICON = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M4 7l7 2 8-4M11 9l-5 9M11 9l3 7 6-3M14 16l-8 2M4 7l2 11"/><circle cx="4" cy="7" r="1.8" fill="currentColor" stroke="none"/><circle cx="11" cy="9" r="2.6" fill="#e0283f" stroke="none"/><circle cx="19" cy="5" r="1.6" fill="currentColor" stroke="none"/><circle cx="6" cy="18" r="2" fill="currentColor" stroke="none"/><circle cx="14" cy="16" r="1.6" fill="currentColor" stroke="none"/><circle cx="20" cy="13" r="1.4" fill="currentColor" stroke="none"/></svg>`;
+
+async function degEdition(){
+  if (cur?.degrees) return cur;
+  for (const e of index.slice(0, 4)) { const x = await getEdition(e.date); if (x?.degrees) return x; }
+  return null;
+}
+// One mode's data, laid out as sectors (anchors or headlines) with stories at their degree.
+function degModel(D){
+  if (degMode === 'you'){
+    const anchors = (Array.isArray(D.anchors) ? D.anchors : []).filter(a => a && a.id);
+    const vis = anchors.filter(a => !degHidden.includes(a.id));
+    const stories = (Array.isArray(D.you) ? D.you : []).filter(x => x && x.headline && dgRoute(x).length && vis.some(a => a.id === x.anchor));
+    return {anchors, sectors: vis.filter(a => stories.some(x => x.anchor === a.id)).map(a => ({id: a.id, label: a.label, end: a.end || a.label})), stories, far: []};
+  }
+  const F = D.front || {};
+  const hubs = (Array.isArray(F.hubs) ? F.hubs : []).filter(h => h && h.id);
+  const stories = (Array.isArray(F.stories) ? F.stories : []).filter(x => x && x.headline && dgRoute(x).length && hubs.some(h => h.id === x.hub));
+  const far = (Array.isArray(F.far) ? F.far : []).filter(x => x && x.headline).map(x => ({...x, far: true}));
+  return {anchors: [], sectors: hubs.map(h => ({id: h.id, label: h.short || h.headline, end: h.headline, ed: h.ed})), stories, far};
+}
+function degLayout(M){
+  const nS = M.sectors.length, n = nS + (M.far.length ? 1 : 0) || 1, slice = 360 / n;
+  const sa = M.sectors.map((s, i) => -90 + i * slice);
+  const pos = new Map();
+  M.sectors.forEach((s, i) => {
+    const list = M.stories.filter(x => x.anchor === s.id || x.hub === s.id), k = list.length;
+    const step = Math.min(17, slice * 0.72 / Math.max(1, k - 1));
+    list.forEach((x, j) => {
+      const a = sa[i] + (k === 1 ? slice * 0.12 : (j - (k - 1) / 2) * step), d = dgRoute(x).length;
+      const pts = [[DC, DC], DP(DHUB, sa[i])];
+      for (let q = 1; q <= d; q++) pts.push(DP(DRr(q), sa[i] + (a - sa[i]) * q / d));
+      pos.set(x, pts);
+    });
+  });
+  if (M.far.length){
+    const fa = -90 + nS * slice, k = M.far.length, step = Math.min(20, slice * 0.7 / Math.max(1, k - 1));
+    M.far.forEach((x, j) => pos.set(x, [DP(DRr(4.6), fa + (j - (k - 1) / 2) * step)]));
+  }
+  const labels = M.sectors.map((s, i) => ({t: s.label, a: sa[i]}));
+  if (M.far.length) labels.push({t: 'No route', a: -90 + nS * slice});
+  return {pos, sa, labels};
+}
+function degSVG(M, L, sel){
+  const idOf = x => x.id || x.headline;
+  const lab = ({t, a}) => { const [x, y] = DP(150, a), cs = Math.cos(a * Math.PI / 180), sn = Math.sin(a * Math.PI / 180); return `<text class="lab" x="${x}" y="${(y + 4 + (Math.abs(cs) <= 0.3 ? sn * 6 : 0)).toFixed(1)}" text-anchor="${cs > 0.3 ? 'start' : cs < -0.3 ? 'end' : 'middle'}">${esc(dgClip(t, 16).toUpperCase())}</text>`; };
+  let edges = '', nodes = '', segs = '', mids = '', dots = '', hits = '';
+  for (const x of M.stories){
+    const p = L.pos.get(x); if (!p) continue;
+    for (let i = 0; i < p.length - 1; i++) edges += `<line class="e" x1="${p[i][0]}" y1="${p[i][1]}" x2="${p[i + 1][0]}" y2="${p[i + 1][1]}"/>`;
+    for (const q of p.slice(2, -1)) nodes += `<circle class="n" cx="${q[0]}" cy="${q[1]}" r="2.6"/>`;
+  }
+  if (sel && !sel.far){
+    const p = L.pos.get(sel), R = dgRoute(sel), d = R.length;
+    if (p) p.slice(0, -1).forEach((q, i) => {
+      let c = degMode === 'you' ? DT.YOU : 'var(--red)', dash = '';
+      if (i > 0){ const h = R[d - i]; c = DT[dgType(h.type)]; if (h.str !== 's') dash = ' stroke-dasharray="5 4"'; }
+      segs += `<line x1="${q[0]}" y1="${q[1]}" x2="${p[i + 1][0]}" y2="${p[i + 1][1]}" stroke="${c}" stroke-width="2.6" stroke-linecap="round"${dash}/>`;
+    });
+    if (p) for (let k = 1; k < d; k++){ const q = p[1 + k]; mids += `<circle cx="${q[0]}" cy="${q[1]}" r="4.4" fill="var(--paper)" stroke="${DT[dgType(R[d - k].type)]}" stroke-width="2.4"/>`; }
+  }
+  for (const x of [...M.stories, ...M.far]){
+    const p = L.pos.get(x); if (!p) continue; const e = p[p.length - 1], on = x === sel, sc = DSEC[dgSec(x.sec)];
+    dots += x.far ? `<circle cx="${e[0]}" cy="${e[1]}" r="5.4" fill="var(--paper)" stroke="var(--soft)" stroke-width="2" stroke-dasharray="2 2"/>`
+      : `<circle cx="${e[0]}" cy="${e[1]}" r="${sc.r + (on ? 1.5 : 0)}" fill="var(--ink)" stroke="${sc.c}" stroke-width="2.2"/>`;
+    hits += `<circle class="hit" cx="${e[0]}" cy="${e[1]}" r="17" data-dsel="${esc(idOf(x))}"><title>${esc(x.headline)}</title></circle>`;
+  }
+  const sp = sel && L.pos.get(sel), se = sp && sp[sp.length - 1];
+  const hubs = L.sa.map(a => { const q = DP(DHUB, a); return `<circle class="n" cx="${q[0]}" cy="${q[1]}" r="3.6"/>`; }).join('');
+  const rings = [1, 2, 3, 4, 5].map(d => `<circle class="ring" cx="170" cy="170" r="${DRr(d)}"/>`).join('');
+  const ga = L.sa.length > 1 ? (L.sa[0] + L.sa[1]) / 2 : L.sa.length ? L.sa[0] + 180 : 45;
+  const rl = [1, 2, 3, 4, 5].map(d => { const q = DP(DRr(d), ga); return `<text class="rl" x="${q[0]}" y="${(q[1] + 3.5).toFixed(1)}" text-anchor="middle">${d}°</text>`; }).join('');
+  const centre = degMode === 'you' ? `<text x="170" y="174" text-anchor="middle" fill="#fff" style="font-size:10.5px;font-weight:800">YOU</text>`
+    : `<text x="170" y="168" text-anchor="middle" fill="#fff" style="font-size:8.5px;font-weight:800">FRONT</text><text x="170" y="177.5" text-anchor="middle" fill="#fff" style="font-size:8.5px;font-weight:800">PAGE</text>`;
+  return `<svg class="dgNet" viewBox="-62 -6 464 352" role="img" aria-label="Network of today's stories around ${degMode === 'you' ? 'you' : 'the front page'}, on rings by how many links away they are. Use the buttons below to pick a story.">
+    ${rings}${edges}${segs}${nodes}${hubs}${mids}${se ? `<circle class="halo" cx="${se[0]}" cy="${se[1]}" r="14"/>` : ''}${dots}${L.labels.map(lab).join('')}${rl}
+    <circle cx="170" cy="170" r="17" fill="var(--red)" stroke="color-mix(in srgb,var(--red) 22%,var(--paper))" stroke-width="4"/>${centre}${hits}</svg>`;
+}
+function degThread(sel, M){
+  const R = dgRoute(sel), d = R.length, sc = DSEC[dgSec(sel.sec)];
+  const sector = M.sectors.find(s => s.id === (degMode === 'you' ? sel.anchor : sel.hub));
+  const li = R.map((h, i) => {
+    const n = d - i, c = DT[dgType(h.type)], u = safeUrl(h.url);
+    const ring = i === 0 ? sc.c : c, bg = i === 0 ? sc.c : 'var(--paper)', fg = i === 0 ? '#fff' : c;
+    return `<li><div class="rail"><span class="num" style="border-color:${ring};background:${bg};color:${fg}">${n}°</span><span class="ln" style="border-left:2.5px ${h.str === 's' ? 'solid' : 'dashed'} ${c}"></span></div>
+      <div class="tx"><h4>${esc(h.node)}</h4><div class="ty"><b style="background:${c}">${esc((DTN[dgType(h.type)] || '').toUpperCase())}</b>${esc(DSTR[h.str] || DSTR.l)}</div>
+      <p>${esc(h.why || '')}${u ? ` <a href="${esc(u)}" target="_blank" rel="noopener">${esc(h.source || 'Source')} ›</a>` : ''}</p></div></li>`;
+  }).join('');
+  const end = degMode === 'you' ? `<small>YOU</small><h4>${esc(sector?.end || 'You')}</h4>`
+    : `<small>${sector?.ed === 'uk' ? 'UK HEADLINE' : "TODAY'S HEADLINE"}</small><h4>${esc(sector?.end || '')}</h4>`;
+  return `<ol class="dgThr" aria-label="Route, link by link">${li}<li class="end"><span class="dot"></span><div>${end}</div></li></ol>`;
+}
+function degExtras(D, M){
+  if (degMode === 'front'){
+    const mv = (Array.isArray(D.moved) ? D.moved : []).filter(x => x && x.headline).slice(0, 4);
+    const cr = D.callRate && Number(D.callRate.rated) > 0 ? D.callRate : null;
+    return `<section class="dgCard" aria-label="Moved up this week"><div class="dgArrow"><i style="background:var(--amber)"></i><svg width="18" height="10" viewBox="0 0 18 10" aria-hidden="true"><path d="M1 5h14M11 1l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><i style="background:var(--red)"></i></div>
+      <h2 style="margin-top:6px">Moved up this week</h2><p class="dgSub" style="margin:3px 0 0">Bubbling stories that reached the front page. Their routes stay on the story.</p>
+      ${mv.length ? `<ol class="dgMv">${mv.map(x => { const dd = x.date ? new Date(x.date + 'T12:00:00Z') : null, days = x.flagged && x.date ? Math.round((new Date(x.date) - new Date(x.flagged)) / 864e5) : null; return `<li><div class="day"><small>${dd ? esc(fmt(x.date, {weekday: 'short'}).toUpperCase()) : ''}</small><b>${dd ? dd.getUTCDate() : ''}</b></div><div><h4>${esc(x.headline)}</h4><div class="m">${x.bigScore != null ? `<b>Rated ${esc(x.bigScore)}/5</b> · ` : ''}${days != null ? `Moved up in ${days} day${days === 1 ? '' : 's'}` : ''}${x.ed === 'uk' ? ' · UK' : ''}</div></div></li>`; }).join('')}</ol>`
+        : `<p class="dgNote">Nothing has moved up yet this week. When a bubbling story reaches the front page, it appears here.</p>`}
+      ${cr ? `<p class="dgNote">Our call this week: <b>${esc(cr.made)} of the ${esc(cr.rated)}</b> stories we rated 3/5 or higher made it.</p>` : ''}</section>`;
+  }
+  const S = M.stories; if (!S.length && !M.anchors.length) return '';
+  const byD = [...S].sort((a, b) => dgRoute(a).length - dgRoute(b).length);
+  const near = byD[0], far = byD[byD.length - 1];
+  const cnt = {}; S.forEach(x => { cnt[x.anchor] = (cnt[x.anchor] || 0) + 1; });
+  const topA = Object.entries(cnt).sort((a, b) => b[1] - a[1])[0], anc = id => M.anchors.find(a => a.id === id);
+  const tile = (x, k, col, sub) => x ? `<button type="button" class="dgTile" data-dsel="${esc(x.id || x.headline)}"><small>${k}</small><b style="color:${col}">${dgRoute(x).length}°</b><span>${esc(dgClip(x.short || x.headline, 26))}</span><em>${esc(sub)}</em></button>` : '';
+  let out = '';
+  if (S.length) out += `<section aria-label="Today at a glance" style="margin-top:18px"><h2 class="dgH" style="font-size:21px;margin:0 2px">Today at a glance</h2><div class="dgGl">
+    ${tile(near, 'CLOSEST', 'var(--red)', 'via ' + (anc(near.anchor)?.label || 'an anchor').toLowerCase())}
+    ${far !== near ? tile(far, 'FURTHEST', 'var(--blu)', 'still reaches you') : ''}
+    ${topA ? `<div class="dgTile"><small>BUSIEST ANCHOR</small><b style="color:${DT.YOU}">${topA[1]}</b><span>${esc(anc(topA[0])?.label || '')}</span><em>route${topA[1] === 1 ? ' ends' : 's end'} here</em></div>` : ''}</div></section>`;
+  const W = D.week && D.week.counts ? D.week : null;
+  const counts = W ? W.counts : (() => { const c = {}; S.forEach(x => dgRoute(x).forEach(h => { const t = dgType(h.type); if (t !== 'YOU') c[t] = (c[t] || 0) + 1; })); return c; })();
+  const parts = Object.entries(counts).filter(([t, n]) => DT[t] && t !== 'YOU' && Number(n) > 0).sort((a, b) => b[1] - a[1]);
+  const total = parts.reduce((s, [, n]) => s + Number(n), 0);
+  if (total) out += `<section class="dgCard" aria-label="How the world reached you"><h2>${W ? 'How the world reached you this week' : 'How the world reached you today'}</h2>
+    <p class="dgSub" style="margin:3px 0 0">${total} link${total === 1 ? '' : 's'} ${W ? (Number(W.days) > 0 && Number(W.days) < 7 ? `in the ${Number(W.days)} day${Number(W.days) === 1 ? '' : 's'} so far` : 'in the last 7 days') : 'in today\'s routes'}, mostly through ${esc(DTN[parts[0][0]].toLowerCase())}</p>
+    <div class="dgMix" role="img" aria-label="${esc(parts.map(([t, n]) => DTN[t] + ' ' + n).join(', '))}">${parts.map(([t, n]) => `<i style="flex:${Number(n)};background:${DT[t]}"></i>`).join('')}</div>
+    <div class="dgMixL">${parts.map(([t, n]) => `<span><i style="background:${DT[t]}"></i>${esc(DTN[t])} ${esc(n)}</span>`).join('')}</div>
+    ${W && (W.prevTop || W.topAnchor) ? `<p class="dgNote">${W.prevTop && DTN[W.prevTop] ? `The week before it was mostly <b>${esc(DTN[W.prevTop].toLowerCase())}</b>. ` : ''}${W.topAnchor && anc(W.topAnchor) ? `Your ${esc(anc(W.topAnchor).label.toLowerCase())} caught the most routes.` : ''}</p>` : ''}</section>`;
+  if (M.anchors.length) out += `<section class="dgAnc" aria-label="Your anchors"><div class="mh"><h2 class="dgH" style="font-size:19px">Your anchors</h2><span>Kept on this device</span></div>
+    <p>Every route in this view ends at one of these. Tap one to hide or show its routes.</p>
+    <div class="row">${M.anchors.map(a => `<button type="button" data-danc="${esc(a.id)}" aria-pressed="${!degHidden.includes(a.id)}">${esc(a.label)}</button>`).join('')}</div></section>`;
+  return out;
+}
+async function renderDeg(){
+  if (tab !== 'deg') return;
+  const v = $('#degView'), seq = ++degSeq;
+  const e = await degEdition();
+  if (seq !== degSeq) return;
+  degEd = e;
+  const ban = sub => `<header class="dgBan"><svg class="bg" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width=".7" aria-hidden="true"><path d="M4 7l7 2 8-4M11 9l-5 9M11 9l3 7 6-3M14 16l-8 2M4 7l2 11"/><g fill="#fff" stroke="none"><circle cx="4" cy="7" r="1.4"/><circle cx="11" cy="9" r="1.9"/><circle cx="19" cy="5" r="1.2"/><circle cx="6" cy="18" r="1.5"/><circle cx="14" cy="16" r="1.2"/><circle cx="20" cy="13" r="1"/></g></svg>
+    <div class="kick">THE MARGIN · DEGREES</div><h1>Degrees</h1><p>${sub}</p>
+    <div class="dgSw" role="group" aria-label="Measure from"><button type="button" data-dmode="you" aria-pressed="${degMode === 'you'}">To you</button><button type="button" data-dmode="front" aria-pressed="${degMode === 'front'}">To the headlines</button></div></header>`;
+  if (!e){
+    v.innerHTML = ban('How today\'s stories reach you') + `<div class="dgEmpty"><h2>${index.length ? 'The routes are being worked out' : 'Fetching the edition…'}</h2>${index.length ? 'The editor traces how each story reaches you a little after every edition. Check back shortly.' : ''}</div>`;
+    return;
+  }
+  const D = e.degrees, M = degModel(D), L = degLayout(M);
+  const all = [...M.stories, ...M.far], idOf = x => x.id || x.headline;
+  let sel = all.find(x => idOf(x) === degSel[degMode]);
+  if (!sel){ sel = [...M.stories].sort((a, b) => dgRoute(a).length - dgRoute(b).length)[0] || M.far[0] || null; degSel[degMode] = sel ? idOf(sel) : null; }
+  const latest = index[0]?.date === e.date, day = fmt(e.date, {weekday: 'long', day: 'numeric', month: 'long'});
+  const sub = degMode === 'you' ? `${esc(day)}${latest ? '' : ' edition'} · ${M.stories.length} stor${M.stories.length === 1 ? 'y' : 'ies'} within 5 links of you`
+    : `${esc(day)}${latest ? '' : ' edition'} · ${M.stories.length} reach the headlines${M.far.length ? `, ${M.far.length} don't` : ''}`;
+  let out = ban(sub);
+  if (!all.length){
+    out += `<div class="dgEmpty"><h2>${degMode === 'you' ? 'No routes to show' : 'No routes yet'}</h2>${degMode === 'you' && M.anchors.length && degHidden.length ? 'You have hidden every anchor that has a route today. Switch one back on below.' : 'Nothing in this edition connects yet. Check back after the next update.'}</div>`;
+    if (degMode === 'you') out += degExtras(D, M);
+    v.innerHTML = out; return;
+  }
+  const chips = [...M.stories].sort((a, b) => dgRoute(a).length - dgRoute(b).length).concat(M.far);
+  out += `<section class="dgCard" aria-label="Today's network"><div class="mh"><h2>${degMode === 'you' ? 'Today, around you' : 'Today, around the front page'}</h2><span>Tap a dot</span></div>
+    ${degSVG(M, L, sel)}
+    <div class="dgChips" role="group" aria-label="Stories, closest first">${chips.map(x => `<button type="button" data-dsel="${esc(idOf(x))}" aria-pressed="${x === sel}"><i style="background:${x.far ? 'var(--soft)' : DSEC[dgSec(x.sec)].c}"></i>${x.far ? '—' : dgRoute(x).length + '°'} ${esc(dgClip(x.short || x.headline, 22))}</button>`).join('')}</div>
+    <div class="dgLeg"><span><i class="dk" style="box-shadow:0 0 0 2px var(--red)"></i>Headline</span><span><i class="dk" style="box-shadow:0 0 0 2px var(--amber)"></i>Bubbling</span><span><i class="dk" style="box-shadow:0 0 0 2px var(--blu)"></i>Margin</span>${M.far.length ? '<span><i style="border:2px dashed var(--soft)"></i>No honest route</span>' : '<span><i class="dk" style="width:5px;height:5px"></i>Link in a route</span>'}</div></section>`;
+  if (sel){
+    const sc = DSEC[dgSec(sel.sec)], d = sel.far ? 0 : dgRoute(sel).length, u = safeUrl(sel.url);
+    out += `<section class="dgCard" aria-label="Selected route"><div class="dgHead"><div><div class="dgM"><span class="dgTag" style="background:${sc.c};${sel.sec === 'margin' ? 'color:var(--paper)' : ''}">${sc.t}</span>${esc([sel.category, sel.place].filter(Boolean).join(' · '))}${sel.ed === 'uk' ? ' · UK edition' : ''}</div><h3>${esc(sel.headline)}</h3></div>
+      <div class="dgBadge" style="background:${sel.far ? 'var(--soft)' : degMode === 'you' ? 'var(--navy)' : 'var(--red)'}"><b>${sel.far ? '—' : d + '°'}</b><small>${sel.far ? 'NO<br>ROUTE' : degMode === 'you' ? 'FROM YOU' : 'TO THE<br>HEADLINES'}</small></div></div>
+      ${sel.far ? `<p class="dgFar">No honest route in five links. Nothing connects it to today's headlines, which is what makes it a Margin story.</p>` : degThread(sel, M)}
+      <div class="dgFoot"><div class="k"><span><i></i>Sourced</span><span><i class="d"></i>Likely</span></div>${u ? `<a href="${esc(u)}" target="_blank" rel="noopener">Read the story ›</a>` : ''}</div></section>`;
+    // The panels below only appear when the route is short (2 links or fewer), so there is room for them.
+    if (sel.far || d <= DEG_ROOM) out += degExtras(D, M);
+  }
+  const g = D.generatedAt ? new Date(D.generatedAt) : null;
+  out += `<p class="foot">${g && !isNaN(g) ? 'Routes worked out ' + esc(g.toLocaleString('en-GB', {weekday: 'short', hour: '2-digit', minute: '2-digit'})) + '. ' : ''}Every link is checked against a source. Solid lines are sourced facts; dashed lines are likely, not certain.</p>`;
+  v.innerHTML = out;
+}
+$('#degView').addEventListener('click', e => {
+  const t = e.target.closest('[data-dsel],[data-dmode],[data-danc]'); if (!t) return;
+  if (t.dataset.dmode){ degMode = t.dataset.dmode === 'front' ? 'front' : 'you'; ls.set('margin.deg.mode', degMode); renderDeg(); }
+  else if (t.dataset.danc){ const id = t.dataset.danc; degHidden = degHidden.includes(id) ? degHidden.filter(x => x !== id) : [...degHidden, id]; ls.set('margin.deg.hidden', degHidden); degSel.you = null; renderDeg(); }
+  else if (t.dataset.dsel){
+    degSel[degMode] = t.dataset.dsel; const card = t.classList.contains('dgTile') || t.classList.contains('hit') || t.closest('.dgChips');
+    renderDeg().then(() => { if (card && t.classList.contains('dgTile')) $('#degView .dgCard[aria-label="Today\'s network"]')?.scrollIntoView({behavior: reduce ? 'auto' : 'smooth', block: 'start'}); });
+  }
+});
+
 /* ---------- data: claude.ai database or JSON files ---------- */
 let getEdition = async () => null;
 async function openEdition(date){
   const e = await getEdition(date); if (!e) { toast("Couldn't load that edition"); return false; }
   cur = e; mode = 'edition'; region = 'All'; sect = 'all'; showAllHeads = false;
-  history.replaceState(null, '', tab === 'uk' ? '#uk' : '#e-' + date); render('restore'); scrollTo({top: 0}); if (tab === 'uk') renderUK();
+  history.replaceState(null, '', tab === 'uk' ? '#uk' : tab === 'deg' ? '#degrees' : '#e-' + date); render('restore'); scrollTo({top: 0}); if (tab === 'uk') renderUK();
   return true;
 }
 async function startFromHash(){
@@ -1009,7 +1294,7 @@ if (inClaude){
       const j = await getJSON('editions/index.json');
       const list = (Array.isArray(j.editions) ? j.editions : []).filter(e => /^\d{4}-\d{2}-\d{2}$/.test(e?.date)).sort((a,b) => b.date.localeCompare(a.date));
       const newer = index[0] && list[0] && list[0].date !== index[0].date;
-      const sig = e => e ? [e.updated, e.count, e.bubbling, e.headlines].join('|') : '';
+      const sig = e => e ? [e.updated, e.count, e.bubbling, e.headlines, e.degrees].join('|') : '';
       const was = cur && index.find(e => e.date === cur.date);
       index = list;
       if (!index.length){ msg('No edition yet', "The agent hasn't filed its first edition. Check back after breakfast."); return; }
@@ -1042,7 +1327,7 @@ if (inClaude){
   if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
   setupNotifications();
 }
-setTab(location.hash === '#uk' ? 'uk' : tab);
+setTab(location.hash === '#uk' ? 'uk' : location.hash === '#degrees' ? 'deg' : tab);
 }
 </script>
 </body>
