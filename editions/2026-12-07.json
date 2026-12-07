@@ -762,17 +762,19 @@
       }
     ]
   },
-  "generatedAt": "2026-12-07T06:41:44Z",
+  "generatedAt": "2026-12-07T10:14:55Z",
   "headlines": [
     {
       "category": "Conflict",
       "country": "Saudi Arabia",
       "coveredBy": [
         "Al Jazeera",
-        "Reuters"
+        "Reuters",
+        "Guardian",
+        "BBC"
       ],
       "date": "2026-12-06",
-      "headline": "Houthi drone hits Riyadh's Faisaliah Tower as Iran says five tankers are ablaze in Hormuz",
+      "headline": "Houthi drone hits Riyadh's Faisaliah Tower as tanker attacks spread around the Strait of Hormuz",
       "id": "riyadh-faisaliah-hormuz-tankers",
       "lat": 24.69,
       "lon": 46.69,
@@ -780,14 +782,15 @@
       "place": "Riyadh",
       "region": "Middle East",
       "source": "Al Jazeera",
-      "summary": "A Houthi drone struck Riyadh's Faisaliah Tower on Sunday, causing limited damage and no reported injuries, after Saudi strikes on Sanaa the day before. In the Strait of Hormuz, UKMTO reported a tanker hit by an unknown projectile while at anchor, and Iran's Revolutionary Guards claimed two more tanker fires a day after saying five had been struck.",
+      "summary": "A Houthi drone struck Riyadh's Faisaliah Tower on Sunday, causing limited damage and no reported injuries, in retaliation for Saudi strikes on Sanaa the day before. Near Hormuz, UKMTO said a projectile hit a tanker 13 nautical miles east of Khor Fakkan, Iran's Revolutionary Guards said another tanker exploded on a mine, and CENTCOM said an F-16 lost on Friday was probably downed by another US aircraft.",
       "url": "https://www.aljazeera.com/news/2026/12/6/houthi-drone-strikes-iconic-riyadh-tower"
     },
     {
       "category": "Politics",
       "country": "Israel",
       "coveredBy": [
-        "Al Jazeera"
+        "Al Jazeera",
+        "Bloomberg"
       ],
       "date": "2026-12-06",
       "headline": "Eisenkot forms an 'emergency' minority government to oust Netanyahu, with a confidence vote due within a week",
@@ -803,10 +806,29 @@
     },
     {
       "category": "Conflict",
+      "country": "Pakistan",
+      "coveredBy": [
+        "Reuters"
+      ],
+      "date": "2026-12-05",
+      "headline": "Separatist assault on Pakistan's Reko Diq mine kills eight, including three foreigners; Barrick halts work",
+      "id": "pakistan-reko-diq-attack",
+      "lat": 29.11,
+      "lon": 62.05,
+      "missed": "The attack hit a project Barrick had already slowed in March, when it extended its review to mid-2027 over worsening security.",
+      "place": "Reko Diq, Balochistan",
+      "region": "Asia",
+      "source": "Reuters",
+      "summary": "Baloch separatists stormed Barrick Mining's Reko Diq copper-gold project in south-western Pakistan, killing eight people, among them an Australian and two South Africans, and taking dozens hostage. A military operation ended the roughly 24-hour standoff, killing all seven attackers and one soldier, and Barrick has suspended all operations at the site.",
+      "url": "https://www.thestar.com.my/news/world/2026/12/05/militants-attack-barrick039s-reko-diq-project-in-pakistan-take-hostages"
+    },
+    {
+      "category": "Conflict",
       "country": "Palestine",
       "coveredBy": [
         "Reuters",
-        "AFP"
+        "AFP",
+        "BBC"
       ],
       "date": "2026-12-06",
       "headline": "Israel kills Nafez Sbeih, head of Hamas's armed wing, in a Gaza City strike that also killed two children",
@@ -836,7 +858,7 @@
       "place": "Beirut",
       "region": "Middle East",
       "source": "Al Jazeera",
-      "summary": "Protests erupted after the cabinet sent a case over an alleged Hezbollah explosives shipment to the top security court; supporters blocked roads including the airport route and clashed with the army. The prime minister says more than 80 soldiers and security personnel have been hurt.",
+      "summary": "Protests erupted after the cabinet sent a case over an alleged Hezbollah explosives shipment to the top security court; supporters blocked roads including the airport route and clashed with the army. Prime Minister Nawaf Salam now says more than 111 soldiers and police have been hurt in four days of protests and has warned that the state will act against violence.",
       "url": "https://www.aljazeera.com/news/2026/12/6/lebanons-aoun-urges-calm-after-days-of-pro-hezbollah-protests"
     },
     {
@@ -860,21 +882,22 @@
     },
     {
       "category": "Politics",
-      "country": "Brazil",
+      "country": "The Gambia",
       "coveredBy": [
-        "Al Jazeera"
+        "Al Jazeera",
+        "AP"
       ],
       "date": "2026-12-06",
-      "headline": "Brazil's Supreme Court majority backs a law that could cut Bolsonaro's 27-year coup sentence",
-      "id": "brazil-dosimetry-law-bolsonaro",
-      "lat": -15.79,
-      "lon": -47.88,
-      "missed": "The decisive sixth vote came from Flávio Dino, a Lula appointee, who said the law is riddled with flaws and may be revisited.",
-      "place": "Brasília",
-      "region": "Americas",
+      "headline": "Gambia's Adama Barrow wins a third term with about 39% of the vote, ahead of Ousainou Darboe",
+      "id": "gambia-barrow-third-term",
+      "lat": 13.45,
+      "lon": -16.58,
+      "missed": "Spanish authorities say more than 29,000 people, mostly from The Gambia and Senegal, have reached the Canary Islands this year, a measure of the youth frustration behind the vote.",
+      "place": "Banjul",
+      "region": "Africa",
       "source": "Al Jazeera",
-      "summary": "Six of ten justices have voted to uphold the 'Dosimetry Law', which stops sentences for lesser crimes against democracy being stacked on a main conviction; the rest must vote by 15 December. Reductions would be decided case by case, and the law also touches at least 227 January 8 convictions.",
-      "url": "https://www.aljazeera.com/news/2026/12/6/brazil-supreme-court-backs-law-that-could-slash-bolsonaros-prison-sentence"
+      "summary": "Electoral commission results on Sunday gave the incumbent about 39% against 34% for the United Democratic Party's Ousainou Darboe, after Saturday's vote cast with marbles dropped into drums. Barrow had pledged a two-term limit, but his attempts to rewrite the 1997 constitution failed in parliament in 2020 and 2025.",
+      "url": "https://www.aljazeera.com/news/2026/12/6/the-gambias-incumbent-barrow-re-elected-for-third-presidential-term"
     },
     {
       "category": "Climate",
@@ -894,25 +917,6 @@
       "source": "Al Jazeera",
       "summary": "A landslide buried a family home in Nuevo Israel, Santo Domingo de los Tsáchilas province, on Saturday night, killing five children, while at least three people died when a stream burst its banks in San Vicente, Manabí. Severe weather has killed 45 people in Ecuador since 29 August, and authorities link El Niño to more than 2,500 floods, landslides and other incidents.",
       "url": "https://www.aljazeera.com/news/2026/12/6/five-children-killed-as-landslide-buries-family-home-in-ecuador"
-    },
-    {
-      "category": "Politics",
-      "country": "The Gambia",
-      "coveredBy": [
-        "Al Jazeera",
-        "AP"
-      ],
-      "date": "2026-12-06",
-      "headline": "Gambia's Adama Barrow wins a third term with about 39% of the vote, ahead of Ousainou Darboe",
-      "id": "gambia-barrow-third-term",
-      "lat": 13.45,
-      "lon": -16.58,
-      "missed": "Spanish authorities say more than 29,000 people, mostly from The Gambia and Senegal, have reached the Canary Islands this year, a measure of the youth frustration behind the vote.",
-      "place": "Banjul",
-      "region": "Africa",
-      "source": "Al Jazeera",
-      "summary": "Electoral commission results on Sunday gave the incumbent about 39% against 34% for the United Democratic Party's Ousainou Darboe, after Saturday's vote cast with marbles dropped into drums. Barrow had pledged a two-term limit, but his attempts to rewrite the 1997 constitution failed in parliament in 2020 and 2025.",
-      "url": "https://www.aljazeera.com/news/2026/12/6/the-gambias-incumbent-barrow-re-elected-for-third-presidential-term"
     }
   ],
   "note": "Sea air closes the Cook Islands' last cinema, a Greek goddess turns up on the Temple Mount and AI hands a minister a moustache. On the watchlist, Fiji counts down to power rationing from 14 December.",
