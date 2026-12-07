@@ -1400,16 +1400,20 @@ function renderAnchors(){
   const b = $('#ancBody');
   if (!saveAnchors){
     const A = shownAnchors();
-    b.innerHTML = `<h3 id="ancT">Your anchors</h3><p>Your anchors and their details are kept privately in the claude.ai version of The Margin, where the Degrees editor reads them. This app shows their names only, so nothing personal sits in the public edition files.</p>
+    b.innerHTML = `<h3 id="ancT">Your anchors</h3><p>Edit your anchors right here: connect this phone once with your GitHub token and your anchors passphrase. Your anchors are encrypted on the phone before they're saved, so the public repo only ever holds scrambled text.</p>
       ${A.length ? `<div class="ancList">${A.map(a => `<div class="ancItem"><div><b>${esc(a.label)}</b></div></div>`).join('')}</div>` : ''}
-      <a class="primary" style="display:flex;align-items:center;justify-content:center;text-decoration:none" href="${WEB_APP}" target="_blank" rel="noopener">Edit anchors in Claude ›</a>`;
+      <div class="lbl">CONNECT THIS PHONE</div>
+      <label class="fld">GitHub token (margin-app, Contents: read and write)<input id="vTok" type="password" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="github_pat_…"></label>
+      <label class="fld">Anchors passphrase<input id="vPass" type="password" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="xxxxx-xxxxx-xxxxx-xxxxx-xxxxx"></label>
+      <button type="button" class="primary" data-vconn="1">Connect and edit anchors</button>
+      <a class="ghostb" style="display:flex;align-items:center;justify-content:center;text-decoration:none" href="${WEB_APP}" target="_blank" rel="noopener">Or edit them in Claude ›</a>`;
     return;
   }
   const A = baseAnchors();
   if (!ancEdit){
     b.innerHTML = `<h3 id="ancT">Your anchors</h3><p>The parts of your life news can actually reach. You choose them, and stories only link to what's here. The editor picks up changes at its next update, within 6 hours.</p>
       <div class="ancList">${A.map(a => `<div class="ancItem"><div><b>${esc(a.label)}</b><small>${esc([ANC_KINDS.find(k => k[0] === a.kind)?.[1], a.details].filter(Boolean).join(' · '))}</small>${a.cares?.length ? `<small>Cares about: ${esc(a.cares.join(', '))}</small>` : ''}</div><div class="acts"><button type="button" data-aedit="${esc(a.id)}">Edit</button><button type="button" data-adel="${esc(a.id)}" aria-label="Remove ${esc(a.label)}">✕</button></div></div>`).join('') || '<p>No anchors yet. Add the things you care about: your phone, your savings, your commute, a trip you\'re planning.</p>'}</div>
-      ${A.length < 12 ? `<button type="button" class="primary" data-aadd="1">+ Add an anchor</button>` : ''}<p style="margin-top:10px;font-size:13px">${A.length} of 12 anchors · kept privately in your claude.ai account</p>`;
+      ${A.length < 12 ? `<button type="button" class="primary" data-aadd="1">+ Add an anchor</button>` : ''}<p style="margin-top:10px;font-size:13px">${A.length} of 12 anchors · ${inClaude ? 'kept privately in your claude.ai account' : 'saved encrypted, so only you and the Degrees editor can read them'}</p>${inClaude ? '' : `<button type="button" class="ghostb" data-vdisc="1">Disconnect this phone</button>`}`;
     return;
   }
   const E = ancEdit;
@@ -1426,10 +1430,19 @@ function renderAnchors(){
 const slug = t => String(t || '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 30) || 'anchor';
 function grabForm(){ if (!ancEdit) return; ancEdit.label = $('#aLabel')?.value ?? ancEdit.label; ancEdit.details = $('#aDetails')?.value ?? ancEdit.details; ancEdit.cares = $('#aCares')?.value ?? ancEdit.cares; }
 $('#ancSheet').addEventListener('click', e => {
-  const t = e.target.closest('button'); if (!t || !saveAnchors) return;
+  const t = e.target.closest('button'); if (!t) return;
+  if (t.dataset.vconn){
+    const tok = $('#vTok')?.value.trim(), pass = $('#vPass')?.value.trim();
+    if (!tok || !pass){ toast('Enter your token and passphrase'); return; }
+    t.disabled = true; t.textContent = 'Connecting…';
+    vaultConnect(tok, pass).then(() => { toast('Connected: edit away'); renderAnchors(); }).catch(err => { toast(typeof err === 'string' ? err : "Couldn't reach GitHub. Check your connection"); t.disabled = false; t.textContent = 'Connect and edit anchors'; });
+    return;
+  }
+  if (t.dataset.vdisc){ vaultDisconnect(); toast('This phone is disconnected'); renderAnchors(); return; }
+  if (!saveAnchors) return;
   if (t.dataset.aadd){ ancEdit = {id: '', kind: 'own', label: '', details: '', cares: '', reach: 3}; renderAnchors(); }
   else if (t.dataset.aedit){ const a = baseAnchors().find(x => x.id === t.dataset.aedit); if (a){ ancEdit = {...a, cares: (a.cares || []).join(', ')}; renderAnchors(); } }
-  else if (t.dataset.adel){ const items = baseAnchors().filter(x => x.id !== t.dataset.adel); saveAnchors(items).then(() => { toast('Anchor removed'); renderAnchors(); }); }
+  else if (t.dataset.adel){ const items = baseAnchors().filter(x => x.id !== t.dataset.adel); saveAnchors(items).then(ok => { if (ok === false) return; toast('Anchor removed'); renderAnchors(); }); }
   else if (t.dataset.akind){ grabForm(); ancEdit.kind = t.dataset.akind; renderAnchors(); }
   else if (t.dataset.areach){ grabForm(); ancEdit.reach = Number(t.dataset.areach); renderAnchors(); }
   else if (t.dataset.aback){ ancEdit = null; renderAnchors(); }
@@ -1438,9 +1451,85 @@ $('#ancSheet').addEventListener('click', e => {
     const items = baseAnchors(); let id = E.id || slug(label); if (!E.id) while (items.some(x => x.id === id)) id += '-2';
     const a = {id, kind: E.kind, label: label.slice(0, 40), details: String(E.details || '').trim().slice(0, 90), cares: String(E.cares || '').split(',').map(x => x.trim()).filter(Boolean).slice(0, 8), reach: Math.max(1, Math.min(3, Number(E.reach) || 3))};
     const next = E.id ? items.map(x => x.id === E.id ? a : x) : [...items, a];
-    saveAnchors(next.slice(0, 12)).then(() => { toast('Saved. The editor picks it up at its next update'); ancEdit = null; renderAnchors(); });
+    saveAnchors(next.slice(0, 12)).then(ok => { if (ok === false) return; toast('Saved. The editor picks it up at its next update'); ancEdit = null; renderAnchors(); });
   }
 });
+
+/* ---------- anchors on this phone: an encrypted vault (vault/anchors.json) in the app's public repo ----------
+   You connect the phone once with a GitHub token (margin-app only, Contents: read and write) and the anchors passphrase.
+   Anchors are encrypted here (AES-256-GCM, key from PBKDF2-SHA256) before they leave the phone; the Degrees editor
+   decrypts them with tools/vault.mjs. The token and passphrase stay in this phone's storage. */
+const VAULT = {api: 'https://api.github.com/repos/eftukwasibwe-png/margin-app', path: 'vault/anchors.json', branch: 'main', iter: 310000};
+let vaultCfg = ls.get('margin.vault', null), vaultSha = null, vaultKey = null, vaultSalt = null, vaultIter = VAULT.iter;
+const b64e = u8 => { let s = ''; for (let i = 0; i < u8.length; i += 0x8000) s += String.fromCharCode(...u8.subarray(i, i + 0x8000)); return btoa(s); };
+const b64d = s => Uint8Array.from(atob(String(s).replace(/\s/g, '')), c => c.charCodeAt(0));
+const gh = (p, o = {}) => fetch(VAULT.api + p, {...o, cache: 'no-store', headers: {Accept: 'application/vnd.github+json', Authorization: 'Bearer ' + vaultCfg.token, 'X-GitHub-Api-Version': '2022-11-28', ...(o.body ? {'Content-Type': 'application/json'} : {})}});
+async function vaultDerive(salt, iter){
+  const base = await crypto.subtle.importKey('raw', new TextEncoder().encode(vaultCfg.pass.normalize('NFC')), 'PBKDF2', false, ['deriveKey']);
+  return crypto.subtle.deriveKey({name: 'PBKDF2', hash: 'SHA-256', salt, iterations: iter}, base, {name: 'AES-GCM', length: 256}, false, ['encrypt', 'decrypt']);
+}
+async function vaultOpen(v){
+  if (v?.v !== 1 || v.alg !== 'AES-256-GCM') throw new Error('format');
+  const iter = v.iter || VAULT.iter;
+  if (!vaultKey || vaultSalt !== v.salt || vaultIter !== iter){ vaultKey = await vaultDerive(b64d(v.salt), iter); vaultSalt = v.salt; vaultIter = iter; }
+  const doc = JSON.parse(new TextDecoder().decode(await crypto.subtle.decrypt({name: 'AES-GCM', iv: b64d(v.iv)}, vaultKey, b64d(v.ct))));
+  return {items: Array.isArray(doc.items) ? doc.items : [], updatedAt: doc.updatedAt || v.updatedAt || null};
+}
+async function vaultSeal(doc){
+  if (!vaultKey){ const s = crypto.getRandomValues(new Uint8Array(16)); vaultSalt = b64e(s); vaultIter = VAULT.iter; vaultKey = await vaultDerive(s, vaultIter); }
+  const iv = crypto.getRandomValues(new Uint8Array(12));
+  const ct = new Uint8Array(await crypto.subtle.encrypt({name: 'AES-GCM', iv}, vaultKey, new TextEncoder().encode(JSON.stringify(doc))));
+  return {v: 1, alg: 'AES-256-GCM', kdf: 'PBKDF2-SHA256', iter: vaultIter, salt: vaultSalt, iv: b64e(iv), ct: b64e(ct), updatedAt: doc.updatedAt};
+}
+async function vaultFetch(){
+  const r = await gh('/contents/' + VAULT.path + '?ref=' + VAULT.branch);
+  if (r.status === 404) return {v: null, sha: null};
+  if (r.status === 401) throw new Error('token');
+  if (!r.ok) throw new Error('net');
+  const j = await r.json();
+  return {v: JSON.parse(new TextDecoder().decode(b64d(j.content))), sha: j.sha};
+}
+async function vaultWrite(items){
+  const doc = {items, updatedAt: new Date().toISOString()}, v = await vaultSeal(doc);
+  const content = b64e(new TextEncoder().encode(JSON.stringify(v, null, 2) + '\n'));
+  const put = () => gh('/contents/' + VAULT.path, {method: 'PUT', body: JSON.stringify({message: 'Anchors updated from the app', content, branch: VAULT.branch, ...(vaultSha ? {sha: vaultSha} : {})})});
+  let r = await put();
+  // Someone else (the Degrees editor, or another device) changed the file: take its latest version id and save over it.
+  if (r.status === 409 || r.status === 422){ vaultSha = (await vaultFetch()).sha; r = await put(); }
+  if (r.status === 401 || r.status === 403 || r.status === 404) throw new Error('token');
+  if (!r.ok) throw new Error('net');
+  vaultSha = (await r.json())?.content?.sha || null;
+  ls.set('margin.vault.cache', v); ancDoc = doc;
+}
+function vaultEnable(){
+  saveAnchors = items => vaultWrite(items).then(() => { if (tab === 'deg') renderDeg(); return true; })
+    .catch(err => { toast(err?.message === 'token' ? "GitHub refused the token: it may have expired or can't write to margin-app" : "Couldn't save your anchors. Check your connection"); return false; });
+}
+async function vaultConnect(token, pass){
+  vaultCfg = {token, pass}; vaultKey = null; vaultSalt = null;
+  let f;
+  try { f = await vaultFetch(); } catch (err) { vaultCfg = null; throw err?.message === 'token' ? 'GitHub refused that token' : "Couldn't reach GitHub. Check your connection"; }
+  if (f.v){ try { ancDoc = await vaultOpen(f.v); } catch { vaultCfg = null; vaultKey = null; throw 'That passphrase doesn\'t open your anchors'; } ls.set('margin.vault.cache', f.v); }
+  else ancDoc = {items: []};
+  vaultSha = f.sha; ls.set('margin.vault', vaultCfg); vaultEnable();
+  if (tab === 'deg') renderDeg();
+}
+function vaultDisconnect(){
+  vaultCfg = null; vaultKey = null; vaultSalt = null; vaultSha = null; saveAnchors = null; ancDoc = null;
+  try { localStorage.removeItem('margin.vault'); localStorage.removeItem('margin.vault.cache'); } catch {}
+  if (tab === 'deg') renderDeg();
+}
+// On this phone: open the last copy straight away (works offline), then check GitHub for a newer one.
+async function vaultStart(){
+  if (!vaultCfg?.token || !vaultCfg?.pass) return;
+  vaultEnable();
+  const cached = ls.get('margin.vault.cache', null);
+  if (cached) { try { ancDoc = await vaultOpen(cached); if (tab === 'deg') renderDeg(); } catch {} }
+  try {
+    const f = await vaultFetch(); vaultSha = f.sha;
+    if (f.v && (!cached || f.v.ct !== cached.ct)){ ancDoc = await vaultOpen(f.v); ls.set('margin.vault.cache', f.v); if (openSheet === $('#ancSheet')) renderAnchors(); if (tab === 'deg') renderDeg(); }
+  } catch (err) { if (err?.message === 'token') toast('Your anchors token has stopped working: reconnect in Your anchors'); }
+}
 $('#degView').addEventListener('click', e => {
   const t = e.target.closest('[data-dsel],[data-danc],[data-dfb],[data-amanage]'); if (!t) return;
   if (t.dataset.amanage){ openAnchors(t.dataset.amanage === 'add' && !!saveAnchors); }
@@ -1510,7 +1599,7 @@ if (inClaude){
       ref.onSnapshot(d => { saved = (d.exists && d.data()?.items && typeof d.data().items === 'object') ? d.data().items : {}; if (mode === 'saved') render(true); else if (cur) { document.querySelectorAll('[data-save]').forEach(b => syncSaveButtons(b.dataset.save)); } }, () => {});
       // Your anchors, your personal routes and your answers on routes: private to your account.
       const col = db.collection('data/users/' + uid), aRef = col.doc('anchors'), fRef = col.doc('feedback');
-      saveAnchors = items => aRef.set({items, updatedAt: new Date().toISOString()}).then(() => { ancDoc = {items}; if (tab === 'deg') renderDeg(); }).catch(() => toast("Couldn't save your anchors"));
+      saveAnchors = items => aRef.set({items, updatedAt: new Date().toISOString()}).then(() => { ancDoc = {items}; if (tab === 'deg') renderDeg(); }).catch(() => { toast("Couldn't save your anchors"); return false; });
       aRef.onSnapshot(d => { ancDoc = d.exists && Array.isArray(d.data()?.items) ? d.data() : {items: []}; if (openSheet === $('#ancSheet')) renderAnchors(); if (tab === 'deg') renderDeg(); }, () => {});
       col.doc('degrees').onSnapshot(d => { degPriv = d.exists ? d.data() : null; if (tab === 'deg') renderDeg(); }, () => {});
       fRef.onSnapshot(d => { if (d.exists && d.data()?.items && typeof d.data().items === 'object') fbDoc = d.data().items; }, () => {});
@@ -1564,6 +1653,7 @@ if (inClaude){
   document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') refresh(true); });
   if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
   setupNotifications();
+  vaultStart();
 }
 setTab(location.hash === '#uk' || location.hash === '#country' ? 'uk' : location.hash === '#degrees' ? 'deg' : tab);
 }

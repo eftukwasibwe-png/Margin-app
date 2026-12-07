@@ -16,9 +16,19 @@ editions/YYYY-MM-DD.json  one file per day's edition
 editions/uk/index.json  list of UK editions, newest first
 editions/uk/YYYY-MM-DD.json  one file per day's UK edition (same format, plus "nation" on every item)
 editions/ug/, editions/ke/, editions/za/  Uganda, Kenya and South Africa editions (same format; "nation" holds the region or province), updated once a day
+vault/anchors.json     your Degrees anchors, encrypted (written by the app, read by the Degrees editor)
+tools/vault.mjs        encrypts and decrypts the anchors vault
 ```
 
 The second tab in the bottom bar is the reader's own country (UK, Uganda, Kenya or South Africa), chosen in the app and stored on the device, with an optional second country. Degrees anchors are kept privately in the claude.ai version; the public edition files hold anchor names and general impacts only.
+
+### Editing anchors in the Android app
+
+Anchors can also be edited in the installed app (Degrees → Your anchors → Manage). The app encrypts them on the phone and saves the result to `vault/anchors.json` in this repo, so the public repo only ever holds scrambled text:
+
+- **Encryption:** AES-256-GCM with a key derived from the anchors passphrase (PBKDF2-SHA256, 310,000 rounds). The file shows only its format and `updatedAt` in clear text.
+- **Connecting a phone:** one-off, with a GitHub fine-grained personal access token (repository: `margin-app` only; permission: Contents, read and write) and the anchors passphrase. Both stay in that phone's storage; **Disconnect this phone** removes them.
+- **The Degrees editor:** decrypts the vault with `tools/vault.mjs` (passphrase from the `MARGIN_VAULT_KEY` environment variable) and uses whichever copy, the vault or the claude.ai one, was edited most recently, then brings the other copy up to date.
 
 The daily agent writes `editions/<date>.json` and adds an entry to `editions/index.json`. The app picks up new editions whenever you open it or tap **Refresh**.
 
