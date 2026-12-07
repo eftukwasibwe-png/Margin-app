@@ -689,7 +689,7 @@
       }
     ]
   },
-  "generatedAt": "2026-12-07T02:14:45Z",
+  "generatedAt": "2026-12-07T06:09:58Z",
   "headlines": [
     {
       "category": "Conflict",
@@ -717,7 +717,7 @@
         "Al Jazeera"
       ],
       "date": "2026-12-06",
-      "headline": "Eisenkot says he has formed a minority government to oust Netanyahu, with a Knesset vote due within days",
+      "headline": "Eisenkot forms an 'emergency' minority government to oust Netanyahu, with a confidence vote due within a week",
       "id": "israel-eisenkot-minority-government",
       "lat": 31.78,
       "lon": 35.22,
@@ -725,8 +725,8 @@
       "place": "Jerusalem",
       "region": "Middle East",
       "source": "Al Jazeera",
-      "summary": "With under three hours left on his mandate, Gadi Eisenkot told President Isaac Herzog on Sunday that he had formed a government, though his bloc holds only 47 of the Knesset's 120 seats. He will lean on outside support from Ra'am and possibly the Joint List, 19 seats between them, after talks with United Torah Judaism broke down over ultra-Orthodox military service.",
-      "url": "https://www.aljazeera.com/news/2026/12/6/israeli-ultra-orthodox-leaders-discuss-eisenkots-coalition-proposal"
+      "summary": "Just before his Sunday-night deadline, Gadi Eisenkot told President Isaac Herzog he had formed an emergency government, and he now has a week to win a Knesset confidence vote. He has 46 confirmed backers in the 120-seat chamber and will rely on outside support from Ra'am and possibly the Joint List, which Bezalel Smotrich attacked as leaning on 'Israel's enemies'.",
+      "url": "https://www.aljazeera.com/news/2026/12/6/eisenkot-secures-agreement-to-form-government-in-israel"
     },
     {
       "category": "Conflict",
@@ -748,25 +748,6 @@
       "url": "https://www.spokesman.com/stories/2026/dec/06/israeli-military-kills-chief-of-hamas-armed-wing-i/"
     },
     {
-      "category": "Health",
-      "country": "Democratic Republic of the Congo",
-      "coveredBy": [
-        "Al Jazeera",
-        "AP"
-      ],
-      "date": "2026-12-06",
-      "headline": "WHO warns violence could make Congo's 12,000-case Ebola outbreak 'nearly impossible' to contain",
-      "id": "drc-ebola-violence-warning",
-      "lat": -1.68,
-      "lon": 29.23,
-      "missed": "Two drivers for a firm transporting WHO's Ebola supplies were killed in an armed attack, and 31 WHO staff were pulled back from seven health zones in Ituri.",
-      "place": "North Kivu",
-      "region": "Africa",
-      "source": "Al Jazeera",
-      "summary": "Tedros Adhanom Ghebreyesus said armed conflict is accelerating the Bundibugyo Ebola outbreak, which has passed 12,200 cases and 6,000 deaths, the country's worst. More than 95% of new cases are in North Kivu, where fresh clashes have displaced about 74,000 people.",
-      "url": "https://www.aljazeera.com/news/2026/12/6/who-warns-violence-in-drc-making-it-nearly-impossible-to-contain-ebola"
-    },
-    {
       "category": "Politics",
       "country": "Lebanon",
       "coveredBy": [
@@ -784,6 +765,25 @@
       "source": "Al Jazeera",
       "summary": "Protests erupted after the cabinet sent a case over an alleged Hezbollah explosives shipment to the top security court; supporters blocked roads including the airport route and clashed with the army. The prime minister says more than 80 soldiers and security personnel have been hurt.",
       "url": "https://www.aljazeera.com/news/2026/12/6/lebanons-aoun-urges-calm-after-days-of-pro-hezbollah-protests"
+    },
+    {
+      "category": "Health",
+      "country": "Democratic Republic of the Congo",
+      "coveredBy": [
+        "Al Jazeera",
+        "AP"
+      ],
+      "date": "2026-12-06",
+      "headline": "WHO warns violence could make Congo's 12,000-case Ebola outbreak 'nearly impossible' to contain",
+      "id": "drc-ebola-violence-warning",
+      "lat": -1.68,
+      "lon": 29.23,
+      "missed": "Two drivers for a firm transporting WHO's Ebola supplies were killed in an armed attack, and 31 WHO staff were pulled back from seven health zones in Ituri.",
+      "place": "North Kivu",
+      "region": "Africa",
+      "source": "Al Jazeera",
+      "summary": "Tedros Adhanom Ghebreyesus said armed conflict is accelerating the Bundibugyo Ebola outbreak, which has passed 12,200 cases and 6,000 deaths, the country's worst. More than 95% of new cases are in North Kivu, where fresh clashes have displaced about 74,000 people.",
+      "url": "https://www.aljazeera.com/news/2026/12/6/who-warns-violence-in-drc-making-it-nearly-impossible-to-contain-ebola"
     },
     {
       "category": "Politics",
@@ -807,19 +807,39 @@
       "category": "Climate",
       "country": "Ecuador",
       "coveredBy": [
-        "Al Jazeera"
+        "Al Jazeera",
+        "AFP"
       ],
       "date": "2026-12-06",
-      "headline": "Weekend rains bring floods and landslides to Ecuador's coast as El Niño heads for its peak",
+      "headline": "Landslide kills five children in Ecuador as El Niño rains bring deadly floods to the coast",
       "id": "ecuador-el-nino-floods",
-      "lat": -2.19,
-      "lon": -79.89,
+      "lat": -0.25,
+      "lon": -79.17,
       "missed": "IOM figures show affected homes have risen sixfold in 45 days, to more than 38,000, with over 4,000 more people hit each day.",
-      "place": "Ecuadorian coast",
+      "place": "Santo Domingo de los Tsáchilas",
       "region": "Americas",
       "source": "Al Jazeera",
-      "summary": "Heavy rain from Friday night left at least one dead and three missing, and more than 144,000 people have been affected since a red alert in August. The WMO calls this El Niño the strongest since records began in 1950 and expects it to peak in December and January.",
-      "url": "https://www.aljazeera.com/news/2026/12/6/heavy-rains-trigger-floods-and-landslides-in-ecuador-as-el-nino-intensifies"
+      "summary": "A landslide buried a family home in Nuevo Israel, Santo Domingo de los Tsáchilas province, on Saturday night, killing five children, while at least three people died when a stream burst its banks in San Vicente, Manabí. Severe weather has killed 45 people in Ecuador since 29 August, and authorities link El Niño to more than 2,500 floods, landslides and other incidents.",
+      "url": "https://www.aljazeera.com/news/2026/12/6/five-children-killed-as-landslide-buries-family-home-in-ecuador"
+    },
+    {
+      "category": "Politics",
+      "country": "The Gambia",
+      "coveredBy": [
+        "Al Jazeera",
+        "AP"
+      ],
+      "date": "2026-12-06",
+      "headline": "Gambia's Adama Barrow wins a third term with about 39% of the vote, ahead of Ousainou Darboe",
+      "id": "gambia-barrow-third-term",
+      "lat": 13.45,
+      "lon": -16.58,
+      "missed": "Spanish authorities say more than 29,000 people, mostly from The Gambia and Senegal, have reached the Canary Islands this year, a measure of the youth frustration behind the vote.",
+      "place": "Banjul",
+      "region": "Africa",
+      "source": "Al Jazeera",
+      "summary": "Electoral commission results on Sunday gave the incumbent about 39% against 34% for the United Democratic Party's Ousainou Darboe, after Saturday's vote cast with marbles dropped into drums. Barrow had pledged a two-term limit, but his attempts to rewrite the 1997 constitution failed in parliament in 2020 and 2025.",
+      "url": "https://www.aljazeera.com/news/2026/12/6/the-gambias-incumbent-barrow-re-elected-for-third-presidential-term"
     }
   ],
   "note": "A Greek goddess turns up on the Temple Mount in Hanukkah week, AI hands a minister a moustache, and Costa Rica's lone flamingo awaits a $70,000 lagoon. New on the watchlist: southern Chile's rare-earth claims.",

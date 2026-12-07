@@ -1,64 +1,64 @@
 {
- "updated": "2026-12-07T02:34:02Z",
- "editions": [
-  {
-   "date": "2026-12-07",
-   "count": 8,
-   "bubbling": 6,
-   "headlines": 7,
-   "updated": "2026-12-07T02:14:45Z",
-   "lead": "An AI tool asked to delete a chair from a Mercosur photo gave Brazil's foreign minister a grey moustache",
-   "degrees": "2026-12-07T02:33:44Z"
-  },
-  {
-   "date": "2026-12-06",
-   "count": 7,
-   "bubbling": 6,
-   "updated": "2026-12-06T22:09:38Z",
-   "lead": "An Australian desert lizard raises its family in one burrow with a shared toilet, and dad fends off predators",
-   "headlines": 8,
-   "degrees": "2026-12-07T00:10:18Z"
-  },
-  {
-   "date": "2026-12-05",
-   "count": 24,
-   "bubbling": 5,
-   "updated": "2026-12-05T23:58:00Z",
-   "lead": "A Finnish novelist will wear a 400-year-old shipwreck, found under a hotel car park, to the president's ball",
-   "headlines": 6
-  },
-  {
-   "date": "2026-12-04",
-   "count": 23,
-   "bubbling": 3,
-   "updated": "2026-12-04T21:40:08Z",
-   "lead": "A Chilean island had 300 pairs of a tiny diving seabird in 1980. With the rabbits gone, it has 90,000"
-  },
-  {
-   "date": "2026-12-03",
-   "count": 21,
-   "bubbling": 4,
-   "updated": "2026-12-03T21:41:55Z",
-   "lead": "A deep-sea mollusc keeps bacteria in a new organelle wrapped in 20 membranes, named the 'dragon ball'"
-  },
-  {
-   "date": "2026-12-02",
-   "count": 21,
-   "bubbling": 5,
-   "updated": "2026-12-02T21:41:13Z",
-   "lead": "Tonga has banned kava-drinking circles, car washing and fireworks as an El Niño drought bites"
-  },
-  {
-   "date": "2026-12-01",
-   "count": 22,
-   "bubbling": 3,
-   "updated": "2026-12-01T21:39:45Z",
-   "lead": "For 30 years 'Lizzie' was hailed as one of the first reptiles. New scans show she had gills"
-  },
-  {
-   "date": "2026-11-30",
-   "count": 10,
-   "lead": "An entire island in Kiribati was told to pack up within 24 hours"
-  }
- ]
+  "updated": "2026-12-07T06:10:15Z",
+  "editions": [
+    {
+      "date": "2026-12-07",
+      "count": 8,
+      "bubbling": 6,
+      "headlines": 8,
+      "updated": "2026-12-07T06:09:58Z",
+      "lead": "An AI tool asked to delete a chair from a Mercosur photo gave Brazil's foreign minister a grey moustache",
+      "degrees": "2026-12-07T02:33:44Z"
+    },
+    {
+      "date": "2026-12-06",
+      "count": 7,
+      "bubbling": 6,
+      "updated": "2026-12-06T22:09:38Z",
+      "lead": "An Australian desert lizard raises its family in one burrow with a shared toilet, and dad fends off predators",
+      "headlines": 8,
+      "degrees": "2026-12-07T00:10:18Z"
+    },
+    {
+      "date": "2026-12-05",
+      "count": 24,
+      "bubbling": 5,
+      "updated": "2026-12-05T23:58:00Z",
+      "lead": "A Finnish novelist will wear a 400-year-old shipwreck, found under a hotel car park, to the president's ball",
+      "headlines": 6
+    },
+    {
+      "date": "2026-12-04",
+      "count": 23,
+      "bubbling": 3,
+      "updated": "2026-12-04T21:40:08Z",
+      "lead": "A Chilean island had 300 pairs of a tiny diving seabird in 1980. With the rabbits gone, it has 90,000"
+    },
+    {
+      "date": "2026-12-03",
+      "count": 21,
+      "bubbling": 4,
+      "updated": "2026-12-03T21:41:55Z",
+      "lead": "A deep-sea mollusc keeps bacteria in a new organelle wrapped in 20 membranes, named the 'dragon ball'"
+    },
+    {
+      "date": "2026-12-02",
+      "count": 21,
+      "bubbling": 5,
+      "updated": "2026-12-02T21:41:13Z",
+      "lead": "Tonga has banned kava-drinking circles, car washing and fireworks as an El Niño drought bites"
+    },
+    {
+      "date": "2026-12-01",
+      "count": 22,
+      "bubbling": 3,
+      "updated": "2026-12-01T21:39:45Z",
+      "lead": "For 30 years 'Lizzie' was hailed as one of the first reptiles. New scans show she had gills"
+    },
+    {
+      "date": "2026-11-30",
+      "count": 10,
+      "lead": "An entire island in Kiribati was told to pack up within 24 hours"
+    }
+  ]
 }
