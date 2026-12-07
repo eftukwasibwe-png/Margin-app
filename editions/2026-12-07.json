@@ -762,7 +762,7 @@
       }
     ]
   },
-  "generatedAt": "2026-12-07T10:14:55Z",
+  "generatedAt": "2026-12-07T14:21:08Z",
   "headlines": [
     {
       "category": "Conflict",
@@ -771,7 +771,8 @@
         "Al Jazeera",
         "Reuters",
         "Guardian",
-        "BBC"
+        "BBC",
+        "AFP"
       ],
       "date": "2026-12-06",
       "headline": "Houthi drone hits Riyadh's Faisaliah Tower as tanker attacks spread around the Strait of Hormuz",
@@ -782,7 +783,7 @@
       "place": "Riyadh",
       "region": "Middle East",
       "source": "Al Jazeera",
-      "summary": "A Houthi drone struck Riyadh's Faisaliah Tower on Sunday, causing limited damage and no reported injuries, in retaliation for Saudi strikes on Sanaa the day before. Near Hormuz, UKMTO said a projectile hit a tanker 13 nautical miles east of Khor Fakkan, Iran's Revolutionary Guards said another tanker exploded on a mine, and CENTCOM said an F-16 lost on Friday was probably downed by another US aircraft.",
+      "summary": "A Houthi drone struck Riyadh's Faisaliah Tower on Sunday, causing limited damage and no reported injuries, in retaliation for Saudi strikes on Sanaa the day before. Near Hormuz, UKMTO said a projectile hit a tanker 13 nautical miles east of Khor Fakkan, and Iran's army and Revolutionary Guards later said two tankers on routes Tehran had not approved caught fire after striking mines, though the US says it has cleared the main lanes.",
       "url": "https://www.aljazeera.com/news/2026/12/6/houthi-drone-strikes-iconic-riyadh-tower"
     },
     {
@@ -790,7 +791,8 @@
       "country": "Israel",
       "coveredBy": [
         "Al Jazeera",
-        "Bloomberg"
+        "Bloomberg",
+        "NYT"
       ],
       "date": "2026-12-06",
       "headline": "Eisenkot forms an 'emergency' minority government to oust Netanyahu, with a confidence vote due within a week",
@@ -919,7 +921,7 @@
       "url": "https://www.aljazeera.com/news/2026/12/6/five-children-killed-as-landslide-buries-family-home-in-ecuador"
     }
   ],
-  "note": "Sea air closes the Cook Islands' last cinema, a Greek goddess turns up on the Temple Mount and AI hands a minister a moustache. On the watchlist, Fiji counts down to power rationing from 14 December.",
+  "note": "A quiet midday: nothing new cleared the bar, so the day's nine stand, from AlUla's Roman-era boy to the Cook Islands' last cinema. On the watchlist, Fiji's power rationing starts in a week and the Marianas seabed sale on 16 December.",
   "stories": [
     {
       "category": "Mishaps",
