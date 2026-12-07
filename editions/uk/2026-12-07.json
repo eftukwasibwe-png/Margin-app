@@ -107,26 +107,27 @@
     }
   ],
   "date": "2026-12-07",
-  "generatedAt": "2026-12-07T02:10:00Z",
+  "generatedAt": "2026-12-07T08:01:09Z",
   "headlines": [
     {
-      "category": "Sport",
+      "category": "Politics",
       "country": "United Kingdom",
       "coveredBy": [
-        "Sky Sports",
-        "PA Media"
+        "PA Media",
+        "ITV News"
       ],
-      "date": "2026-12-06",
-      "headline": "Full 958-page ruling says Man City ran a 'disguised funding scheme' and senior figures were not truthful",
-      "id": "man-city-verdict-published",
-      "lat": 53.48,
-      "lon": -2.2,
-      "nation": "England",
-      "place": "Manchester",
+      "date": "2026-12-07",
+      "headline": "MPs vote on Burnham's EU Partnership Bill, which would end most post-Brexit food checks",
+      "id": "eu-partnership-bill-vote",
+      "lat": 51.5,
+      "lon": -0.13,
+      "missed": "The Traditional Unionist Voice has tabled its own wrecking amendment, and critics' main objection is that ministers could apply future EU rules by regulation, using 'Henry VIII' powers, without a Commons vote on each.",
+      "nation": "UK-wide",
+      "place": "Westminster",
       "region": "Europe",
-      "source": "Sky Sports",
-      "summary": "The independent commission's full decision, published on Sunday, says City inflated revenue through sham sponsorship deals from 2009 to 2018, found board member Simon Pearce repeatedly lied, and said the scheme could not have run without chairman Khaldoon Al Mubarak's approval. Sanctions wait on City's fast-tracked appeal, which must be heard by 24 December; the club calls the ruling unsafe.",
-      "url": "https://www.skysports.com/football/news/13620767/premier-league-releases-full-written-reasons-of-man-city-charges-guilty-verdict-judgement"
+      "source": "PA Media (via The Irish News)",
+      "summary": "The Commons debates and votes on Monday on the Bill implementing November's UK-EU deals, which would scrap most food and drink border checks, drop most 'Not for EU' labels and link the two emissions trading systems. Burnham says the deals could be worth up to £17bn a year by 2040; the Conservatives have tabled an amendment to block it and Reform vows to fight it.",
+      "url": "https://www.irishnews.com/news/uk/burnham-urges-all-mps-to-back-eu-deals-and-draw-line-under-drift-and-division-YIFK4DFT5NNDLOMZQGENYRMOLY/"
     },
     {
       "category": "Politics",
@@ -149,6 +150,25 @@
       "source": "ITV News",
       "summary": "Reports say ministers are weighing extending the BBC licence fee to streaming subscribers, or reviving a household levy, ahead of a charter White Paper due before Christmas; Downing Street says no decision has been made. Kemi Badenoch has branded it a \"Netflix poll tax\" and the US State Department says it would oppose measures that discriminate against American firms.",
       "url": "https://www.itv.com/news/2026-12-06/backlash-continues-over-proposal-to-extend-bbc-licence-fee-to-streaming-users"
+    },
+    {
+      "category": "Sport",
+      "country": "United Kingdom",
+      "coveredBy": [
+        "Sky Sports",
+        "PA Media"
+      ],
+      "date": "2026-12-06",
+      "headline": "Full 958-page ruling says Man City ran a 'disguised funding scheme' and senior figures were not truthful",
+      "id": "man-city-verdict-published",
+      "lat": 53.48,
+      "lon": -2.2,
+      "nation": "England",
+      "place": "Manchester",
+      "region": "Europe",
+      "source": "Sky Sports",
+      "summary": "The independent commission's full decision, published on Sunday, says City inflated revenue through sham sponsorship deals from 2009 to 2018, found board member Simon Pearce repeatedly lied, and said the scheme could not have run without chairman Khaldoon Al Mubarak's approval. Sanctions wait on City's fast-tracked appeal, which must be heard by 24 December; the club calls the ruling unsafe.",
+      "url": "https://www.skysports.com/football/news/13620767/premier-league-releases-full-written-reasons-of-man-city-charges-guilty-verdict-judgement"
     },
     {
       "category": "Politics",
@@ -191,7 +211,7 @@
       "url": "https://www.itv.com/news/2026-12-05/girl-11-among-three-dead-in-channel-crossings-in-two-days"
     }
   ],
-  "note": "Monday's first edition: Man City's full 958-page ruling leads. On the watchlist, the Islander plane maker's collapse joins teachers' pensions and Stormont's budget. The Margin is short tonight, all Scottish and Welsh, with Kirkwall's women reclaiming the Ba'.",
+  "note": "Monday morning: MPs vote today on Burnham's EU Partnership Bill, the new top story. The watchlist holds steady with no fresh movement. The Margin adds two Welsh finds, led by the Ladies of Llangollen's armchairs coming home.",
   "stories": [
     {
       "category": "Culture",
@@ -261,6 +281,40 @@
       "summary": "Thorne Island, a 2.49-acre rock at the mouth of the Milford Haven Waterway, carries a Grade II listed artillery fort built in 1852-54, one of twelve forts built to defend the naval haven. Now an off-grid five-bedroom home with a jetty, crane and helipad, it has sat on the market for more than a year; its waters have claimed several ships, including one carrying Scotch whisky in 1894.",
       "url": "https://nation.cymru/news/new-owners-wanted-for-3m-welsh-island/",
       "why": "Even with a fort, a helipad and a whisky shipwreck, a private island is a hard sell."
+    },
+    {
+      "category": "History",
+      "country": "United Kingdom",
+      "date": "2026-12-05",
+      "headline": "The Ladies of Llangollen's Gothic library armchairs are going home, 108 years after they were sold off",
+      "id": "ladies-llangollen-chairs-return",
+      "lat": 52.97,
+      "lon": -3.16,
+      "nation": "Wales",
+      "obscurity": 4,
+      "place": "Plas Newydd, Llangollen, Denbighshire",
+      "region": "Europe",
+      "source": "Nation.Cymru",
+      "summary": "A pair of mahogany armchairs made around 1790 for Eleanor Butler and Sarah Ponsonby, probably to a James Wyatt design, failed to sell at the 1832 auction after the women's deaths but went in Plas Newydd's six-day sale of 1918. Denbighshire Heritage Service bought them with a National Lottery Heritage Fund grant in September, taking them out of a London sale, and they go on show when the house reopens in spring 2027.",
+      "url": "https://nation.cymru/feature/historic-chairs-return-to-wales/",
+      "why": "Two Irish gentlewomen who scandalised and charmed Regency society by setting up home together are getting the furniture they sat in back."
+    },
+    {
+      "category": "Animals",
+      "country": "United Kingdom",
+      "date": "2026-12-07",
+      "headline": "Dormice have turned up in a Gower wood once hit by illegal felling, the first ever recorded there",
+      "id": "gower-dormice-cartersford",
+      "lat": 51.6,
+      "lon": -4.11,
+      "nation": "Wales",
+      "obscurity": 5,
+      "place": "Cartersford Nature Reserve, Gower",
+      "region": "Europe",
+      "source": "Nation.Cymru",
+      "summary": "More than 30 volunteers checked footprint tunnels every fortnight from May to October across eight Gower sites, and found hazel dormice at three new places, including Cartersford. No dormice had been recorded on the peninsula from the early 2000s until a rediscovery at Gelli Hir in 2024; the Wildlife Trust plans to widen the search across Gower in 2027.",
+      "url": "https://nation.cymru/news/rare-animal-discovered-in-welsh-nature-reserve/",
+      "why": "Dormice need well-connected woodland, so finding them in a once-damaged wood is a quiet sign that the land is healing."
     }
   ],
   "track": {
