@@ -1330,12 +1330,12 @@ function degExtras(D, M){
   const rows = M.anchors.map(a => ({a, v: by[a.id] || {cost: 0, favour: 0, watch: 0}})).map(r => ({...r, n: r.v.cost + r.v.favour + r.v.watch})).sort((p, q) => q.n - p.n);
   const max = Math.max(1, ...rows.map(r => r.n)), total = rows.reduce((s, r) => s + r.n, 0);
   if (total){
-    const top = rows[0], days = Number(W?.days);
+    const top = rows[0], days = Number(W?.days), plain = !W && !S.some(x => dgDir(x));
     out += `<section class="dgCard" aria-label="What reached your anchors"><h2>${W ? 'What reached your anchors this week' : 'What reached your anchors today'}</h2>
       <p class="dgSub" style="margin:3px 0 0">${total} route${total === 1 ? '' : 's'} ${W ? (days > 0 && days < 7 ? `in the ${days} day${days === 1 ? '' : 's'} so far` : 'in the last 7 days') : 'today'}</p>
       <div class="dgWk">${rows.map(r => `<span>${esc(r.a.label)}</span>${r.n ? `<span class="bar" role="img" aria-label="${r.v.cost} cost you, ${r.v.favour} in your favour, ${r.v.watch} to watch">${['cost', 'favour', 'watch'].filter(k => r.v[k]).map(k => `<i style="width:${(r.v[k] / max * 100).toFixed(1)}%;background:${DIR[k].c}"></i>`).join('')}</span>` : `<span class="q">Quiet</span>`}<span class="n">${r.n}</span>`).join('')}</div>
-      <div class="dgMixL"><span><i style="background:var(--cost)"></i>Costs you</span><span><i style="background:var(--fav)"></i>In your favour</span><span><i style="background:var(--watch)"></i>To watch</span></div>
-      <p class="dgNote">${W?.line ? esc(W.line) : `Your ${esc(top.a.label.toLowerCase())} caught the most: ${[['cost', 'pointing to a cost'], ['favour', 'in your favour'], ['watch', 'worth watching']].filter(([k]) => top.v[k]).map(([k, t]) => top.v[k] + ' ' + t).join(', ')}.`}</p></section>`;
+      ${plain ? '' : `<div class="dgMixL"><span><i style="background:var(--cost)"></i>Costs you</span><span><i style="background:var(--fav)"></i>In your favour</span><span><i style="background:var(--watch)"></i>To watch</span></div>`}
+      <p class="dgNote">${W?.line ? esc(W.line) : plain ? `Your ${esc(top.a.label.toLowerCase())} caught the most routes.` : `Your ${esc(top.a.label.toLowerCase())} caught the most: ${[['cost', 'pointing to a cost'], ['favour', 'in your favour'], ['watch', 'worth watching']].filter(([k]) => top.v[k]).map(([k, t]) => top.v[k] + ' ' + t).join(', ')}.`}</p></section>`;
   }
   out += `<section class="dgAnc" aria-label="Your anchors"><div class="mh"><h2 class="dgH" style="font-size:19px">Your anchors</h2><button type="button" data-amanage="1">Manage ›</button></div>
     <p>You choose these, and every route ends at one. Tap one to hide or show its routes.${ancDoc ? ' Kept privately in your account.' : ''}</p>
