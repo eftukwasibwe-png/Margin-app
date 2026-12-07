@@ -170,6 +170,525 @@
     }
   ],
   "date": "2026-12-07",
+  "degrees": {
+    "anchors": [
+      {
+        "end": "Living in London",
+        "id": "london",
+        "label": "London"
+      },
+      {
+        "end": "Your weekly shop",
+        "id": "shop",
+        "label": "Weekly shop"
+      },
+      {
+        "end": "Your energy bills",
+        "id": "energy",
+        "label": "Energy bills"
+      },
+      {
+        "end": "Your Tube commute",
+        "id": "commute",
+        "label": "Tube commute"
+      },
+      {
+        "end": "Your pension",
+        "id": "pension",
+        "label": "Pension"
+      },
+      {
+        "end": "Your phone and laptop",
+        "id": "tech",
+        "label": "Phone & tech"
+      }
+    ],
+    "basedOn": {
+      "uk": "2026-12-07T02:10:00Z",
+      "world": "2026-12-07T02:14:45Z"
+    },
+    "callRate": {
+      "made": 0,
+      "rated": 6
+    },
+    "front": {
+      "far": [
+        {
+          "category": "History",
+          "ed": "world",
+          "headline": "Sifting Temple Mount soil, a volunteer found Jerusalem's first Tyche, from just before the Maccabean revolt",
+          "id": "temple-mount-tyche-bulla",
+          "place": "Jerusalem",
+          "sec": "margin",
+          "short": "Temple Mount seal",
+          "source": "HeritageDaily",
+          "url": "https://www.heritagedaily.com/2026/12/rare-hellenistic-seal-depicting-greek-goddess-discovered-on-temple-mount/160278"
+        },
+        {
+          "category": "History",
+          "ed": "world",
+          "headline": "A Polish bog's 3,000-year-old bronze vessel has walls 0.1 mm thick and a handle lined with water birds",
+          "id": "daszewo-double-bronze-vessel",
+          "place": "Daszewo, West Pomerania",
+          "sec": "margin",
+          "short": "Bog bronze",
+          "source": "Focus.pl",
+          "url": "https://www.focus.pl/artykul/pomorze-naczynie-sprzed-3000-lat-dwie-kultury"
+        },
+        {
+          "category": "Animals",
+          "ed": "world",
+          "headline": "Taiwan's flying foxes fell to about 100 a decade ago. Now over 400 may be spreading from a volcanic islet",
+          "id": "formosan-flying-fox-rebound",
+          "place": "Turtle Island, Yilan County",
+          "sec": "margin",
+          "short": "Flying foxes",
+          "source": "Taipei Times",
+          "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/06/2003868977"
+        },
+        {
+          "category": "Animals",
+          "ed": "world",
+          "headline": "Costa Rica's only flamingo can't go back to the wild, so a rescue centre needs $70,000 to build it a lagoon",
+          "id": "costa-rica-lone-flamingo",
+          "place": "Puerto Viejo de Talamanca",
+          "sec": "margin",
+          "short": "Lone flamingo",
+          "source": "The Tico Times",
+          "url": "https://ticotimes.net/2026/12/04/costa-rica-rescued-flamingo-70000-habitat"
+        },
+        {
+          "category": "Culture",
+          "ed": "uk",
+          "headline": "Kirkwall plans its first women's Ba' in 80 years, with handmade ba's and compulsory etiquette classes",
+          "id": "kirkwall-womens-ba-returns",
+          "place": "Kirkwall, Orkney",
+          "sec": "margin",
+          "short": "Women's Ba'",
+          "source": "The Orcadian",
+          "url": "https://orcadian.co.uk/womens-ba-organiser-hails-a-new-era-for-the-game-and-shares-plans/"
+        },
+        {
+          "category": "History",
+          "ed": "uk",
+          "headline": "A possibly prehistoric wall is holding up a new road on Yell, and councillors question the cost",
+          "id": "cullivoe-road-prehistoric-wall",
+          "place": "Cullivoe, Yell, Shetland",
+          "sec": "margin",
+          "short": "Yell wall",
+          "source": "Shetland News",
+          "url": "https://www.shetnews.co.uk/2026/12/04/also-in-the-news-4-december-2026/"
+        }
+      ],
+      "hubs": [
+        {
+          "ed": "world",
+          "headline": "Houthi drone hits Riyadh's Faisaliah Tower as Iran says five tankers are ablaze in Hormuz",
+          "id": "riyadh-faisaliah-hormuz-tankers",
+          "short": "Hormuz tankers"
+        },
+        {
+          "ed": "world",
+          "headline": "Brazil's Supreme Court majority backs a law that could cut Bolsonaro's 27-year coup sentence",
+          "id": "brazil-dosimetry-law-bolsonaro",
+          "short": "Bolsonaro law"
+        },
+        {
+          "ed": "world",
+          "headline": "WHO warns violence could make Congo's 12,000-case Ebola outbreak 'nearly impossible' to contain",
+          "id": "drc-ebola-violence-warning",
+          "short": "Congo Ebola"
+        }
+      ],
+      "stories": [
+        {
+          "category": "Environment",
+          "ed": "world",
+          "headline": "Fiji will ration power across Viti Levu from 14 December as drought drains its main hydro dam",
+          "hub": "riyadh-faisaliah-hormuz-tankers",
+          "id": "fiji-monasavu-dam-critical",
+          "place": "Monasavu Dam, Viti Levu",
+          "route": [
+            {
+              "node": "The story: Fiji rations power",
+              "source": "Fiji Sun",
+              "str": "s",
+              "type": "SUPPLY",
+              "url": "https://fijisun.com.fj/news/nation/power-rationing-across-viti-levu-from-december-14",
+              "why": "With the dam low, Fiji leans harder on costly diesel and fuel-oil power stations."
+            },
+            {
+              "node": "Fiji’s diesel generators",
+              "source": "Fiji Sun",
+              "str": "s",
+              "type": "MONEY",
+              "url": "https://fijisun.com.fj/news/nation/efl-warns-fiji-could-face-power-rationing-from-june",
+              "why": "Fiji’s power company links its soaring fuel costs to the global energy crisis."
+            },
+            {
+              "node": "World oil prices",
+              "source": "AP via BNN Bloomberg",
+              "str": "s",
+              "type": "MONEY",
+              "url": "https://www.bnnbloomberg.ca/markets/oil/2026/12/02/oil-is-still-flowing-from-the-mideast-but-the-situation-is-fragile-and-vulnerable-to-escalation/",
+              "why": "Iran's attacks on Gulf tankers have helped keep oil about 30% above its pre-war price."
+            }
+          ],
+          "sec": "bub",
+          "short": "Fiji rationing",
+          "source": "Fiji Sun",
+          "url": "https://fijisun.com.fj/news/nation/power-rationing-across-viti-levu-from-december-14"
+        },
+        {
+          "category": "Mishaps",
+          "ed": "world",
+          "headline": "An AI tool asked to delete a chair from a Mercosur photo gave Brazil's foreign minister a grey moustache",
+          "hub": "brazil-dosimetry-law-bolsonaro",
+          "id": "mercosur-ai-moustache",
+          "place": "Montevideo",
+          "route": [
+            {
+              "node": "The story: an AI edit adds a moustache",
+              "source": "Congresso em Foco",
+              "str": "s",
+              "type": "PEOPLE",
+              "url": "https://www.congressoemfoco.com.br/noticia/132179/mercosul-se-desculpa-por-foto-de-ia-que-colocou-bigode-em-mauro-vieira",
+              "why": "The face given a fake moustache was that of Brazil's foreign minister, Mauro Vieira."
+            },
+            {
+              "node": "Foreign minister Mauro Vieira",
+              "source": "Reuters via The Star",
+              "str": "s",
+              "type": "PEOPLE",
+              "url": "https://www.thestar.com.my/news/world/2026/12/03/lula-likely-to-keep-vieira-as-brazil039s-foreign-minister-sources-say",
+              "why": "Vieira serves as foreign minister under President Lula."
+            },
+            {
+              "node": "President Lula's appointees",
+              "source": "Al Jazeera",
+              "str": "s",
+              "type": "LAW",
+              "url": "https://www.aljazeera.com/news/2026/12/6/brazil-supreme-court-backs-law-that-could-slash-bolsonaros-prison-sentence",
+              "why": "Flávio Dino, a Lula appointee, cast the sixth vote backing the law that could cut Bolsonaro's term."
+            }
+          ],
+          "sec": "margin",
+          "short": "AI moustache",
+          "source": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/internacional/ia-coloca-bigode-em-mauro-vieira-em-foto-do-mercosul-veja-antes-e-depois/"
+        },
+        {
+          "category": "Health",
+          "ed": "world",
+          "headline": "Nauru orders HIV tests for everyone arriving from Fiji, citing Fiji's national HIV emergency",
+          "hub": "drc-ebola-violence-warning",
+          "id": "nauru-hiv-tests-fiji",
+          "place": "Yaren",
+          "route": [
+            {
+              "node": "The story: Nauru's HIV tests at the border",
+              "source": "The Fiji Times",
+              "str": "s",
+              "type": "PEOPLE",
+              "url": "https://www.fijitimes.com.fj/naoero-imposes-mandatory-hiv-testing-on-travellers-from-fiji/",
+              "why": "WHO and UNAIDS have warned that HIV tests tied to travel are ineffective and stigmatising."
+            },
+            {
+              "node": "The World Health Organization",
+              "source": "Al Jazeera",
+              "str": "s",
+              "type": "PEOPLE",
+              "url": "https://www.aljazeera.com/news/2026/12/6/who-warns-violence-in-drc-making-it-nearly-impossible-to-contain-ebola",
+              "why": "The same agency warns violence could make Congo's Ebola outbreak nearly impossible to contain."
+            }
+          ],
+          "sec": "bub",
+          "short": "Nauru HIV tests",
+          "source": "The Fiji Times",
+          "url": "https://www.fijitimes.com.fj/naoero-imposes-mandatory-hiv-testing-on-travellers-from-fiji/"
+        }
+      ]
+    },
+    "generatedAt": "2026-12-07T02:33:44Z",
+    "moved": [],
+    "v": 1,
+    "week": {
+      "counts": {
+        "CLIMATE": 1,
+        "MONEY": 11,
+        "PEOPLE": 1,
+        "SUPPLY": 9,
+        "TECH": 9
+      },
+      "days": 2,
+      "prevTop": null,
+      "topAnchor": "tech"
+    },
+    "you": [
+      {
+        "anchor": "energy",
+        "category": "Conflict",
+        "ed": "world",
+        "headline": "Houthi drone hits Riyadh's Faisaliah Tower as Iran says five tankers are ablaze in Hormuz",
+        "id": "riyadh-faisaliah-hormuz-tankers",
+        "place": "Riyadh",
+        "route": [
+          {
+            "node": "The story: tankers ablaze in Hormuz",
+            "source": "AP via BNN Bloomberg",
+            "str": "s",
+            "type": "SUPPLY",
+            "url": "https://www.bnnbloomberg.ca/markets/oil/2026/12/02/oil-is-still-flowing-from-the-mideast-but-the-situation-is-fragile-and-vulnerable-to-escalation/",
+            "why": "Iran's attacks on Gulf tankers have helped keep oil about 30% above its pre-war price."
+          },
+          {
+            "node": "Middle East oil and gas prices",
+            "source": "Ofgem",
+            "str": "s",
+            "type": "MONEY",
+            "url": "https://www.ofgem.gov.uk/press-release/energy-price-cap-rise-26-january-2027",
+            "why": "Ofgem blames Middle East conflict raising gas prices for a 26% rise in the cap from January."
+          },
+          {
+            "node": "The January energy price cap",
+            "str": "a",
+            "type": "YOU",
+            "why": "Your energy bills are one of your anchors."
+          }
+        ],
+        "sec": "head",
+        "short": "Hormuz tankers",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/6/houthi-drone-strikes-iconic-riyadh-tower"
+      },
+      {
+        "anchor": "energy",
+        "category": "People",
+        "ed": "uk",
+        "headline": "A Pembrokeshire group is pressing hillside bracken into fuel logs, and giving some to food banks",
+        "id": "pembrokeshire-bracken-briquettes",
+        "place": "Abercych, Pembrokeshire",
+        "route": [
+          {
+            "node": "The story: bracken pressed into fuel logs",
+            "source": "Nation.Cymru",
+            "str": "s",
+            "type": "MONEY",
+            "url": "https://nation.cymru/news/bracken-turned-into-heating-fuel-for-welsh-food-banks/",
+            "why": "The logs give families facing winter heating bills a cheap source of warmth."
+          },
+          {
+            "node": "Winter heating bills",
+            "str": "a",
+            "type": "YOU",
+            "why": "Your energy bills are one of your anchors."
+          }
+        ],
+        "sec": "margin",
+        "short": "Bracken logs",
+        "source": "Nation.Cymru",
+        "url": "https://nation.cymru/news/bracken-turned-into-heating-fuel-for-welsh-food-banks/"
+      },
+      {
+        "anchor": "shop",
+        "category": "Climate",
+        "ed": "world",
+        "headline": "Weekend rains bring floods and landslides to Ecuador's coast as El Niño heads for its peak",
+        "id": "ecuador-el-nino-floods",
+        "place": "Ecuadorian coast",
+        "route": [
+          {
+            "node": "The story: El Niño floods Ecuador's coast",
+            "str": "l",
+            "type": "CLIMATE",
+            "why": "Heavy rain on the coast can damage banana farms, which cluster in Ecuador's coastal lowlands."
+          },
+          {
+            "node": "Ecuador's banana farms",
+            "source": "FreshPlaza",
+            "str": "s",
+            "type": "SUPPLY",
+            "url": "https://www.freshplaza.com/europe/article/9839371/ecuadorian-banana-growers-face-production-dip-amid-drought-and-rising-costs/",
+            "why": "Ecuador's growers ship bananas to Europe and the UK, where demand has held steady."
+          },
+          {
+            "node": "Bananas in UK shops",
+            "str": "a",
+            "type": "YOU",
+            "why": "Your weekly shop is one of your anchors."
+          }
+        ],
+        "sec": "head",
+        "short": "Ecuador floods",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/6/heavy-rains-trigger-floods-and-landslides-in-ecuador-as-el-nino-intensifies"
+      },
+      {
+        "anchor": "tech",
+        "category": "Mishaps",
+        "ed": "world",
+        "headline": "An AI tool asked to delete a chair from a Mercosur photo gave Brazil's foreign minister a grey moustache",
+        "id": "mercosur-ai-moustache",
+        "place": "Montevideo",
+        "route": [
+          {
+            "node": "The story: an AI edit adds a moustache",
+            "source": "Congresso em Foco",
+            "str": "s",
+            "type": "TECH",
+            "url": "https://www.congressoemfoco.com.br/noticia/132179/mercosul-se-desculpa-por-foto-de-ia-que-colocou-bigode-em-mauro-vieira",
+            "why": "An AI tool used to tidy an official photo also changed several ministers' faces."
+          },
+          {
+            "node": "AI photo-editing tools",
+            "str": "l",
+            "type": "TECH",
+            "why": "Similar AI erase-and-fill tools now come built into many phone photo apps."
+          },
+          {
+            "node": "The photo app on your phone",
+            "str": "a",
+            "type": "YOU",
+            "why": "Phone & tech is one of your anchors."
+          }
+        ],
+        "sec": "margin",
+        "short": "AI moustache",
+        "source": "CNN Brasil",
+        "url": "https://www.cnnbrasil.com.br/internacional/ia-coloca-bigode-em-mauro-vieira-em-foto-do-mercosul-veja-antes-e-depois/"
+      },
+      {
+        "anchor": "tech",
+        "category": "Politics",
+        "ed": "uk",
+        "headline": "Backlash grows over reports the £180 licence fee could be charged to Netflix and Prime Video users",
+        "id": "licence-fee-streaming-backlash",
+        "place": "Westminster",
+        "route": [
+          {
+            "node": "The story: a licence fee for streaming",
+            "source": "ITV News",
+            "str": "s",
+            "type": "MONEY",
+            "url": "https://www.itv.com/news/2026-12-06/backlash-continues-over-proposal-to-extend-bbc-licence-fee-to-streaming-users",
+            "why": "Ministers are reported to be weighing a charge on people who only watch streaming services."
+          },
+          {
+            "node": "Streaming at home",
+            "str": "a",
+            "type": "YOU",
+            "why": "Phone & tech is one of your anchors."
+          }
+        ],
+        "sec": "head",
+        "short": "Streaming fee",
+        "source": "ITV News",
+        "url": "https://www.itv.com/news/2026-12-06/backlash-continues-over-proposal-to-extend-bbc-licence-fee-to-streaming-users"
+      },
+      {
+        "anchor": "tech",
+        "category": "Environment",
+        "ed": "world",
+        "headline": "A Hawaii judge says the wildlife review behind a Marianas seabed-mining sale broke endangered species law",
+        "id": "marianas-seabed-mining-ruling",
+        "place": "Northern Mariana Islands",
+        "route": [
+          {
+            "node": "The story: Marianas seabed-mining ruling",
+            "source": "E&E News",
+            "str": "s",
+            "type": "SUPPLY",
+            "url": "https://www.eenews.net/articles/feds-wade-closer-to-mineral-lease-in-us-waters/",
+            "why": "The seabed nodules there are rich in battery metals such as cobalt and nickel."
+          },
+          {
+            "node": "Battery metals",
+            "str": "l",
+            "type": "TECH",
+            "why": "Cobalt and nickel go into the rechargeable batteries in phones and laptops."
+          },
+          {
+            "node": "Batteries in your devices",
+            "str": "a",
+            "type": "YOU",
+            "why": "Phone & tech is one of your anchors."
+          }
+        ],
+        "sec": "bub",
+        "short": "Seabed mining",
+        "source": "Public Radio Guam (Isla Public Media)",
+        "url": "https://www.islapublic.org/news/2026-11-30/judge-rules-marianas-seabed-mining-lease-assessment-violates-endangered-species-act"
+      },
+      {
+        "anchor": "tech",
+        "category": "Environment",
+        "ed": "world",
+        "headline": "Rare-earth exploration claims now cover 132,600 hectares of south-central Chile as firms plan a 2027 plant",
+        "id": "chile-rare-earth-claims",
+        "place": "Cobquecura, Ñuble",
+        "route": [
+          {
+            "node": "The story: rare-earth claims in Chile",
+            "source": "Mongabay",
+            "str": "s",
+            "type": "SUPPLY",
+            "url": "https://news.mongabay.com/2026/12/chile-rare-earth-mining-area-larger-than-mexico-city/",
+            "why": "Firms hold claims to dig rare earths across 132,600 hectares and plan a plant in 2027."
+          },
+          {
+            "node": "Rare-earth magnets",
+            "str": "l",
+            "type": "TECH",
+            "why": "Rare earths make the small, strong magnets often found in phone speakers and vibration motors."
+          },
+          {
+            "node": "Speakers in your phone",
+            "str": "a",
+            "type": "YOU",
+            "why": "Phone & tech is one of your anchors."
+          }
+        ],
+        "sec": "bub",
+        "short": "Chile rare earths",
+        "source": "Mongabay",
+        "url": "https://news.mongabay.com/2026/12/chile-rare-earth-mining-area-larger-than-mexico-city/"
+      },
+      {
+        "anchor": "pension",
+        "category": "Economy",
+        "ed": "uk",
+        "headline": "Retired teachers report missing pensions after Tata took over the two-million-member scheme",
+        "id": "teachers-pensions-tcs",
+        "place": "England and Wales",
+        "route": [
+          {
+            "node": "The story: Teachers’ Pensions trouble",
+            "source": "Schools Week",
+            "str": "s",
+            "type": "MONEY",
+            "url": "https://schoolsweek.co.uk/pressure-mounts-on-powell-to-intervene-in-teachers-pensions-fiasco/",
+            "why": "Some retired teachers say payments stopped after Tata took over running the scheme from Capita."
+          },
+          {
+            "node": "Outsourced pension administration",
+            "str": "l",
+            "type": "MONEY",
+            "why": "Many large pension schemes pay outside firms to run payments and records."
+          },
+          {
+            "node": "Pension schemes",
+            "str": "a",
+            "type": "YOU",
+            "why": "Your pension is one of your anchors."
+          }
+        ],
+        "sec": "bub",
+        "short": "Teachers' pensions",
+        "source": "Schools Week",
+        "url": "https://schoolsweek.co.uk/pressure-mounts-on-powell-to-intervene-in-teachers-pensions-fiasco/"
+      }
+    ]
+  },
   "generatedAt": "2026-12-07T02:14:45Z",
   "headlines": [
     {
