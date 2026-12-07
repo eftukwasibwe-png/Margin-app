@@ -39,7 +39,7 @@
       "bigScore": 3,
       "category": "Politics",
       "country": "United Kingdom",
-      "date": "2026-12-04",
+      "date": "2026-12-07",
       "firstFlagged": "2026-12-06",
       "headline": "Northern Ireland still has no budget eight months into the year, and a union warns of January job losses",
       "id": "stormont-budget-stalemate",
@@ -57,6 +57,10 @@
         {
           "date": "2026-12-04",
           "text": "Finance minister says No 10 accepts a 'strategic intervention' is needed; talks run on"
+        },
+        {
+          "date": "2026-12-07",
+          "text": "Deputy FM says Executive is in the 'last days' of talks; UUP expects new Treasury offer"
         }
       ],
       "nation": "Northern Ireland",
@@ -64,10 +68,10 @@
       "place": "Stormont, Belfast",
       "region": "Europe",
       "signal": "high",
-      "source": "The Irish News (PA)",
-      "summary": "The power-sharing Executive has still not agreed a 2026-27 budget, so departments run on 95% of last year's spending and are expected to run out of money early in the new year. After Andy Burnham met the first and deputy first ministers in Glasgow on 3 December, the finance minister said No 10 now accepts a 'strategic intervention' is needed; options include a Treasury reserve claim and front-loading the £1.5bn offer, while a pending pay rise alone would cost about £500m this year.",
-      "url": "https://www.irishnews.com/news/northern-ireland/andy-burnham-aware-stormont-ministers-are-not-playing-chicken-on-budget-dup-leader-says-SR7BNP6KPJNXDIIQRCBICD4RTA/",
-      "watchFor": "The Executive's meeting early this week, and whether a reserve claim or re-profiled funding lands before Christmas.",
+      "source": "BBC News NI (via Yahoo News)",
+      "summary": "Eight months into the financial year the Executive still has no 2026-27 budget, so departments are capped at 95% of last year's spending. Deputy First Minister Emma Little-Pengelly said on 7 December that talks with the government are in their 'last days' and Burnham's input is needed; the UUP leader expects a further Treasury offer imminently, and the SDLP says public-sector pay rises will not arrive before Christmas.",
+      "url": "https://www.yahoo.com/news/politics/articles/executive-last-days-budget-negotiations-120433973.html",
+      "watchFor": "Whether a new Treasury offer, through a reserve claim, reprofiled money or extra funding, lands this week and unlocks public-sector pay awards.",
       "why": "Without a deal, Westminster could end up setting Northern Ireland's budget over the heads of a sitting Executive, a rare and politically charged step."
     },
     {
@@ -107,7 +111,7 @@
     }
   ],
   "date": "2026-12-07",
-  "generatedAt": "2026-12-07T08:01:09Z",
+  "generatedAt": "2026-12-07T14:05:54Z",
   "headlines": [
     {
       "category": "Politics",
@@ -125,9 +129,29 @@
       "nation": "UK-wide",
       "place": "Westminster",
       "region": "Europe",
-      "source": "PA Media (via The Irish News)",
-      "summary": "The Commons debates and votes on Monday on the Bill implementing November's UK-EU deals, which would scrap most food and drink border checks, drop most 'Not for EU' labels and link the two emissions trading systems. Burnham says the deals could be worth up to £17bn a year by 2040; the Conservatives have tabled an amendment to block it and Reform vows to fight it.",
-      "url": "https://www.irishnews.com/news/uk/burnham-urges-all-mps-to-back-eu-deals-and-draw-line-under-drift-and-division-YIFK4DFT5NNDLOMZQGENYRMOLY/"
+      "source": "ITV News",
+      "summary": "The Commons debates the Bill implementing November's UK-EU deals on Monday, with a vote expected tonight; it would scrap most food and drink border checks, drop most 'Not for EU' labels and link the two emissions trading systems. Burnham says the deals could be worth up to £17bn a year by 2040, while the Conservatives have tabled an amendment to block it and Reform vows to fight it.",
+      "url": "https://www.itv.com/news/2026-12-07/burnham-urges-all-mps-to-back-eu-deals-and-draw-line-under-drift-and-division"
+    },
+    {
+      "category": "Health",
+      "country": "United Kingdom",
+      "coveredBy": [
+        "ITV News",
+        "Evening Standard"
+      ],
+      "date": "2026-12-07",
+      "headline": "Hospitals in England told to end corridor care by December 2028, with league tables naming the worst",
+      "id": "corridor-care-2028-pledge",
+      "lat": 51.5,
+      "lon": -0.13,
+      "missed": "The Whittington, which Cooper singled out as under huge pressure, recorded 7% corridor care from August to October, below the 8% average for English acute trusts.",
+      "nation": "England",
+      "place": "Westminster",
+      "region": "Europe",
+      "source": "ITV News",
+      "summary": "Health Secretary Yvette Cooper has told hospital leaders to draw up plans by Christmas, aiming to clear A&E corridor care at about 40 trusts by March 2027 and 72 by March 2028, with public league tables ranking the worst. An average of 3,558 patients a day were treated in corridors in October, the highest since records began in May.",
+      "url": "https://www.itv.com/news/2026-12-07/yvette-cooper-defends-herself-against-nickname-and-pledges-to-end-corridor-care"
     },
     {
       "category": "Politics",
@@ -150,6 +174,26 @@
       "source": "ITV News",
       "summary": "Reports say ministers are weighing extending the BBC licence fee to streaming subscribers, or reviving a household levy, ahead of a charter White Paper due before Christmas; Downing Street says no decision has been made. Kemi Badenoch has branded it a \"Netflix poll tax\" and the US State Department says it would oppose measures that discriminate against American firms.",
       "url": "https://www.itv.com/news/2026-12-06/backlash-continues-over-proposal-to-extend-bbc-licence-fee-to-streaming-users"
+    },
+    {
+      "category": "Society",
+      "country": "United Kingdom",
+      "coveredBy": [
+        "ITV News",
+        "PA Media"
+      ],
+      "date": "2026-12-06",
+      "headline": "An 11-year-old girl and two men die in separate Channel crossings in two days",
+      "id": "channel-crossing-deaths-dec",
+      "lat": 51.12,
+      "lon": 1.31,
+      "missed": "French police detained two Press Association journalists for more than an hour as they reported on boats launching from Hardelot-Plage.",
+      "nation": "England",
+      "place": "Dover, Kent",
+      "region": "Europe",
+      "source": "ITV News",
+      "summary": "A Turkish girl travelling with her mother and younger sibling died after being airlifted from a small boat on Friday, and two men were confirmed dead at Dover's Western Docks on Saturday after a Coastguard-led rescue. The deaths came as 303 people crossed on Friday, the first arrivals since 14 November; 24,286 have crossed this year, down 38%.",
+      "url": "https://www.itv.com/news/2026-12-05/girl-11-among-three-dead-in-channel-crossings-in-two-days"
     },
     {
       "category": "Sport",
@@ -189,29 +233,9 @@
       "source": "ITV News",
       "summary": "The British businessman and his partner Charles Ridley landed at Heathrow on Saturday evening after their release from detention in the UAE, which followed personal interventions by Foreign Secretary Ed Miliband and envoy Alistair Burt. Cornelius was convicted over a £372m loan in 2008; his 10-year sentence ended in 2018 but was extended by 20 years.",
       "url": "https://www.itv.com/news/2026-12-05/british-man-ryan-cornelius-freed-after-18-years-detained-in-dubai"
-    },
-    {
-      "category": "Society",
-      "country": "United Kingdom",
-      "coveredBy": [
-        "ITV News",
-        "PA Media"
-      ],
-      "date": "2026-12-06",
-      "headline": "An 11-year-old girl and two men die in separate Channel crossings in two days",
-      "id": "channel-crossing-deaths-dec",
-      "lat": 51.12,
-      "lon": 1.31,
-      "missed": "French police detained two Press Association journalists for more than an hour as they reported on boats launching from Hardelot-Plage.",
-      "nation": "England",
-      "place": "Dover, Kent",
-      "region": "Europe",
-      "source": "ITV News",
-      "summary": "A Turkish girl travelling with her mother and younger sibling died after being airlifted from a small boat on Friday, and two men were confirmed dead at Dover's Western Docks on Saturday after a Coastguard-led rescue. The deaths came as 303 people crossed on Friday, the first arrivals since 14 November; 24,286 have crossed this year, down 38%.",
-      "url": "https://www.itv.com/news/2026-12-05/girl-11-among-three-dead-in-channel-crossings-in-two-days"
     }
   ],
-  "note": "Monday morning: MPs vote today on Burnham's EU Partnership Bill, the new top story. The watchlist holds steady with no fresh movement. The Margin adds two Welsh finds, led by the Ladies of Llangollen's armchairs coming home.",
+  "note": "Monday afternoon: MPs vote tonight on Burnham's EU Partnership Bill, and the government's corridor-care deadline joins the headlines. Stormont's budget talks enter what ministers call their last days. The Margin stands at six stories.",
   "stories": [
     {
       "category": "Culture",
