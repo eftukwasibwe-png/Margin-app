@@ -204,8 +204,8 @@
       }
     ],
     "basedOn": {
-      "uk": "2026-12-07T02:10:00Z",
-      "world": "2026-12-07T02:14:45Z"
+      "uk": "2026-12-07T08:01:09Z",
+      "world": "2026-12-07T06:41:44Z"
     },
     "callRate": {
       "made": 0,
@@ -298,6 +298,12 @@
           "headline": "WHO warns violence could make Congo's 12,000-case Ebola outbreak 'nearly impossible' to contain",
           "id": "drc-ebola-violence-warning",
           "short": "Congo Ebola"
+        },
+        {
+          "ed": "uk",
+          "headline": "MPs vote on Burnham's EU Partnership Bill, which would end most post-Brexit food checks",
+          "id": "eu-partnership-bill-vote",
+          "short": "EU bill vote"
         }
       ],
       "stories": [
@@ -406,18 +412,49 @@
           "short": "Nauru HIV tests",
           "source": "The Fiji Times",
           "url": "https://www.fijitimes.com.fj/naoero-imposes-mandatory-hiv-testing-on-travellers-from-fiji/"
+        },
+        {
+          "category": "Politics",
+          "ed": "uk",
+          "headline": "Northern Ireland still has no budget eight months into the year, and a union warns of January job losses",
+          "hub": "eu-partnership-bill-vote",
+          "id": "stormont-budget-stalemate",
+          "place": "Stormont, Belfast",
+          "route": [
+            {
+              "node": "The story: Stormont's missing budget",
+              "source": "Express & Star (PA)",
+              "str": "s",
+              "type": "PEOPLE",
+              "url": "https://www.expressandstar.com/uk-news/burnham-aware-stormont-ministers-are-not-playing-chicken-on-budget-robinson-9437618",
+              "why": "Prime Minister Andy Burnham has held talks with Stormont's leaders on the budget impasse."
+            },
+            {
+              "node": "Prime Minister Andy Burnham",
+              "source": "PA Media (via The Irish News)",
+              "str": "s",
+              "type": "LAW",
+              "url": "https://www.irishnews.com/news/uk/burnham-urges-all-mps-to-back-eu-deals-and-draw-line-under-drift-and-division-YIFK4DFT5NNDLOMZQGENYRMOLY/",
+              "why": "Burnham is urging MPs to back his EU Partnership Bill in this week's vote."
+            }
+          ],
+          "sec": "bub",
+          "short": "Stormont budget",
+          "source": "The Irish News (PA)",
+          "url": "https://www.irishnews.com/news/northern-ireland/andy-burnham-aware-stormont-ministers-are-not-playing-chicken-on-budget-dup-leader-says-SR7BNP6KPJNXDIIQRCBICD4RTA/"
         }
       ]
     },
-    "generatedAt": "2026-12-07T02:33:44Z",
+    "generatedAt": "2026-12-07T08:37:39Z",
     "moved": [],
     "v": 1,
     "week": {
       "counts": {
         "CLIMATE": 1,
+        "LAW": 1,
         "MONEY": 11,
         "PEOPLE": 1,
-        "SUPPLY": 9,
+        "SUPPLY": 10,
         "TECH": 9
       },
       "days": 2,
@@ -462,6 +499,42 @@
         "url": "https://www.aljazeera.com/news/2026/12/6/houthi-drone-strikes-iconic-riyadh-tower"
       },
       {
+        "anchor": "shop",
+        "category": "Politics",
+        "ed": "uk",
+        "headline": "MPs vote on Burnham's EU Partnership Bill, which would end most post-Brexit food checks",
+        "id": "eu-partnership-bill-vote",
+        "place": "Westminster",
+        "route": [
+          {
+            "node": "The story: MPs vote on the EU bill",
+            "source": "PA Media (via The Irish News)",
+            "str": "s",
+            "type": "LAW",
+            "url": "https://www.irishnews.com/news/uk/burnham-urges-all-mps-to-back-eu-deals-and-draw-line-under-drift-and-division-YIFK4DFT5NNDLOMZQGENYRMOLY/",
+            "why": "The bill would end most of the post-Brexit checks on food crossing between the UK and the EU."
+          },
+          {
+            "node": "Border checks on EU food",
+            "source": "Grocery Gazette",
+            "str": "s",
+            "type": "SUPPLY",
+            "url": "https://www.grocerygazette.co.uk/?p=121886",
+            "why": "M&S says quicker crossings could add up to two days of shelf life to fresh food."
+          },
+          {
+            "node": "Fresh food on UK shelves",
+            "str": "a",
+            "type": "YOU",
+            "why": "Your weekly shop is one of your anchors."
+          }
+        ],
+        "sec": "head",
+        "short": "EU food checks",
+        "source": "PA Media (via The Irish News)",
+        "url": "https://www.irishnews.com/news/uk/burnham-urges-all-mps-to-back-eu-deals-and-draw-line-under-drift-and-division-YIFK4DFT5NNDLOMZQGENYRMOLY/"
+      },
+      {
         "anchor": "energy",
         "category": "People",
         "ed": "uk",
@@ -493,9 +566,9 @@
         "anchor": "shop",
         "category": "Climate",
         "ed": "world",
-        "headline": "Weekend rains bring floods and landslides to Ecuador's coast as El Niño heads for its peak",
+        "headline": "Landslide kills five children in Ecuador as El Niño rains bring deadly floods to the coast",
         "id": "ecuador-el-nino-floods",
-        "place": "Ecuadorian coast",
+        "place": "Santo Domingo de los Tsáchilas",
         "route": [
           {
             "node": "The story: El Niño floods Ecuador's coast",
@@ -509,7 +582,7 @@
             "str": "s",
             "type": "SUPPLY",
             "url": "https://www.freshplaza.com/europe/article/9839371/ecuadorian-banana-growers-face-production-dip-amid-drought-and-rising-costs/",
-            "why": "Ecuador's growers ship bananas to Europe and the UK, where demand has held steady."
+            "why": "Demand for Ecuador's bananas in Europe and the UK has stayed largely unchanged, growers say."
           },
           {
             "node": "Bananas in UK shops",
@@ -521,7 +594,7 @@
         "sec": "head",
         "short": "Ecuador floods",
         "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/6/heavy-rains-trigger-floods-and-landslides-in-ecuador-as-el-nino-intensifies"
+        "url": "https://www.aljazeera.com/news/2026/12/6/five-children-killed-as-landslide-buries-family-home-in-ecuador"
       },
       {
         "anchor": "tech",
@@ -595,11 +668,11 @@
         "route": [
           {
             "node": "The story: Marianas seabed-mining ruling",
-            "source": "E&E News",
+            "source": "gCaptain",
             "str": "s",
             "type": "SUPPLY",
-            "url": "https://www.eenews.net/articles/feds-wade-closer-to-mineral-lease-in-us-waters/",
-            "why": "The seabed nodules there are rich in battery metals such as cobalt and nickel."
+            "url": "https://gcaptain.com/trump-administration-moves-closer-to-pacific-seabed-mining-lease-sale/",
+            "why": "The Pacific seabed is thought to hold nickel, cobalt and copper, metals used in batteries."
           },
           {
             "node": "Battery metals",
@@ -689,7 +762,7 @@
       }
     ]
   },
-  "generatedAt": "2026-12-07T06:09:58Z",
+  "generatedAt": "2026-12-07T06:41:44Z",
   "headlines": [
     {
       "category": "Conflict",
@@ -842,7 +915,7 @@
       "url": "https://www.aljazeera.com/news/2026/12/6/the-gambias-incumbent-barrow-re-elected-for-third-presidential-term"
     }
   ],
-  "note": "A Greek goddess turns up on the Temple Mount in Hanukkah week, AI hands a minister a moustache, and Costa Rica's lone flamingo awaits a $70,000 lagoon. New on the watchlist: southern Chile's rare-earth claims.",
+  "note": "Sea air closes the Cook Islands' last cinema, a Greek goddess turns up on the Temple Mount and AI hands a minister a moustache. On the watchlist, Fiji counts down to power rationing from 14 December.",
   "stories": [
     {
       "category": "Mishaps",
@@ -972,6 +1045,22 @@
       "summary": "The 10-12-year-old, dated to around AD 146, lay in a reused stone cairn 6.4 metres across, 42 km east of AlUla. Enamel proteins confirmed he was male, isotopes show a diet heavy in millet or sorghum and unusual water, and lesions suggest possible anaemia.",
       "url": "https://arkeonews.net/rare-1900-year-old-child-burial-found-along-ancient-funerary-routes-near-alula/",
       "why": "Ancient people recycled even their ancestors' tombs, and chemistry now reads a child's diet and drinking water from his teeth."
+    },
+    {
+      "category": "Culture",
+      "country": "Cook Islands",
+      "date": "2026-12-05",
+      "headline": "Sea mist corroded the projector of the Cook Islands' last working cinema, and the curtain has now fallen",
+      "id": "cook-islands-last-cinema",
+      "lat": -21.21,
+      "lon": -159.78,
+      "obscurity": 5,
+      "place": "Cook Islands",
+      "region": "Oceania",
+      "source": "Cook Islands News",
+      "summary": "The Empire Cinema, described as the Cook Islands' last operating picture house, closed its doors on 31 May after costly corrosion from salty sea mist damaged its digital projection system. Falling attendance since Covid, competition from streaming and a lease nearing its end sealed its fate, Cook Islands News reports in a look back at decades of island film nights.",
+      "url": "https://www.cookislandsnews.com/internal/features/entertainment/weekend/memory-lane/curtain-falls-on-cook-islands-last-operating-movie-theatre/",
+      "why": "A whole country's last big screen was beaten not only by streaming but by the salt in the ocean air."
     }
   ],
   "track": {
