@@ -1,0 +1,277 @@
+{
+  "bubbling": [
+    {
+      "bigScore": 3,
+      "category": "Society",
+      "country": "South Africa",
+      "date": "2026-12-07",
+      "firstFlagged": "2026-12-08",
+      "headline": "Sadtu pickets at every KZN education district office put matric marking at risk, Umalusi warns",
+      "id": "kzn-sadtu-matric-marking",
+      "lat": -29.6,
+      "lon": 30.38,
+      "momentum": [
+        {
+          "date": "2026-12-06",
+          "text": "Sadtu starts indefinite pickets at all 12 KZN district offices"
+        },
+        {
+          "date": "2026-12-06",
+          "text": "Umalusi warns the action could disrupt and delay KZN marking"
+        },
+        {
+          "date": "2026-12-07",
+          "text": "Sadtu says it will intensify action; department says progress is being made"
+        }
+      ],
+      "nation": "KwaZulu-Natal",
+      "obscurity": 3,
+      "place": "KwaZulu-Natal",
+      "region": "Africa",
+      "signal": "medium",
+      "source": "The Witness",
+      "summary": "Sadtu began indefinite pickets at all 12 KwaZulu-Natal education districts on 6 December over early-retirement approvals, unpaid acting allowances and substitute-teacher appointments. Umalusi says the action could disrupt and delay marking of the 2026 matric exams, and the union says it cannot rule that out.",
+      "url": "https://witness.co.za/news/kzn/2026/12/07/sadtu-warns-matric-marking-at-risk-as-kzn-dispute-escalates/",
+      "watchFor": "Reports of delays at KZN marking centres, or Umalusi flagging KZN when it approves the 2026 results in January.",
+      "why": "KwaZulu-Natal writes one of the country's largest matric cohorts, so any marking delay would hold up the national results release and make this a national story quickly."
+    },
+    {
+      "bigScore": 2,
+      "category": "Economy",
+      "country": "South Africa",
+      "date": "2026-12-07",
+      "firstFlagged": "2026-12-08",
+      "headline": "Eastern Cape withheld 40% of every public school's allocation, about R1.1bn, and is now late in court",
+      "id": "ec-school-funding-withheld",
+      "lat": -33.31,
+      "lon": 26.53,
+      "momentum": [
+        {
+          "date": "2026-11-24",
+          "text": "Second school-funding instalment still paid at only 60%"
+        },
+        {
+          "date": "2026-11-30",
+          "text": "Department's answering affidavit arrives ten days late"
+        },
+        {
+          "date": "2026-12-03",
+          "text": "Judge postpones case to 15 January; first quarterly report not filed"
+        }
+      ],
+      "nation": "Eastern Cape",
+      "obscurity": 4,
+      "place": "Makhanda",
+      "region": "Africa",
+      "signal": "medium",
+      "source": "GroundUp",
+      "summary": "Eleven school governing bodies are suing the Eastern Cape education department over its decision to hold back 40% of school funding for 2026/27. The department filed papers ten days late, missed a court-ordered progress report, and the case was postponed to 15 January 2027.",
+      "url": "https://groundup.org.za/article/ec-education-department-misses-deadline-in-underspending-court-case/",
+      "watchFor": "The 15 January 2027 hearing in the Makhanda High Court, and whether schools receive the money before 31 March.",
+      "why": "It touches every public school in the province, and a ruling on whether a department can withhold allocations, with National Treasury already a party, could set a national precedent."
+    }
+  ],
+  "date": "2026-12-08",
+  "generatedAt": "2026-12-07T23:14:32Z",
+  "headlines": [
+    {
+      "category": "Economy",
+      "country": "South Africa",
+      "coveredBy": [
+        "Mail & Guardian",
+        "Daily Maverick",
+        "TimesLIVE",
+        "Business Day",
+        "eNCA"
+      ],
+      "date": "2026-12-07",
+      "headline": "Mashaba says Johannesburg has eight days of operating cash as he unveils a 100-day rescue plan",
+      "id": "joburg-eight-days-cash",
+      "lat": -26.2,
+      "lon": 28.05,
+      "missed": "The water goal is only to stabilise supply within two years, against a daily shortfall of about 200 million litres and more than 10,000 leaks and bursts a month.",
+      "nation": "Gauteng",
+      "place": "Johannesburg",
+      "region": "Africa",
+      "source": "Mail & Guardian",
+      "summary": "Mayor Herman Mashaba says the city owes creditors R14bn, is owed R78bn by debtors and faces a R220bn infrastructure backlog against an annual capital budget of R8.78bn. His 100-day plan promises a water crisis plan, a management skills audit and a metro police unit to protect infrastructure.",
+      "url": "https://mg.co.za/news/south-africa/2026-12-07-water-electricity-and-infrastructure-top-mashaba-s-100-day-plan-for-joburg/"
+    },
+    {
+      "category": "Conflict",
+      "country": "South Africa",
+      "coveredBy": [
+        "IOL",
+        "AP",
+        "eNCA"
+      ],
+      "date": "2026-12-07",
+      "headline": "Two South Africans among eight hostages killed in militant attack on Pakistan's Reko Diq mine",
+      "id": "reko-diq-south-africans-killed",
+      "lat": -25.75,
+      "lon": 28.19,
+      "missed": "Bringing the two men home needs paperwork from DIRCO, Home Affairs and Health and Pakistani clearances, with Barrick believed to be paying repatriation and burial costs.",
+      "nation": "South Africa-wide",
+      "place": "Pretoria (attack in Balochistan, Pakistan)",
+      "region": "Africa",
+      "source": "The Mercury (IOL)",
+      "summary": "Juan Enslin, head of supply chain, and lead electrical engineer Rudi Rossouw were killed after militants stormed Barrick's copper and gold project in Balochistan; the Balochistan Liberation Front claimed the attack. DIRCO called it a cold-blooded act of terror and is giving the families consular support.",
+      "url": "https://themercury.co.za/news/2026-12-07-two-south-africans-killed-in-pakistan-mine-attack-named/"
+    },
+    {
+      "category": "Disaster",
+      "country": "South Africa",
+      "coveredBy": [
+        "IOL",
+        "Daily Maverick",
+        "eNCA"
+      ],
+      "date": "2026-12-06",
+      "headline": "Fire in Atlantis' Witsand settlement destroys about 500 homes and leaves 2,000 people displaced",
+      "id": "witsands-atlantis-fire",
+      "lat": -33.57,
+      "lon": 18.49,
+      "missed": "The fire comes as the Western Cape housing register has grown by about 140,000 households since 2022 to some 740,000, GroundUp reports.",
+      "nation": "Western Cape",
+      "place": "Witsand, Atlantis",
+      "region": "Africa",
+      "source": "Cape Times (IOL)",
+      "summary": "About 60 firefighters fought the blaze through strong winds from Saturday evening until after 2am on Sunday; the cause is unknown. Cape Town has opened a joint operations centre and applied for national disaster relief while it registers those affected.",
+      "url": "https://capetimes.co.za/news/2026-12-06-atlantis-fire-destroys-500-structures-displaces-2000-people/"
+    },
+    {
+      "category": "Politics",
+      "country": "South Africa",
+      "coveredBy": [
+        "TimesLIVE",
+        "eNCA",
+        "SABC News"
+      ],
+      "date": "2026-12-07",
+      "headline": "Ramaphosa's idea of renaming the Union Buildings 'Freedom Buildings' meets public pushback",
+      "id": "union-buildings-rename",
+      "lat": -25.74,
+      "lon": 28.21,
+      "missed": "No formal renaming process exists yet: Ramaphosa left the decision to ministers, and spoke while unveiling the plaque that adds the site to UNESCO's World Heritage list.",
+      "nation": "Gauteng",
+      "place": "Union Buildings, Pretoria",
+      "region": "Africa",
+      "source": "TimesLIVE",
+      "summary": "Ramaphosa said he wished the seat of government could become the Freedom Buildings or Democracy Buildings, and Sport, Arts and Culture Minister Gayton McKenzie backed the idea. Critics argue the name stands for unity and that the money would be better spent on services.",
+      "url": "https://www.timeslive.co.za/news/south-africa/2026-12-07-public-pushes-back-against-proposal-to-rename-pretorias-iconic-union-buildings/"
+    }
+  ],
+  "note": "Our first South Africa edition. Johannesburg's eight days of cash leads, but keep an eye on KwaZulu-Natal's matric markers and on 20 strongmen pulling a truck towards Paarl.",
+  "stories": [
+    {
+      "category": "People",
+      "country": "South Africa",
+      "date": "2026-12-05",
+      "headline": "Twenty strongmen hauling a 15-tonne truck 1,671km from Centurion reach the Karoo with 450km to go",
+      "id": "bigg-pull-truck-centurion-paarl",
+      "lat": -33.49,
+      "lead": true,
+      "lon": 22.53,
+      "nation": "Western Cape",
+      "obscurity": 4,
+      "place": "De Rust",
+      "region": "Africa",
+      "source": "Lowvelder",
+      "summary": "The 'Bigg Pull' team set off from Centurion on 2 November and reached De Rust on day 30 of 40, heading via Oudtshoorn and Route 62 to finish in Paarl on 12 December. Each member raises money for a charity; Lowveld strongman Johannes Meyer, pulling for burn survivors, sat out a day after a foot blister became infected.",
+      "url": "https://www.citizen.co.za/lowvelder/sports-news/2026/12/05/bigg-pull-reaches-western-cape-with-450km-to-go/",
+      "why": "It is a road trip measured in tonnes and blisters, crossing half the country on foot for charity."
+    },
+    {
+      "category": "People",
+      "country": "South Africa",
+      "date": "2026-12-03",
+      "headline": "FF+ wants a polygraph test from its lone Ndlambe councillor over how he voted in a secret ballot",
+      "id": "ndlambe-ffplus-polygraph",
+      "lat": -33.59,
+      "lon": 26.89,
+      "nation": "Eastern Cape",
+      "obscurity": 4,
+      "place": "Port Alfred",
+      "region": "Africa",
+      "source": "Daily Dispatch",
+      "summary": "The ANC, with 9 of 20 seats, won Ndlambe's secret ballots for speaker and mayor 11-9, and the DA accuses FF+ councillor George Petzer of going rogue; he denies backing the ANC. His party's federal executive has deferred deciding on his membership until he takes a lie-detector test.",
+      "url": "https://dailydispatch.co.za/politics/2026-12-03-ndlambe-ff-councillor-george-petzer-faces-polygraph-test-over-votes-backing-anc/",
+      "why": "A secret ballot is meant to be unknowable, so a party reaching for a polygraph shows how fragile small-town coalition maths has become."
+    },
+    {
+      "category": "Culture",
+      "country": "South Africa",
+      "date": "2026-12-07",
+      "headline": "South Africa's Oscar entry, starring the director's goat-herding grandmother, screens free in Kimberley",
+      "id": "oscar-entry-goat-herder-kimberley",
+      "lat": -28.74,
+      "lon": 24.76,
+      "nation": "Northern Cape",
+      "obscurity": 4,
+      "place": "Kimberley",
+      "region": "Africa",
+      "source": "Diamond Fields Advertiser",
+      "summary": "Variations on a Theme, an Afrikaans film shot in Jason Jacobs's home village of Kharkams in Namaqualand with a local cast, stars his grandmother Hettie Farmer as a herder targeted by a war-pension scam. It plays at the free Mbawula Youth Film Festival from 9 to 12 December, which opens with a documentary on Ouma Katrina Esau's work to save the N|uu language.",
+      "url": "https://dfa.co.za/lifestyle/2026-12-07-namaqualand-s-oscar-entry-among-films-screening-for-free-at-kimberley-festival/",
+      "why": "A Rotterdam Tiger Award winner and Oscar submission is coming home to a free public screening a few hours from where it was made."
+    },
+    {
+      "category": "Places",
+      "country": "South Africa",
+      "date": "2026-12-07",
+      "headline": "A nine-storey Pietermaritzburg block rose at night and on weekends despite stop notices and a refused plan",
+      "id": "pmb-nine-storey-building-stop-notices",
+      "lat": -29.6,
+      "lon": 30.38,
+      "nation": "KwaZulu-Natal",
+      "obscurity": 4,
+      "place": "Langalibalele Street, Pietermaritzburg",
+      "region": "Africa",
+      "source": "The Witness",
+      "summary": "Msunduzi says inspectors served stop notices when work began in June and refused the building plan in October, yet construction carried on outside office hours. The owner, named as Saran Enterprises, allegedly skipped a 25 November court date, and a magistrate is preparing an arrest warrant.",
+      "url": "https://witness.co.za/news/2026/12/07/nine-storey-pietermaritzburg-building-went-up-despite-stop-notices/",
+      "why": "An entire tower going up under daily inspection shows how little a municipal stop notice can mean."
+    },
+    {
+      "category": "Animals",
+      "country": "South Africa",
+      "date": "2026-12-06",
+      "headline": "Fifty whales and dolphins stranded between Mossel Bay and the Orange River this year, equalling 2020's peak",
+      "id": "whale-strandings-west-coast-50",
+      "lat": -33.34,
+      "lon": 18.16,
+      "nation": "Western Cape",
+      "obscurity": 3,
+      "place": "Yzerfontein",
+      "region": "Africa",
+      "source": "Caxton Local Media",
+      "summary": "The count reached 50 by 3 December, up from 32 in 2025, and includes a 23m fin whale at De Kelders and young humpbacks at Hout Bay and Yzerfontein. Researchers see no unusual spike in deaths but warn that ships rerouted around the Cape raise strike risk, and struck whales often sink unseen.",
+      "url": "https://www.citizen.co.za/network-news/lnn/article/videos-sa-records-50-whale-and-dolphin-strandings-as-warming-and-shipping-risks-grow/",
+      "why": "Stranding counts are one of the few windows on how warming seas and busier shipping lanes are changing life off the Cape coast."
+    },
+    {
+      "category": "History",
+      "country": "South Africa",
+      "date": "2026-12-04",
+      "headline": "South Africa's most famous rare coin, a 1931 tickey from a run of just 62 proofs, is offered at auction",
+      "id": "1931-tickey-auction",
+      "lat": -25.75,
+      "lon": 28.19,
+      "nation": "South Africa-wide",
+      "obscurity": 4,
+      "place": "Online auction",
+      "region": "Africa",
+      "source": "The Herald",
+      "summary": "A proof 1931 tickey graded PF64 led Bassani's 70-lot online auction; the low mintage is usually blamed on the Great Depression, and circulation examples have fetched more than R300,000. Also on offer was a £10,000 gold certificate specimen from 1920, from before the Reserve Bank existed, said to equal about 73.2kg of gold.",
+      "url": "https://theherald.co.za/lifestyle/leisure/2026-12-04-legendary-1931-tickey-and-rare-1920-gold-certificate-lead-major-auction/",
+      "why": "A threepenny bit worth more than a house shows how a Depression-era shortage became a collector's legend."
+    }
+  ],
+  "track": {
+    "avgLeadDays": null,
+    "flagged": 2,
+    "mainstream": 0,
+    "promoted": [],
+    "since": "2026-12-08"
+  }
+}
