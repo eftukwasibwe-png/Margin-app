@@ -1,0 +1,281 @@
+{
+  "bubbling": [
+    {
+      "bigScore": 3,
+      "category": "Technology",
+      "country": "Uganda",
+      "date": "2026-12-07",
+      "firstFlagged": "2026-12-08",
+      "headline": "Thousands of informal Wi-Fi hotspot sellers face a 12 December deadline to register and pay tax",
+      "id": "wifi-hotspot-amnesty",
+      "lat": 0.35,
+      "lon": 32.58,
+      "momentum": [
+        {
+          "date": "2026-10-01",
+          "text": "Hotspot operators petition the Speaker over arrests and equipment seizures"
+        },
+        {
+          "date": "2026-10-20",
+          "text": "Parliament takes up the operators' petition"
+        },
+        {
+          "date": "2026-12-07",
+          "text": "ICT committee: about 1,500 of ~4,000 operators agree to register; amnesty to 12 Dec"
+        }
+      ],
+      "nation": "Uganda-wide",
+      "obscurity": 3,
+      "place": "Uganda-wide",
+      "region": "Africa",
+      "signal": "medium",
+      "source": "The Observer",
+      "summary": "Parliament's ICT committee says only about 1,500 of an estimated 4,000 unlicensed public Wi-Fi hotspot operators have agreed to register with the Uganda Communications Commission and pay extra taxes; Kampala traders put the true number nearer 40,000. A further 30-day amnesty runs to 12 December, after operators petitioned the Speaker over arrests and equipment seizures.",
+      "url": "https://observer.ug/technology/over-1500-public-wi-fi-hotspot-operators-agree-to-pay-extra-taxes",
+      "watchFor": "Arrests or equipment seizures after 12 December, or the UCC and URA report to Parliament on the UGX 148bn figure due within 60 days.",
+      "why": "Cheap hotspot Wi-Fi is how many low-income Ugandans get online, so enforcement after the amnesty could cut access in neighbourhoods nationwide and test a disputed UGX 148 billion lost-tax claim."
+    },
+    {
+      "bigScore": 3,
+      "category": "Economy",
+      "country": "Uganda",
+      "date": "2026-12-05",
+      "firstFlagged": "2026-12-08",
+      "headline": "Cane growers in Buganda and Busoga halt deliveries to mills, demanding UGX 170,000 a tonne",
+      "id": "sugarcane-supply-halt",
+      "lat": 0.6,
+      "lon": 33.47,
+      "momentum": [
+        {
+          "date": "2026-12-01",
+          "text": "Greater Mukono outgrowers suspend cane deliveries for two weeks"
+        },
+        {
+          "date": "2026-12-01",
+          "text": "Minister of State Diana Mutasingwa pledges talks and a Cabinet briefing"
+        },
+        {
+          "date": "2026-12-05",
+          "text": "Buganda and Busoga growers vow to continue and appeal to Museveni"
+        }
+      ],
+      "nation": "Eastern",
+      "obscurity": 3,
+      "place": "Busoga and Buganda cane belt",
+      "region": "Africa",
+      "signal": "medium",
+      "source": "Uganda Broadcasting Corporation",
+      "summary": "The Greater Mukono Sugarcane Outgrowers Co-operative announced a two-week suspension of cane deliveries on 1 December, demanding UGX 170,000 a tonne against the current UGX 140,000 and blaming soaring diesel costs. On 5 December growers' chairman Julius Katerevu said the action would continue until millers and government respond, and appealed to President Museveni to intervene.",
+      "url": "https://ubc.go.ug/2026/12/05/sugarcane-growers-vow-to-continue-protest-over-low-prices",
+      "watchFor": "The suspension being extended past mid-December, a Cabinet decision on cane pricing, or mills reporting supply shortfalls.",
+      "why": "A prolonged supply halt across two sugar regions could hit mill output and sugar prices at a time of rising inflation, and a minister has already promised to take the dispute to Cabinet."
+    },
+    {
+      "bigScore": 2,
+      "category": "Environment",
+      "country": "Uganda",
+      "date": "2026-12-06",
+      "firstFlagged": "2026-12-08",
+      "headline": "NEMA demolishes more than 30 lakeshore homes at Lake Kachera, and four districts plan to follow",
+      "id": "lake-kachera-evictions",
+      "lat": -0.62,
+      "lon": 31.08,
+      "momentum": [
+        {
+          "date": "2026-12-06",
+          "text": "NEMA demolishes 30+ houses in Nyakashashara Sub-county, Kiruhura"
+        },
+        {
+          "date": "2026-12-06",
+          "text": "Officers from four lakeshore districts agree to remove all encroachers"
+        }
+      ],
+      "nation": "Western",
+      "obscurity": 4,
+      "place": "Nyakashashara, Kiruhura",
+      "region": "Africa",
+      "signal": "low",
+      "source": "Nile Post",
+      "summary": "A police-backed NEMA operation in Nyakashashara Sub-county, Kiruhura, demolished more than 30 houses and destroyed crops including coffee, bananas and tomatoes inside the 100-metre buffer zone around Lake Kachera. Officials say officers from Kiruhura, Rakai, Isingiro and Lyantonde have agreed to remove all encroachers, while residents asked for time to harvest first.",
+      "url": "https://nilepost.co.ug/news/393036/nema-demolishes-over-30-houses-in-lake-kachera-protection-drive",
+      "watchFor": "Demolitions on the Rakai, Isingiro or Lyantonde shores, or MPs or the environment ministry intervening.",
+      "why": "If clearances spread along all four districts' shores, the clash between protecting the lake and farmers' food security could draw in MPs and national ministries."
+    },
+    {
+      "bigScore": 2,
+      "category": "Economy",
+      "country": "Uganda",
+      "date": "2026-12-07",
+      "firstFlagged": "2026-12-08",
+      "headline": "Report warns Kitgum's graphite project risks repeating the oil sector's land and compensation failures",
+      "id": "kitgum-graphite-report",
+      "lat": 3.4,
+      "lon": 33.2,
+      "momentum": [
+        {
+          "date": "2026-12-07",
+          "text": "EGI, AFIEGO and Fem Earth publish a case study on Orom-Cross graphite"
+        }
+      ],
+      "nation": "Northern",
+      "obscurity": 4,
+      "place": "Orom, Kitgum",
+      "region": "Africa",
+      "signal": "low",
+      "source": "The Observer",
+      "summary": "A study by EGI, AFIEGO and Fem Earth of Blencowe Resources' Orom-Cross graphite project says some women were paid UGX 400,000 to 650,000 an acre in 2019, and that women hold none of the 60 trustee seats on the local communal land association. Residents reported five water sources shrinking or drying up; the London-listed company has yet to secure most of the roughly US$170 million needed to build the mine.",
+      "url": "https://observer.ug/news/ugandas-graphite-boom-could-repeat-oil-sector-injustices-new-report-warns",
+      "watchFor": "A response from Blencowe or the energy ministry, construction finance being secured, or new community complaints over compensation or water.",
+      "why": "Graphite is a battery mineral drawing international finance, including a US$5 million US DFC grant, so disputes over land, pay-outs or water could make a northern mine a national test of critical-minerals governance."
+    }
+  ],
+  "date": "2026-12-08",
+  "generatedAt": "2026-12-07T23:11:17Z",
+  "headlines": [
+    {
+      "category": "Society",
+      "country": "Uganda",
+      "coveredBy": [
+        "Nile Post",
+        "New Vision",
+        "The Independent (Uganda)",
+        "NTV Uganda",
+        "ChimpReports"
+      ],
+      "date": "2026-12-07",
+      "headline": "Jose Chameleone is buried today in Mityana after a state-backed farewell at Kololo",
+      "id": "chameleone-burial-mityana",
+      "lat": 0.5,
+      "lon": 31.98,
+      "missed": "Kenya's The Standard reports the government set aside UGX 1.5 billion for the send-off, and that a glass section will be built over the grave because his children, sitting exams abroad, will miss the burial.",
+      "nation": "Central",
+      "place": "Kalangaalo, Mityana",
+      "region": "Africa",
+      "source": "Nile Post",
+      "summary": "Thousands gathered at Kololo Ceremonial Grounds on Monday for a requiem for the singer Joseph Mayanja, who died aged 47 days before a concert marking 25 years in music; Speaker Jacob Oboth-Oboth read President Museveni's message urging young people to avoid drug abuse and excessive alcohol. The body was taken to his ancestral home at Kalangaalo in Mityana District for a vigil, with burial set for 4pm on Tuesday.",
+      "url": "https://nilepost.co.ug/news/393292/museveni-warns-youth-against-drug-abuse-alcohol-at-chameleone-requiem"
+    },
+    {
+      "category": "Economy",
+      "country": "Uganda",
+      "coveredBy": [
+        "The Independent (Uganda)",
+        "Nile Post",
+        "ChimpReports"
+      ],
+      "date": "2026-12-06",
+      "headline": "Power distributor UEDCL asks the regulator for a 14% tariff rise in 2027 as its network strains",
+      "id": "uedcl-tariff-2027",
+      "lat": 0.35,
+      "lon": 32.58,
+      "missed": "The same filing records 39 electricity-related deaths between January and September 2026, and UEDCL is asking for its permitted energy-loss target to rise from 12.31% to 16%.",
+      "nation": "Uganda-wide",
+      "place": "Kampala",
+      "region": "Africa",
+      "source": "The Independent (Uganda)",
+      "summary": "UEDCL wants the Electricity Regulatory Authority to raise its price from UGX 87 to UGX 99.60 per kilowatt-hour in the 2027 tariff review, backed by US$134.4 million of planned investment. Customer numbers grew from 1.6 million to 2.7 million in five years while network capacity rose only 25%.",
+      "url": "https://www.independent.co.ug/uedcl-seeks-14-electricity-tariff-increase-in-2027/"
+    },
+    {
+      "category": "Economy",
+      "country": "Uganda",
+      "coveredBy": [
+        "Nile Post",
+        "Daily Monitor"
+      ],
+      "date": "2026-12-07",
+      "headline": "Inflation at 7.2% squeezes Kampala traders' festive season",
+      "id": "inflation-festive-trade",
+      "lat": 0.31,
+      "lon": 32.58,
+      "missed": "In Moroto, URN reports retail beans have jumped from UGX 4,500 to as much as UGX 7,500 a kilo, and residents warn that with school meals paused for the holidays, hunger could push more children onto the streets.",
+      "nation": "Central",
+      "place": "Kampala",
+      "region": "Africa",
+      "source": "Nile Post",
+      "summary": "Annual headline inflation rose to 7.2% in November from 5.8% in October, driven by food and transport costs, the highest rate since 2022. Kampala traders report weak festive sales, and cross-border trade with DR Congo has fallen under Ebola-linked movement restrictions.",
+      "url": "https://nilepost.co.ug/businesses/393396/kampala-traders-struggle-as-inflation-changing-consumer-habits-hit-festive-sales"
+    },
+    {
+      "category": "Economy",
+      "country": "Uganda",
+      "coveredBy": [
+        "The Independent (Uganda)",
+        "Daily Monitor"
+      ],
+      "date": "2026-12-07",
+      "headline": "Passenger trains cross the Nile again as a Kampala–Jinja weekend service resumes after 30 years",
+      "id": "kampala-jinja-train-returns",
+      "lat": 0.44,
+      "lon": 33.2,
+      "nation": "Eastern",
+      "place": "Jinja",
+      "region": "Africa",
+      "source": "The Independent (Uganda)",
+      "summary": "A seven-coach Uganda Railways train left Kampala on Saturday morning for the roughly 90 km, two-and-a-half-hour run to Jinja, the first passenger service across the Nile in more than three decades. It runs at weekends, out on Saturdays and back on Sundays, as annual rail ridership has risen from 179,607 in 2020/21 to 454,236 in 2025/26.",
+      "url": "https://www.independent.co.ug/ugandans-welcome-return-of-passenger-train-across-nile-after-30-years/"
+    }
+  ],
+  "note": "Uganda buries Jose Chameleone in Mityana today. Beyond the funeral: a power-tariff fight, rising prices and the first passenger train over the Nile in 30 years. This is our first Uganda edition, so the watchlist starts fresh.",
+  "stories": [
+    {
+      "category": "Culture",
+      "country": "Uganda",
+      "date": "2026-12-07",
+      "headline": "Karamoja's manyattas need about 348,000 wooden poles a year, and women do 96% of the repairs",
+      "id": "karamoja-manyatta-poles",
+      "lat": 1.92,
+      "lead": true,
+      "lon": 34.72,
+      "nation": "Northern",
+      "obscurity": 4,
+      "place": "Amudat, Nabilatuk and Nakapiripirit",
+      "region": "Africa",
+      "source": "Nile Post",
+      "summary": "A survey of 380 households in three Karamoja districts found woody vegetation fell by about a fifth between 2016 and 2026, while keeping traditional manyatta homesteads standing takes roughly 58 poles per household each year. Women gather 82.6% of the materials and do 96.1% of the repairs, and almost every household now walks further to find them; researchers suggest soil blocks, ferrocement and community woodlots.",
+      "url": "https://nilepost.co.ug/news/393168/women-bear-brunt-of-karamoja-forest-loss-as-manyatta-repairs-become-harder",
+      "why": "It shows deforestation landing first on one specific, unpaid job done almost entirely by women."
+    },
+    {
+      "category": "Places",
+      "country": "Uganda",
+      "date": "2026-12-06",
+      "headline": "Buhweju has five waterfalls, old Ankole kingdom defence tunnels and gold mines, but almost no hotels",
+      "id": "buhweju-hidden-tourism",
+      "lat": -0.33,
+      "lon": 30.4,
+      "nation": "Western",
+      "obscurity": 4,
+      "place": "Buhweju",
+      "region": "Africa",
+      "source": "Nile Post",
+      "summary": "About 332 km from Kampala, Buhweju District holds waterfalls such as Ndurumo, Kyonyo and Nyungu, the source of the River Rwizi and Ankole Kingdom defence tunnels at Nyakahondogoro, yet barely features on Uganda's tourism map. With little government investment, residents are building guest accommodation themselves, and a local eco-tourism centre promotes specialities such as eshande juice and karo millet brew.",
+      "url": "https://nilepost.co.ug/news/393042/buhweju-seeks-to-unlock-untapped-tourism-potential",
+      "why": "Some of Uganda's most intriguing places are kept off the map by bad roads and weak phone signal, not by a lack of things to see."
+    },
+    {
+      "category": "Places",
+      "country": "Uganda",
+      "date": "2026-12-02",
+      "headline": "Entebbe Botanical Gardens' visitors have more than quadrupled, to over 87,000",
+      "id": "entebbe-botanical-gardens-visitors",
+      "lat": 0.06,
+      "lon": 32.47,
+      "nation": "Central",
+      "obscurity": 3,
+      "place": "Entebbe",
+      "region": "Africa",
+      "source": "SoftPower News",
+      "summary": "Government figures show visitors to the 389-species Entebbe Botanical Gardens rising from about 20,000 to 87,294, with revenue climbing from UGX 120 million in October 2024 to almost UGX 481 million a year later. They were cited as Cabinet approved moving 32 forest reserves under the tourism ministry, with Mabira Forest set to become a national park.",
+      "url": "https://softpower.ug/cabinet-approves-mabira-forest-national-park-status-transfers-32-reserves-to-wildlife-system/",
+      "why": "A garden of trees turned into a crowd-puller is the model the government now wants to apply to Uganda's forests."
+    }
+  ],
+  "track": {
+    "avgLeadDays": null,
+    "flagged": 4,
+    "mainstream": 0,
+    "promoted": [],
+    "since": "2026-12-08"
+  }
+}
