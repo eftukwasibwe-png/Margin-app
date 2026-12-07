@@ -485,6 +485,7 @@ body{padding-bottom:calc(72px + env(safe-area-inset-bottom))}
 .kinds button{min-height:44px;border-radius:10px;border:1.5px solid var(--line);background:var(--chip);font:700 12.5px "Public Sans",sans-serif;color:var(--ink)}
 .kinds button[aria-pressed=true]{border:2px solid var(--ink)}
 .seg3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;padding:4px;border-radius:12px;background:color-mix(in srgb,var(--ink) 8%,transparent);margin-bottom:12px}
+.seg5{grid-template-columns:repeat(5,minmax(0,1fr))}
 .seg3 button{min-height:40px;border:0;border-radius:9px;background:transparent;font:700 13px "Public Sans",sans-serif;color:var(--soft)}
 .seg3 button[aria-pressed=true]{background:var(--paper);color:var(--ink)}
 .lbl{font-size:12px;font-weight:800;letter-spacing:.05em;color:var(--soft);margin:4px 0 8px}
@@ -556,7 +557,7 @@ body{padding-bottom:calc(72px + env(safe-area-inset-bottom))}
   <p><b>Notifications</b> (Android app): tap the bell to switch them on. The Margin then checks for news in the background and sends you the latest story from Headlines, Bubbling under and The Margin when something new arrives. Android decides how often background checks run, usually every few hours for an app you open often. Tap the bell again any time to see the latest notification now.</p>
   <p><b>Your country:</b> the second tab in the bar at the bottom is your country: the United Kingdom, Uganda, Kenya or South Africa. It has the same three sections and the same rules, applied to that country: Headlines from its big national outlets, Bubbling under from local and trade press, and The Margin from local papers, translated where needed. Filter by region and see every story on the map. Tap <b>Change</b> in the country banner to switch country or add a second one. The UK updates every few hours; Uganda, Kenya and South Africa once a day.</p>
   <p><b>Editions:</b> tap the date button (it says <b>Today</b>) next to a page title to open an earlier edition. Every tab follows the day you pick.</p>
-  <p><b>Degrees:</b> tap <b>Degrees</b> in the bar at the bottom to see what today's news is likely to do to you. You choose your anchors (your phone, your savings, your commute, a trip you're planning), and the editor traces each story, link by link, to one of them, then says what the impact is likely to be: whether it costs you, works in your favour or is worth watching, when, how sure we are (0–5) and how big. Every link is a real cause, like <i>raises the cost of</i>; no route runs past 3 links, and anchors with no sensible link stay quiet. Solid lines are sourced facts; dashed lines are likely, not certain. Tell us if a route makes sense or is a stretch, and future routes get better.</p>
+  <p><b>Degrees:</b> tap <b>Degrees</b> in the bar at the bottom to see what today's news is likely to do to you. You choose your anchors (your phone, your savings, your commute, a trip you're planning), and the editor traces each story, link by link, to one of them, then says what the impact is likely to be: whether it costs you, works in your favour or is worth watching, when, how sure we are (0–5) and how big. Every link is a real cause, like <i>raises the cost of</i>; no route runs past 5 links, and anchors with no sensible link stay quiet. Solid lines are sourced facts; dashed lines are likely, not certain. Tell us if a route makes sense or is a stretch, and future routes get better.</p>
   <p>Real, recent, checkable. Every story links to its original source.</p>
 </section>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
@@ -1385,7 +1386,7 @@ async function renderDeg(){
     if (d <= DEG_ROOM) out += degExtras(D, M);
   }
   const g = D.generatedAt ? new Date(D.generatedAt) : null;
-  out += `<p class="foot">${g && !isNaN(g) ? 'Routes worked out ' + esc(g.toLocaleString('en-GB', {weekday: 'short', hour: '2-digit', minute: '2-digit'})) + '. ' : ''}Every link is a cause, checked against a source. Solid lines are sourced facts; dashed lines are likely, not certain. No route runs past 3 links.</p>`;
+  out += `<p class="foot">${g && !isNaN(g) ? 'Routes worked out ' + esc(g.toLocaleString('en-GB', {weekday: 'short', hour: '2-digit', minute: '2-digit'})) + '. ' : ''}Every link is a cause, checked against a source. Solid lines are sourced facts; dashed lines are likely, not certain. No route runs past 5 links.</p>`;
   v.innerHTML = out;
 }
 
@@ -1394,8 +1395,8 @@ let ancEdit = null;
 const ancItems = () => (Array.isArray(ancDoc?.items) ? ancDoc.items : []).filter(a => a && a.id && a.label);
 const shownAnchors = () => { const e = degEd; const D = e ? degBlock(e) : null; return (Array.isArray(D?.anchors) ? D.anchors : []).filter(a => a && a.label); };
 // Until you have saved your own list, start from the anchors the editor used today.
-const baseAnchors = () => ancItems().length ? ancItems() : shownAnchors().filter(a => a.id).map(a => ({id: a.id, kind: ANC_KINDS.some(k => k[0] === a.kind) ? a.kind : 'own', label: String(a.label).slice(0, 40), details: String(a.details || '').slice(0, 90), cares: Array.isArray(a.cares) ? a.cares : [], reach: 3}));
-function openAnchors(add){ ancEdit = add ? {id: '', kind: 'own', label: '', details: '', cares: '', reach: 3} : null; renderAnchors(); sheet($('#ancSheet')); }
+const baseAnchors = () => ancItems().length ? ancItems() : shownAnchors().filter(a => a.id).map(a => ({id: a.id, kind: ANC_KINDS.some(k => k[0] === a.kind) ? a.kind : 'own', label: String(a.label).slice(0, 40), details: String(a.details || '').slice(0, 90), cares: Array.isArray(a.cares) ? a.cares : [], reach: 5}));
+function openAnchors(add){ ancEdit = add ? {id: '', kind: 'own', label: '', details: '', cares: '', reach: 5} : null; renderAnchors(); sheet($('#ancSheet')); }
 function renderAnchors(){
   const b = $('#ancBody');
   if (!saveAnchors){
@@ -1424,7 +1425,7 @@ function renderAnchors(){
     <label class="fld">Details<input id="aDetails" maxlength="90" value="${esc(E.details)}" placeholder="e.g. Pixel 8, upgrade due 2027"></label>
     <label class="fld">What do you care about? (separate with commas)<input id="aCares" maxlength="120" value="${esc(E.cares)}" placeholder="e.g. price, battery, security updates"></label>
     <div class="lbl">3 · HOW FAR CAN A STORY TRAVEL TO REACH IT?</div>
-    <div class="seg3">${[1, 2, 3].map(r => `<button type="button" data-areach="${r}" aria-pressed="${Number(E.reach) === r}">${r === 1 ? 'Direct only' : r + ' degrees'}</button>`).join('')}</div>
+    <div class="seg3 seg5">${[1, 2, 3, 4, 5].map(r => `<button type="button" data-areach="${r}" aria-pressed="${Number(E.reach) === r}">${r === 1 ? 'Direct' : r + '°'}</button>`).join('')}</div>
     <button type="button" class="primary" data-asave="1">Save anchor</button><button type="button" class="ghostb" data-aback="1">Back</button>`;
 }
 const slug = t => String(t || '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 30) || 'anchor';
@@ -1440,7 +1441,7 @@ $('#ancSheet').addEventListener('click', e => {
   }
   if (t.dataset.vdisc){ vaultDisconnect(); toast('This phone is disconnected'); renderAnchors(); return; }
   if (!saveAnchors) return;
-  if (t.dataset.aadd){ ancEdit = {id: '', kind: 'own', label: '', details: '', cares: '', reach: 3}; renderAnchors(); }
+  if (t.dataset.aadd){ ancEdit = {id: '', kind: 'own', label: '', details: '', cares: '', reach: 5}; renderAnchors(); }
   else if (t.dataset.aedit){ const a = baseAnchors().find(x => x.id === t.dataset.aedit); if (a){ ancEdit = {...a, cares: (a.cares || []).join(', ')}; renderAnchors(); } }
   else if (t.dataset.adel){ const items = baseAnchors().filter(x => x.id !== t.dataset.adel); saveAnchors(items).then(ok => { if (ok === false) return; toast('Anchor removed'); renderAnchors(); }); }
   else if (t.dataset.akind){ grabForm(); ancEdit.kind = t.dataset.akind; renderAnchors(); }
@@ -1449,7 +1450,7 @@ $('#ancSheet').addEventListener('click', e => {
   else if (t.dataset.asave){
     grabForm(); const E = ancEdit, label = String(E.label || '').trim(); if (!label){ toast('Give the anchor a name'); return; }
     const items = baseAnchors(); let id = E.id || slug(label); if (!E.id) while (items.some(x => x.id === id)) id += '-2';
-    const a = {id, kind: E.kind, label: label.slice(0, 40), details: String(E.details || '').trim().slice(0, 90), cares: String(E.cares || '').split(',').map(x => x.trim()).filter(Boolean).slice(0, 8), reach: Math.max(1, Math.min(3, Number(E.reach) || 3))};
+    const a = {id, kind: E.kind, label: label.slice(0, 40), details: String(E.details || '').trim().slice(0, 90), cares: String(E.cares || '').split(',').map(x => x.trim()).filter(Boolean).slice(0, 8), reach: Math.max(1, Math.min(5, Number(E.reach) || 5))};
     const next = E.id ? items.map(x => x.id === E.id ? a : x) : [...items, a];
     saveAnchors(next.slice(0, 12)).then(ok => { if (ok === false) return; toast('Saved. The editor picks it up at its next update'); ancEdit = null; renderAnchors(); });
   }
