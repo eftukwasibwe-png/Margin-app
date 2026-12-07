@@ -1,0 +1,445 @@
+{
+  "bubbling": [
+    {
+      "bigScore": 3,
+      "category": "Environment",
+      "country": "Fiji",
+      "date": "2026-12-05",
+      "firstFlagged": "2026-12-05",
+      "headline": "Fiji will ration power across Viti Levu from 14 December as drought drains its main hydro dam",
+      "id": "fiji-monasavu-dam-critical",
+      "lat": -17.75,
+      "lon": 178.05,
+      "momentum": [
+        {
+          "date": "2026-12-04",
+          "text": "Minister warns Monasavu could hit critical level from mid-December"
+        },
+        {
+          "date": "2026-12-05",
+          "text": "EFL announces rationing across Viti Levu from 14 December in five blocks"
+        }
+      ],
+      "obscurity": 4,
+      "place": "Monasavu Dam, Viti Levu",
+      "region": "Oceania",
+      "signal": "high",
+      "source": "Fiji Sun",
+      "summary": "Energy Fiji Limited chief executive Fatiaki Gibson says planned outages will start on 14 December in five blocks across Viti Levu, with areas and times still to be published, because the El Niño dry spell has cut hydro output and forced heavier use of costly thermal generation. A minister had warned that Monasavu Dam could reach a critical level between mid-December and early January, and drought rules carry fines of up to $50,000.",
+      "url": "https://fijisun.com.fj/news/nation/power-rationing-across-viti-levu-from-december-14",
+      "watchFor": "The start of rationing on 14 December and whether EFL's published schedules hold or cuts deepen.",
+      "why": "Rationing on Fiji's main island over the holiday tourist peak, under a national state of disaster, could hit businesses and the economy and fuel a political row already under way; other drought-hit Pacific grids face similar strain."
+    },
+    {
+      "bigScore": 2,
+      "category": "Economy",
+      "country": "Kyrgyzstan",
+      "date": "2026-12-03",
+      "firstFlagged": "2026-12-05",
+      "headline": "Kyrgyzstan's central bank has sold $2.7bn propping up the som this year, over three times 2025's total",
+      "id": "kyrgyz-som-interventions",
+      "lat": 42.87,
+      "lon": 74.59,
+      "momentum": [
+        {
+          "date": "2026-12-02",
+          "text": "National Bank sells $218m, one of its largest interventions of the year"
+        },
+        {
+          "date": "2026-12-03",
+          "text": "Data show reserves fell about $200m in October; 2026 sales near $2.5bn"
+        }
+      ],
+      "obscurity": 4,
+      "place": "Bishkek",
+      "region": "Asia",
+      "signal": "medium",
+      "source": "24.kg",
+      "summary": "Economist.kg calculates that the National Bank sold about $2.72 billion in 15 interventions between 19 January and 1 December, all of them dollar sales, against $853 million in eight interventions in 2025. The latest, $218 million on 1 December, was the year's second largest, and 24.kg reports gross reserves fell by about $200 million in October after a $711.7 million drop in September. The bank says it is smoothing temporary imbalances rather than fixing the rate.",
+      "url": "https://24.kg/en/article/kyrgyzstans-international-reserves-fall-by-nearly-dollar200-million-in-one-month",
+      "watchFor": "Further large National Bank dollar sales in December, or a sharp fall in the som.",
+      "why": "Selling on this scale steadily drains reserves; if the pressure behind it persists, it could end in a sharper adjustment of the som, which would ripple through a small, import-dependent economy."
+    },
+    {
+      "bigScore": 3,
+      "category": "Environment",
+      "country": "Australia",
+      "date": "2026-12-03",
+      "firstFlagged": "2026-12-05",
+      "headline": "South Australian grain growers warn of a 2027 mouse plague as their strongest bait permit nears expiry",
+      "id": "sa-mice-2027-plague-warning",
+      "lat": -33.68,
+      "lon": 136.92,
+      "momentum": [
+        {
+          "date": "2026-12-03",
+          "text": "Growers seek extension of ZP50 bait permit expiring 15 December"
+        }
+      ],
+      "obscurity": 3,
+      "place": "Eyre Peninsula, South Australia",
+      "region": "Oceania",
+      "signal": "medium",
+      "source": "ABC News (ABC Rural)",
+      "summary": "Grain Producers Australia says mice are a concern across nearly all of South Australia's cropping belt, including the Eyre and Yorke peninsulas, and an expected record harvest is leaving extra grain on the ground for them to eat. The emergency permit for ZP50, a 50 g/kg zinc phosphide bait that CSIRO's Steve Henry says cut numbers by 80% or more in over 80% of trials, expires on 15 December; growers have applied for an extension and the regulator has not yet decided.",
+      "url": "https://www.abc.net.au/news/2026-12-03/mice-emergency-bait-permit-ending/107451050",
+      "watchFor": "The regulator's decision on extending the ZP50 bait permit before it expires on 15 December.",
+      "why": "If numbers stay high through to sowing without the stronger bait, a 2027 plague could hit one of Australia's main grain regions; the regulator's decision in the next fortnight is the thing to watch."
+    },
+    {
+      "bigScore": 3,
+      "category": "Environment",
+      "country": "Northern Mariana Islands",
+      "date": "2026-11-30",
+      "firstFlagged": "2026-12-05",
+      "headline": "A Hawaii judge says the wildlife review behind a Marianas seabed-mining sale broke endangered species law",
+      "id": "marianas-seabed-mining-ruling",
+      "lat": 15.19,
+      "lon": 145.75,
+      "momentum": [
+        {
+          "date": "2026-11-30",
+          "text": "Judge rules wildlife review behind Marianas seabed sale broke the ESA"
+        }
+      ],
+      "obscurity": 4,
+      "place": "Northern Mariana Islands",
+      "region": "Oceania",
+      "signal": "medium",
+      "source": "Public Radio Guam (Isla Public Media)",
+      "summary": "On 25 November a US federal judge in Hawaii vacated the fisheries service's sign-off for selling rights to mine up to about 280,000 square kilometres of seabed near Guam and the Northern Marianas, finding it ignored the effects of mining itself. The ruling does not cancel the sale, set for 16 December; a sister sale off American Samoa went ahead on 19 November after a similar ruling, drawing a combined bid of $6 for about 125,000 square kilometres.",
+      "url": "https://www.islapublic.org/news/2026-11-30/judge-rules-marianas-seabed-mining-lease-assessment-violates-endangered-species-act",
+      "watchFor": "The Marianas lease sale on 16 December, and whether anyone bids or opponents return to court.",
+      "why": "Washington's first deep-sea mining lease sales are going ahead despite two court findings that their wildlife reviews were unlawful, which could set up a larger legal and regional fight over Pacific seabed mining if licences move towards actual extraction."
+    },
+    {
+      "bigScore": 4,
+      "category": "Health",
+      "country": "Nauru",
+      "date": "2026-12-06",
+      "firstFlagged": "2026-12-06",
+      "headline": "Nauru orders HIV tests for everyone arriving from Fiji, citing Fiji's national HIV emergency",
+      "id": "nauru-hiv-tests-fiji",
+      "lat": -0.55,
+      "lon": 166.92,
+      "momentum": [
+        {
+          "date": "2026-12-05",
+          "text": "Nauru gazettes HIV-test rule for arrivals from Fiji; AFP picks it up"
+        },
+        {
+          "date": "2026-12-05",
+          "text": "WHO and UNAIDS jointly warn travel-linked HIV testing is ineffective and stigmatising"
+        }
+      ],
+      "obscurity": 3,
+      "place": "Yaren",
+      "region": "Oceania",
+      "signal": "high",
+      "source": "The Fiji Times",
+      "summary": "New gazetted rules require arrivals from Fiji to show an HIV test from the past three months or be tested within 48 hours; it is unclear whether returning Nauruans are covered or what follows a positive result. WHO and UNAIDS responded with a joint statement saying travel-linked mandatory testing is not effective and could deepen stigma, while Fiji's own figures put adult prevalence at about 1 in 60.",
+      "url": "https://www.fijitimes.com.fj/naoero-imposes-mandatory-hiv-testing-on-travellers-from-fiji/",
+      "watchFor": "Whether Nauru amends the rule after the WHO-UNAIDS criticism, other Pacific states copy it, or Fiji formally objects.",
+      "why": "Screening travellers by origin is a step HIV agencies have long resisted; if other Pacific states copy Nauru, Fiji's epidemic could become a regional travel and diplomatic issue and dent its role as the Pacific's hub."
+    },
+    {
+      "bigScore": 2,
+      "category": "Environment",
+      "country": "Chile",
+      "date": "2026-12-04",
+      "firstFlagged": "2026-12-07",
+      "headline": "Rare-earth exploration claims now cover 132,600 hectares of south-central Chile as firms plan a 2027 plant",
+      "id": "chile-rare-earth-claims",
+      "lat": -36.13,
+      "lon": -72.79,
+      "momentum": [
+        {
+          "date": "2026-12-04",
+          "text": "Mongabay: 422 active rare-earth claims cover 132,600 ha across four regions"
+        }
+      ],
+      "obscurity": 4,
+      "place": "Cobquecura, Ñuble",
+      "region": "Americas",
+      "signal": "medium",
+      "source": "Mongabay",
+      "summary": "Mongabay counts 422 active rare-earth exploration applications across Maule, Ñuble, Biobío and La Araucanía, covering about 132,600 hectares; 70% of the 3,174 filed since 2013 came after 2020. A mine at Penco was approved in June but is tied up in court, NeoRe has applied to exploit 600 hectares near Cobquecura, and the companies aim to start an extraction plant in the first half of 2027.",
+      "url": "https://news.mongabay.com/2026/12/chile-rare-earth-mining-area-larger-than-mexico-city/",
+      "watchFor": "Court rulings on the approved Penco mine and the decision on NeoRe's Cobquecura exploitation concessions.",
+      "why": "Chile signed a critical-minerals declaration with the US in March, so these clay deposits could become a test case for building non-Chinese rare-earth supply; with local opposition and court fights already under way, it could turn into a national political and environmental battle."
+    }
+  ],
+  "date": "2026-12-07",
+  "generatedAt": "2026-12-07T02:14:45Z",
+  "headlines": [
+    {
+      "category": "Conflict",
+      "country": "Saudi Arabia",
+      "coveredBy": [
+        "Al Jazeera",
+        "Reuters"
+      ],
+      "date": "2026-12-06",
+      "headline": "Houthi drone hits Riyadh's Faisaliah Tower as Iran says five tankers are ablaze in Hormuz",
+      "id": "riyadh-faisaliah-hormuz-tankers",
+      "lat": 24.69,
+      "lon": 46.69,
+      "missed": "Reuters reports that Oman's Musandam Peninsula, a smugglers' coast, has become the main front line in Iran's campaign against Gulf shipping.",
+      "place": "Riyadh",
+      "region": "Middle East",
+      "source": "Al Jazeera",
+      "summary": "A Houthi drone struck Riyadh's Faisaliah Tower on Sunday, causing limited damage and no reported injuries, after Saudi strikes on Sanaa the day before. In the Strait of Hormuz, UKMTO reported a tanker hit by an unknown projectile while at anchor, and Iran's Revolutionary Guards claimed two more tanker fires a day after saying five had been struck.",
+      "url": "https://www.aljazeera.com/news/2026/12/6/houthi-drone-strikes-iconic-riyadh-tower"
+    },
+    {
+      "category": "Politics",
+      "country": "Israel",
+      "coveredBy": [
+        "Al Jazeera"
+      ],
+      "date": "2026-12-06",
+      "headline": "Eisenkot says he has formed a minority government to oust Netanyahu, with a Knesset vote due within days",
+      "id": "israel-eisenkot-minority-government",
+      "lat": 31.78,
+      "lon": 35.22,
+      "missed": "Eisenkot plans to keep courting UTJ after taking office and says he will call another election if he cannot widen his coalition.",
+      "place": "Jerusalem",
+      "region": "Middle East",
+      "source": "Al Jazeera",
+      "summary": "With under three hours left on his mandate, Gadi Eisenkot told President Isaac Herzog on Sunday that he had formed a government, though his bloc holds only 47 of the Knesset's 120 seats. He will lean on outside support from Ra'am and possibly the Joint List, 19 seats between them, after talks with United Torah Judaism broke down over ultra-Orthodox military service.",
+      "url": "https://www.aljazeera.com/news/2026/12/6/israeli-ultra-orthodox-leaders-discuss-eisenkots-coalition-proposal"
+    },
+    {
+      "category": "Conflict",
+      "country": "Palestine",
+      "coveredBy": [
+        "Reuters",
+        "AFP"
+      ],
+      "date": "2026-12-06",
+      "headline": "Israel kills Nafez Sbeih, head of Hamas's armed wing, in a Gaza City strike that also killed two children",
+      "id": "gaza-hamas-armed-wing-chief-killed",
+      "lat": 31.5,
+      "lon": 34.47,
+      "missed": "Gaza's health ministry counts 1,739 Palestinians killed since the October 2025 ceasefire, which Israel and Hamas each accuse the other of breaking.",
+      "place": "Gaza City",
+      "region": "Middle East",
+      "source": "Reuters",
+      "summary": "Israel's military said an overnight air strike on an apartment building in Gaza City killed Nafez Sbeih, the fifth chief of Hamas's armed wing it has killed since October 2023, and Hamas said three more commanders died. Palestinian health officials said six people were killed, two of them children, and 12 were injured.",
+      "url": "https://www.spokesman.com/stories/2026/dec/06/israeli-military-kills-chief-of-hamas-armed-wing-i/"
+    },
+    {
+      "category": "Health",
+      "country": "Democratic Republic of the Congo",
+      "coveredBy": [
+        "Al Jazeera",
+        "AP"
+      ],
+      "date": "2026-12-06",
+      "headline": "WHO warns violence could make Congo's 12,000-case Ebola outbreak 'nearly impossible' to contain",
+      "id": "drc-ebola-violence-warning",
+      "lat": -1.68,
+      "lon": 29.23,
+      "missed": "Two drivers for a firm transporting WHO's Ebola supplies were killed in an armed attack, and 31 WHO staff were pulled back from seven health zones in Ituri.",
+      "place": "North Kivu",
+      "region": "Africa",
+      "source": "Al Jazeera",
+      "summary": "Tedros Adhanom Ghebreyesus said armed conflict is accelerating the Bundibugyo Ebola outbreak, which has passed 12,200 cases and 6,000 deaths, the country's worst. More than 95% of new cases are in North Kivu, where fresh clashes have displaced about 74,000 people.",
+      "url": "https://www.aljazeera.com/news/2026/12/6/who-warns-violence-in-drc-making-it-nearly-impossible-to-contain-ebola"
+    },
+    {
+      "category": "Politics",
+      "country": "Lebanon",
+      "coveredBy": [
+        "Al Jazeera",
+        "Reuters"
+      ],
+      "date": "2026-12-06",
+      "headline": "Lebanon's president urges calm after a week of pro-Hezbollah road blockades and clashes in Beirut",
+      "id": "lebanon-hezbollah-protests",
+      "lat": 33.89,
+      "lon": 35.5,
+      "missed": "Reuters reports that Speaker Nabih Berri, long Hezbollah's closest ally, has begun distancing himself from the group under US and Saudi pressure.",
+      "place": "Beirut",
+      "region": "Middle East",
+      "source": "Al Jazeera",
+      "summary": "Protests erupted after the cabinet sent a case over an alleged Hezbollah explosives shipment to the top security court; supporters blocked roads including the airport route and clashed with the army. The prime minister says more than 80 soldiers and security personnel have been hurt.",
+      "url": "https://www.aljazeera.com/news/2026/12/6/lebanons-aoun-urges-calm-after-days-of-pro-hezbollah-protests"
+    },
+    {
+      "category": "Politics",
+      "country": "Brazil",
+      "coveredBy": [
+        "Al Jazeera"
+      ],
+      "date": "2026-12-06",
+      "headline": "Brazil's Supreme Court majority backs a law that could cut Bolsonaro's 27-year coup sentence",
+      "id": "brazil-dosimetry-law-bolsonaro",
+      "lat": -15.79,
+      "lon": -47.88,
+      "missed": "The decisive sixth vote came from Flávio Dino, a Lula appointee, who said the law is riddled with flaws and may be revisited.",
+      "place": "Brasília",
+      "region": "Americas",
+      "source": "Al Jazeera",
+      "summary": "Six of ten justices have voted to uphold the 'Dosimetry Law', which stops sentences for lesser crimes against democracy being stacked on a main conviction; the rest must vote by 15 December. Reductions would be decided case by case, and the law also touches at least 227 January 8 convictions.",
+      "url": "https://www.aljazeera.com/news/2026/12/6/brazil-supreme-court-backs-law-that-could-slash-bolsonaros-prison-sentence"
+    },
+    {
+      "category": "Climate",
+      "country": "Ecuador",
+      "coveredBy": [
+        "Al Jazeera"
+      ],
+      "date": "2026-12-06",
+      "headline": "Weekend rains bring floods and landslides to Ecuador's coast as El Niño heads for its peak",
+      "id": "ecuador-el-nino-floods",
+      "lat": -2.19,
+      "lon": -79.89,
+      "missed": "IOM figures show affected homes have risen sixfold in 45 days, to more than 38,000, with over 4,000 more people hit each day.",
+      "place": "Ecuadorian coast",
+      "region": "Americas",
+      "source": "Al Jazeera",
+      "summary": "Heavy rain from Friday night left at least one dead and three missing, and more than 144,000 people have been affected since a red alert in August. The WMO calls this El Niño the strongest since records began in 1950 and expects it to peak in December and January.",
+      "url": "https://www.aljazeera.com/news/2026/12/6/heavy-rains-trigger-floods-and-landslides-in-ecuador-as-el-nino-intensifies"
+    }
+  ],
+  "note": "A Greek goddess turns up on the Temple Mount in Hanukkah week, AI hands a minister a moustache, and Costa Rica's lone flamingo awaits a $70,000 lagoon. New on the watchlist: southern Chile's rare-earth claims.",
+  "stories": [
+    {
+      "category": "Mishaps",
+      "country": "Uruguay",
+      "date": "2026-12-04",
+      "headline": "An AI tool asked to delete a chair from a Mercosur photo gave Brazil's foreign minister a grey moustache",
+      "id": "mercosur-ai-moustache",
+      "lat": -34.91,
+      "lead": true,
+      "lon": -56.16,
+      "obscurity": 3,
+      "place": "Montevideo",
+      "region": "Americas",
+      "source": "CNN Brasil",
+      "summary": "Mercosur's communications unit sent reporters a family photo of foreign ministers at the Montevideo summit in which Mauro Vieira sported a moustache he does not have; the AI edit also lightened the skin of Bolivia's foreign minister. The bloc withdrew the image, admitted it went out without professional review and apologised to the ministers and public.",
+      "url": "https://www.cnnbrasil.com.br/internacional/ia-coloca-bigode-em-mauro-vieira-em-foto-do-mercosul-veja-antes-e-depois/",
+      "why": "A tidy-up request that quietly rewrote two ministers' faces is a neat warning about AI editing slipping into official records."
+    },
+    {
+      "category": "History",
+      "country": "Israel",
+      "date": "2026-12-06",
+      "headline": "Sifting Temple Mount soil, a volunteer found Jerusalem's first Tyche, from just before the Maccabean revolt",
+      "id": "temple-mount-tyche-bulla",
+      "lat": 31.78,
+      "lon": 35.24,
+      "obscurity": 4,
+      "place": "Jerusalem",
+      "region": "Middle East",
+      "source": "HeritageDaily",
+      "summary": "Colombian volunteer Oscar Hernandez spotted a small clay sealing in the Temple Mount Sifting Project's soil showing Tyche, the Greek goddess of fortune, in her city-wall crown. Dated to about 168-167 BC, it is the first known depiction of her found in Jerusalem, and traces of papyrus survive on its back.",
+      "url": "https://www.heritagedaily.com/2026/12/rare-hellenistic-seal-depicting-greek-goddess-discovered-on-temple-mount/160278",
+      "why": "A pagan goddess stamped on paperwork beside the Temple just before the Maccabees took the city is Hanukkah's backstory in miniature."
+    },
+    {
+      "category": "History",
+      "country": "Poland",
+      "date": "2026-12-06",
+      "headline": "A Polish bog's 3,000-year-old bronze vessel has walls 0.1 mm thick and a handle lined with water birds",
+      "id": "daszewo-double-bronze-vessel",
+      "lat": 54.03,
+      "lon": 15.86,
+      "obscurity": 4,
+      "place": "Daszewo, West Pomerania",
+      "region": "Europe",
+      "source": "Focus.pl",
+      "summary": "Found by a metal detectorist and handed anonymously to archaeologists, the 16.5 cm double vessel joins two small containers with a sleeve; later surveys recovered a handle fragment and a tiny bird figurine. Researchers say its metalwork matches workshops in today's Germany and Denmark while its form and symbols follow Central European urnfield traditions.",
+      "url": "https://www.focus.pl/artykul/pomorze-naczynie-sprzed-3000-lat-dwie-kultury",
+      "why": "One delicate object carries the fingerprints of two Bronze Age cultures meeting at the edge of a peat bog."
+    },
+    {
+      "category": "Science",
+      "country": "United States",
+      "date": "2026-12-06",
+      "headline": "Two detection dogs found 14 human bone fragments, averaging 0.59 g, among 937 animal bones in museum boxes",
+      "id": "dogs-find-ancestral-bones",
+      "lat": 40.11,
+      "lon": -88.23,
+      "obscurity": 4,
+      "place": "Urbana-Champaign, Illinois",
+      "region": "Americas",
+      "source": "Arkeonews",
+      "summary": "Archaeologist Katelyn Bishop and partners from Acoma and Zuni Pueblos trained dogs named Pocket and Wick to screen unsorted bone from the WS Ranch collection; osteologists confirmed the human fragments they flagged. Human bone made up about 1% of the material by weight, the kind of remains easily missed under US repatriation law.",
+      "url": "https://arkeonews.net/trained-dogs-sniff-out-ancient-human-bones-hidden-in-american-museum-collections/",
+      "why": "Noses may help museums find Native American ancestors hidden in boxes of animal bone, a quietly serious task under the repatriation law known as NAGPRA."
+    },
+    {
+      "category": "Animals",
+      "country": "Taiwan",
+      "date": "2026-12-06",
+      "headline": "Taiwan's flying foxes fell to about 100 a decade ago. Now over 400 may be spreading from a volcanic islet",
+      "id": "formosan-flying-fox-rebound",
+      "lat": 24.84,
+      "lon": 121.95,
+      "obscurity": 4,
+      "place": "Turtle Island, Yilan County",
+      "region": "Asia",
+      "source": "Taipei Times",
+      "summary": "The Bat Association of Taiwan estimates more than 400 Formosan flying foxes this year, over 300 of them on Turtle Island, and suspects they are crossing to the Lanyang Plain. Green Island once held more than 2,000 before the 1980s and is now thought to have seven; researchers tracking 18 bats re-identified one with a broken GPS tag from its droppings.",
+      "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/06/2003868977",
+      "why": "A fruit bat that makes no ultrasonic calls is counted by its droppings and chewed pulp, and it is clawing its way back."
+    },
+    {
+      "category": "Culture",
+      "country": "Taiwan",
+      "date": "2026-12-06",
+      "headline": "Twenty-four deity statues from 23 Taiwanese temples are heading to Japan for a five-day goodwill tour",
+      "id": "taiwan-deities-tour-japan",
+      "lat": 24.96,
+      "lon": 121.22,
+      "obscurity": 5,
+      "place": "Jhongli, Taoyuan",
+      "region": "Asia",
+      "source": "Taipei Times",
+      "summary": "Organised by Jhongli's Ren Hai Temple with Interior Ministry guidance, the 'Deities head east' exchange takes the statues to Matsu temples in Yokohama and Tokyo for ceremonies, ending on 14 December. Officials hope the deities will later visit Thailand, Malaysia and Singapore.",
+      "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/06/2003868978",
+      "why": "Taiwan's diplomacy, short of embassies, is sending its sea goddess's companions abroad as cultural envoys."
+    },
+    {
+      "category": "Animals",
+      "country": "Costa Rica",
+      "date": "2026-12-04",
+      "headline": "Costa Rica's only flamingo can't go back to the wild, so a rescue centre needs $70,000 to build it a lagoon",
+      "id": "costa-rica-lone-flamingo",
+      "lat": 9.66,
+      "lon": -82.75,
+      "obscurity": 4,
+      "place": "Puerto Viejo de Talamanca",
+      "region": "Americas",
+      "source": "The Tico Times",
+      "summary": "Roseto, an American flamingo first seen near Moín in 2024 and rescued after dogs chased it in 2025, has poor eyesight and fragile health, and lives on feed shipped from Florida at the Jaguar Rescue Center. The planned habitat includes a filtered lagoon, room for short flights and mirrors to keep it company; building is due to start in late January.",
+      "url": "https://ticotimes.net/2026/12/04/costa-rica-rescued-flamingo-70000-habitat",
+      "why": "Flamingos don't nest in Costa Rica, so a single stray bird has become a costly national guest with mirrors for a flock."
+    },
+    {
+      "category": "History",
+      "country": "Saudi Arabia",
+      "date": "2026-12-07",
+      "headline": "A Roman-era boy was buried in a Bronze Age cairn near AlUla; tooth proteins revealed his sex",
+      "id": "alula-cairn-boy",
+      "lat": 26.62,
+      "lon": 38.34,
+      "obscurity": 4,
+      "place": "Near AlUla",
+      "region": "Middle East",
+      "source": "Arkeonews",
+      "summary": "The 10-12-year-old, dated to around AD 146, lay in a reused stone cairn 6.4 metres across, 42 km east of AlUla. Enamel proteins confirmed he was male, isotopes show a diet heavy in millet or sorghum and unusual water, and lesions suggest possible anaemia.",
+      "url": "https://arkeonews.net/rare-1900-year-old-child-burial-found-along-ancient-funerary-routes-near-alula/",
+      "why": "Ancient people recycled even their ancestors' tombs, and chemistry now reads a child's diet and drinking water from his teeth."
+    }
+  ],
+  "track": {
+    "avgLeadDays": null,
+    "flagged": 7,
+    "mainstream": 0,
+    "promoted": [],
+    "since": "2026-12-06"
+  }
+}
