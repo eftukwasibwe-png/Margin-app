@@ -1362,7 +1362,7 @@ async function renderDeg(){
   const latest = index[0]?.date === e.date, day = fmt(e.date, {weekday: 'long', day: 'numeric', month: 'long'});
   const n = M.stories.length, cnt = k => M.stories.filter(x => dgDir(x) === k).length, any = M.stories.some(x => dgDir(x));
   const sub = `${esc(day)}${latest ? '' : ' edition'} · ${n} stor${n === 1 ? 'y reaches' : 'ies reach'} your anchors${maxD <= 3 && n ? ', none more than 3 links away' : ''}`;
-  const sum = any ? `<div class="dgSum">${['cost', 'favour', 'watch'].map(k => `<div><b>${DIR[k].g} ${cnt(k)}</b><span>${DIR[k].w}</span></div>`).join('')}</div>` : (n ? `<p style="position:relative;margin-top:8px;font-size:13px;opacity:.85">Impact estimates arrive with the next update.</p>` : '');
+  const sum = any ? `<div class="dgSum">${['cost', 'favour', 'watch'].map(k => `<div><b>${DIR[k].g} ${cnt(k)}</b><span>${DIR[k].w}</span></div>`).join('')}</div>` : (n ? `<p style="position:relative;margin-top:8px;font-size:13px;opacity:.85">These routes were worked out before impact estimates were added, so they show the links only.</p>` : '');
   let out = ban(sub, sum);
   if (!n){
     out += `<div class="dgEmpty"><h2>No routes to show</h2>${M.anchors.length && degHidden.length ? 'You have hidden every anchor that has a route today. Switch one back on below.' : 'Nothing in this edition connects to your anchors in a way we can stand behind. Better nothing than a stretch.'}</div>`;
