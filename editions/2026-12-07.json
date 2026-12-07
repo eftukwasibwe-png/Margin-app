@@ -204,8 +204,8 @@
       }
     ],
     "basedOn": {
-      "uk": "2026-12-07T08:01:09Z",
-      "world": "2026-12-07T06:41:44Z"
+      "uk": "2026-12-07T14:05:54Z",
+      "world": "2026-12-07T14:21:08Z"
     },
     "callRate": {
       "made": 0,
@@ -283,15 +283,9 @@
       "hubs": [
         {
           "ed": "world",
-          "headline": "Houthi drone hits Riyadh's Faisaliah Tower as Iran says five tankers are ablaze in Hormuz",
+          "headline": "Houthi drone hits Riyadh's Faisaliah Tower as tanker attacks spread around the Strait of Hormuz",
           "id": "riyadh-faisaliah-hormuz-tankers",
           "short": "Hormuz tankers"
-        },
-        {
-          "ed": "world",
-          "headline": "Brazil's Supreme Court majority backs a law that could cut Bolsonaro's 27-year coup sentence",
-          "id": "brazil-dosimetry-law-bolsonaro",
-          "short": "Bolsonaro law"
         },
         {
           "ed": "world",
@@ -304,6 +298,12 @@
           "headline": "MPs vote on Burnham's EU Partnership Bill, which would end most post-Brexit food checks",
           "id": "eu-partnership-bill-vote",
           "short": "EU bill vote"
+        },
+        {
+          "ed": "uk",
+          "headline": "Backlash grows over reports the £180 licence fee could be charged to Netflix and Prime Video users",
+          "id": "licence-fee-streaming-backlash",
+          "short": "Streaming fee"
         }
       ],
       "stories": [
@@ -344,44 +344,6 @@
           "short": "Fiji rationing",
           "source": "Fiji Sun",
           "url": "https://fijisun.com.fj/news/nation/power-rationing-across-viti-levu-from-december-14"
-        },
-        {
-          "category": "Mishaps",
-          "ed": "world",
-          "headline": "An AI tool asked to delete a chair from a Mercosur photo gave Brazil's foreign minister a grey moustache",
-          "hub": "brazil-dosimetry-law-bolsonaro",
-          "id": "mercosur-ai-moustache",
-          "place": "Montevideo",
-          "route": [
-            {
-              "node": "The story: an AI edit adds a moustache",
-              "source": "Congresso em Foco",
-              "str": "s",
-              "type": "PEOPLE",
-              "url": "https://www.congressoemfoco.com.br/noticia/132179/mercosul-se-desculpa-por-foto-de-ia-que-colocou-bigode-em-mauro-vieira",
-              "why": "The face given a fake moustache was that of Brazil's foreign minister, Mauro Vieira."
-            },
-            {
-              "node": "Foreign minister Mauro Vieira",
-              "source": "Reuters via The Star",
-              "str": "s",
-              "type": "PEOPLE",
-              "url": "https://www.thestar.com.my/news/world/2026/12/03/lula-likely-to-keep-vieira-as-brazil039s-foreign-minister-sources-say",
-              "why": "Vieira serves as foreign minister under President Lula."
-            },
-            {
-              "node": "President Lula's appointees",
-              "source": "Al Jazeera",
-              "str": "s",
-              "type": "LAW",
-              "url": "https://www.aljazeera.com/news/2026/12/6/brazil-supreme-court-backs-law-that-could-slash-bolsonaros-prison-sentence",
-              "why": "Flávio Dino, a Lula appointee, cast the sixth vote backing the law that could cut Bolsonaro's term."
-            }
-          ],
-          "sec": "margin",
-          "short": "AI moustache",
-          "source": "CNN Brasil",
-          "url": "https://www.cnnbrasil.com.br/internacional/ia-coloca-bigode-em-mauro-vieira-em-foto-do-mercosul-veja-antes-e-depois/"
         },
         {
           "category": "Health",
@@ -440,22 +402,89 @@
           ],
           "sec": "bub",
           "short": "Stormont budget",
-          "source": "The Irish News (PA)",
-          "url": "https://www.irishnews.com/news/northern-ireland/andy-burnham-aware-stormont-ministers-are-not-playing-chicken-on-budget-dup-leader-says-SR7BNP6KPJNXDIIQRCBICD4RTA/"
+          "source": "BBC News NI (via Yahoo News)",
+          "url": "https://www.yahoo.com/news/politics/articles/executive-last-days-budget-negotiations-120433973.html"
+        },
+        {
+          "category": "Economy",
+          "ed": "uk",
+          "headline": "Islander plane maker Britten-Norman collapses again, axing 125 jobs on the Isle of Wight",
+          "hub": "riyadh-faisaliah-hormuz-tankers",
+          "id": "britten-norman-administration",
+          "place": "Bembridge, Isle of Wight",
+          "route": [
+            {
+              "node": "The story: the Islander maker collapses",
+              "source": "AIN",
+              "str": "s",
+              "type": "MONEY",
+              "url": "https://www.ainonline.com/aviation-news/aerospace/2026-12-01/britains-britten-norman-appoints-administrators",
+              "why": "Britten-Norman blamed too few orders and rising energy and wage costs."
+            },
+            {
+              "node": "Rising UK energy costs",
+              "source": "Ofgem",
+              "str": "s",
+              "type": "MONEY",
+              "url": "https://www.ofgem.gov.uk/press-release/energy-price-cap-rise-26-january-2027",
+              "why": "Ofgem blames Middle East conflict for pushing up gas prices."
+            },
+            {
+              "node": "Middle East oil and gas prices",
+              "source": "AP via BNN Bloomberg",
+              "str": "s",
+              "type": "SUPPLY",
+              "url": "https://www.bnnbloomberg.ca/markets/oil/2026/12/02/oil-is-still-flowing-from-the-mideast-but-the-situation-is-fragile-and-vulnerable-to-escalation/",
+              "why": "Iran's attacks on Gulf tankers have helped keep oil about 30% above its pre-war price."
+            }
+          ],
+          "sec": "bub",
+          "short": "Islander maker",
+          "source": "AIN",
+          "url": "https://www.ainonline.com/aviation-news/aerospace/2026-12-01/britains-britten-norman-appoints-administrators"
+        },
+        {
+          "category": "Culture",
+          "ed": "world",
+          "headline": "Sea mist corroded the projector of the Cook Islands' last working cinema, and the curtain has now fallen",
+          "hub": "licence-fee-streaming-backlash",
+          "id": "cook-islands-last-cinema",
+          "place": "Cook Islands",
+          "route": [
+            {
+              "node": "The story: the last island cinema closes",
+              "source": "Cook Islands News",
+              "str": "s",
+              "type": "MONEY",
+              "url": "https://www.cookislandsnews.com/internal/features/entertainment/weekend/memory-lane/curtain-falls-on-cook-islands-last-operating-movie-theatre/",
+              "why": "Falling audiences and competition from streaming helped end the Empire Cinema."
+            },
+            {
+              "node": "Streaming services like Netflix",
+              "source": "ITV News",
+              "str": "s",
+              "type": "LAW",
+              "url": "https://www.itv.com/news/2026-12-06/backlash-continues-over-proposal-to-extend-bbc-licence-fee-to-streaming-users",
+              "why": "Ministers are reported to be weighing a licence fee charge on streaming subscribers."
+            }
+          ],
+          "sec": "margin",
+          "short": "Last island cinema",
+          "source": "Cook Islands News",
+          "url": "https://www.cookislandsnews.com/internal/features/entertainment/weekend/memory-lane/curtain-falls-on-cook-islands-last-operating-movie-theatre/"
         }
       ]
     },
-    "generatedAt": "2026-12-07T08:37:39Z",
+    "generatedAt": "2026-12-07T14:32:13Z",
     "moved": [],
     "v": 1,
     "week": {
       "counts": {
-        "CLIMATE": 1,
-        "LAW": 1,
+        "LAW": 2,
         "MONEY": 11,
-        "PEOPLE": 1,
-        "SUPPLY": 10,
-        "TECH": 9
+        "PEOPLE": 2,
+        "SUPPLY": 9,
+        "TECH": 10
       },
       "days": 2,
       "prevTop": null,
@@ -466,12 +495,12 @@
         "anchor": "energy",
         "category": "Conflict",
         "ed": "world",
-        "headline": "Houthi drone hits Riyadh's Faisaliah Tower as Iran says five tankers are ablaze in Hormuz",
+        "headline": "Houthi drone hits Riyadh's Faisaliah Tower as tanker attacks spread around the Strait of Hormuz",
         "id": "riyadh-faisaliah-hormuz-tankers",
         "place": "Riyadh",
         "route": [
           {
-            "node": "The story: tankers ablaze in Hormuz",
+            "node": "The story: tanker attacks near Hormuz",
             "source": "AP via BNN Bloomberg",
             "str": "s",
             "type": "SUPPLY",
@@ -531,8 +560,8 @@
         ],
         "sec": "head",
         "short": "EU food checks",
-        "source": "PA Media (via The Irish News)",
-        "url": "https://www.irishnews.com/news/uk/burnham-urges-all-mps-to-back-eu-deals-and-draw-line-under-drift-and-division-YIFK4DFT5NNDLOMZQGENYRMOLY/"
+        "source": "ITV News",
+        "url": "https://www.itv.com/news/2026-12-07/burnham-urges-all-mps-to-back-eu-deals-and-draw-line-under-drift-and-division"
       },
       {
         "anchor": "energy",
@@ -561,40 +590,6 @@
         "short": "Bracken logs",
         "source": "Nation.Cymru",
         "url": "https://nation.cymru/news/bracken-turned-into-heating-fuel-for-welsh-food-banks/"
-      },
-      {
-        "anchor": "shop",
-        "category": "Climate",
-        "ed": "world",
-        "headline": "Landslide kills five children in Ecuador as El Niño rains bring deadly floods to the coast",
-        "id": "ecuador-el-nino-floods",
-        "place": "Santo Domingo de los Tsáchilas",
-        "route": [
-          {
-            "node": "The story: El Niño floods Ecuador's coast",
-            "str": "l",
-            "type": "CLIMATE",
-            "why": "Heavy rain on the coast can damage banana farms, which cluster in Ecuador's coastal lowlands."
-          },
-          {
-            "node": "Ecuador's banana farms",
-            "source": "FreshPlaza",
-            "str": "s",
-            "type": "SUPPLY",
-            "url": "https://www.freshplaza.com/europe/article/9839371/ecuadorian-banana-growers-face-production-dip-amid-drought-and-rising-costs/",
-            "why": "Demand for Ecuador's bananas in Europe and the UK has stayed largely unchanged, growers say."
-          },
-          {
-            "node": "Bananas in UK shops",
-            "str": "a",
-            "type": "YOU",
-            "why": "Your weekly shop is one of your anchors."
-          }
-        ],
-        "sec": "head",
-        "short": "Ecuador floods",
-        "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/6/five-children-killed-as-landslide-buries-family-home-in-ecuador"
       },
       {
         "anchor": "tech",
@@ -759,6 +754,70 @@
         "short": "Teachers' pensions",
         "source": "Schools Week",
         "url": "https://schoolsweek.co.uk/pressure-mounts-on-powell-to-intervene-in-teachers-pensions-fiasco/"
+      },
+      {
+        "anchor": "tech",
+        "category": "Culture",
+        "ed": "world",
+        "headline": "Sea mist corroded the projector of the Cook Islands' last working cinema, and the curtain has now fallen",
+        "id": "cook-islands-last-cinema",
+        "place": "Cook Islands",
+        "route": [
+          {
+            "node": "The story: the last island cinema closes",
+            "source": "Cook Islands News",
+            "str": "s",
+            "type": "TECH",
+            "url": "https://www.cookislandsnews.com/internal/features/entertainment/weekend/memory-lane/curtain-falls-on-cook-islands-last-operating-movie-theatre/",
+            "why": "Falling audiences and competition from streaming helped end the Empire Cinema."
+          },
+          {
+            "node": "Streaming on your devices",
+            "str": "a",
+            "type": "YOU",
+            "why": "Phone & tech is one of your anchors."
+          }
+        ],
+        "sec": "margin",
+        "short": "Last island cinema",
+        "source": "Cook Islands News",
+        "url": "https://www.cookislandsnews.com/internal/features/entertainment/weekend/memory-lane/curtain-falls-on-cook-islands-last-operating-movie-theatre/"
+      },
+      {
+        "anchor": "london",
+        "category": "Health",
+        "ed": "uk",
+        "headline": "Hospitals in England told to end corridor care by December 2028, with league tables naming the worst",
+        "id": "corridor-care-2028-pledge",
+        "place": "Westminster",
+        "route": [
+          {
+            "node": "The story: a deadline to end corridor care",
+            "source": "ITV News",
+            "str": "s",
+            "type": "LAW",
+            "url": "https://www.itv.com/news/2026-12-07/yvette-cooper-defends-herself-against-nickname-and-pledges-to-end-corridor-care",
+            "why": "Hospitals in England must clear corridor care by 2028, with league tables naming the worst."
+          },
+          {
+            "node": "Corridor care in London's hospitals",
+            "source": "ITV News",
+            "str": "s",
+            "type": "PEOPLE",
+            "url": "https://www.itv.com/news/2026-12-04/more-than-a-million-corridor-care-cases-to-happen-by-end-of-year-analysis-shows",
+            "why": "The RCN projects over 250,000 corridor care cases in London alone by the end of 2026."
+          },
+          {
+            "node": "London's A&E departments",
+            "str": "a",
+            "type": "YOU",
+            "why": "Living in London is one of your anchors."
+          }
+        ],
+        "sec": "head",
+        "short": "Corridor care",
+        "source": "ITV News",
+        "url": "https://www.itv.com/news/2026-12-07/yvette-cooper-defends-herself-against-nickname-and-pledges-to-end-corridor-care"
       }
     ]
   },
