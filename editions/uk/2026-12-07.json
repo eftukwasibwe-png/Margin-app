@@ -61,6 +61,10 @@
         {
           "date": "2026-12-07",
           "text": "Deputy FM says Executive is in the 'last days' of talks; UUP expects new Treasury offer"
+        },
+        {
+          "date": "2026-12-07",
+          "text": "O'Neill calls it a 'very critical week' as revised UK offer is expected imminently"
         }
       ],
       "nation": "Northern Ireland",
@@ -68,10 +72,10 @@
       "place": "Stormont, Belfast",
       "region": "Europe",
       "signal": "high",
-      "source": "BBC News NI (via Yahoo News)",
-      "summary": "Eight months into the financial year the Executive still has no 2026-27 budget, so departments are capped at 95% of last year's spending. Deputy First Minister Emma Little-Pengelly said on 7 December that talks with the government are in their 'last days' and Burnham's input is needed; the UUP leader expects a further Treasury offer imminently, and the SDLP says public-sector pay rises will not arrive before Christmas.",
-      "url": "https://www.yahoo.com/news/politics/articles/executive-last-days-budget-negotiations-120433973.html",
-      "watchFor": "Whether a new Treasury offer, through a reserve claim, reprofiled money or extra funding, lands this week and unlocks public-sector pay awards.",
+      "source": "PA Media (via Lynn News)",
+      "summary": "Nine months into the financial year the Executive still has no 2026-27 budget, so departments run at 95% of last year's spending and are predicted to run out of money early in the new year. The UK has offered about £1.5bn over three years, £525m of it this year, which the parties say is not enough; First Minister Michelle O'Neill says a revised offer is expected imminently, while an unpaid public-sector pay rise would cost about £500m this year.",
+      "url": "https://www.lynnnews.co.uk/national/stormont-facing-critical-week-with-revised-budget-offer-imminent-o-neill-175231/",
+      "watchFor": "Whether the revised Treasury offer, through a reserve claim or front-loading the £1.5bn, lands this week and unlocks public-sector pay awards.",
       "why": "Without a deal, Westminster could end up setting Northern Ireland's budget over the heads of a sitting Executive, a rare and politically charged step."
     },
     {
@@ -111,7 +115,7 @@
     }
   ],
   "date": "2026-12-07",
-  "generatedAt": "2026-12-07T14:05:54Z",
+  "generatedAt": "2026-12-07T20:00:27Z",
   "headlines": [
     {
       "category": "Politics",
@@ -132,6 +136,26 @@
       "source": "ITV News",
       "summary": "The Commons debates the Bill implementing November's UK-EU deals on Monday, with a vote expected tonight; it would scrap most food and drink border checks, drop most 'Not for EU' labels and link the two emissions trading systems. Burnham says the deals could be worth up to £17bn a year by 2040, while the Conservatives have tabled an amendment to block it and Reform vows to fight it.",
       "url": "https://www.itv.com/news/2026-12-07/burnham-urges-all-mps-to-back-eu-deals-and-draw-line-under-drift-and-division"
+    },
+    {
+      "category": "Conflict",
+      "country": "United Kingdom",
+      "coveredBy": [
+        "PA Media",
+        "The Independent"
+      ],
+      "date": "2026-12-07",
+      "headline": "Counter-terror police probe a parcel sent to an Oxfordshire Army base after letter bombs in Northern Ireland",
+      "id": "didcot-barracks-package",
+      "lat": 51.61,
+      "lon": -1.24,
+      "missed": "Vauxhall Barracks is home to the Army's own bomb-disposal regiment, and two more suspicious items were reported there on Monday afternoon, though police said no evacuation was needed this time.",
+      "nation": "England",
+      "place": "Didcot, Oxfordshire",
+      "region": "Europe",
+      "source": "PA Media",
+      "summary": "Counter Terrorism Policing South East is leading the inquiry into a package that forced a precautionary evacuation around Vauxhall Barracks in Didcot on Sunday; a notice to troops said it resembled recent postal devices in Northern Ireland. There, a viable device was found in Derry on Thursday, a pipe bomb went off at a Derry house on Friday and a device posted through a Lisburn letterbox caused minor injuries on Sunday.",
+      "url": "https://www.irishnews.com/news/uk/counter-terror-police-leading-inquiry-into-suspect-package-sent-to-barracks-R7K4MI5K5VMZZCIMBS4W2TBCXY/"
     },
     {
       "category": "Health",
@@ -176,6 +200,25 @@
       "url": "https://www.itv.com/news/2026-12-06/backlash-continues-over-proposal-to-extend-bbc-licence-fee-to-streaming-users"
     },
     {
+      "category": "Sport",
+      "country": "United Kingdom",
+      "coveredBy": [
+        "Sky Sports",
+        "PA Media"
+      ],
+      "date": "2026-12-06",
+      "headline": "Full 958-page ruling says Man City ran a 'disguised funding scheme' and senior figures were not truthful",
+      "id": "man-city-verdict-published",
+      "lat": 53.48,
+      "lon": -2.2,
+      "nation": "England",
+      "place": "Manchester",
+      "region": "Europe",
+      "source": "Sky Sports",
+      "summary": "The independent commission's full decision, published on Sunday, says City inflated revenue through sham sponsorship deals from 2009 to 2018, found board member Simon Pearce repeatedly lied, and said the scheme could not have run without chairman Khaldoon Al Mubarak's approval. Sanctions wait on City's fast-tracked appeal, which must be heard by 24 December; the club calls the ruling unsafe.",
+      "url": "https://www.skysports.com/football/news/13620767/premier-league-releases-full-written-reasons-of-man-city-charges-guilty-verdict-judgement"
+    },
+    {
       "category": "Society",
       "country": "United Kingdom",
       "coveredBy": [
@@ -194,25 +237,6 @@
       "source": "ITV News",
       "summary": "A Turkish girl travelling with her mother and younger sibling died after being airlifted from a small boat on Friday, and two men were confirmed dead at Dover's Western Docks on Saturday after a Coastguard-led rescue. The deaths came as 303 people crossed on Friday, the first arrivals since 14 November; 24,286 have crossed this year, down 38%.",
       "url": "https://www.itv.com/news/2026-12-05/girl-11-among-three-dead-in-channel-crossings-in-two-days"
-    },
-    {
-      "category": "Sport",
-      "country": "United Kingdom",
-      "coveredBy": [
-        "Sky Sports",
-        "PA Media"
-      ],
-      "date": "2026-12-06",
-      "headline": "Full 958-page ruling says Man City ran a 'disguised funding scheme' and senior figures were not truthful",
-      "id": "man-city-verdict-published",
-      "lat": 53.48,
-      "lon": -2.2,
-      "nation": "England",
-      "place": "Manchester",
-      "region": "Europe",
-      "source": "Sky Sports",
-      "summary": "The independent commission's full decision, published on Sunday, says City inflated revenue through sham sponsorship deals from 2009 to 2018, found board member Simon Pearce repeatedly lied, and said the scheme could not have run without chairman Khaldoon Al Mubarak's approval. Sanctions wait on City's fast-tracked appeal, which must be heard by 24 December; the club calls the ruling unsafe.",
-      "url": "https://www.skysports.com/football/news/13620767/premier-league-releases-full-written-reasons-of-man-city-charges-guilty-verdict-judgement"
     },
     {
       "category": "Politics",
@@ -235,7 +259,7 @@
       "url": "https://www.itv.com/news/2026-12-05/british-man-ryan-cornelius-freed-after-18-years-detained-in-dubai"
     }
   ],
-  "note": "Monday afternoon: MPs vote tonight on Burnham's EU Partnership Bill, and the government's corridor-care deadline joins the headlines. Stormont's budget talks enter what ministers call their last days. The Margin stands at six stories.",
+  "note": "Monday evening: MPs vote tonight on Burnham's EU Partnership Bill, while counter-terror police probe a parcel sent to an Oxfordshire Army base after letter bombs in Northern Ireland. Stormont braces for a 'critical week'. The Margin adds the Picts' fish puzzle.",
   "stories": [
     {
       "category": "Culture",
@@ -339,6 +363,23 @@
       "summary": "More than 30 volunteers checked footprint tunnels every fortnight from May to October across eight Gower sites, and found hazel dormice at three new places, including Cartersford. No dormice had been recorded on the peninsula from the early 2000s until a rediscovery at Gelli Hir in 2024; the Wildlife Trust plans to widen the search across Gower in 2027.",
       "url": "https://nation.cymru/news/rare-animal-discovered-in-welsh-nature-reserve/",
       "why": "Dormice need well-connected woodland, so finding them in a once-damaged wood is a quiet sign that the land is healing."
+    },
+    {
+      "category": "History",
+      "country": "United Kingdom",
+      "date": "2026-12-01",
+      "headline": "Picts carved salmon all over their symbol stones but mostly ate pork, bone chemistry shows",
+      "id": "picts-salmon-stones-pork",
+      "lat": 57.15,
+      "lon": -2.1,
+      "nation": "Scotland",
+      "obscurity": 3,
+      "place": "North-east Scotland",
+      "region": "Europe",
+      "source": "University of Aberdeen",
+      "summary": "A University of Aberdeen study in the journal Antiquity analysed what it calls the largest set of first-millennium bone collagen from north-east Scotland and found most Picts rarely ate fish, living mainly on pigs, sheep and cattle, with pork probably the commonest meat. Yet salmon, aquatic beasts and fantastical water creatures make up more than half the animals carved on the earliest of the roughly 200 Pictish symbol stones. Only coastal communities seem to have eaten some fish, shellfish and seal.",
+      "url": "https://www.abdn.ac.uk/news/26643/",
+      "why": "The Picts' best-known image looks to have been a symbol loaded with meaning rather than a picture of dinner."
     }
   ],
   "track": {
