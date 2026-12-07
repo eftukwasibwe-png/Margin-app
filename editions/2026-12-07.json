@@ -821,7 +821,7 @@
       }
     ]
   },
-  "generatedAt": "2026-12-07T14:21:08Z",
+  "generatedAt": "2026-12-07T18:10:06Z",
   "headlines": [
     {
       "category": "Conflict",
@@ -833,8 +833,8 @@
         "BBC",
         "AFP"
       ],
-      "date": "2026-12-06",
-      "headline": "Houthi drone hits Riyadh's Faisaliah Tower as tanker attacks spread around the Strait of Hormuz",
+      "date": "2026-12-07",
+      "headline": "Houthi drone hits Riyadh tower and tankers burn near Hormuz as Yemen's army claims 507 strikes on Houthis",
       "id": "riyadh-faisaliah-hormuz-tankers",
       "lat": 24.69,
       "lon": 46.69,
@@ -842,7 +842,7 @@
       "place": "Riyadh",
       "region": "Middle East",
       "source": "Al Jazeera",
-      "summary": "A Houthi drone struck Riyadh's Faisaliah Tower on Sunday, causing limited damage and no reported injuries, in retaliation for Saudi strikes on Sanaa the day before. Near Hormuz, UKMTO said a projectile hit a tanker 13 nautical miles east of Khor Fakkan, and Iran's army and Revolutionary Guards later said two tankers on routes Tehran had not approved caught fire after striking mines, though the US says it has cleared the main lanes.",
+      "summary": "A Houthi drone struck Riyadh's Faisaliah Tower on Sunday, causing limited damage, and on Monday Yemen's government forces said they had carried out 507 strikes on Houthi positions across nine fronts in 24 hours, backed by coalition aircraft. Near Hormuz, UKMTO said a projectile hit a tanker off Khor Fakkan and Iran said two more caught fire after striking mines, while the US military says an F-16 lost near the strait on Friday was downed by another US aircraft.",
       "url": "https://www.aljazeera.com/news/2026/12/6/houthi-drone-strikes-iconic-riyadh-tower"
     },
     {
@@ -853,8 +853,8 @@
         "Bloomberg",
         "NYT"
       ],
-      "date": "2026-12-06",
-      "headline": "Eisenkot forms an 'emergency' minority government to oust Netanyahu, with a confidence vote due within a week",
+      "date": "2026-12-07",
+      "headline": "Eisenkot unveils an 'emergency' minority government to oust Netanyahu; confidence vote due by Sunday",
       "id": "israel-eisenkot-minority-government",
       "lat": 31.78,
       "lon": 35.22,
@@ -862,26 +862,8 @@
       "place": "Jerusalem",
       "region": "Middle East",
       "source": "Al Jazeera",
-      "summary": "Just before his Sunday-night deadline, Gadi Eisenkot told President Isaac Herzog he had formed an emergency government, and he now has a week to win a Knesset confidence vote. He has 46 confirmed backers in the 120-seat chamber and will rely on outside support from Ra'am and possibly the Joint List, which Bezalel Smotrich attacked as leaning on 'Israel's enemies'.",
-      "url": "https://www.aljazeera.com/news/2026/12/6/eisenkot-secures-agreement-to-form-government-in-israel"
-    },
-    {
-      "category": "Conflict",
-      "country": "Pakistan",
-      "coveredBy": [
-        "Reuters"
-      ],
-      "date": "2026-12-05",
-      "headline": "Separatist assault on Pakistan's Reko Diq mine kills eight, including three foreigners; Barrick halts work",
-      "id": "pakistan-reko-diq-attack",
-      "lat": 29.11,
-      "lon": 62.05,
-      "missed": "The attack hit a project Barrick had already slowed in March, when it extended its review to mid-2027 over worsening security.",
-      "place": "Reko Diq, Balochistan",
-      "region": "Asia",
-      "source": "Reuters",
-      "summary": "Baloch separatists stormed Barrick Mining's Reko Diq copper-gold project in south-western Pakistan, killing eight people, among them an Australian and two South Africans, and taking dozens hostage. A military operation ended the roughly 24-hour standoff, killing all seven attackers and one soldier, and Barrick has suspended all operations at the site.",
-      "url": "https://www.thestar.com.my/news/world/2026/12/05/militants-attack-barrick039s-reko-diq-project-in-pakistan-take-hostages"
+      "summary": "Gadi Eisenkot told President Isaac Herzog just before Sunday's midnight deadline that he had formed an emergency government, and the Knesset must now hold a confidence vote by next Sunday. He has 46 backers in the 120-seat chamber, short of the 61 needed, leaving the undecided ultra-Orthodox United Torah Judaism as possible kingmakers while Netanyahu's supporters rallied in their thousands outside parliament.",
+      "url": "https://www.aljazeera.com/news/2026/12/7/israeli-opposition-leader-eisenkot-forms-a-government-whats-next"
     },
     {
       "category": "Conflict",
