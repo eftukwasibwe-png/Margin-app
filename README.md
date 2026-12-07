@@ -15,7 +15,10 @@ editions/index.json    list of editions, newest first
 editions/YYYY-MM-DD.json  one file per day's edition
 editions/uk/index.json  list of UK editions, newest first
 editions/uk/YYYY-MM-DD.json  one file per day's UK edition (same format, plus "nation" on every item)
+editions/ug/, editions/ke/, editions/za/  Uganda, Kenya and South Africa editions (same format; "nation" holds the region or province), updated once a day
 ```
+
+The second tab in the bottom bar is the reader's own country (UK, Uganda, Kenya or South Africa), chosen in the app and stored on the device, with an optional second country. Degrees anchors are kept privately in the claude.ai version; the public edition files hold anchor names and general impacts only.
 
 The daily agent writes `editions/<date>.json` and adds an entry to `editions/index.json`. The app picks up new editions whenever you open it or tap **Refresh**.
 

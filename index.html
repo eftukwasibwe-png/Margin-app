@@ -405,6 +405,89 @@ body{padding-bottom:calc(72px + env(safe-area-inset-bottom))}
 .dgArrow{display:flex;align-items:center;gap:8px}.dgArrow i{width:10px;height:10px;border-radius:50%}
 .dgEmpty{padding:26px 4px;color:var(--soft)}.dgEmpty h2{color:var(--ink);font:700 26px/1.1 Newsreader,Georgia,serif;margin:0 0 6px}
 .degv .foot{margin-top:16px}
+
+/* ---------- edition chip, country tab, new Degrees (Dec 2026) ---------- */
+:root{--cost:light-dark(#b93d0a,#ffa071);--fav:light-dark(#1d4ed8,#94b4ff);--watch:light-dark(#525b7d,#a9b2d6)}
+.dhr{display:flex;align-items:center;gap:10px}
+.dchip{min-height:40px;border-radius:999px;border:1px solid var(--line);background:var(--chip);padding:0 12px;font:700 14px "Public Sans",sans-serif;display:inline-flex;align-items:center;gap:6px;white-space:nowrap;color:var(--ink)}
+.dchip svg{width:16px;height:16px}.dchip .cv{width:14px;height:14px}
+.banTop{position:relative;display:flex;justify-content:space-between;align-items:center;gap:8px;min-height:36px}
+.banTop .kick{flex:1}
+.bchip{min-height:36px;border-radius:999px;border:1px solid rgba(255,255,255,.32);background:rgba(255,255,255,.16);color:#fff;padding:0 12px;font:700 13px "Public Sans",sans-serif;display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+.bchip svg{width:14px;height:14px}
+.bchips{display:flex;gap:6px}
+.edSub{margin:-4px 0 8px!important;font-size:14px}
+.ctySw{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px;background:color-mix(in srgb,var(--ink) 8%,transparent);border-radius:999px;padding:4px;margin:0 0 12px}
+.ctySw button{min-height:40px;border:0;border-radius:999px;background:transparent;font:800 14px "Public Sans",sans-serif;color:var(--soft)}
+.ctySw button[aria-pressed=true]{background:var(--paper);color:var(--ink);box-shadow:0 2px 8px -4px rgba(10,20,70,.4)}
+.ctyBig{display:block;width:100%;max-width:340px;height:auto;max-height:380px;margin:8px auto 0;overflow:visible}
+.ctyBig circle{stroke:var(--paper);stroke-width:1.6px;vector-effect:non-scaling-stroke}
+.ctyBan .bg2{position:absolute;right:-20px;top:-14px;width:170px;height:170px;opacity:.16}
+.ctyBan .src{position:relative;margin:8px 0 0;font-size:12.5px;font-weight:600;opacity:.82}
+.ukmini.gen{height:54px}
+.ctyList{display:flex;flex-direction:column;border:1.5px solid var(--line);border-radius:16px;overflow:hidden;margin:8px 0 12px}
+.ctyList button{min-height:56px;border:0;border-top:1px solid var(--line);background:transparent;padding:0 14px;display:flex;justify-content:space-between;align-items:center;gap:10px;text-align:left;font:600 15px "Public Sans",sans-serif;color:var(--ink)}
+.ctyList button:first-child{border-top:0}
+.ctyList button[aria-pressed=true]{background:color-mix(in srgb,var(--blu) 10%,var(--paper));font-weight:800}
+.ctyList em{font-style:normal;font-size:12px;font-weight:700;padding:3px 9px;border-radius:999px;background:color-mix(in srgb,var(--blu) 12%,var(--paper));color:var(--blu);white-space:nowrap}
+.ctyList em.d{background:color-mix(in srgb,var(--amber) 14%,var(--paper));color:var(--amber)}
+.ctySug{background:var(--navy);color:#fff;border-radius:16px;padding:12px 14px;display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:10px}
+.ctySug small{display:block;font-size:12px;font-weight:700;opacity:.85}.ctySug b{font:700 21px/1.15 Newsreader,Georgia,serif}
+.ctySug button{min-height:44px;border:0;border-radius:999px;background:#fff;color:#0b1a4f;padding:0 16px;font:800 14px "Public Sans",sans-serif}
+.swRow{display:flex;justify-content:space-between;align-items:center;gap:12px;border:1.5px solid var(--line);border-radius:16px;padding:12px 14px;margin-bottom:10px}
+.swRow b{display:block;font-size:15px}.swRow small{display:block;font-size:12.5px;color:var(--soft);line-height:1.4}
+.tgl{flex:none;width:50px;height:30px;border-radius:999px;border:0;background:color-mix(in srgb,var(--ink) 22%,var(--paper));position:relative;padding:0}
+.tgl::after{content:"";position:absolute;left:4px;top:4px;width:22px;height:22px;border-radius:50%;background:#fff;transition:left .2s}
+.tgl[aria-checked=true]{background:var(--blu)}.tgl[aria-checked=true]::after{left:24px}
+.secPick{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 12px}
+.primary{width:100%;min-height:50px;border:0;border-radius:14px;background:var(--navy);color:#fff;font:800 16px "Public Sans",sans-serif}
+.ghostb{width:100%;min-height:46px;border:1.5px solid var(--line);border-radius:14px;background:transparent;color:var(--ink);font:700 15px "Public Sans",sans-serif;margin-top:8px}
+.sheet{max-height:88vh;overflow-y:auto}
+/* Degrees v2 */
+.dgSum{position:relative;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin-top:14px}
+.dgSum div{background:rgba(255,255,255,.1);border-radius:12px;padding:8px 10px;display:flex;flex-direction:column}
+.dgSum b{font:700 24px/1.1 Newsreader,Georgia,serif}.dgSum span{font-size:12px;font-weight:700;opacity:.9;line-height:1.3}
+.dgNet .lab.q{fill:var(--soft);opacity:.55}
+.dgNet .gl{font-size:12px;font-weight:800;paint-order:stroke;stroke:var(--paper);stroke-width:3px}
+.gCost{color:var(--cost)}.gFav{color:var(--fav)}.gWatch{color:var(--watch)}
+.dgChips .g{font-weight:800}
+.dgChips button[aria-pressed=true] .g{color:inherit}
+.dgImp{border-radius:14px;padding:12px 14px;margin-top:14px;display:flex;flex-direction:column;gap:6px}
+.dgImp.cost{background:color-mix(in srgb,var(--cost) 11%,var(--paper))}.dgImp.favour{background:color-mix(in srgb,var(--fav) 10%,var(--paper))}.dgImp.watch{background:color-mix(in srgb,var(--watch) 12%,var(--paper))}
+.dgImp small{font-size:11px;font-weight:800;letter-spacing:.06em}
+.dgImp.cost small{color:var(--cost)}.dgImp.favour small{color:var(--fav)}.dgImp.watch small{color:var(--watch)}
+.dgImp h4{font:700 20px/1.2 Newsreader,Georgia,serif;margin:0}
+.dgImp .mt{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 12px;font-size:12px;font-weight:600;color:var(--soft)}
+.dgImp .mt b{color:var(--ink)}
+.sure{display:inline-flex;gap:2px;vertical-align:-1px;margin-left:4px}.sure i{width:10px;height:7px;border-radius:2px;background:color-mix(in srgb,var(--ink) 16%,var(--paper))}.sure i.on{background:var(--mono)}
+.dgThr .vb{font-size:13px;font-weight:800}
+.dgWorth{margin:12px 0 0;font-size:14px;background:color-mix(in srgb,var(--ink) 5%,var(--paper));border-radius:12px;padding:10px 12px}
+.dgFb{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:12px}
+.dgFb button{min-height:44px;border-radius:12px;border:1.5px solid var(--line);background:var(--chip);font:700 14px "Public Sans",sans-serif;color:var(--ink)}
+.dgFb button[aria-pressed=true]{background:var(--navy);border-color:var(--navy);color:#fff}
+.dgTile b.s{font-size:20px;line-height:1.15}
+.dgWk{display:grid;grid-template-columns:minmax(0,118px) minmax(0,1fr) 22px;gap:10px;align-items:center;margin-top:12px;font-size:13.5px;font-weight:700}
+.dgWk .bar{display:flex;gap:3px;height:12px}.dgWk .bar i{border-radius:4px;min-width:6px}
+.dgWk .q{color:var(--soft);font-weight:600;font-size:12.5px}
+.dgWk .n{text-align:right}
+.dgAnc .row .an{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;border-radius:18px;padding:6px 13px;line-height:1.25}
+.dgAnc .row .an small{font-size:11.5px;font-weight:600;color:var(--soft)}
+.dgAnc .mh button{border:0;background:none;font:800 13.5px "Public Sans",sans-serif;color:var(--blu);min-height:36px;padding:0}
+.dgAnc .add{border-style:dashed!important;font-weight:800!important}
+.ancList{display:flex;flex-direction:column;gap:8px;margin:6px 0 12px}
+.ancItem{display:flex;justify-content:space-between;align-items:center;gap:10px;border:1.5px solid var(--line);border-radius:14px;padding:10px 12px}
+.ancItem b{display:block;font-size:15px}.ancItem small{display:block;font-size:12.5px;color:var(--soft)}
+.ancItem .acts{display:flex;gap:6px}
+.ancItem .acts button{min-height:40px;min-width:44px;border-radius:10px;border:1.5px solid var(--line);background:transparent;font:700 13px "Public Sans",sans-serif;color:var(--ink);padding:0 10px}
+.fld{display:flex;flex-direction:column;gap:5px;font-size:13px;font-weight:700;margin-bottom:10px}
+.fld input,.fld select{min-height:44px;border:1.5px solid var(--line);border-radius:10px;padding:0 12px;font:500 15px "Public Sans",sans-serif;background:var(--chip);color:var(--ink)}
+.kinds{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin-bottom:10px}
+.kinds button{min-height:44px;border-radius:10px;border:1.5px solid var(--line);background:var(--chip);font:700 12.5px "Public Sans",sans-serif;color:var(--ink)}
+.kinds button[aria-pressed=true]{border:2px solid var(--ink)}
+.seg3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;padding:4px;border-radius:12px;background:color-mix(in srgb,var(--ink) 8%,transparent);margin-bottom:12px}
+.seg3 button{min-height:40px;border:0;border-radius:9px;background:transparent;font:700 13px "Public Sans",sans-serif;color:var(--soft)}
+.seg3 button[aria-pressed=true]{background:var(--paper);color:var(--ink)}
+.lbl{font-size:12px;font-weight:800;letter-spacing:.05em;color:var(--soft);margin:4px 0 8px}
 </style>
 </head>
 <body>
@@ -415,9 +498,7 @@ body{padding-bottom:calc(72px + env(safe-area-inset-bottom))}
       <span>The Margin</span>
     </button>
     <div class="tools">
-      <button class="pill" id="dateBtn" type="button" aria-haspopup="dialog"><span id="dateLbl">Today</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M6 9l6 6 6-6"/></svg></button>
       <button class="ic" id="notifBtn" type="button" aria-pressed="false" aria-label="Notifications" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10 21h4"/></svg></button>
-      <button class="ic" id="savedBtn" type="button" aria-pressed="false" aria-label="Saved stories"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button>
       <button class="ic" id="infoBtn" type="button" aria-label="About The Margin"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></svg></button>
     </div>
   </div>
@@ -426,7 +507,7 @@ body{padding-bottom:calc(72px + env(safe-area-inset-bottom))}
 <main class="wrap layout" id="worldView">
   <section class="deckSec" id="deckSec" aria-label="Postcards">
     <div class="tabs" id="tabs" role="toolbar" aria-label="Show postcards from"></div>
-    <div class="dhead"><h2 id="deckT">Today's postcards</h2><span id="deckN"></span></div>
+    <div class="dhead"><h2 id="deckT">Today's postcards</h2><span class="dhr"><span id="deckN"></span><button class="dchip" id="dateBtn" type="button" aria-haspopup="dialog" data-eds="1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 9h18M8 2v4M16 2v4"/></svg><span id="dateLbl">Today</span><svg class="cv" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></span></div>
     <div class="prog" id="prog" aria-hidden="true"></div>
     <div class="progL" id="progL" aria-hidden="true"></div>
     <div class="deck" id="deck" aria-live="polite"><div class="empty"><h2>Sorting the post…</h2>Fetching today's dispatches.</div></div>
@@ -456,13 +537,14 @@ body{padding-bottom:calc(72px + env(safe-area-inset-bottom))}
 <section class="ukv degv" id="degView" aria-label="Degrees" hidden></section>
 <nav class="bnav" id="bnav" aria-label="Main">
   <button type="button" data-tab="world"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.2 3 14.8 0 18M12 3c-3 3.2-3 14.8 0 18"/></svg></span>World</button>
-  <button type="button" data-tab="uk"><span class="ico"><svg viewBox="0 0 164 300" style="width:13px" aria-hidden="true" fill="currentColor"><use href="#ukShape"/></svg></span>UK</button>
+  <button type="button" data-tab="uk"><span class="ico" id="ctyIco"><svg viewBox="0 0 164 300" style="width:13px" aria-hidden="true" fill="currentColor"><use href="#ukShape"/></svg></span><span id="ctyLbl">UK</span></button>
   <button type="button" data-tab="deg"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M4 7l7 2 8-4M11 9l-5 9M11 9l3 7 6-3M14 16l-8 2M4 7l2 11"/><circle cx="4" cy="7" r="1.8" fill="currentColor" stroke="none"/><circle cx="11" cy="9" r="2.6" fill="#e0283f" stroke="none"/><circle cx="19" cy="5" r="1.6" fill="currentColor" stroke="none"/><circle cx="6" cy="18" r="2" fill="currentColor" stroke="none"/><circle cx="14" cy="16" r="1.6" fill="currentColor" stroke="none"/><circle cx="20" cy="13" r="1.4" fill="currentColor" stroke="none"/></svg></span>Degrees</button>
   <button type="button" data-tab="saved"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg></span>Saved</button>
-  <button type="button" data-tab="eds"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 9h18M8 2v4M16 2v4"/></svg></span>Editions</button>
 </nav>
 <div class="veil" id="veil"></div>
-<section class="sheet" id="edSheet" role="dialog" aria-modal="true" aria-labelledby="edT"><div class="grab"></div><h3 id="edT">Editions</h3><div id="edList"></div></section>
+<section class="sheet" id="edSheet" role="dialog" aria-modal="true" aria-labelledby="edT"><div class="grab"></div><h3 id="edT">Editions</h3><p class="edSub">Pick a day. Every tab follows it.</p><div id="edList"></div></section>
+<section class="sheet" id="ctySheet" role="dialog" aria-modal="true" aria-labelledby="ctyT"><div class="grab"></div><div id="ctyBody"></div></section>
+<section class="sheet" id="ancSheet" role="dialog" aria-modal="true" aria-labelledby="ancT"><div class="grab"></div><div id="ancBody"></div></section>
 <section class="sheet" id="aboutSheet" role="dialog" aria-modal="true" aria-labelledby="abT"><div class="grab"></div>
   <h3 id="abT">About The Margin</h3>
   <p>Small news from far away. Every few hours a Claude agent searches local papers and regional outlets in many languages for quirky, genuinely interesting stories that were reported but barely travelled, and adds the best to today's edition.</p>
@@ -472,8 +554,9 @@ body{padding-bottom:calc(72px + env(safe-area-inset-bottom))}
   <p><b>Two ways to read:</b> flick through the postcards at the top (swipe or use the arrows, tap a card to turn it over), or scroll down for each section in full.</p>
   <p><b>Obscurity dots:</b> one means a few outlets picked it up; five means only the local paper had it.</p>
   <p><b>Notifications</b> (Android app): tap the bell to switch them on. The Margin then checks for news in the background and sends you the latest story from Headlines, Bubbling under and The Margin when something new arrives. Android decides how often background checks run, usually every few hours for an app you open often. Tap the bell again any time to see the latest notification now.</p>
-  <p><b>UK page:</b> tap <b>UK</b> in the bar at the bottom for a British edition with the same three sections and the same rules, applied to UK stories: Headlines from the big UK outlets, Bubbling under from local and trade press, and The Margin from local papers. Filter by nation and see every story on the map.</p>
-  <p><b>Degrees:</b> tap <b>Degrees</b> in the bar at the bottom to see how far each story is from you, like six degrees of Kevin Bacon for the news. <b>To you</b> traces each story, link by link, to one of your anchors (where you live, your weekly shop, your commute and so on); <b>To the headlines</b> traces small stories to today's front page. Tap any dot on the network to see its route. Solid lines are sourced facts; dashed lines are likely, not certain. Stories with no honest route in five links stay unconnected.</p>
+  <p><b>Your country:</b> the second tab in the bar at the bottom is your country: the United Kingdom, Uganda, Kenya or South Africa. It has the same three sections and the same rules, applied to that country: Headlines from its big national outlets, Bubbling under from local and trade press, and The Margin from local papers, translated where needed. Filter by region and see every story on the map. Tap <b>Change</b> in the country banner to switch country or add a second one. The UK updates every few hours; Uganda, Kenya and South Africa once a day.</p>
+  <p><b>Editions:</b> tap the date button (it says <b>Today</b>) next to a page title to open an earlier edition. Every tab follows the day you pick.</p>
+  <p><b>Degrees:</b> tap <b>Degrees</b> in the bar at the bottom to see what today's news is likely to do to you. You choose your anchors (your phone, your savings, your commute, a trip you're planning), and the editor traces each story, link by link, to one of them, then says what the impact is likely to be: whether it costs you, works in your favour or is worth watching, when, how sure we are (0–5) and how big. Every link is a real cause, like <i>raises the cost of</i>; no route runs past 3 links, and anchors with no sensible link stay quiet. Solid lines are sourced facts; dashed lines are likely, not certain. Tell us if a route makes sense or is a stretch, and future routes get better.</p>
   <p>Real, recent, checkable. Every story links to its original source.</p>
 </section>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
@@ -794,7 +877,7 @@ function checkFollows(){
 }
 function toggleFollow(id){
   if (follows[id]) { delete follows[id]; toast('Stopped following'); }
-  else { const s = bubsOf(cur).find(b => b.id === id) || bubsOf(ukCur).find(b => b.id === id); if (!s) return; follows[id] = {headline: s.headline, signal: sigN(s), since: new Date().toISOString()}; toast("Following. You'll hear if it breaks through"); }
+  else { const s = bubsOf(cur).find(b => b.id === id) || bubsOf(ctyCur).find(b => b.id === id); if (!s) return; follows[id] = {headline: s.headline, signal: sigN(s), since: new Date().toISOString()}; toast("Following. You'll hear if it breaks through"); }
   ls.set('margin.follow', follows);
   document.querySelectorAll('[data-follow]').forEach(b => { if (b.dataset.follow === id){ const on = !!follows[id]; b.setAttribute('aria-pressed', on); b.querySelector('span').textContent = on ? 'Following' : 'Follow'; } });
 }
@@ -806,12 +889,13 @@ function openCard(kind, j){
 
 /* ---------- chrome ---------- */
 function renderChrome(){
-  $('#savedBtn').setAttribute('aria-pressed', mode === 'saved'); syncNav();
-  $('#dateLbl').textContent = mode === 'saved' ? 'Saved' : (cur ? (index[0]?.date === cur.date ? 'Today' : fmt(cur.date, {day:'numeric', month:'short'})) : '…');
+  syncNav();
+  $('#dateLbl').textContent = dateWord(); $('#dateBtn').hidden = mode === 'saved';
   $('#deckT').textContent = mode === 'saved' ? 'Saved postcards' : (cur && index[0]?.date !== cur.date ? fmt(cur.date, {weekday:'long', day:'numeric', month:'long'}) : "Today's postcards");
   $('#edList').innerHTML = index.map(e => `<button class="ed" type="button" data-ed="${esc(e.date)}" aria-current="${e.date === cur?.date && mode === 'edition'}"><span class="d">${esc(fmt(e.date, {weekday:'short', day:'numeric', month:'short'}))}</span><span class="l">${esc(e.lead || (e.count ? e.count + ' stories' : ''))}</span></button>`).join('') || '<p>No editions yet.</p>';
   const g = cache[index[0]?.date]?.generatedAt;
   if (tab === 'deg') renderDeg();
+  else if (tab === 'uk') renderUK();
   $('#ran').textContent = g ? 'Latest edition filed ' + new Date(g).toLocaleString('en-GB', {dateStyle:'medium', timeStyle:'short'}) + '. Every story links to its original source.' : '';
 }
 function render(keepPos){
@@ -867,7 +951,7 @@ function syncSaveButtons(k){ const on = !!saved[k]; document.querySelectorAll('[
 function toggleSave(k){
   const next = {...saved};
   if (next[k]) { delete next[k]; toast('Removed from saved'); }
-  else { const x = allItems.find(x => keyOf(x.s, x.d) === k) || items.find(x => keyOf(x.s, x.d) === k) || ukItems.find(x => keyOf(x.s, x.d) === k); if (!x) return; next[k] = {story: x.s, edition: x.d || '', kind: x.k || 'margin', savedAt: new Date().toISOString()}; toast('Saved'); }
+  else { const x = allItems.find(x => keyOf(x.s, x.d) === k) || items.find(x => keyOf(x.s, x.d) === k) || ctyItems.find(x => keyOf(x.s, x.d) === k); if (!x) return; next[k] = {story: x.s, edition: x.d || '', kind: x.k || 'margin', savedAt: new Date().toISOString()}; toast('Saved'); }
   saved = next; persistSaved();
   if (mode === 'saved') render(true); else syncSaveButtons(k);
 }
@@ -876,8 +960,11 @@ function setMode(m){ mode = m; region = 'All'; sect = 'all'; history.replaceStat
 document.addEventListener('click', e => {
   const t = e.target.closest('button'); if (!t) return;
   if (t.dataset.tab){ const k = t.dataset.tab; if (k === 'eds') sheet($('#edSheet')); else if (k === 'saved'){ if (tab !== 'world') setTab('world'); if (mode !== 'saved') setMode('saved'); syncNav(); } else { if (k === 'world' && mode === 'saved') setMode('edition'); setTab(k); } }
-  else if (t.dataset.nation){ nation = t.dataset.nation; renderUK(); }
-  else if (t.dataset.ushare != null){ share(ukItems[Number(t.dataset.ushare)]); }
+  else if (t.dataset.nation != null){ rgn = t.dataset.nation || null; renderUK(); }
+  else if (t.dataset.ushare != null){ share(ctyItems[Number(t.dataset.ushare)]); }
+  else if (t.dataset.eds){ sheet($('#edSheet')); }
+  else if (t.dataset.cpick){ openPicker(); }
+  else if (t.dataset.cview){ ctyView = t.dataset.cview; ls.set('margin.country.view', ctyView); rgn = null; renderUK(); }
   else if (t.dataset.region){ region = t.dataset.region; renderSections(); }
   else if (t.dataset.sect){ sect = t.dataset.sect; render(false); }
   else if (t.dataset.open){ const [k, j] = t.dataset.open.split(':'); openCard(k, Number(j)); }
@@ -900,9 +987,7 @@ document.addEventListener('click', e => {
 $('#prevBtn').onclick = () => go(-1);
 $('#nextBtn').onclick = () => go(1);
 $('#flipBtn').onclick = () => flip();
-$('#dateBtn').onclick = () => sheet($('#edSheet'));
 $('#infoBtn').onclick = () => sheet($('#aboutSheet'));
-$('#savedBtn').onclick = () => { if (tab !== 'world') setTab('world'); setMode(mode === 'saved' ? 'edition' : 'saved'); };
 $('#home').onclick = () => { if (index[0]) openEdition(index[0].date).then(() => { if (tab === 'uk') renderUK(); }); };
 document.addEventListener('keydown', e => {
   if (e.target.closest('input,textarea,select')) return;
@@ -953,23 +1038,61 @@ function setupNotifications(){
 }
 
 
-/* ---------- UK page ---------- */
-const NATIONS = ['All UK', 'England', 'Scotland', 'Wales', 'Northern Ireland'];
+/* ---------- Your country page: UK, Uganda, Kenya, South Africa ---------- */
+const COUNTRIES = {
+  gb: {name: 'United Kingdom', short: 'UK', title: 'Britain', kick: 'UK', geo: 'United Kingdom', col: 'uk-editions', dir: 'editions/uk/', all: 'All UK', regions: ['England', 'Scotland', 'Wales', 'Northern Ireland'], abbr: {'Northern Ireland': 'N. Ireland'}, reading: 'What Britain is reading', cadence: 'Every 6 hours', src: ''},
+  ug: {name: 'Uganda', short: 'Uganda', title: 'Uganda', kick: 'UGANDA', geo: 'Uganda', col: 'ug-editions', dir: 'editions/ug/', all: 'All Uganda', regions: ['Central', 'Eastern', 'Northern', 'Western'], abbr: {}, reading: 'What Uganda is reading', cadence: 'Daily', src: 'From local outlets in English, Luganda and Swahili, translated where needed'},
+  ke: {name: 'Kenya', short: 'Kenya', title: 'Kenya', kick: 'KENYA', geo: 'Kenya', col: 'ke-editions', dir: 'editions/ke/', all: 'All Kenya', regions: ['Nairobi', 'Central', 'Coast', 'Eastern', 'North Eastern', 'Nyanza', 'Rift Valley', 'Western'], abbr: {}, reading: 'What Kenya is reading', cadence: 'Daily', src: 'From local outlets in English and Swahili, translated where needed'},
+  za: {name: 'South Africa', short: 'S. Africa', title: 'South Africa', kick: 'SOUTH AFRICA', geo: 'South Africa', col: 'za-editions', dir: 'editions/za/', all: 'All South Africa', regions: ['Eastern Cape', 'Free State', 'Gauteng', 'KwaZulu-Natal', 'Limpopo', 'Mpumalanga', 'North West', 'Northern Cape', 'Western Cape'], abbr: {}, reading: 'What South Africa is reading', cadence: 'Daily', src: 'From local outlets in English, Afrikaans, isiZulu and isiXhosa, translated where needed'}
+};
+const CODES = Object.keys(COUNTRIES);
+function suggestCountry(){
+  try { const tz = Intl.DateTimeFormat().resolvedOptions().timeZone || ''; const m = {'Africa/Kampala': 'ug', 'Africa/Nairobi': 'ke', 'Africa/Johannesburg': 'za', 'Europe/London': 'gb', 'Europe/Belfast': 'gb'}; if (m[tz]) return m[tz]; } catch {}
+  for (const l of (navigator.languages || [navigator.language || ''])){ const r = String(l || '').split('-')[1]; const m = {GB: 'gb', UG: 'ug', KE: 'ke', ZA: 'za'}; if (r && m[r.toUpperCase()]) return m[r.toUpperCase()]; }
+  return 'gb';
+}
+let ctyPref = ls.get('margin.country', null);
+if (!ctyPref || !COUNTRIES[ctyPref.home]) ctyPref = {home: suggestCountry(), second: null, chosen: false};
+if (ctyPref.second && (!COUNTRIES[ctyPref.second] || ctyPref.second === ctyPref.home)) ctyPref.second = null;
+let ctyView = COUNTRIES[ls.get('margin.country.view', '')] && [ctyPref.home, ctyPref.second].includes(ls.get('margin.country.view', '')) ? ls.get('margin.country.view', '') : ctyPref.home;
+const CS = Object.fromEntries(CODES.map(c => [c, {index: [], cache: {}, ready: false, started: false, get: async () => null}]));
+let startCountry = () => {};
 let tab = ['uk', 'deg'].includes(ls.get('margin.tab', 'world')) ? ls.get('margin.tab', 'world') : 'world';
-let ukIndex = [], ukCache = {}, ukCur = null, nation = 'All UK', ukItems = [], ukReady = false;
-let getUK = async () => null;
-const natOf = s => { const n = String(s?.nation || '').trim(); return NATIONS.includes(n) ? n : 'UK-wide'; };
-const natOk = s => nation === 'All UK' || natOf(s) === nation;
+let ctyCur = null, rgn = null, ctyItems = [];
 const ukXY = s => { const la = Number(s?.lat), lo = Number(s?.lon); if (s?.lat == null || s?.lon == null || !isFinite(la) || !isFinite(lo) || la < 49.6 || la > 61.2 || lo < -8.9 || lo > 2.2) return null; return [+((lo + 8.15) * 16.452).toFixed(1), +((60.61 - la) * 28.33).toFixed(1)]; };
-const ukMini = s => { const p = ukXY(s); return `<svg class="ukmini" viewBox="0 0 164 300" aria-hidden="true"><use href="#ukShape" class="ukland"/>${p ? `<circle cx="${p[0]}" cy="${p[1]}" r="13"/>` : ''}</svg>`; };
-const ukWhere = s => [s.place, natOf(s) !== 'UK-wide' && s.place !== natOf(s) ? natOf(s) : ''].filter(Boolean).map(esc).join(', ');
+const cmaps = {};
+// Each country's outline from the embedded Natural Earth shapes, projected so that dots land in the right place.
+function ctyMap(code){
+  if (cmaps[code]) return cmaps[code];
+  if (code === 'gb') return cmaps[code] = {gb: true, vb: '0 0 164 300', xy: ukXY, r: 4.4};
+  const g = geo(), name = g && geoName(COUNTRIES[code].geo); if (!name) return null;
+  const S = shape(name), main = S.polys.reduce((m, p) => p.a > m.a ? p : m);
+  let bb = main.bb.slice(); const G = Math.min(1.5, Math.max(bb[2] - bb[0], bb[3] - bb[1]) * 0.06), sel = new Set([main]);
+  for (let more = true; more;){ more = false; for (const p of S.polys) if (!sel.has(p) && near(p.bb, bb, G)){ sel.add(p); bb = grow(bb, p.bb); more = true; } }
+  const k = Math.cos((bb[1] + bb[3]) / 2 * Math.PI / 180), W = (bb[2] - bb[0]) * k, H = bb[3] - bb[1], sc = 300 / Math.max(W, H), pad = 10;
+  const X = lo => +(pad + (lo - bb[0]) * k * sc).toFixed(1), Y = la => +(pad + (bb[3] - la) * sc).toFixed(1);
+  let d = ''; for (const p of sel) for (const r of p.rs) d += 'M' + r.map(([x, y]) => X(x) + ' ' + Y(y)).join('L') + 'Z';
+  const vw = +(W * sc + 2 * pad).toFixed(1), vh = +(H * sc + 2 * pad).toFixed(1);
+  const xy = s => { const la = Number(s?.lat), lo = Number(s?.lon); if (s?.lat == null || s?.lon == null || !isFinite(la) || !isFinite(lo) || lo < bb[0] - 0.6 || lo > bb[2] + 0.6 || la < bb[1] - 0.6 || la > bb[3] + 0.6) return null; return [X(lo), Y(la)]; };
+  return cmaps[code] = {vb: `0 0 ${vw} ${vh}`, d, xy, r: 6.5};
+}
+const landSVG = (code, cls, extra) => { const M = ctyMap(code); if (!M) return ''; return M.gb ? `<svg class="${cls}" viewBox="0 0 164 300" ${extra || 'aria-hidden="true"'}><use href="#ukShape" class="ukland"/>` : `<svg class="${cls}" viewBox="${M.vb}" ${extra || 'aria-hidden="true"'}><path class="ukland" fill-rule="evenodd" d="${M.d}"/>`; };
+const ctyIcon = code => { const M = ctyMap(code); if (!M || M.gb) return `<svg viewBox="0 0 164 300" style="width:13px" aria-hidden="true" fill="currentColor"><use href="#ukShape"/></svg>`; return `<svg viewBox="${M.vb}" style="width:22px;height:22px" aria-hidden="true" fill="currentColor"><path fill-rule="evenodd" d="${M.d}"/></svg>`; };
+const rgnOf = s => { const C = COUNTRIES[ctyView], n = String(s?.nation || s?.area || '').trim(); return C.regions.includes(n) ? n : 'wide'; };
+const rgnOk = s => !rgn || rgnOf(s) === rgn;
+const ctyMini = s => { const M = ctyMap(ctyView); if (!M) return ''; const p = M.xy(s); return M.gb ? `<svg class="ukmini" viewBox="0 0 164 300" aria-hidden="true"><use href="#ukShape" class="ukland"/>${p ? `<circle cx="${p[0]}" cy="${p[1]}" r="13"/>` : ''}</svg>` : `${landSVG(ctyView, 'ukmini gen')}${p ? `<circle cx="${p[0]}" cy="${p[1]}" r="24"/>` : ''}</svg>`; };
+const ctyWhere = s => [s.place, rgnOf(s) !== 'wide' && s.place !== rgnOf(s) ? rgnOf(s) : ''].filter(Boolean).map(esc).join(', ');
 function ukActs(x, i, kind){
   const k = keyOf(x.s, x.d);
   return `<div class="ukacts">${fromLine(x.s)}${kind === 'bub' ? folBtn(x.s) : saveBtn(k)}<button class="btn" type="button" data-ushare="${i}" aria-label="Share story">${icon.share}</button></div>`;
 }
+const CAL = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 9h18M8 2v4M16 2v4"/></svg>';
+const dateWord = () => cur ? (index[0]?.date === cur.date ? 'Today' : fmt(cur.date, {day: 'numeric', month: 'short'})) : 'Today';
+const edChip = () => `<button type="button" class="bchip" data-eds="1" aria-haspopup="dialog">${CAL}${esc(dateWord())} ▾</button>`;
 function syncNav(){
   const cur3 = tab !== 'world' ? tab : mode === 'saved' ? 'saved' : 'world';
   document.querySelectorAll('#bnav [data-tab]').forEach(b => { if (b.dataset.tab === cur3) b.setAttribute('aria-current', 'page'); else b.removeAttribute('aria-current'); });
+  const lb = $('#ctyLbl'); if (lb && lb.textContent !== COUNTRIES[ctyPref.home].short){ lb.textContent = COUNTRIES[ctyPref.home].short; $('#ctyIco').innerHTML = ctyIcon(ctyPref.home); }
 }
 function setTab(t){
   tab = t === 'uk' || t === 'deg' ? t : 'world'; ls.set('margin.tab', tab);
@@ -982,199 +1105,241 @@ function setTab(t){
 let ukSeq = 0;
 async function renderUK(){
   if (tab !== 'uk') return;
+  const code = ctyView, C = COUNTRIES[code], st = CS[code];
+  startCountry(code);
   const v = $('#ukView'), seq = ++ukSeq;
-  const want = cur?.date && ukIndex.some(e => e.date === cur.date) ? cur.date : ukIndex[0]?.date;
-  const e = want ? await getUK(want) : null;
+  const want = cur?.date && st.index.some(e => e.date === cur.date) ? cur.date : st.index[0]?.date;
+  const e = want ? await st.get(want) : null;
   if (seq !== ukSeq) return;
-  ukCur = e;
-  const ban = (sub) => `<header class="ukBan"><svg class="bg" viewBox="0 0 164 300" aria-hidden="true"><use href="#ukShape"/></svg><div class="kick">THE MARGIN · UK</div><h1>Britain</h1><p>${sub}</p></header>`;
+  ctyCur = e;
+  const M = ctyMap(code);
+  const sw = ctyPref.second ? `<div class="ctySw" role="group" aria-label="Show country">${[ctyPref.home, ctyPref.second].map(c => `<button type="button" data-cview="${c}" aria-pressed="${c === code}">${esc(COUNTRIES[c].name)}</button>`).join('')}</div>` : '';
+  const bg = !M ? '' : M.gb ? `<svg class="bg" viewBox="0 0 164 300" aria-hidden="true"><use href="#ukShape"/></svg>` : `<svg class="bg2" viewBox="${M.vb}" aria-hidden="true"><path fill="#fff" fill-rule="evenodd" d="${M.d}"/></svg>`;
+  const ban = sub => `${sw}<header class="ukBan ctyBan">${bg}<div class="banTop"><div class="kick">THE MARGIN · ${esc(C.kick)}</div><div class="bchips"><button type="button" class="bchip" data-cpick="1" aria-haspopup="dialog">Change</button>${edChip()}</div></div><h1>${esc(C.title)}</h1><p>${sub}</p>${C.src ? `<p class="src">${esc(C.src)}</p>` : ''}</header>`;
   if (!e){
-    v.innerHTML = ban('The UK desk') + `<div class="ukEmpty"><h2>${ukReady ? 'The UK desk is filing its first edition' : 'Fetching the UK edition…'}</h2>${ukReady ? 'British headlines, stories bubbling under and small news from local papers land here shortly. Pull down or come back in a few minutes.' : ''}</div>`;
-    ukItems = []; return;
+    v.innerHTML = ban(`The ${esc(C.name)} desk`) + `<div class="ukEmpty"><h2>${st.ready ? `The ${esc(C.name)} desk is filing its first edition` : `Fetching the ${esc(C.name)} edition…`}</h2>${st.ready ? (C.cadence === 'Daily' ? `${esc(C.name)}'s edition arrives once a day, in the morning: headlines, stories bubbling under and small news from local papers.` : 'British headlines, stories bubbling under and small news from local papers land here shortly. Pull down or come back in a few minutes.') : ''}</div>`;
+    ctyItems = []; return;
   }
-  const d = e.date, H = headsOf(e), B = bubsOf(e), M = leadFirst(storiesOf(e));
-  const h = H.filter(natOk), b = B.filter(natOk), m = M.filter(natOk);
-  ukItems = [...h.map(s => ({s, d, k: 'head'})), ...b.map(s => ({s, d, k: 'bub'})), ...m.map(s => ({s, d, k: 'margin'}))];
-  const idx = x => ukItems.indexOf(x);
+  const d = e.date, H = headsOf(e), B = bubsOf(e), Ms = leadFirst(storiesOf(e));
+  if (rgn && !C.regions.includes(rgn)) rgn = null;
+  const h = H.filter(rgnOk), b = B.filter(rgnOk), m = Ms.filter(rgnOk);
+  ctyItems = [...h.map(s => ({s, d, k: 'head'})), ...b.map(s => ({s, d, k: 'bub'})), ...m.map(s => ({s, d, k: 'margin'}))];
+  const idx = x => ctyItems.indexOf(x);
   const g = e.generatedAt ? new Date(e.generatedAt) : null;
   const when = g && !isNaN(g) ? 'Updated ' + g.toLocaleTimeString('en-GB', {hour: '2-digit', minute: '2-digit'}) : '';
-  const latest = ukIndex[0]?.date === d;
-  const sub = `${esc(fmt(d, {weekday: 'long', day: 'numeric', month: 'long'}))}${latest ? '' : ' (latest UK edition for this day)'} · ${H.length} headline${H.length === 1 ? '' : 's'}, ${B.length} bubbling, ${M.length} from the margins`;
-  const dot = (s, c, r) => { const p = ukXY(s); return p ? `<circle cx="${p[0]}" cy="${p[1]}" r="${r}" fill="${c}"><title>${esc(s.place || '')}: ${esc(s.headline)}</title></circle>` : ''; };
+  const latest = st.index[0]?.date === d;
+  const sub = `${esc(fmt(d, {weekday: 'long', day: 'numeric', month: 'long'}))}${latest ? '' : ' (latest ' + esc(C.short) + ' edition for this day)'} · ${H.length} headline${H.length === 1 ? '' : 's'}, ${B.length} bubbling, ${Ms.length} from the margins`;
+  const R = M?.gb ? null : M?.r;
+  const dot = (s, c, r) => { const p = M?.xy(s); return p ? `<circle cx="${p[0]}" cy="${p[1]}" r="${R || r}" fill="${c}"><title>${esc(s.place || '')}: ${esc(s.headline)}</title></circle>` : ''; };
   const dotsH = [...m.map(s => dot(s, 'var(--mono)', 4)), ...b.map(s => dot(s, 'var(--amber)', 4.2)), ...h.map(s => dot(s, 'var(--red)', 4.6))].join('');
-  const cnt = () => NATIONS.map(x => [x, x === 'All UK' ? H.length + B.length + M.length : [...H, ...B, ...M].filter(s => natOf(s) === x).length]);
+  const every = [...H, ...B, ...Ms];
+  const counts = C.regions.map(x => [x, every.filter(s => rgnOf(s) === x).length]).filter(([x, n]) => n > 0 || x === rgn);
   let out = ban(sub);
   out += `<section class="ukCard ukMap" aria-label="Today on the map"><div class="mh"><h2>Today on the map</h2><span>${esc(when)}</span></div>
-    <svg class="ukBig" viewBox="0 0 164 300" role="img" aria-label="Map of today's UK stories${nation === 'All UK' ? '' : ' in ' + esc(nation)}"><use href="#ukShape" class="ukland"/>${dotsH}</svg>
+    ${landSVG(code, M?.gb ? 'ukBig' : 'ctyBig', `role="img" aria-label="Map of today's ${esc(C.name)} stories${rgn ? ' in ' + esc(rgn) : ''}"`)}${dotsH}</svg>
     <div class="legend"><span><i style="background:var(--red)"></i>Headlines</span><span><i style="background:var(--amber)"></i>Bubbling</span><span><i style="background:var(--mono)"></i>Margin</span></div></section>`;
-  out += `<div class="chips" role="toolbar" aria-label="Filter by nation">${cnt().map(([x, n]) => `<button class="chip" type="button" data-nation="${esc(x)}" aria-pressed="${x === nation}">${esc(x === 'Northern Ireland' ? 'N. Ireland' : x)}${x === 'All UK' ? '' : ' ' + n}</button>`).join('')}</div>`;
-  const none = what => `<p class="empty">No ${esc(nation)} ${what} in this edition.</p>`;
-  if (H.length) out += `<section class="sect"><div class="sec secH"><h2>Headlines</h2><span>What Britain is reading</span></div>
-    <ol class="ukHeads">${h.map(s => { const x = ukItems.find(y => y.s === s), cv = covLine(s); return `<li><span class="num">${H.indexOf(s) + 1}</span><div>
-      ${calledHTML(s)}<div class="ukm"><b>${esc(s.category || '')}</b>${s.place ? ' · ' + ukWhere(s) : ''}</div>
+  out += `<div class="chips" role="toolbar" aria-label="Filter by region"><button class="chip" type="button" data-nation="" aria-pressed="${!rgn}">${esc(C.all)}</button>${counts.map(([x, n]) => `<button class="chip" type="button" data-nation="${esc(x)}" aria-pressed="${x === rgn}">${esc(C.abbr[x] || x)} ${n}</button>`).join('')}</div>`;
+  const total = every.length, quiet = C.cadence === 'Daily' && total < 6;
+  if (quiet) out += `<p class="ukEmpty" style="padding:12px 2px 0;font-size:14.5px"><b style="color:var(--ink)">A quieter edition.</b> We publish what we can stand behind from reliable ${esc(C.name)} outlets rather than pad it out.</p>`;
+  const none = what => `<p class="empty">No ${esc(rgn || C.name)} ${what} in this edition.</p>`;
+  if (H.length) out += `<section class="sect"><div class="sec secH"><h2>Headlines</h2><span>${esc(C.reading)}</span></div>
+    <ol class="ukHeads">${h.map(s => { const x = ctyItems.find(y => y.s === s), cv = covLine(s); return `<li><span class="num">${H.indexOf(s) + 1}</span><div>
+      ${calledHTML(s)}<div class="ukm"><b>${esc(s.category || '')}</b>${s.place ? ' · ' + ctyWhere(s) : ''}</div>
       <h3>${esc(s.headline)}</h3><p class="sum">${esc(s.summary)}</p>
       ${s.missed ? `<p class="why" style="--c:var(--red)"><small>What the headlines missed</small>${esc(s.missed)}</p>` : ''}
+      ${s.lang ? `<div class="ukm" style="margin-bottom:6px">Translated from ${esc(s.lang)}</div>` : ''}
       ${cv ? `<div class="ukm" style="margin-bottom:8px">${esc(cv)}</div>` : ''}${ukActs(x, idx(x), 'head')}</div></li>`; }).join('') || none('headlines')}</ol></section>`;
   if (B.length) out += `<section class="sect"><div class="sec secB"><h2>Bubbling under</h2><span>${b.length > 1 ? 'Swipe ›' : 'Watchlist'}</span></div>
     <p class="intro">Reported by reliable local or trade outlets, not yet by the national ones, with a clear path to the front pages.</p>
-    <div class="ukBubs">${b.map(s => { const x = ukItems.find(y => y.s === s), n = scoreOf(s); return `<article class="ukCard">
-      <div class="ukm"><span class="ukTag" style="background:var(--amber)">${esc(s.category || 'Watch')}</span>${ukWhere(s)}</div>
+    <div class="ukBubs">${b.map(s => { const x = ctyItems.find(y => y.s === s), n = scoreOf(s); return `<article class="ukCard">
+      <div class="ukm"><span class="ukTag" style="background:var(--amber)">${esc(s.category || 'Watch')}</span>${ctyWhere(s)}</div>
       <h3>${esc(s.headline)}</h3>
       ${n != null ? `<div class="ukbar" role="img" aria-label="Chance it goes national: ${n} out of 5"><span class="seg" aria-hidden="true">${[1,2,3,4,5].map(j => `<i class="${j <= n ? 'on' : ''}"></i>`).join('')}</span><b>${n}/5</b><span>to go national</span></div>` : ''}
       <p class="sum">${esc(s.summary)}</p>
       ${s.why ? `<p class="why" style="--c:var(--amber)"><small>Why it could get big</small>${esc(s.why)}</p>` : ''}
+      ${s.lang ? `<div class="ukm" style="margin-bottom:8px">Translated from ${esc(s.lang)}</div>` : ''}
       ${watchHTML(s)}${ukActs(x, idx(x), 'bub')}</article>`; }).join('') || none('watchlist stories')}</div></section>`;
+  else if (C.cadence === 'Daily') out += `<section class="sect"><div class="sec secB"><h2>Bubbling under</h2><span>Watchlist</span></div><p class="intro">Nothing met the bar today. Stories land here only when a reliable outlet has them and there's a clear path to the front pages.</p></section>`;
   out += `<section class="sect"><div class="sec"><h2>The Margin</h2><span>From the local papers</span></div>
-    <div class="ukMar">${m.map(s => { const x = ukItems.find(y => y.s === s); return `<article class="ukCard" style="--c:${catColour(s.category)}">
-      <div><div class="ukm"><b style="color:${catColour(s.category)}">${esc(s.category || 'Dispatch')}</b> · ${ukWhere(s)}${s.date ? ' · ' + esc(fmt(s.date, {day: 'numeric', month: 'short'})) : ''}</div>
-      <h3>${esc(s.headline)}</h3></div>${ukMini(s)}
-      <div class="body"><p class="sum">${esc(s.summary)}</p>${s.why ? `<p class="why"><small>Why it's here</small>${esc(s.why)}</p>` : ''}</div>
+    <div class="ukMar">${m.map(s => { const x = ctyItems.find(y => y.s === s); return `<article class="ukCard" style="--c:${catColour(s.category)}">
+      <div><div class="ukm"><b style="color:${catColour(s.category)}">${esc(s.category || 'Dispatch')}</b> · ${ctyWhere(s)}${s.date ? ' · ' + esc(fmt(s.date, {day: 'numeric', month: 'short'})) : ''}</div>
+      <h3>${esc(s.headline)}</h3></div>${ctyMini(s)}
+      <div class="body">${s.lang ? `<div class="ukm" style="margin-bottom:6px">Translated from ${esc(s.lang)}</div>` : ''}<p class="sum">${esc(s.summary)}</p>${s.why ? `<p class="why"><small>Why it's here</small>${esc(s.why)}</p>` : ''}</div>
       ${ukActs(x, idx(x), 'margin')}</article>`; }).join('') || none('Margin stories')}</div></section>`;
   if (e.note) out += `<p class="note">${esc(e.note)}</p>`;
   v.innerHTML = out;
 }
 
+/* ---------- choosing your country ---------- */
+let ctyDraft = null;
+function openPicker(){ ctyDraft = {home: ctyPref.home, second: ctyPref.second, two: !!ctyPref.second}; renderPicker(); sheet($('#ctySheet')); }
+function renderPicker(){
+  const D = ctyDraft, sug = suggestCountry();
+  const row = (c, attr, on) => `<button type="button" ${attr}="${c}" aria-pressed="${on}"><span>${on ? '✓ ' : ''}${esc(COUNTRIES[c].name)}</span><em class="${COUNTRIES[c].cadence === 'Daily' ? 'd' : ''}">${COUNTRIES[c].cadence === 'Daily' ? 'Daily edition' : 'Every 6 hours'}</em></button>`;
+  $('#ctyBody').innerHTML = `<h3 id="ctyT">Which country is home?</h3><p>It gets its own tab, built the same way as the UK one: Headlines, Bubbling under and The Margin, with a map. Change it any time.</p>
+    ${sug !== D.home ? `<div class="ctySug"><div><small>From your phone's settings</small><b>${esc(COUNTRIES[sug].name)}</b></div><button type="button" data-chome="${sug}">Use this</button></div>` : ''}
+    <div class="ctyList" role="group" aria-label="Home country">${CODES.map(c => row(c, 'data-chome', c === D.home)).join('')}</div>
+    <div class="swRow"><div><b>Add a second country</b><small>Where you live and where you're from. A switch appears at the top of the tab.</small></div><button type="button" class="tgl" role="switch" aria-checked="${D.two}" aria-label="Add a second country" data-ctwo="1"></button></div>
+    ${D.two ? `<div class="lbl">SECOND COUNTRY</div><div class="secPick">${CODES.filter(c => c !== D.home).map(c => `<button class="chip" type="button" data-csec="${c}" aria-pressed="${c === D.second}">${esc(COUNTRIES[c].name)}</button>`).join('')}</div>` : ''}
+    <button type="button" class="primary" data-csave="1">Show me ${esc(COUNTRIES[D.home].name)}</button>`;
+}
+function savePicker(){
+  const D = ctyDraft; const second = D.two && D.second && D.second !== D.home ? D.second : null;
+  ctyPref = {home: D.home, second, chosen: true}; ls.set('margin.country', ctyPref);
+  ctyView = D.home; ls.set('margin.country.view', ctyView); rgn = null;
+  sheet(null); syncNav(); startCountry(ctyPref.home); if (second) startCountry(second);
+  if (tab !== 'uk') setTab('uk'); else renderUK();
+}
+$('#ctySheet').addEventListener('click', e => {
+  const t = e.target.closest('button'); if (!t || !ctyDraft) return;
+  if (t.dataset.chome){ ctyDraft.home = t.dataset.chome; if (ctyDraft.second === ctyDraft.home) ctyDraft.second = null; renderPicker(); }
+  else if (t.dataset.ctwo){ ctyDraft.two = !ctyDraft.two; if (ctyDraft.two && !ctyDraft.second) ctyDraft.second = CODES.find(c => c !== ctyDraft.home); renderPicker(); }
+  else if (t.dataset.csec){ ctyDraft.second = t.dataset.csec; renderPicker(); }
+  else if (t.dataset.csave){ savePicker(); }
+});
 
-/* ---------- Degrees page: how far each story is from you, and from the headlines ---------- */
+/* ---------- Degrees page: what today's stories are likely to do to you ---------- */
 const DT = {SUPPLY:'#0f766e', MONEY:'#6d28d9', TECH:'#475569', PEOPLE:'#be185d', LAW:'#1d4ed8', CLIMATE:'#15803d', YOU:'#c81e33'};
 const DTN = {SUPPLY:'Supply', MONEY:'Money', TECH:'Tech', PEOPLE:'People', LAW:'Law', CLIMATE:'Climate', YOU:'You'};
 const DSEC = {head: {t:'HEADLINE', c:'var(--red)', r:7}, bub: {t:'BUBBLING UNDER', c:'var(--amber)', r:6.2}, margin: {t:'THE MARGIN', c:'var(--blu)', r:5.4}};
-const DSTR = {s: 'Sourced fact', l: 'Likely, not certain', a: 'From your anchors'};
-const DEG_ROOM = 2;
-let degMode = ls.get('margin.deg.mode', 'you') === 'front' ? 'front' : 'you';
-let degSel = {you: null, front: null}, degHidden = ls.get('margin.deg.hidden', []), degSeq = 0, degEd = null;
+const DSTR = {s: 'Sourced fact', l: 'Likely, not certain'};
+const DIR = {cost: {g:'↑', t:'COSTS YOU MORE', w:'cost you', c:'var(--cost)', cls:'gCost'}, favour: {g:'✓', t:'IN YOUR FAVOUR', w:'in your favour', c:'var(--fav)', cls:'gFav'}, watch: {g:'◎', t:'WORTH WATCHING', w:'to watch', c:'var(--watch)', cls:'gWatch'}};
+const SIZE = {small: 1, noticeable: 2, big: 3};
+const HOR = {now: 0, days: 1, weeks: 2, months: 3, year: 4, years: 5};
+const ANC_KINDS = [['own', 'Things you own'], ['money', 'Money'], ['place', 'Places'], ['plan', 'Plans'], ['work', 'Work'], ['people', 'People']];
+const WEB_APP = 'https://claude.ai/artifact/Qv6YaTXGzx44Ls3pAdGHBK';
+const DEG_ROOM = 3;
+let degSel = null, degHidden = ls.get('margin.deg.hidden', []), degSeq = 0, degEd = null;
 if (!Array.isArray(degHidden)) degHidden = [];
+// Personal data: on claude.ai these come from your private store; in the Android app they stay on the phone.
+let degPriv = null, ancDoc = null, saveAnchors = null, fbDoc = ls.get('margin.deg.fb', {}), persistFb = () => ls.set('margin.deg.fb', fbDoc);
 const dgType = t => DT[t] ? t : 'TECH';
 const dgSec = s => DSEC[s] ? s : 'margin';
-const dgRoute = x => (Array.isArray(x?.route) ? x.route : []).filter(h => h && h.node).slice(0, 5);
+const dgRoute = x => (Array.isArray(x?.route) ? x.route : []).filter(h => h && h.node && h.str !== 'a' && h.type !== 'YOU').slice(0, 5);
+const dgDir = x => DIR[x?.impact?.dir] ? x.impact.dir : null;
 const dgClip = (t, n) => { t = String(t || ''); return t.length > n ? t.slice(0, n - 1).trimEnd() + '…' : t; };
-const DC = 170, DHUB = 20, DSTP = 22.8, DRr = d => DHUB + d * DSTP;
+const sureN = x => { const n = Number(x?.impact?.sure); return isFinite(n) ? Math.max(0, Math.min(5, Math.round(n))) : null; };
+const sureHTML = n => n == null ? '' : `<span class="sure" role="img" aria-label="${n} out of 5">${[1,2,3,4,5].map(j => `<i class="${j <= n ? 'on' : ''}"></i>`).join('')}</span>`;
+const DC = 170, DHUB = 20;
+let DSTP = 38;
+const DRr = d => DHUB + d * DSTP;
 const DP = (r, a) => { const t = a * Math.PI / 180; return [+(DC + r * Math.cos(t)).toFixed(1), +(DC + r * Math.sin(t)).toFixed(1)]; };
-const DICON = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M4 7l7 2 8-4M11 9l-5 9M11 9l3 7 6-3M14 16l-8 2M4 7l2 11"/><circle cx="4" cy="7" r="1.8" fill="currentColor" stroke="none"/><circle cx="11" cy="9" r="2.6" fill="#e0283f" stroke="none"/><circle cx="19" cy="5" r="1.6" fill="currentColor" stroke="none"/><circle cx="6" cy="18" r="2" fill="currentColor" stroke="none"/><circle cx="14" cy="16" r="1.6" fill="currentColor" stroke="none"/><circle cx="20" cy="13" r="1.4" fill="currentColor" stroke="none"/></svg>`;
 
 async function degEdition(){
   if (cur?.degrees) return cur;
   for (const e of index.slice(0, 4)) { const x = await getEdition(e.date); if (x?.degrees) return x; }
   return null;
 }
-// One mode's data, laid out as sectors (anchors or headlines) with stories at their degree.
+// Your private routes (claude.ai) win over the public, labels-only ones when they are for the same edition.
+const degBlock = e => degPriv && degPriv.date === e.date && Array.isArray(degPriv.you) ? degPriv : e.degrees;
 function degModel(D){
-  if (degMode === 'you'){
-    const anchors = (Array.isArray(D.anchors) ? D.anchors : []).filter(a => a && a.id);
-    const vis = anchors.filter(a => !degHidden.includes(a.id));
-    const stories = (Array.isArray(D.you) ? D.you : []).filter(x => x && x.headline && dgRoute(x).length && vis.some(a => a.id === x.anchor));
-    return {anchors, sectors: vis.filter(a => stories.some(x => x.anchor === a.id)).map(a => ({id: a.id, label: a.label, end: a.end || a.label})), stories, far: []};
-  }
-  const F = D.front || {};
-  const hubs = (Array.isArray(F.hubs) ? F.hubs : []).filter(h => h && h.id);
-  const stories = (Array.isArray(F.stories) ? F.stories : []).filter(x => x && x.headline && dgRoute(x).length && hubs.some(h => h.id === x.hub));
-  const far = (Array.isArray(F.far) ? F.far : []).filter(x => x && x.headline).map(x => ({...x, far: true}));
-  return {anchors: [], sectors: hubs.map(h => ({id: h.id, label: h.short || h.headline, end: h.headline, ed: h.ed})), stories, far};
+  // Your saved list (with its details) once the editor has worked routes out for it; until then, the anchors the routes were built on.
+  const mine = Number(D.v) >= 2 ? ancItems() : [], anchors = (mine.length ? mine : Array.isArray(D.anchors) ? D.anchors : []).filter(a => a && a.id && a.label);
+  const vis = anchors.filter(a => !degHidden.includes(a.id));
+  const stories = (Array.isArray(D.you) ? D.you : []).filter(x => x && x.headline && dgRoute(x).length && vis.some(a => a.id === x.anchor));
+  const sectors = vis.map(a => ({id: a.id, label: a.label, details: a.details || '', end: a.end || a.label, quiet: !stories.some(x => x.anchor === a.id)}));
+  return {anchors, sectors, stories};
 }
 function degLayout(M){
-  const nS = M.sectors.length, n = nS + (M.far.length ? 1 : 0) || 1, slice = 360 / n;
+  const n = M.sectors.length || 1, slice = 360 / n;
   const sa = M.sectors.map((s, i) => -90 + i * slice);
   const pos = new Map();
   M.sectors.forEach((s, i) => {
-    const list = M.stories.filter(x => x.anchor === s.id || x.hub === s.id), k = list.length;
+    const list = M.stories.filter(x => x.anchor === s.id), k = list.length;
     const step = Math.min(17, slice * 0.72 / Math.max(1, k - 1));
     list.forEach((x, j) => {
       const a = sa[i] + (k === 1 ? slice * 0.12 : (j - (k - 1) / 2) * step), d = dgRoute(x).length;
       const pts = [[DC, DC], DP(DHUB, sa[i])];
       for (let q = 1; q <= d; q++) pts.push(DP(DRr(q), sa[i] + (a - sa[i]) * q / d));
-      pos.set(x, pts);
+      pos.set(x, {pts, a});
     });
   });
-  if (M.far.length){
-    const fa = -90 + nS * slice, k = M.far.length, step = Math.min(20, slice * 0.7 / Math.max(1, k - 1));
-    M.far.forEach((x, j) => pos.set(x, [DP(DRr(4.6), fa + (j - (k - 1) / 2) * step)]));
-  }
-  const labels = M.sectors.map((s, i) => ({t: s.label, a: sa[i]}));
-  if (M.far.length) labels.push({t: 'No route', a: -90 + nS * slice});
-  return {pos, sa, labels};
+  return {pos, sa, labels: M.sectors.map((s, i) => ({t: s.label, a: sa[i], q: s.quiet}))};
 }
-function degSVG(M, L, sel){
+function degSVG(M, L, sel, rings){
   const idOf = x => x.id || x.headline;
-  const lab = ({t, a}) => { const [x, y] = DP(150, a), cs = Math.cos(a * Math.PI / 180), sn = Math.sin(a * Math.PI / 180); return `<text class="lab" x="${x}" y="${(y + 4 + (Math.abs(cs) <= 0.3 ? sn * 6 : 0)).toFixed(1)}" text-anchor="${cs > 0.3 ? 'start' : cs < -0.3 ? 'end' : 'middle'}">${esc(dgClip(t, 16).toUpperCase())}</text>`; };
-  let edges = '', nodes = '', segs = '', mids = '', dots = '', hits = '';
+  const lab = ({t, a, q}) => { const [x, y] = DP(150, a), cs = Math.cos(a * Math.PI / 180), sn = Math.sin(a * Math.PI / 180); return `<text class="lab${q ? ' q' : ''}" x="${x}" y="${(y + 4 + (Math.abs(cs) <= 0.3 ? sn * 6 : 0)).toFixed(1)}" text-anchor="${cs > 0.3 ? 'start' : cs < -0.3 ? 'end' : 'middle'}">${esc(dgClip(t, 16).toUpperCase())}</text>`; };
+  let edges = '', nodes = '', segs = '', mids = '', dots = '', hits = '', glyphs = '';
   for (const x of M.stories){
-    const p = L.pos.get(x); if (!p) continue;
+    const p = L.pos.get(x)?.pts; if (!p) continue;
     for (let i = 0; i < p.length - 1; i++) edges += `<line class="e" x1="${p[i][0]}" y1="${p[i][1]}" x2="${p[i + 1][0]}" y2="${p[i + 1][1]}"/>`;
     for (const q of p.slice(2, -1)) nodes += `<circle class="n" cx="${q[0]}" cy="${q[1]}" r="2.6"/>`;
   }
-  if (sel && !sel.far){
-    const p = L.pos.get(sel), R = dgRoute(sel), d = R.length;
+  if (sel){
+    const p = L.pos.get(sel)?.pts, R = dgRoute(sel), d = R.length;
     if (p) p.slice(0, -1).forEach((q, i) => {
-      let c = degMode === 'you' ? DT.YOU : 'var(--red)', dash = '';
+      let c = DT.YOU, dash = '';
       if (i > 0){ const h = R[d - i]; c = DT[dgType(h.type)]; if (h.str !== 's') dash = ' stroke-dasharray="5 4"'; }
       segs += `<line x1="${q[0]}" y1="${q[1]}" x2="${p[i + 1][0]}" y2="${p[i + 1][1]}" stroke="${c}" stroke-width="2.6" stroke-linecap="round"${dash}/>`;
     });
     if (p) for (let k = 1; k < d; k++){ const q = p[1 + k]; mids += `<circle cx="${q[0]}" cy="${q[1]}" r="4.4" fill="var(--paper)" stroke="${DT[dgType(R[d - k].type)]}" stroke-width="2.4"/>`; }
   }
-  for (const x of [...M.stories, ...M.far]){
-    const p = L.pos.get(x); if (!p) continue; const e = p[p.length - 1], on = x === sel, sc = DSEC[dgSec(x.sec)];
-    dots += x.far ? `<circle cx="${e[0]}" cy="${e[1]}" r="5.4" fill="var(--paper)" stroke="var(--soft)" stroke-width="2" stroke-dasharray="2 2"/>`
-      : `<circle cx="${e[0]}" cy="${e[1]}" r="${sc.r + (on ? 1.5 : 0)}" fill="var(--ink)" stroke="${sc.c}" stroke-width="2.2"/>`;
+  for (const x of M.stories){
+    const P = L.pos.get(x); if (!P) continue; const e = P.pts[P.pts.length - 1], on = x === sel, sc = DSEC[dgSec(x.sec)], dir = dgDir(x);
+    dots += `<circle cx="${e[0]}" cy="${e[1]}" r="${sc.r + (on ? 1.5 : 0)}" fill="var(--ink)" stroke="${sc.c}" stroke-width="2.2"/>`;
+    if (dir){ const g = DP(DRr(dgRoute(x).length) + 14, P.a); glyphs += `<text class="gl" x="${g[0]}" y="${(g[1] + 4).toFixed(1)}" text-anchor="middle" fill="${DIR[dir].c}">${DIR[dir].g}</text>`; }
     hits += `<circle class="hit" cx="${e[0]}" cy="${e[1]}" r="17" data-dsel="${esc(idOf(x))}"><title>${esc(x.headline)}</title></circle>`;
   }
-  const sp = sel && L.pos.get(sel), se = sp && sp[sp.length - 1];
+  const sp = sel && L.pos.get(sel)?.pts, se = sp && sp[sp.length - 1];
   const hubs = L.sa.map(a => { const q = DP(DHUB, a); return `<circle class="n" cx="${q[0]}" cy="${q[1]}" r="3.6"/>`; }).join('');
-  const rings = [1, 2, 3, 4, 5].map(d => `<circle class="ring" cx="170" cy="170" r="${DRr(d)}"/>`).join('');
+  const rs = Array.from({length: rings}, (_, i) => i + 1);
   const ga = L.sa.length > 1 ? (L.sa[0] + L.sa[1]) / 2 : L.sa.length ? L.sa[0] + 180 : 45;
-  const rl = [1, 2, 3, 4, 5].map(d => { const q = DP(DRr(d), ga); return `<text class="rl" x="${q[0]}" y="${(q[1] + 3.5).toFixed(1)}" text-anchor="middle">${d}°</text>`; }).join('');
-  const centre = degMode === 'you' ? `<text x="170" y="174" text-anchor="middle" fill="#fff" style="font-size:10.5px;font-weight:800">YOU</text>`
-    : `<text x="170" y="168" text-anchor="middle" fill="#fff" style="font-size:8.5px;font-weight:800">FRONT</text><text x="170" y="177.5" text-anchor="middle" fill="#fff" style="font-size:8.5px;font-weight:800">PAGE</text>`;
-  return `<svg class="dgNet" viewBox="-62 -6 464 352" role="img" aria-label="Network of today's stories around ${degMode === 'you' ? 'you' : 'the front page'}, on rings by how many links away they are. Use the buttons below to pick a story.">
-    ${rings}${edges}${segs}${nodes}${hubs}${mids}${se ? `<circle class="halo" cx="${se[0]}" cy="${se[1]}" r="14"/>` : ''}${dots}${L.labels.map(lab).join('')}${rl}
-    <circle cx="170" cy="170" r="17" fill="var(--red)" stroke="color-mix(in srgb,var(--red) 22%,var(--paper))" stroke-width="4"/>${centre}${hits}</svg>`;
+  const rl = rs.map(d => { const q = DP(DRr(d), ga); return `<text class="rl" x="${q[0]}" y="${(q[1] + 3.5).toFixed(1)}" text-anchor="middle">${d}°</text>`; }).join('');
+  return `<svg class="dgNet" viewBox="-62 -6 464 352" role="img" aria-label="Today's stories around you, on rings by how many links away they are, grouped by your anchors. Use the buttons below to pick a story.">
+    ${rs.map(d => `<circle class="ring" cx="170" cy="170" r="${DRr(d)}"/>`).join('')}${edges}${segs}${nodes}${hubs}${mids}${se ? `<circle class="halo" cx="${se[0]}" cy="${se[1]}" r="14"/>` : ''}${dots}${glyphs}${L.labels.map(lab).join('')}${rl}
+    <circle cx="170" cy="170" r="17" fill="var(--red)" stroke="color-mix(in srgb,var(--red) 22%,var(--paper))" stroke-width="4"/><text x="170" y="174" text-anchor="middle" fill="#fff" style="font-size:10.5px;font-weight:800">YOU</text>${hits}</svg>`;
 }
 function degThread(sel, M){
   const R = dgRoute(sel), d = R.length, sc = DSEC[dgSec(sel.sec)];
-  const sector = M.sectors.find(s => s.id === (degMode === 'you' ? sel.anchor : sel.hub));
+  const sector = M.sectors.find(s => s.id === sel.anchor);
   const li = R.map((h, i) => {
     const n = d - i, c = DT[dgType(h.type)], u = safeUrl(h.url);
     const ring = i === 0 ? sc.c : c, bg = i === 0 ? sc.c : 'var(--paper)', fg = i === 0 ? '#fff' : c;
+    const verb = h.verb ? `<span class="vb" style="color:${c}">${esc(h.verb)} →</span>` : `<b style="background:${c}">${esc((DTN[dgType(h.type)] || '').toUpperCase())}</b>`;
     return `<li><div class="rail"><span class="num" style="border-color:${ring};background:${bg};color:${fg}">${n}°</span><span class="ln" style="border-left:2.5px ${h.str === 's' ? 'solid' : 'dashed'} ${c}"></span></div>
-      <div class="tx"><h4>${esc(h.node)}</h4><div class="ty"><b style="background:${c}">${esc((DTN[dgType(h.type)] || '').toUpperCase())}</b>${esc(DSTR[h.str] || DSTR.l)}</div>
+      <div class="tx"><h4>${esc(h.node)}</h4><div class="ty">${verb}${esc(DSTR[h.str] || DSTR.l)}${h.weak ? ' · weakest link' : ''}</div>
       <p>${esc(h.why || '')}${u ? ` <a href="${esc(u)}" target="_blank" rel="noopener">${esc(h.source || 'Source')} ›</a>` : ''}</p></div></li>`;
   }).join('');
-  const end = degMode === 'you' ? `<small>YOU</small><h4>${esc(sector?.end || 'You')}</h4>`
-    : `<small>${sector?.ed === 'uk' ? 'UK HEADLINE' : "TODAY'S HEADLINE"}</small><h4>${esc(sector?.end || '')}</h4>`;
-  return `<ol class="dgThr" aria-label="Route, link by link">${li}<li class="end"><span class="dot"></span><div>${end}</div></li></ol>`;
+  return `<ol class="dgThr" aria-label="Route, link by link">${li}<li class="end"><span class="dot"></span><div><small>YOU</small><h4>${esc(sector?.end || 'You')}</h4>${sector?.details ? `<div class="dgM" style="margin-top:2px">${esc(sector.details)}</div>` : ''}</div></li></ol>`;
 }
+function impactHTML(x, M){
+  const dir = dgDir(x); if (!dir || !x.impact?.text) return '';
+  const I = x.impact, n = sureN(x), a = M.sectors.find(s => s.id === x.anchor);
+  return `<div class="dgImp ${dir}"><small>${DIR[dir].g} ${DIR[dir].t}${a ? ' · ' + esc(a.label.toUpperCase()) : ''}</small><h4>${esc(I.text)}</h4>
+    <div class="mt">${I.when ? `<span>When <b>${esc(I.when)}</b></span>` : ''}${n != null ? `<span>How sure${sureHTML(n)}</span>` : ''}${I.size ? `<span>Size <b>${esc(String(I.size).replace(/^./, c => c.toUpperCase()))}</b></span>` : ''}</div></div>`;
+}
+const fbKey = x => (degEd?.date || '') + '|' + (x.id || x.headline);
 function degExtras(D, M){
-  if (degMode === 'front'){
-    const mv = (Array.isArray(D.moved) ? D.moved : []).filter(x => x && x.headline).slice(0, 4);
-    const cr = D.callRate && Number(D.callRate.rated) > 0 ? D.callRate : null;
-    return `<section class="dgCard" aria-label="Moved up this week"><div class="dgArrow"><i style="background:var(--amber)"></i><svg width="18" height="10" viewBox="0 0 18 10" aria-hidden="true"><path d="M1 5h14M11 1l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><i style="background:var(--red)"></i></div>
-      <h2 style="margin-top:6px">Moved up this week</h2><p class="dgSub" style="margin:3px 0 0">Bubbling stories that reached the front page. Their routes stay on the story.</p>
-      ${mv.length ? `<ol class="dgMv">${mv.map(x => { const dd = x.date ? new Date(x.date + 'T12:00:00Z') : null, days = x.flagged && x.date ? Math.round((new Date(x.date) - new Date(x.flagged)) / 864e5) : null; return `<li><div class="day"><small>${dd ? esc(fmt(x.date, {weekday: 'short'}).toUpperCase()) : ''}</small><b>${dd ? dd.getUTCDate() : ''}</b></div><div><h4>${esc(x.headline)}</h4><div class="m">${x.bigScore != null ? `<b>Rated ${esc(x.bigScore)}/5</b> · ` : ''}${days != null ? `Moved up in ${days} day${days === 1 ? '' : 's'}` : ''}${x.ed === 'uk' ? ' · UK' : ''}</div></div></li>`; }).join('')}</ol>`
-        : `<p class="dgNote">Nothing has moved up yet this week. When a bubbling story reaches the front page, it appears here.</p>`}
-      ${cr ? `<p class="dgNote">Our call this week: <b>${esc(cr.made)} of the ${esc(cr.rated)}</b> stories we rated 3/5 or higher made it.</p>` : ''}</section>`;
-  }
   const S = M.stories; if (!S.length && !M.anchors.length) return '';
-  const byD = [...S].sort((a, b) => dgRoute(a).length - dgRoute(b).length);
-  const near = byD[0], far = byD[byD.length - 1];
-  const cnt = {}; S.forEach(x => { cnt[x.anchor] = (cnt[x.anchor] || 0) + 1; });
-  const topA = Object.entries(cnt).sort((a, b) => b[1] - a[1])[0], anc = id => M.anchors.find(a => a.id === id);
-  const tile = (x, k, col, sub) => x ? `<button type="button" class="dgTile" data-dsel="${esc(x.id || x.headline)}"><small>${k}</small><b style="color:${col}">${dgRoute(x).length}°</b><span>${esc(dgClip(x.short || x.headline, 26))}</span><em>${esc(sub)}</em></button>` : '';
+  const anc = id => M.sectors.find(a => a.id === id) || M.anchors.find(a => a.id === id);
+  const withDir = k => S.filter(x => dgDir(x) === k);
+  const hit = withDir('cost').sort((a, b) => (SIZE[String(b.impact.size || '').toLowerCase()] || 0) - (SIZE[String(a.impact.size || '').toLowerCase()] || 0) || (sureN(b) || 0) - (sureN(a) || 0))[0];
+  const good = withDir('favour').sort((a, b) => (sureN(b) || 0) - (sureN(a) || 0))[0];
+  const soon = S.filter(x => dgDir(x) && x.impact.horizon in HOR).sort((a, b) => HOR[a.impact.horizon] - HOR[b.impact.horizon])[0];
+  const tile = (x, k, big, col, sub) => x ? `<button type="button" class="dgTile" data-dsel="${esc(x.id || x.headline)}"><small>${k}</small><b class="s" style="color:${col}">${esc(big)}</b><span>${esc(dgClip(sub, 40))}</span></button>` : '';
   let out = '';
-  if (S.length) out += `<section aria-label="Today at a glance" style="margin-top:18px"><h2 class="dgH" style="font-size:21px;margin:0 2px">Today at a glance</h2><div class="dgGl">
-    ${tile(near, 'CLOSEST', 'var(--red)', 'via ' + (anc(near.anchor)?.label || 'an anchor').toLowerCase())}
-    ${far !== near ? tile(far, 'FURTHEST', 'var(--blu)', 'still reaches you') : ''}
-    ${topA ? `<div class="dgTile"><small>BUSIEST ANCHOR</small><b style="color:${DT.YOU}">${topA[1]}</b><span>${esc(anc(topA[0])?.label || '')}</span><em>route${topA[1] === 1 ? ' ends' : 's end'} here</em></div>` : ''}</div></section>`;
-  const W = D.week && D.week.counts ? D.week : null;
-  const counts = W ? W.counts : (() => { const c = {}; S.forEach(x => dgRoute(x).forEach(h => { const t = dgType(h.type); if (t !== 'YOU') c[t] = (c[t] || 0) + 1; })); return c; })();
-  const parts = Object.entries(counts).filter(([t, n]) => DT[t] && t !== 'YOU' && Number(n) > 0).sort((a, b) => b[1] - a[1]);
-  const total = parts.reduce((s, [, n]) => s + Number(n), 0);
-  if (total) out += `<section class="dgCard" aria-label="How the world reached you"><h2>${W ? 'How the world reached you this week' : 'How the world reached you today'}</h2>
-    <p class="dgSub" style="margin:3px 0 0">${total} link${total === 1 ? '' : 's'} ${W ? (Number(W.days) > 0 && Number(W.days) < 7 ? `in the ${Number(W.days)} day${Number(W.days) === 1 ? '' : 's'} so far` : 'in the last 7 days') : 'in today\'s routes'}, mostly through ${esc(DTN[parts[0][0]].toLowerCase())}</p>
-    <div class="dgMix" role="img" aria-label="${esc(parts.map(([t, n]) => DTN[t] + ' ' + n).join(', '))}">${parts.map(([t, n]) => `<i style="flex:${Number(n)};background:${DT[t]}"></i>`).join('')}</div>
-    <div class="dgMixL">${parts.map(([t, n]) => `<span><i style="background:${DT[t]}"></i>${esc(DTN[t])} ${esc(n)}</span>`).join('')}</div>
-    ${W && (W.prevTop || W.topAnchor) ? `<p class="dgNote">${W.prevTop && DTN[W.prevTop] ? `The week before it was mostly <b>${esc(DTN[W.prevTop].toLowerCase())}</b>. ` : ''}${W.topAnchor && anc(W.topAnchor) ? `Your ${esc(anc(W.topAnchor).label.toLowerCase())} caught the most routes.` : ''}</p>` : ''}</section>`;
-  if (M.anchors.length) out += `<section class="dgAnc" aria-label="Your anchors"><div class="mh"><h2 class="dgH" style="font-size:19px">Your anchors</h2><span>Kept on this device</span></div>
-    <p>Every route in this view ends at one of these. Tap one to hide or show its routes.</p>
-    <div class="row">${M.anchors.map(a => `<button type="button" data-danc="${esc(a.id)}" aria-pressed="${!degHidden.includes(a.id)}">${esc(a.label)}</button>`).join('')}</div></section>`;
+  const tiles = [tile(hit, 'BIGGEST HIT', '↑ ' + (hit?.impact.tag || hit?.impact.size || ''), 'var(--cost)', hit ? (hit.short || hit.headline) + ', via ' + (anc(hit.anchor)?.label || 'an anchor') : ''),
+    tile(good, 'BEST NEWS', '✓ ' + (good?.impact.tag || good?.impact.size || ''), 'var(--fav)', good ? good.short || good.headline : ''),
+    tile(soon !== hit && soon !== good ? soon : null, 'SOONEST', soon?.impact.when || '', 'var(--ink)', soon ? soon.short || soon.headline : '')].filter(Boolean);
+  if (!tiles.length && S.length){ const near = [...S].sort((a, b) => dgRoute(a).length - dgRoute(b).length)[0]; tiles.push(tile(near, 'CLOSEST', dgRoute(near).length + '°', 'var(--red)', 'via ' + (anc(near.anchor)?.label || 'an anchor').toLowerCase())); }
+  if (tiles.length) out += `<section aria-label="Today at a glance" style="margin-top:18px"><h2 class="dgH" style="font-size:21px;margin:0 2px">Today at a glance</h2><div class="dgGl">${tiles.join('')}</div></section>`;
+  // This week, anchor by anchor
+  const W = D.week && D.week.byAnchor && typeof D.week.byAnchor === 'object' ? D.week : null;
+  const by = {}; if (W) for (const [id, v] of Object.entries(W.byAnchor)) by[id] = {cost: +v?.cost || 0, favour: +v?.favour || 0, watch: +v?.watch || 0};
+  else S.forEach(x => { const k = dgDir(x) || 'watch'; by[x.anchor] = by[x.anchor] || {cost: 0, favour: 0, watch: 0}; by[x.anchor][k]++; });
+  const rows = M.anchors.map(a => ({a, v: by[a.id] || {cost: 0, favour: 0, watch: 0}})).map(r => ({...r, n: r.v.cost + r.v.favour + r.v.watch})).sort((p, q) => q.n - p.n);
+  const max = Math.max(1, ...rows.map(r => r.n)), total = rows.reduce((s, r) => s + r.n, 0);
+  if (total){
+    const top = rows[0], days = Number(W?.days);
+    out += `<section class="dgCard" aria-label="What reached your anchors"><h2>${W ? 'What reached your anchors this week' : 'What reached your anchors today'}</h2>
+      <p class="dgSub" style="margin:3px 0 0">${total} route${total === 1 ? '' : 's'} ${W ? (days > 0 && days < 7 ? `in the ${days} day${days === 1 ? '' : 's'} so far` : 'in the last 7 days') : 'today'}</p>
+      <div class="dgWk">${rows.map(r => `<span>${esc(r.a.label)}</span>${r.n ? `<span class="bar" role="img" aria-label="${r.v.cost} cost you, ${r.v.favour} in your favour, ${r.v.watch} to watch">${['cost', 'favour', 'watch'].filter(k => r.v[k]).map(k => `<i style="width:${(r.v[k] / max * 100).toFixed(1)}%;background:${DIR[k].c}"></i>`).join('')}</span>` : `<span class="q">Quiet</span>`}<span class="n">${r.n}</span>`).join('')}</div>
+      <div class="dgMixL"><span><i style="background:var(--cost)"></i>Costs you</span><span><i style="background:var(--fav)"></i>In your favour</span><span><i style="background:var(--watch)"></i>To watch</span></div>
+      <p class="dgNote">${W?.line ? esc(W.line) : `Your ${esc(top.a.label.toLowerCase())} caught the most: ${[['cost', 'pointing to a cost'], ['favour', 'in your favour'], ['watch', 'worth watching']].filter(([k]) => top.v[k]).map(([k, t]) => top.v[k] + ' ' + t).join(', ')}.`}</p></section>`;
+  }
+  out += `<section class="dgAnc" aria-label="Your anchors"><div class="mh"><h2 class="dgH" style="font-size:19px">Your anchors</h2><button type="button" data-amanage="1">Manage ›</button></div>
+    <p>You choose these, and every route ends at one. Tap one to hide or show its routes.${ancDoc ? ' Kept privately in your account.' : ''}</p>
+    <div class="row">${M.anchors.map(a => `<button type="button" class="an" data-danc="${esc(a.id)}" aria-pressed="${!degHidden.includes(a.id)}"><b>${esc(a.label)}</b>${a.details ? `<small>${esc(dgClip(a.details, 32))}</small>` : ''}</button>`).join('')}<button type="button" class="add" data-amanage="add">+ Add</button></div></section>`;
   return out;
 }
 async function renderDeg(){
@@ -1183,51 +1348,107 @@ async function renderDeg(){
   const e = await degEdition();
   if (seq !== degSeq) return;
   degEd = e;
-  const ban = sub => `<header class="dgBan"><svg class="bg" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width=".7" aria-hidden="true"><path d="M4 7l7 2 8-4M11 9l-5 9M11 9l3 7 6-3M14 16l-8 2M4 7l2 11"/><g fill="#fff" stroke="none"><circle cx="4" cy="7" r="1.4"/><circle cx="11" cy="9" r="1.9"/><circle cx="19" cy="5" r="1.2"/><circle cx="6" cy="18" r="1.5"/><circle cx="14" cy="16" r="1.2"/><circle cx="20" cy="13" r="1"/></g></svg>
-    <div class="kick">THE MARGIN · DEGREES</div><h1>Degrees</h1><p>${sub}</p>
-    <div class="dgSw" role="group" aria-label="Measure from"><button type="button" data-dmode="you" aria-pressed="${degMode === 'you'}">To you</button><button type="button" data-dmode="front" aria-pressed="${degMode === 'front'}">To the headlines</button></div></header>`;
+  const ban = (sub, sum) => `<header class="dgBan"><svg class="bg" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width=".7" aria-hidden="true"><path d="M4 7l7 2 8-4M11 9l-5 9M11 9l3 7 6-3M14 16l-8 2M4 7l2 11"/><g fill="#fff" stroke="none"><circle cx="4" cy="7" r="1.4"/><circle cx="11" cy="9" r="1.9"/><circle cx="19" cy="5" r="1.2"/><circle cx="6" cy="18" r="1.5"/><circle cx="14" cy="16" r="1.2"/><circle cx="20" cy="13" r="1"/></g></svg>
+    <div class="banTop"><div class="kick">THE MARGIN · DEGREES</div>${edChip()}</div><h1>Degrees</h1><p>${sub}</p>${sum || ''}</header>`;
   if (!e){
-    v.innerHTML = ban('How today\'s stories reach you') + `<div class="dgEmpty"><h2>${index.length ? 'The routes are being worked out' : 'Fetching the edition…'}</h2>${index.length ? 'The editor traces how each story reaches you a little after every edition. Check back shortly.' : ''}</div>`;
+    v.innerHTML = ban('What today\'s stories are likely to do to you') + `<div class="dgEmpty"><h2>${index.length ? 'The routes are being worked out' : 'Fetching the edition…'}</h2>${index.length ? 'The editor traces how each story reaches your anchors a little after every edition. Check back shortly.' : ''}</div>`;
     return;
   }
-  const D = e.degrees, M = degModel(D), L = degLayout(M);
-  const all = [...M.stories, ...M.far], idOf = x => x.id || x.headline;
-  let sel = all.find(x => idOf(x) === degSel[degMode]);
-  if (!sel){ sel = [...M.stories].sort((a, b) => dgRoute(a).length - dgRoute(b).length)[0] || M.far[0] || null; degSel[degMode] = sel ? idOf(sel) : null; }
+  const D = degBlock(e), M = degModel(D), maxD = Math.max(3, ...M.stories.map(x => dgRoute(x).length));
+  DSTP = (134 - DHUB) / maxD;
+  const L = degLayout(M), idOf = x => x.id || x.headline;
+  let sel = M.stories.find(x => idOf(x) === degSel);
+  if (!sel){ sel = [...M.stories].sort((a, b) => (dgDir(b) === 'cost') - (dgDir(a) === 'cost') || dgRoute(a).length - dgRoute(b).length)[0] || null; degSel = sel ? idOf(sel) : null; }
   const latest = index[0]?.date === e.date, day = fmt(e.date, {weekday: 'long', day: 'numeric', month: 'long'});
-  const sub = degMode === 'you' ? `${esc(day)}${latest ? '' : ' edition'} · ${M.stories.length} stor${M.stories.length === 1 ? 'y' : 'ies'} within 5 links of you`
-    : `${esc(day)}${latest ? '' : ' edition'} · ${M.stories.length} reach the headlines${M.far.length ? `, ${M.far.length} don't` : ''}`;
-  let out = ban(sub);
-  if (!all.length){
-    out += `<div class="dgEmpty"><h2>${degMode === 'you' ? 'No routes to show' : 'No routes yet'}</h2>${degMode === 'you' && M.anchors.length && degHidden.length ? 'You have hidden every anchor that has a route today. Switch one back on below.' : 'Nothing in this edition connects yet. Check back after the next update.'}</div>`;
-    if (degMode === 'you') out += degExtras(D, M);
+  const n = M.stories.length, cnt = k => M.stories.filter(x => dgDir(x) === k).length, any = M.stories.some(x => dgDir(x));
+  const sub = `${esc(day)}${latest ? '' : ' edition'} · ${n} stor${n === 1 ? 'y reaches' : 'ies reach'} your anchors${maxD <= 3 && n ? ', none more than 3 links away' : ''}`;
+  const sum = any ? `<div class="dgSum">${['cost', 'favour', 'watch'].map(k => `<div><b>${DIR[k].g} ${cnt(k)}</b><span>${DIR[k].w}</span></div>`).join('')}</div>` : (n ? `<p style="position:relative;margin-top:8px;font-size:13px;opacity:.85">Impact estimates arrive with the next update.</p>` : '');
+  let out = ban(sub, sum);
+  if (!n){
+    out += `<div class="dgEmpty"><h2>No routes to show</h2>${M.anchors.length && degHidden.length ? 'You have hidden every anchor that has a route today. Switch one back on below.' : 'Nothing in this edition connects to your anchors in a way we can stand behind. Better nothing than a stretch.'}</div>`;
+    out += degExtras(D, M);
     v.innerHTML = out; return;
   }
-  const chips = [...M.stories].sort((a, b) => dgRoute(a).length - dgRoute(b).length).concat(M.far);
-  out += `<section class="dgCard" aria-label="Today's network"><div class="mh"><h2>${degMode === 'you' ? 'Today, around you' : 'Today, around the front page'}</h2><span>Tap a dot</span></div>
-    ${degSVG(M, L, sel)}
-    <div class="dgChips" role="group" aria-label="Stories, closest first">${chips.map(x => `<button type="button" data-dsel="${esc(idOf(x))}" aria-pressed="${x === sel}"><i style="background:${x.far ? 'var(--soft)' : DSEC[dgSec(x.sec)].c}"></i>${x.far ? '—' : dgRoute(x).length + '°'} ${esc(dgClip(x.short || x.headline, 22))}</button>`).join('')}</div>
-    <div class="dgLeg"><span><i class="dk" style="box-shadow:0 0 0 2px var(--red)"></i>Headline</span><span><i class="dk" style="box-shadow:0 0 0 2px var(--amber)"></i>Bubbling</span><span><i class="dk" style="box-shadow:0 0 0 2px var(--blu)"></i>Margin</span>${M.far.length ? '<span><i style="border:2px dashed var(--soft)"></i>No honest route</span>' : '<span><i class="dk" style="width:5px;height:5px"></i>Link in a route</span>'}</div></section>`;
+  const chips = [...M.stories].sort((a, b) => dgRoute(a).length - dgRoute(b).length);
+  out += `<section class="dgCard" aria-label="Today's network"><div class="mh"><h2>Today, around you</h2><span>Tap a dot</span></div>
+    ${degSVG(M, L, sel, maxD)}
+    <div class="dgChips" role="group" aria-label="Stories, closest first">${chips.map(x => { const dir = dgDir(x); return `<button type="button" data-dsel="${esc(idOf(x))}" aria-pressed="${x === sel}"><i style="background:${DSEC[dgSec(x.sec)].c}"></i>${dgRoute(x).length}° ${esc(dgClip(x.short || x.headline, 22))}${dir ? ` <span class="g ${DIR[dir].cls}">${DIR[dir].g}</span>` : ''}</button>`; }).join('')}</div>
+    <div class="dgLeg"><span><i class="dk" style="box-shadow:0 0 0 2px var(--red)"></i>Headline</span><span><i class="dk" style="box-shadow:0 0 0 2px var(--amber)"></i>Bubbling</span><span><i class="dk" style="box-shadow:0 0 0 2px var(--blu)"></i>Margin</span>${any ? '<span><b class="gCost">↑</b> costs you</span><span><b class="gFav">✓</b> in your favour</span><span><b class="gWatch">◎</b> to watch</span>' : ''}${M.sectors.some(s => s.quiet) ? '<span style="opacity:.7">Faded: quiet today</span>' : ''}</div></section>`;
   if (sel){
-    const sc = DSEC[dgSec(sel.sec)], d = sel.far ? 0 : dgRoute(sel).length, u = safeUrl(sel.url);
-    out += `<section class="dgCard" aria-label="Selected route"><div class="dgHead"><div><div class="dgM"><span class="dgTag" style="background:${sc.c};${sel.sec === 'margin' ? 'color:var(--paper)' : ''}">${sc.t}</span>${esc([sel.category, sel.place].filter(Boolean).join(' · '))}${sel.ed === 'uk' ? ' · UK edition' : ''}</div><h3>${esc(sel.headline)}</h3></div>
-      <div class="dgBadge" style="background:${sel.far ? 'var(--soft)' : degMode === 'you' ? 'var(--navy)' : 'var(--red)'}"><b>${sel.far ? '—' : d + '°'}</b><small>${sel.far ? 'NO<br>ROUTE' : degMode === 'you' ? 'FROM YOU' : 'TO THE<br>HEADLINES'}</small></div></div>
-      ${sel.far ? `<p class="dgFar">No honest route in five links. Nothing connects it to today's headlines, which is what makes it a Margin story.</p>` : degThread(sel, M)}
+    const sc = DSEC[dgSec(sel.sec)], d = dgRoute(sel).length, u = safeUrl(sel.url), fb = fbDoc[fbKey(sel)];
+    out += `<section class="dgCard" aria-label="Selected route"><div class="dgHead"><div><div class="dgM"><span class="dgTag" style="background:${sc.c};${sel.sec === 'margin' ? 'color:var(--paper)' : ''}">${sc.t}</span>${esc([sel.category, sel.place].filter(Boolean).join(' · '))}${sel.ed && sel.ed !== 'world' ? ' · ' + esc(sel.ed === 'uk' ? 'UK' : (COUNTRIES[sel.ed]?.name || '')) + ' edition' : ''}</div><h3>${esc(sel.headline)}</h3></div>
+      <div class="dgBadge" style="background:var(--navy)"><b>${d}°</b><small>FROM YOU</small></div></div>
+      ${impactHTML(sel, M)}${degThread(sel, M)}
+      ${sel.worth ? `<p class="dgWorth"><b>Worth knowing:</b> ${esc(sel.worth)}</p>` : ''}
+      <div class="dgFb" role="group" aria-label="Does this route make sense?"><button type="button" data-dfb="yes" aria-pressed="${fb === 'yes'}">Makes sense</button><button type="button" data-dfb="stretch" aria-pressed="${fb === 'stretch'}">Bit of a stretch</button></div>
       <div class="dgFoot"><div class="k"><span><i></i>Sourced</span><span><i class="d"></i>Likely</span></div>${u ? `<a href="${esc(u)}" target="_blank" rel="noopener">Read the story ›</a>` : ''}</div></section>`;
-    // The panels below only appear when the route is short (2 links or fewer), so there is room for them.
-    if (sel.far || d <= DEG_ROOM) out += degExtras(D, M);
+    if (d <= DEG_ROOM) out += degExtras(D, M);
   }
   const g = D.generatedAt ? new Date(D.generatedAt) : null;
-  out += `<p class="foot">${g && !isNaN(g) ? 'Routes worked out ' + esc(g.toLocaleString('en-GB', {weekday: 'short', hour: '2-digit', minute: '2-digit'})) + '. ' : ''}Every link is checked against a source. Solid lines are sourced facts; dashed lines are likely, not certain.</p>`;
+  out += `<p class="foot">${g && !isNaN(g) ? 'Routes worked out ' + esc(g.toLocaleString('en-GB', {weekday: 'short', hour: '2-digit', minute: '2-digit'})) + '. ' : ''}Every link is a cause, checked against a source. Solid lines are sourced facts; dashed lines are likely, not certain. No route runs past 3 links.</p>`;
   v.innerHTML = out;
 }
+
+/* ---------- your anchors: kept privately on claude.ai, read by the Degrees editor ---------- */
+let ancEdit = null;
+const ancItems = () => (Array.isArray(ancDoc?.items) ? ancDoc.items : []).filter(a => a && a.id && a.label);
+const shownAnchors = () => { const e = degEd; const D = e ? degBlock(e) : null; return (Array.isArray(D?.anchors) ? D.anchors : []).filter(a => a && a.label); };
+// Until you have saved your own list, start from the anchors the editor used today.
+const baseAnchors = () => ancItems().length ? ancItems() : shownAnchors().filter(a => a.id).map(a => ({id: a.id, kind: ANC_KINDS.some(k => k[0] === a.kind) ? a.kind : 'own', label: String(a.label).slice(0, 40), details: String(a.details || '').slice(0, 90), cares: Array.isArray(a.cares) ? a.cares : [], reach: 3}));
+function openAnchors(add){ ancEdit = add ? {id: '', kind: 'own', label: '', details: '', cares: '', reach: 3} : null; renderAnchors(); sheet($('#ancSheet')); }
+function renderAnchors(){
+  const b = $('#ancBody');
+  if (!saveAnchors){
+    const A = shownAnchors();
+    b.innerHTML = `<h3 id="ancT">Your anchors</h3><p>Your anchors and their details are kept privately in the claude.ai version of The Margin, where the Degrees editor reads them. This app shows their names only, so nothing personal sits in the public edition files.</p>
+      ${A.length ? `<div class="ancList">${A.map(a => `<div class="ancItem"><div><b>${esc(a.label)}</b></div></div>`).join('')}</div>` : ''}
+      <a class="primary" style="display:flex;align-items:center;justify-content:center;text-decoration:none" href="${WEB_APP}" target="_blank" rel="noopener">Edit anchors in Claude ›</a>`;
+    return;
+  }
+  const A = baseAnchors();
+  if (!ancEdit){
+    b.innerHTML = `<h3 id="ancT">Your anchors</h3><p>The parts of your life news can actually reach. You choose them, and stories only link to what's here. The editor picks up changes at its next update, within 6 hours.</p>
+      <div class="ancList">${A.map(a => `<div class="ancItem"><div><b>${esc(a.label)}</b><small>${esc([ANC_KINDS.find(k => k[0] === a.kind)?.[1], a.details].filter(Boolean).join(' · '))}</small>${a.cares?.length ? `<small>Cares about: ${esc(a.cares.join(', '))}</small>` : ''}</div><div class="acts"><button type="button" data-aedit="${esc(a.id)}">Edit</button><button type="button" data-adel="${esc(a.id)}" aria-label="Remove ${esc(a.label)}">✕</button></div></div>`).join('') || '<p>No anchors yet. Add the things you care about: your phone, your savings, your commute, a trip you\'re planning.</p>'}</div>
+      ${A.length < 12 ? `<button type="button" class="primary" data-aadd="1">+ Add an anchor</button>` : ''}<p style="margin-top:10px;font-size:13px">${A.length} of 12 anchors · kept privately in your claude.ai account</p>`;
+    return;
+  }
+  const E = ancEdit;
+  b.innerHTML = `<h3 id="ancT">${E.id ? 'Edit anchor' : 'Add an anchor'}</h3>
+    <div class="lbl">1 · WHAT KIND OF THING IS IT?</div><div class="kinds">${ANC_KINDS.map(([k, t]) => `<button type="button" data-akind="${k}" aria-pressed="${E.kind === k}">${t}</button>`).join('')}</div>
+    <div class="lbl">2 · THE DETAILS THAT DECIDE THE IMPACT</div>
+    <label class="fld">What is it?<input id="aLabel" maxlength="40" value="${esc(E.label)}" placeholder="e.g. Android phone"></label>
+    <label class="fld">Details<input id="aDetails" maxlength="90" value="${esc(E.details)}" placeholder="e.g. Pixel 8, upgrade due 2027"></label>
+    <label class="fld">What do you care about? (separate with commas)<input id="aCares" maxlength="120" value="${esc(E.cares)}" placeholder="e.g. price, battery, security updates"></label>
+    <div class="lbl">3 · HOW FAR CAN A STORY TRAVEL TO REACH IT?</div>
+    <div class="seg3">${[1, 2, 3].map(r => `<button type="button" data-areach="${r}" aria-pressed="${Number(E.reach) === r}">${r === 1 ? 'Direct only' : r + ' degrees'}</button>`).join('')}</div>
+    <button type="button" class="primary" data-asave="1">Save anchor</button><button type="button" class="ghostb" data-aback="1">Back</button>`;
+}
+const slug = t => String(t || '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 30) || 'anchor';
+function grabForm(){ if (!ancEdit) return; ancEdit.label = $('#aLabel')?.value ?? ancEdit.label; ancEdit.details = $('#aDetails')?.value ?? ancEdit.details; ancEdit.cares = $('#aCares')?.value ?? ancEdit.cares; }
+$('#ancSheet').addEventListener('click', e => {
+  const t = e.target.closest('button'); if (!t || !saveAnchors) return;
+  if (t.dataset.aadd){ ancEdit = {id: '', kind: 'own', label: '', details: '', cares: '', reach: 3}; renderAnchors(); }
+  else if (t.dataset.aedit){ const a = baseAnchors().find(x => x.id === t.dataset.aedit); if (a){ ancEdit = {...a, cares: (a.cares || []).join(', ')}; renderAnchors(); } }
+  else if (t.dataset.adel){ const items = baseAnchors().filter(x => x.id !== t.dataset.adel); saveAnchors(items).then(() => { toast('Anchor removed'); renderAnchors(); }); }
+  else if (t.dataset.akind){ grabForm(); ancEdit.kind = t.dataset.akind; renderAnchors(); }
+  else if (t.dataset.areach){ grabForm(); ancEdit.reach = Number(t.dataset.areach); renderAnchors(); }
+  else if (t.dataset.aback){ ancEdit = null; renderAnchors(); }
+  else if (t.dataset.asave){
+    grabForm(); const E = ancEdit, label = String(E.label || '').trim(); if (!label){ toast('Give the anchor a name'); return; }
+    const items = baseAnchors(); let id = E.id || slug(label); if (!E.id) while (items.some(x => x.id === id)) id += '-2';
+    const a = {id, kind: E.kind, label: label.slice(0, 40), details: String(E.details || '').trim().slice(0, 90), cares: String(E.cares || '').split(',').map(x => x.trim()).filter(Boolean).slice(0, 8), reach: Math.max(1, Math.min(3, Number(E.reach) || 3))};
+    const next = E.id ? items.map(x => x.id === E.id ? a : x) : [...items, a];
+    saveAnchors(next.slice(0, 12)).then(() => { toast('Saved. The editor picks it up at its next update'); ancEdit = null; renderAnchors(); });
+  }
+});
 $('#degView').addEventListener('click', e => {
-  const t = e.target.closest('[data-dsel],[data-dmode],[data-danc]'); if (!t) return;
-  if (t.dataset.dmode){ degMode = t.dataset.dmode === 'front' ? 'front' : 'you'; ls.set('margin.deg.mode', degMode); renderDeg(); }
-  else if (t.dataset.danc){ const id = t.dataset.danc; degHidden = degHidden.includes(id) ? degHidden.filter(x => x !== id) : [...degHidden, id]; ls.set('margin.deg.hidden', degHidden); degSel.you = null; renderDeg(); }
+  const t = e.target.closest('[data-dsel],[data-danc],[data-dfb],[data-amanage]'); if (!t) return;
+  if (t.dataset.amanage){ openAnchors(t.dataset.amanage === 'add' && !!saveAnchors); }
+  else if (t.dataset.danc){ const id = t.dataset.danc; degHidden = degHidden.includes(id) ? degHidden.filter(x => x !== id) : [...degHidden, id]; ls.set('margin.deg.hidden', degHidden); degSel = null; renderDeg(); }
+  else if (t.dataset.dfb){ const D = degEd && degBlock(degEd), x = D && (D.you || []).find(y => (y.id || y.headline) === degSel); if (!x) return; const k = fbKey(x); fbDoc = {...fbDoc, [k]: fbDoc[k] === t.dataset.dfb ? undefined : t.dataset.dfb}; if (!fbDoc[k]) delete fbDoc[k]; persistFb(); toast(fbDoc[k] ? 'Thanks: future routes will take this into account' : 'Answer cleared'); renderDeg(); }
   else if (t.dataset.dsel){
-    degSel[degMode] = t.dataset.dsel; const card = t.classList.contains('dgTile') || t.classList.contains('hit') || t.closest('.dgChips');
-    renderDeg().then(() => { if (card && t.classList.contains('dgTile')) $('#degView .dgCard[aria-label="Today\'s network"]')?.scrollIntoView({behavior: reduce ? 'auto' : 'smooth', block: 'start'}); });
+    degSel = t.dataset.dsel; const tile = t.classList.contains('dgTile');
+    renderDeg().then(() => { if (tile) $('#degView .dgCard[aria-label="Today\'s network"]')?.scrollIntoView({behavior: reduce ? 'auto' : 'smooth', block: 'start'}); });
   }
 });
 
@@ -1270,19 +1491,31 @@ if (inClaude){
         if (mode === 'edition' && cur && size(cur) !== before) { render(true); toast('Fresh stories just arrived'); } else renderChrome();
       }
     }, err => { clearTimeout(timer); msg("Couldn't load the dispatches", 'The store answered with an error (' + (err?.code || 'unknown') + ').'); });
-    db.collection('uk-editions').orderBy('date', 'desc').limit(60).onSnapshot(snap => {
-      ukCache = {}; for (const d of snap.docs){ const v = d.data(); const date = v?.date || d.id; if (/^\d{4}-\d{2}-\d{2}$/.test(date)) ukCache[date] = {...v, date}; }
-      ukIndex = Object.values(ukCache).sort((a,b) => b.date.localeCompare(a.date)).map(e => ({date: e.date}));
-      getUK = async d => ukCache[d] || null;
-      if (!snap.metadata.fromCache) ukReady = true;
-      renderUK();
-    }, () => { ukReady = true; ukIndex = []; renderUK(); });
+    startCountry = code => {
+      const C = COUNTRIES[code], st = CS[code]; if (!C || st.started) return; st.started = true;
+      const again = () => { if (tab === 'uk' && code === ctyView) renderUK(); };
+      db.collection(C.col).orderBy('date', 'desc').limit(60).onSnapshot(snap => {
+        st.cache = {}; for (const d of snap.docs){ const v = d.data(); const date = v?.date || d.id; if (/^\d{4}-\d{2}-\d{2}$/.test(date)) st.cache[date] = {...v, date}; }
+        st.index = Object.values(st.cache).sort((a,b) => b.date.localeCompare(a.date)).map(e => ({date: e.date}));
+        st.get = async d => st.cache[d] || null;
+        if (!snap.metadata.fromCache) st.ready = true;
+        again();
+      }, () => { st.ready = true; st.index = []; again(); });
+    };
+    startCountry(ctyPref.home); if (ctyPref.second) startCountry(ctyPref.second);
     const user = await claude.use('user'), uid = user ? await user.id() : null;
     if (uid){
       const ref = db.collection('data/users/' + uid).doc('saved');
       persistSaved = () => { writing = writing.then(() => ref.set({items: saved})).catch(() => toast("Couldn't save")); };
       ref.onSnapshot(d => { saved = (d.exists && d.data()?.items && typeof d.data().items === 'object') ? d.data().items : {}; if (mode === 'saved') render(true); else if (cur) { document.querySelectorAll('[data-save]').forEach(b => syncSaveButtons(b.dataset.save)); } }, () => {});
-    } else $('#savedBtn').hidden = true;
+      // Your anchors, your personal routes and your answers on routes: private to your account.
+      const col = db.collection('data/users/' + uid), aRef = col.doc('anchors'), fRef = col.doc('feedback');
+      saveAnchors = items => aRef.set({items, updatedAt: new Date().toISOString()}).then(() => { ancDoc = {items}; if (tab === 'deg') renderDeg(); }).catch(() => toast("Couldn't save your anchors"));
+      aRef.onSnapshot(d => { ancDoc = d.exists && Array.isArray(d.data()?.items) ? d.data() : {items: []}; if (openSheet === $('#ancSheet')) renderAnchors(); if (tab === 'deg') renderDeg(); }, () => {});
+      col.doc('degrees').onSnapshot(d => { degPriv = d.exists ? d.data() : null; if (tab === 'deg') renderDeg(); }, () => {});
+      fRef.onSnapshot(d => { if (d.exists && d.data()?.items && typeof d.data().items === 'object') fbDoc = d.data().items; }, () => {});
+      persistFb = () => fRef.set({items: fbDoc, updatedAt: new Date().toISOString()}).catch(() => {});
+    } else { const sb = document.querySelector('#bnav [data-tab="saved"]'); if (sb) sb.hidden = true; }
   })();
 } else {
   saved = ls.get('margin.saved', {});
@@ -1309,25 +1542,30 @@ if (inClaude){
       }
     } catch { if (!quiet || !cur) msg('The post is running late', "Couldn't reach the dispatches. Check your connection."); }
   };
-  getUK = async d => { if (!ukCache[d]) { try { ukCache[d] = {...await getJSON('editions/uk/' + encodeURIComponent(d) + '.json'), date: d}; } catch { return null; } } return ukCache[d]; };
-  const ukRefresh = async () => {
-    try {
-      const j = await getJSON('editions/uk/index.json');
-      const list = (Array.isArray(j.editions) ? j.editions : []).filter(e => /^\d{4}-\d{2}-\d{2}$/.test(e?.date)).sort((a,b) => b.date.localeCompare(a.date));
-      const sig = l => l.map(e => e.date + (e.updated || '')).join('|');
-      if (sig(list) !== sig(ukIndex)) { for (const e of list) { const o = ukIndex.find(x => x.date === e.date); if (o && o.updated !== e.updated) delete ukCache[e.date]; } ukIndex = list; ukReady = true; renderUK(); }
-      else if (!ukReady) { ukReady = true; renderUK(); }
-    } catch { if (!ukReady) { ukReady = true; renderUK(); } }
+  startCountry = code => {
+    const C = COUNTRIES[code], st = CS[code]; if (!C || st.started) return; st.started = true;
+    const again = () => { if (tab === 'uk' && code === ctyView) renderUK(); };
+    st.get = async d => { if (!st.cache[d]) { try { st.cache[d] = {...await getJSON(C.dir + encodeURIComponent(d) + '.json'), date: d}; } catch { return null; } } return st.cache[d]; };
+    const refresh = async () => {
+      try {
+        const j = await getJSON(C.dir + 'index.json');
+        const list = (Array.isArray(j.editions) ? j.editions : []).filter(e => /^\d{4}-\d{2}-\d{2}$/.test(e?.date)).sort((a,b) => b.date.localeCompare(a.date));
+        const sig = l => l.map(e => e.date + (e.updated || '')).join('|');
+        if (sig(list) !== sig(st.index)) { for (const e of list) { const o = st.index.find(x => x.date === e.date); if (o && o.updated !== e.updated) delete st.cache[e.date]; } st.index = list; st.ready = true; again(); }
+        else if (!st.ready) { st.ready = true; again(); }
+      } catch { if (!st.ready) { st.ready = true; again(); } }
+    };
+    refresh();
+    setInterval(() => { if (document.visibilityState === 'visible') refresh(); }, 5 * 60 * 1000);
   };
-  ukRefresh();
-  setInterval(() => { if (document.visibilityState === 'visible') ukRefresh(); }, 5 * 60 * 1000);
+  startCountry(ctyPref.home); if (ctyPref.second) startCountry(ctyPref.second);
   refresh(false);
   setInterval(() => { if (document.visibilityState === 'visible') refresh(true); }, 5 * 60 * 1000);
   document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') refresh(true); });
   if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
   setupNotifications();
 }
-setTab(location.hash === '#uk' ? 'uk' : location.hash === '#degrees' ? 'deg' : tab);
+setTab(location.hash === '#uk' || location.hash === '#country' ? 'uk' : location.hash === '#degrees' ? 'deg' : tab);
 }
 </script>
 </body>
