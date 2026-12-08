@@ -39,17 +39,13 @@
       "bigScore": 3,
       "category": "Politics",
       "country": "United Kingdom",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "firstFlagged": "2026-12-06",
-      "headline": "Northern Ireland still has no budget eight months into the year, and a union warns of January job losses",
+      "headline": "London asks Stormont to raise £600m more in revenue as the price of front-loading its budget rescue",
       "id": "stormont-budget-stalemate",
       "lat": 54.6,
       "lon": -5.83,
       "momentum": [
-        {
-          "date": "2026-12-03",
-          "text": "First and deputy first ministers meet the PM in Glasgow"
-        },
         {
           "date": "2026-12-04",
           "text": "Nipsa warns of public-sector job losses in January without a budget"
@@ -65,6 +61,10 @@
         {
           "date": "2026-12-07",
           "text": "O'Neill calls it a 'very critical week' as revised UK offer is expected imminently"
+        },
+        {
+          "date": "2026-12-08",
+          "text": "NIO's revised offer asks Stormont to raise £600m in extra revenue over 2027-29"
         }
       ],
       "nation": "Northern Ireland",
@@ -73,10 +73,10 @@
       "region": "Europe",
       "signal": "high",
       "source": "PA Media (via Lynn News)",
-      "summary": "Nine months into the financial year the Executive still has no 2026-27 budget, so departments run at 95% of last year's spending and are predicted to run out of money early in the new year. The UK has offered about £1.5bn over three years, £525m of it this year, which the parties say is not enough; First Minister Michelle O'Neill says a revised offer is expected imminently, while an unpaid public-sector pay rise would cost about £500m this year.",
-      "url": "https://www.lynnnews.co.uk/national/stormont-facing-critical-week-with-revised-budget-offer-imminent-o-neill-175231/",
-      "watchFor": "Whether the revised Treasury offer, through a reserve claim or front-loading the £1.5bn, lands this week and unlocks public-sector pay awards.",
-      "why": "Without a deal, Westminster could end up setting Northern Ireland's budget over the heads of a sitting Executive, a rare and politically charged step."
+      "summary": "Nine months into the year Northern Ireland still has no budget, with departments on 95% of last year's spending and expected to run out of money early in 2027. The UK government's revised offer would front-load the £1.5bn package but asks the Executive to raise £600m in extra revenue over 2027-29 and £350m a year after that, through options such as higher rates, tuition fees, fares or ending free prescriptions.",
+      "url": "https://www.lynnnews.co.uk/national/nio-asks-stormont-to-raise-more-revenue-in-return-for-budget-deal-flexibility-175293/",
+      "watchFor": "Whether the Executive accepts the revenue condition this week, and whether it unlocks the roughly £500m public-sector pay award.",
+      "why": "Revenue-raising on that scale would mean rates rises or new charges for households, and failure to agree could see Westminster set Northern Ireland's budget over the heads of a sitting Executive."
     },
     {
       "bigScore": 1,
@@ -142,7 +142,7 @@
     }
   ],
   "date": "2026-12-08",
-  "generatedAt": "2026-12-08T14:00:24Z",
+  "generatedAt": "2026-12-08T20:05:24Z",
   "headlines": [
     {
       "category": "Technology",
@@ -198,16 +198,16 @@
         "The Independent"
       ],
       "date": "2026-12-08",
-      "headline": "New IRA suspected over letter bomb at Oxfordshire Army barracks, where two more items were found",
+      "headline": "New IRA suspected over Didcot barracks letter bomb as a Portadown Army centre is evacuated",
       "id": "didcot-barracks-package",
       "lat": 51.61,
       "lon": -1.24,
-      "missed": "A letter from senior officers reportedly told troops to be wary of mail with Republic of Ireland postmarks, and the barracks is home to the Army's own bomb-disposal regiment.",
+      "missed": "The Didcot parcel was addressed to 11 Explosive Ordnance Disposal and Search Regiment, the Army's own bomb-disposal unit, with a warning that more devices might follow.",
       "nation": "England",
       "place": "Didcot, Oxfordshire",
       "region": "Europe",
       "source": "ITV News",
-      "summary": "The New IRA is suspected of sending the parcel that forced a 100-metre cordon at Vauxhall Barracks in Didcot on Sunday, and two more suspicious items found there on Monday are being examined. Counter-terror police are working with the PSNI after devices were sent to a police officer's home in Co Londonderry and a pipe bomb injured a resident in Lisburn.",
+      "summary": "The New IRA is suspected of sending the parcel that forced a cordon at Vauxhall Barracks in Didcot on Sunday, and two more suspicious items found there on Monday are being examined. On Tuesday homes were evacuated near an Army reserve centre in Portadown after a suspicious object arrived in the post, and two men, aged 42 and 58, were arrested over letter bombs sent to a police officer and a hotel in Derry.",
       "url": "https://www.itv.com/news/utv/2026-12-08/new-ira-thought-to-be-behind-letter-bomb-at-english-barracks"
     },
     {
@@ -251,7 +251,7 @@
       "url": "https://www.itv.com/news/2026-12-07/yvette-cooper-defends-herself-against-nickname-and-pledges-to-end-corridor-care"
     }
   ],
-  "note": "Nandy reopens the door to a BBC levy on household bills, and police now suspect the New IRA over the Didcot parcel. The Margin adds Northern Ireland: Belfast's night buses run on a Stormont whip-round.",
+  "note": "Stormont is asked to raise £600m itself as the price of a faster bailout, and another suspicious parcel empties streets in Portadown. The Margin adds a festive casualty at Britain's most-bashed bridge.",
   "stories": [
     {
       "category": "Animals",
@@ -372,6 +372,23 @@
       "summary": "Belfast had no late-night public transport until a pilot began in November 2025, and keeping its weekend buses running to the end of March now costs £9,240 a night, up from £6,190. With no single budget able to pay, most Stormont departments chipped in about £40,000 each and Belfast City Council a similar sum, working out at roughly £22 for every boarding on top of fares.",
       "url": "https://www.irishnews.com/news/northern-ireland/translink-bill-for-belfast-late-night-buses-rises-by-half-to-more-than-9000-a-night-BU7GSN5XRFDLNLWDKSB4GMD7WA/",
       "why": "A city's night-time economy hanging on an ad hoc collection plate shows how thinly Northern Ireland's no-budget government is stretched."
+    },
+    {
+      "category": "Mishaps",
+      "country": "United Kingdom",
+      "date": "2026-12-07",
+      "headline": "Britain's most-struck rail bridge, hit 26 times last year, was hit again by a lorry full of mince pies",
+      "id": "hinckley-bridge-mince-pies",
+      "lat": 52.53,
+      "lon": -1.39,
+      "nation": "England",
+      "obscurity": 4,
+      "place": "A5 Watling Street, near Hinckley, Leicestershire",
+      "region": "Europe",
+      "source": "SWNS",
+      "summary": "A Sainsbury's lorry hit the A5 Watling Street railway bridge near Hinckley at about 10pm on 5 December, crushing its trailer and scattering hundreds of boxes of mince pies across the road. Network Rail ranked it the most-struck bridge in Britain, with 26 strikes in 2025-26, and locals say crashes come about every fortnight; plans to lower the road beneath it, hoped to start in May, have no confirmed date.",
+      "url": "https://discover.swns.com/2026/12/sainsburys-lorry-spills-mince-pies-after-hitting-britains-most-bashed-bridge/",
+      "why": "A bridge first recorded being hit in 1975 still catches lorries every couple of weeks, and this one arrived with a seasonal cargo."
     }
   ],
   "track": {
