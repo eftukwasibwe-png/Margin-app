@@ -170,6 +170,296 @@
     }
   ],
   "date": "2026-12-08",
+  "degrees": {
+    "anchors": [
+      {
+        "id": "ug-bonds",
+        "kind": "money",
+        "label": "Uganda bonds"
+      },
+      {
+        "id": "commute",
+        "kind": "place",
+        "label": "Commute"
+      },
+      {
+        "id": "work",
+        "kind": "work",
+        "label": "Work"
+      },
+      {
+        "id": "my-weekly-shop",
+        "kind": "money",
+        "label": "My weekly shop"
+      }
+    ],
+    "anchorsAt": "2026-12-08T00:02:41.034Z",
+    "basedOn": {
+      "ke": "2026-12-07T23:13:40Z",
+      "ug": "2026-12-07T23:11:17Z",
+      "uk": "2026-12-08T02:08:59Z",
+      "world": "2026-12-08T02:09:17Z",
+      "za": "2026-12-07T23:14:32Z"
+    },
+    "generatedAt": "2026-12-08T02:33:26Z",
+    "quiet": [
+      "commute"
+    ],
+    "v": 2,
+    "week": {
+      "byAnchor": {
+        "isa": {
+          "cost": 0,
+          "favour": 0,
+          "watch": 1
+        },
+        "mongolia": {
+          "cost": 1,
+          "favour": 0,
+          "watch": 0
+        },
+        "my-weekly-shop": {
+          "cost": 0,
+          "favour": 1,
+          "watch": 0
+        },
+        "phone": {
+          "cost": 0,
+          "favour": 0,
+          "watch": 1
+        },
+        "ug-bonds": {
+          "cost": 0,
+          "favour": 0,
+          "watch": 3
+        },
+        "work": {
+          "cost": 0,
+          "favour": 0,
+          "watch": 3
+        }
+      },
+      "days": 2,
+      "line": "Over two days Uganda bonds and Work took the most routes, mostly things to watch, with one small favour for the weekly shop."
+    },
+    "you": [
+      {
+        "anchor": "ug-bonds",
+        "category": "Economy",
+        "ed": "ug",
+        "headline": "Inflation at 7.2% squeezes Kampala traders' festive season",
+        "id": "inflation-festive-trade",
+        "impact": {
+          "dir": "watch",
+          "horizon": "months",
+          "size": "noticeable",
+          "sure": 3,
+          "tag": "Yields",
+          "text": "New Uganda treasury bonds may keep offering high yields while inflation climbs",
+          "when": "next few months"
+        },
+        "place": "Kampala",
+        "route": [
+          {
+            "node": "The story: Uganda inflation hits 7.2%",
+            "source": "Nile Post",
+            "str": "s",
+            "type": "MONEY",
+            "url": "https://nilepost.co.ug/businesses/393396/kampala-traders-struggle-as-inflation-changing-consumer-habits-hit-festive-sales",
+            "verb": "keeps pressure on",
+            "why": "Headline inflation rose to 7.2% in November from 5.8%, driven by food and transport, the highest since 2022."
+          },
+          {
+            "node": "Bank of Uganda's 12% policy rate",
+            "source": "AllAfrica",
+            "str": "s",
+            "type": "MONEY",
+            "url": "https://allafrica.com/stories/202611100498.html",
+            "verb": "has pushed up",
+            "why": "The bank held its rate at 12% in November and expects 7.5-8% inflation, well above its 5% target."
+          },
+          {
+            "node": "Uganda treasury bond yields",
+            "source": "Daily Monitor",
+            "str": "s",
+            "type": "MONEY",
+            "url": "https://www.monitor.co.ug/uganda/business/finance/bond-yields-rise-squeezing-holders-and-raising-govt-s-costs-of-borrowing--5680540",
+            "verb": "set the return on",
+            "why": "Since the October hike yields have risen and most bonds trade below face value; a 25-year bond yields about 18%."
+          }
+        ],
+        "sec": "head",
+        "short": "Uganda inflation",
+        "source": "Nile Post",
+        "url": "https://nilepost.co.ug/businesses/393396/kampala-traders-struggle-as-inflation-changing-consumer-habits-hit-festive-sales"
+      },
+      {
+        "anchor": "ug-bonds",
+        "category": "Economy",
+        "ed": "ug",
+        "headline": "Power distributor UEDCL asks the regulator for a 14% tariff rise in 2027 as its network strains",
+        "id": "uedcl-tariff-2027",
+        "impact": {
+          "dir": "watch",
+          "horizon": "year",
+          "size": "small",
+          "sure": 2,
+          "tag": "Power",
+          "text": "Uganda bond yields may stay high for longer if power price rises feed inflation",
+          "when": "2027"
+        },
+        "place": "Kampala",
+        "route": [
+          {
+            "node": "The story: UEDCL's 14% tariff bid",
+            "source": "The Independent (Uganda)",
+            "str": "s",
+            "type": "MONEY",
+            "url": "https://www.independent.co.ug/uedcl-seeks-14-electricity-tariff-increase-in-2027/",
+            "verb": "could raise",
+            "why": "UEDCL wants its price raised from UGX 87 to UGX 99.60 per kWh in the 2027 tariff review."
+          },
+          {
+            "node": "Uganda electricity prices in 2027",
+            "source": "AllAfrica",
+            "str": "s",
+            "type": "MONEY",
+            "url": "https://allafrica.com/stories/202611100498.html",
+            "verb": "add to inflation behind",
+            "weak": true,
+            "why": "The Bank of Uganda names rising energy prices as an inflation risk behind its tight 12% rate."
+          },
+          {
+            "node": "Bank of Uganda's 12% policy rate",
+            "source": "Daily Monitor",
+            "str": "s",
+            "type": "MONEY",
+            "url": "https://www.monitor.co.ug/uganda/business/finance/bond-yields-rise-squeezing-holders-and-raising-govt-s-costs-of-borrowing--5680540",
+            "verb": "keeps up yields on",
+            "why": "Bond yields rose and prices fell after the rate went to 12%, so a tight rate tends to keep yields high."
+          }
+        ],
+        "sec": "head",
+        "short": "Uganda power tariff",
+        "source": "The Independent (Uganda)",
+        "url": "https://www.independent.co.ug/uedcl-seeks-14-electricity-tariff-increase-in-2027/"
+      },
+      {
+        "anchor": "work",
+        "category": "Politics",
+        "ed": "uk",
+        "headline": "MPs back Burnham's EU Partnership Bill by 397 to 116, clearing its first Commons hurdle",
+        "id": "eu-partnership-bill-vote",
+        "impact": {
+          "dir": "watch",
+          "horizon": "months",
+          "size": "noticeable",
+          "sure": 3,
+          "tag": "New law",
+          "text": "Public-law work may see new questions on EU alignment as the Bill advances",
+          "when": "2027"
+        },
+        "place": "Westminster",
+        "route": [
+          {
+            "node": "The story: EU Partnership Bill vote",
+            "source": "PA Media",
+            "str": "s",
+            "type": "LAW",
+            "url": "https://www.newburytoday.co.uk/national/mps-back-andy-burnham-s-new-eu-deal-as-it-passes-first-commons-hurdle-175246/",
+            "verb": "brings new law into",
+            "why": "MPs backed the Bill 397-116; it puts the UK-EU deals into law, and the Conservatives say they would repeal it."
+          }
+        ],
+        "sec": "head",
+        "short": "EU Partnership Bill",
+        "source": "PA Media",
+        "url": "https://www.newburytoday.co.uk/national/mps-back-andy-burnham-s-new-eu-deal-as-it-passes-first-commons-hurdle-175246/"
+      },
+      {
+        "anchor": "my-weekly-shop",
+        "category": "Politics",
+        "ed": "uk",
+        "headline": "MPs back Burnham's EU Partnership Bill by 397 to 116, clearing its first Commons hurdle",
+        "id": "eu-partnership-bill-vote",
+        "impact": {
+          "dir": "favour",
+          "horizon": "years",
+          "size": "small",
+          "sure": 2,
+          "tag": "Prices",
+          "text": "Food from the EU could get slightly cheaper once checks end, if savings pass on",
+          "when": "1-2 years"
+        },
+        "place": "Westminster",
+        "route": [
+          {
+            "node": "The story: EU Partnership Bill vote",
+            "source": "PA Media",
+            "str": "s",
+            "type": "LAW",
+            "url": "https://www.newburytoday.co.uk/national/mps-back-andy-burnham-s-new-eu-deal-as-it-passes-first-commons-hurdle-175246/",
+            "verb": "would scrap most checks on",
+            "why": "The Bill, backed 397-116 by MPs, would end most post-Brexit food and drink checks."
+          },
+          {
+            "node": "EU meat, fish, fruit and veg imports",
+            "source": "GOV.UK",
+            "str": "s",
+            "type": "SUPPLY",
+            "url": "https://www.gov.uk/government/news/new-eu-deal-to-reduce-pressure-on-food-prices-for-supermarket-shoppers",
+            "verb": "could trim the cost of",
+            "weak": true,
+            "why": "Ending checks and up-to-£200 health certificates per load should help keep the weekly shop down, the government says."
+          }
+        ],
+        "sec": "head",
+        "short": "EU Partnership Bill",
+        "source": "PA Media",
+        "url": "https://www.newburytoday.co.uk/national/mps-back-andy-burnham-s-new-eu-deal-as-it-passes-first-commons-hurdle-175246/"
+      },
+      {
+        "anchor": "work",
+        "category": "Politics",
+        "ed": "uk",
+        "headline": "Backlash grows over reports the £180 licence fee could be charged to Netflix and Prime Video users",
+        "id": "licence-fee-streaming-backlash",
+        "impact": {
+          "dir": "watch",
+          "horizon": "year",
+          "size": "small",
+          "sure": 1,
+          "tag": "Reform",
+          "text": "Public-law work could see new BBC funding law if a streaming levy goes ahead",
+          "when": "2027"
+        },
+        "place": "Westminster",
+        "route": [
+          {
+            "node": "The story: licence fee for streamers",
+            "source": "ITV News",
+            "str": "s",
+            "type": "LAW",
+            "url": "https://www.itv.com/news/2026-12-06/backlash-continues-over-proposal-to-extend-bbc-licence-fee-to-streaming-users",
+            "verb": "is set to shape",
+            "why": "Ministers are weighing a streaming licence fee or household levy before a charter White Paper due by Christmas."
+          },
+          {
+            "node": "BBC funding rules after the White Paper",
+            "str": "l",
+            "type": "LAW",
+            "verb": "could bring new law to",
+            "weak": true,
+            "why": "Changing who must pay would likely need new legislation, the kind of public-law work government lawyers handle."
+          }
+        ],
+        "sec": "head",
+        "short": "Streaming levy",
+        "source": "ITV News",
+        "url": "https://www.itv.com/news/2026-12-06/backlash-continues-over-proposal-to-extend-bbc-licence-fee-to-streaming-users"
+      }
+    ]
+  },
   "generatedAt": "2026-12-08T02:09:17Z",
   "headlines": [
     {
