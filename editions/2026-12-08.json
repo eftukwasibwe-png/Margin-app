@@ -551,7 +551,7 @@
       }
     ]
   },
-  "generatedAt": "2026-12-08T06:41:10Z",
+  "generatedAt": "2026-12-08T10:13:52Z",
   "headlines": [
     {
       "category": "Conflict",
@@ -570,7 +570,7 @@
       "place": "Strait of Hormuz",
       "region": "Middle East",
       "source": "Al Jazeera",
-      "summary": "Trump called Tehran's terms unacceptable and said Iran was at the end of the road, while Foreign Minister Abbas Araghchi offered to reopen the Strait of Hormuz within two days if the US lifts sanctions, releases frozen funds and ends its naval blockade. The Revolutionary Guards said three oil tankers caught fire after hitting naval mines, and the US said it disabled an Angola-flagged gas tanker trying to breach the blockade in the Gulf of Oman.",
+      "summary": "Trump called Tehran's terms unacceptable and said Iran was at the end of the road, while Foreign Minister Abbas Araghchi offered to reopen the Strait of Hormuz within two days if the US lifts sanctions, releases frozen funds and ends its naval blockade. Vice-President JD Vance said the US is not in a stage of major combat operations, and incoming Senate Majority Leader Chuck Schumer told AP he wants to stop funding the war.",
       "url": "https://aljazeera.com/amp/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh"
     },
     {
@@ -590,6 +590,24 @@
       "source": "Al Jazeera",
       "summary": "Gadi Eisenkot announced just before Sunday's midnight deadline that he had formed a government, backed by 46 members of the 120-seat Knesset, and will put it to a confidence vote that must be held by next Sunday. Netanyahu stays on as caretaker and is rallying protests against any government that relies on Arab parties.",
       "url": "https://www.aljazeera.com/news/2026/12/7/israeli-opposition-leader-eisenkot-forms-a-government-whats-next"
+    },
+    {
+      "category": "Conflict",
+      "country": "Indonesia",
+      "coveredBy": [
+        "Al Jazeera",
+        "Reuters"
+      ],
+      "date": "2026-12-08",
+      "headline": "Indonesia airlifts 3,664 people out of Wamena in Papua after the worst riots in decades killed over 60",
+      "id": "indonesia-wamena-airlift",
+      "lat": -4.1,
+      "lon": 138.95,
+      "place": "Wamena, Papua",
+      "region": "Asia",
+      "source": "Al Jazeera",
+      "summary": "Military planes flew 3,664 civilians out of Wamena late on Monday to other parts of Papua, Java and Sulawesi, after last week's riots left at least 62 people dead. The violence followed rumours that Papuan students on Sulawesi had been killed while marking the anniversary of Papua's 1961 independence declaration, and police have named eight suspects for spreading misinformation.",
+      "url": "https://www.aljazeera.com/news/2026/12/8/indonesia-evacuates-more-than-3600-from-riot-hit-city-in-papua"
     },
     {
       "category": "Conflict",
