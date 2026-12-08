@@ -460,8 +460,28 @@
       }
     ]
   },
-  "generatedAt": "2026-12-08T02:09:17Z",
+  "generatedAt": "2026-12-08T06:08:47Z",
   "headlines": [
+    {
+      "category": "Conflict",
+      "country": "Iran",
+      "coveredBy": [
+        "Al Jazeera",
+        "AP",
+        "Reuters"
+      ],
+      "date": "2026-12-08",
+      "headline": "Trump says the US 'doesn't need to deal with' Iran as Tehran sets seven conditions to reopen Hormuz",
+      "id": "iran-trump-hormuz-terms",
+      "lat": 26.57,
+      "lon": 56.25,
+      "missed": "Further down the day's updates, the US confirmed eight suicide deaths and 59 attempts across five carrier groups deployed for the war.",
+      "place": "Strait of Hormuz",
+      "region": "Middle East",
+      "source": "Al Jazeera",
+      "summary": "Trump called Tehran's terms unacceptable and said Iran was at the end of the road, while Foreign Minister Abbas Araghchi offered to reopen the Strait of Hormuz within two days if the US lifts sanctions, releases frozen funds and ends its naval blockade. The Revolutionary Guards said three oil tankers caught fire after hitting naval mines, and the US said it disabled an Angola-flagged gas tanker trying to breach the blockade in the Gulf of Oman.",
+      "url": "https://aljazeera.com/amp/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh"
+    },
     {
       "category": "Politics",
       "country": "Israel",
@@ -479,26 +499,6 @@
       "source": "Al Jazeera",
       "summary": "Gadi Eisenkot announced just before Sunday's midnight deadline that he had formed a government, backed by 46 members of the 120-seat Knesset, and will put it to a confidence vote that must be held by next Sunday. Netanyahu stays on as caretaker and is rallying protests against any government that relies on Arab parties.",
       "url": "https://www.aljazeera.com/news/2026/12/7/israeli-opposition-leader-eisenkot-forms-a-government-whats-next"
-    },
-    {
-      "category": "Conflict",
-      "country": "Iran",
-      "coveredBy": [
-        "Al Jazeera",
-        "AFP",
-        "AP"
-      ],
-      "date": "2026-12-06",
-      "headline": "US says its F-16 lost near the Strait of Hormuz was probably shot down by another American aircraft",
-      "id": "us-f16-friendly-fire-hormuz",
-      "lat": 26.57,
-      "lon": 56.25,
-      "missed": "The US Congressional Budget Office estimated in October that at least 81 US military aircraft had already been lost or damaged in the war.",
-      "place": "Strait of Hormuz",
-      "region": "Middle East",
-      "source": "Al Jazeera",
-      "summary": "Central Command's preliminary assessment found the jet, lost on 4 December, was hit by 'incorrect targeting' from another US aircraft; the pilot was rescued after about an hour in the water, reportedly by an autonomous drone boat. UK maritime monitors say five merchant ships near the strait have been attacked since Friday, as Senate Democrats seek to block war funding before this Friday's shutdown deadline.",
-      "url": "https://www.aljazeera.com/news/2026/12/6/us-says-f-16-likely-downed-by-incorrect-targeting-near-iran"
     },
     {
       "category": "Conflict",
