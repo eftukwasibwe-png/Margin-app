@@ -2,7 +2,7 @@
 
 Small news from far away. Every story real, reported and linked.
 
-An installable Android app (a progressive web app, or PWA) for The Margin. Every three hours a Claude agent updates the day's edition: Headlines, Bubbling under and The Margin.
+An installable app for Android and iPhone (a progressive web app, or PWA) for The Margin. Every three hours a Claude agent updates the day's edition: Headlines, Bubbling under and The Margin.
 
 ## How it fits together
 
@@ -37,6 +37,18 @@ The daily agent writes `editions/<date>.json` and adds an entry to `editions/ind
 1. Open the GitHub Pages address in Chrome on your phone.
 2. Tap **Install app** on the banner, or use Chrome's ⋮ menu → **Install app** / **Add to Home screen**.
 3. The Margin then opens full-screen from its own icon, like any other app, and works offline for editions you've already read.
+
+## Install on iPhone or iPad
+
+You don't need GitHub on the phone. The app's address is:
+
+**https://eftukwasibwe-png.github.io/Margin-app/**
+
+1. Open that address in **Safari** (on iOS 16.4 or later, Chrome and Edge work too).
+2. Tap the **Share** button (the square with an arrow pointing up), scroll down and tap **Add to Home Screen**, then **Add**.
+3. The Margin then opens full-screen from its own icon on your Home Screen. The app also shows these steps the first time you open it in Safari.
+
+Notifications on iPhone work only from the Home Screen app (iOS 16.4 or later). iPhones don't let web apps check for news in the background, so the bell sends the latest stories when you tap it, but the automatic background alerts are Android-only for now.
 
 ## Publish on GitHub Pages
 
