@@ -112,11 +112,60 @@
       "url": "https://www.ainonline.com/aviation-news/aerospace/2026-12-01/britains-britten-norman-appoints-administrators",
       "watchFor": "Whether PwC finds a buyer for the Islander line, and any statement from Isle of Wight MPs or ministers on aerospace jobs.",
       "why": "If no buyer emerges, island air services from Orkney to the Falklands could lose the maker behind their aircraft, a jobs and support question that could reach ministers."
+    },
+    {
+      "bigScore": 2,
+      "category": "Society",
+      "country": "United Kingdom",
+      "date": "2026-12-08",
+      "firstFlagged": "2026-12-08",
+      "headline": "Prisons chief urges the Justice Secretary to step in at Strangeways, now Britain's most violent jail",
+      "id": "hmp-manchester-norris-letter",
+      "lat": 53.49,
+      "lon": -2.25,
+      "momentum": [
+        {
+          "date": "2026-12-08",
+          "text": "Chief inspector writes to Justice Secretary urging him to intervene"
+        }
+      ],
+      "nation": "England",
+      "obscurity": 3,
+      "place": "HMP Manchester (Strangeways)",
+      "region": "Europe",
+      "signal": "medium",
+      "source": "ITV News Granada",
+      "summary": "Chief Inspector of Prisons Charlie Taylor has written to Justice Secretary Alex Norris after a progress review found HMP Manchester running at about 65% of the officers it needs, with violence up 39% and incidents against staff up about 50% since January's inspection. Serious assault rates for staff and prisoners are the highest of any adult male prison, about 60% of prisoners have no regular purposeful activity, and inspectors found drones, drugs and rats.",
+      "url": "https://www.itv.com/news/granada/2026-12-08/justice-secretary-urged-to-intervene-at-uks-most-violent-prison",
+      "watchFor": "Whether Alex Norris responds publicly or announces new measures, and whether national outlets or MPs take up the review.",
+      "why": "A direct appeal from the chief inspector to a new Justice Secretary, more than two years after an urgent notification, puts pressure on ministers to explain why special measures have not worked."
     }
   ],
   "date": "2026-12-08",
-  "generatedAt": "2026-12-08T02:08:59Z",
+  "generatedAt": "2026-12-08T08:11:39Z",
   "headlines": [
+    {
+      "category": "Technology",
+      "country": "United Kingdom",
+      "coveredBy": [
+        "BBC News",
+        "The Guardian",
+        "The Independent",
+        "Evening Standard"
+      ],
+      "date": "2026-12-07",
+      "headline": "Under-16s will be barred from YouTube, TikTok, Instagram and other social media from 26 May 2027",
+      "id": "social-media-ban-may-2027",
+      "lat": 51.5,
+      "lon": -0.13,
+      "missed": "An estimate made for Ofcom by CitizenCard suggests about 150,000 UK 16- and 17-year-olds have no passport or driving licence, so some old enough to stay could struggle to prove it.",
+      "nation": "UK-wide",
+      "place": "Westminster",
+      "region": "Europe",
+      "source": "AFP (via Arab News)",
+      "summary": "The government has set the start date for its under-16 ban, covering platforms built around other people's content and engagement features such as infinite scroll and visible likes, while messaging, gaming and audio streaming are exempt. Services must use highly effective age checks or face Ofcom fines of up to 10% of global turnover, and Ofcom will publish the final list of platforms on 7 May.",
+      "url": "https://www.arabnews.com/world/uk-social-media-ban-for-under-16s-set-for-may-2027-3015596"
+    },
     {
       "category": "Politics",
       "country": "United Kingdom",
@@ -178,25 +227,6 @@
       "url": "https://www.itv.com/news/2026-12-07/yvette-cooper-defends-herself-against-nickname-and-pledges-to-end-corridor-care"
     },
     {
-      "category": "Sport",
-      "country": "United Kingdom",
-      "coveredBy": [
-        "Sky Sports",
-        "PA Media"
-      ],
-      "date": "2026-12-06",
-      "headline": "Full 958-page ruling says Man City ran a 'disguised funding scheme' and senior figures were not truthful",
-      "id": "man-city-verdict-published",
-      "lat": 53.48,
-      "lon": -2.2,
-      "nation": "England",
-      "place": "Manchester",
-      "region": "Europe",
-      "source": "Sky Sports",
-      "summary": "The independent commission's full decision, published on Sunday, says City inflated revenue through sham sponsorship deals from 2009 to 2018, found board member Simon Pearce repeatedly lied, and said the scheme could not have run without chairman Khaldoon Al Mubarak's approval. Sanctions wait on City's fast-tracked appeal, which must be heard by 24 December; the club calls the ruling unsafe.",
-      "url": "https://www.skysports.com/football/news/13620767/premier-league-releases-full-written-reasons-of-man-city-charges-guilty-verdict-judgement"
-    },
-    {
       "category": "Politics",
       "country": "United Kingdom",
       "coveredBy": [
@@ -219,47 +249,26 @@
       "url": "https://www.itv.com/news/2026-12-06/backlash-continues-over-proposal-to-extend-bbc-licence-fee-to-streaming-users"
     },
     {
-      "category": "Society",
+      "category": "Sport",
       "country": "United Kingdom",
       "coveredBy": [
-        "ITV News",
+        "Sky Sports",
         "PA Media"
       ],
       "date": "2026-12-06",
-      "headline": "An 11-year-old girl and two men die in separate Channel crossings in two days",
-      "id": "channel-crossing-deaths-dec",
-      "lat": 51.12,
-      "lon": 1.31,
-      "missed": "French police detained two Press Association journalists for more than an hour as they reported on boats launching from Hardelot-Plage.",
+      "headline": "Full 958-page ruling says Man City ran a 'disguised funding scheme' and senior figures were not truthful",
+      "id": "man-city-verdict-published",
+      "lat": 53.48,
+      "lon": -2.2,
       "nation": "England",
-      "place": "Dover, Kent",
+      "place": "Manchester",
       "region": "Europe",
-      "source": "ITV News",
-      "summary": "A Turkish girl travelling with her mother and younger sibling died after being airlifted from a small boat on Friday, and two men were confirmed dead at Dover's Western Docks on Saturday after a Coastguard-led rescue. The deaths came as 303 people crossed on Friday, the first arrivals since 14 November; 24,286 have crossed this year, down 38%.",
-      "url": "https://www.itv.com/news/2026-12-05/girl-11-among-three-dead-in-channel-crossings-in-two-days"
-    },
-    {
-      "category": "Politics",
-      "country": "United Kingdom",
-      "coveredBy": [
-        "ITV News",
-        "The Telegraph"
-      ],
-      "date": "2026-12-06",
-      "headline": "Ryan Cornelius, 72, home after 18 years held in Dubai, a decade past the end of his sentence",
-      "id": "cornelius-freed-dubai",
-      "lat": 51.47,
-      "lon": -0.45,
-      "missed": "Pressure for release grew after the Dubai Islamic Bank chairman, described as Cornelius's chief accuser, resigned in September.",
-      "nation": "England",
-      "place": "Heathrow, London",
-      "region": "Europe",
-      "source": "ITV News",
-      "summary": "The British businessman and his partner Charles Ridley landed at Heathrow on Saturday evening after their release from detention in the UAE, which followed personal interventions by Foreign Secretary Ed Miliband and envoy Alistair Burt. Cornelius was convicted over a £372m loan in 2008; his 10-year sentence ended in 2018 but was extended by 20 years.",
-      "url": "https://www.itv.com/news/2026-12-05/british-man-ryan-cornelius-freed-after-18-years-detained-in-dubai"
+      "source": "Sky Sports",
+      "summary": "The independent commission's full decision, published on Sunday, says City inflated revenue through sham sponsorship deals from 2009 to 2018, found board member Simon Pearce repeatedly lied, and said the scheme could not have run without chairman Khaldoon Al Mubarak's approval. Sanctions wait on City's fast-tracked appeal, which must be heard by 24 December; the club calls the ruling unsafe.",
+      "url": "https://www.skysports.com/football/news/13620767/premier-league-releases-full-written-reasons-of-man-city-charges-guilty-verdict-judgement"
     }
   ],
-  "note": "Tuesday's edition opens with MPs backing Burnham's EU Bill by 281 votes and Didcot's parcel linked to Northern Ireland's letter bombs. The Margin goes to sea: Hebridean dolphins have multiplied eighty-fold in two decades.",
+  "note": "Under-16s get a date for leaving social media: 26 May 2027. We start watching Strangeways after the prisons chief appealed to the Justice Secretary, and the Margin heads to Stonehenge, where weddings will be standing-only.",
   "stories": [
     {
       "category": "Animals",
@@ -346,11 +355,28 @@
       "summary": "Four adapted Cadent cars carrying a gas analyser, an anemometer and GPS are working through more than 21,500km of mains in the region, passing over each pipe six times across two or three nights. When the sensors catch a leak an alarm sounds and the screen flashes red; driver Tim Bamford says some weeks bring nothing and some nights bring two.",
       "url": "https://www.yahoo.com/news/world/articles/gas-sniffing-cars-deployed-across-062841668.html",
       "why": "Leak-hunting that once relied on handheld detectors and passers-by noticing a smell is now done by cars quietly sniffing the roads while everyone sleeps."
+    },
+    {
+      "category": "Culture",
+      "country": "United Kingdom",
+      "date": "2026-12-07",
+      "headline": "Couples can marry inside Stonehenge's stone circle from 2027, standing only, for £14,994",
+      "id": "stonehenge-weddings-2027",
+      "lat": 51.18,
+      "lon": -1.83,
+      "nation": "England",
+      "obscurity": 3,
+      "place": "Stonehenge, Wiltshire",
+      "region": "Europe",
+      "source": "HeritageDaily",
+      "summary": "English Heritage has secured a licence to hold civil ceremonies inside the circle after hours, for a couple and up to 30 guests, at £12,495 plus VAT with the registrar extra. There are just four dates in 2027, bookable from 1 January, and no chairs or decorations are allowed, to protect the stones; critics point out that nearby Avebury can be visited free.",
+      "url": "https://www.heritagedaily.com/2026/12/stonehenge-for-the-super-rich-15000-weddings-spark-debate-over-access-to-britains-prehistoric-heritage/160281",
+      "why": "A 5,000-year-old monument has become a wedding venue with a dress code set by archaeology, and the price has reopened an old argument over who gets access to prehistory."
     }
   ],
   "track": {
     "avgLeadDays": null,
-    "flagged": 3,
+    "flagged": 4,
     "mainstream": 0,
     "promoted": [],
     "since": "2026-12-06"
