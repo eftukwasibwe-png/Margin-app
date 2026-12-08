@@ -1,12 +1,12 @@
 {
   "bubbling": [
     {
-      "bigScore": 3,
+      "bigScore": 1,
       "category": "Society",
       "country": "South Africa",
       "date": "2026-12-07",
       "firstFlagged": "2026-12-08",
-      "headline": "Sadtu pickets at every KZN education district office put matric marking at risk, Umalusi warns",
+      "headline": "Sadtu suspends KwaZulu-Natal pickets over matric marking conditions but says it will monitor the deal",
       "id": "kzn-sadtu-matric-marking",
       "lat": -29.6,
       "lon": 30.38,
@@ -22,57 +22,58 @@
         {
           "date": "2026-12-07",
           "text": "Sadtu says it will intensify action; department says progress is being made"
+        },
+        {
+          "date": "2026-12-07",
+          "text": "Sadtu suspends pickets after department talks; members back at work"
         }
       ],
       "nation": "KwaZulu-Natal",
       "obscurity": 3,
       "place": "KwaZulu-Natal",
       "region": "Africa",
-      "signal": "medium",
-      "source": "The Witness",
-      "summary": "Sadtu began indefinite pickets at all 12 KwaZulu-Natal education districts on 6 December over early-retirement approvals, unpaid acting allowances and substitute-teacher appointments. Umalusi says the action could disrupt and delay marking of the 2026 matric exams, and the union says it cannot rule that out.",
-      "url": "https://witness.co.za/news/kzn/2026/12/07/sadtu-warns-matric-marking-at-risk-as-kzn-dispute-escalates/",
-      "watchFor": "Reports of delays at KZN marking centres, or Umalusi flagging KZN when it approves the 2026 results in January.",
-      "why": "KwaZulu-Natal writes one of the country's largest matric cohorts, so any marking delay would hold up the national results release and make this a national story quickly."
+      "signal": "low",
+      "source": "Daily News (IOL)",
+      "summary": "After talks with the provincial education department, Sadtu in KwaZulu-Natal suspended its pickets, including at matric marking centres, and members returned to work on 7 December. The union says its provincial working committee will check that the department keeps its commitments, which include paying markers on time.",
+      "url": "https://dailynews.co.za/news/2026-12-07-sadtu-halts-planned-pickets-at-kzn-matric-marking-centres/",
+      "watchFor": "Sadtu's promised detailed statement and its follow-up meeting with the department, or any resumed pickets before marking ends.",
+      "why": "The immediate threat to marking has eased, but if the department misses its commitments the pickets could resume and delay results from one of the country's largest matric cohorts."
     },
     {
       "bigScore": 2,
-      "category": "Economy",
+      "category": "Health",
       "country": "South Africa",
       "date": "2026-12-07",
       "firstFlagged": "2026-12-08",
-      "headline": "Eastern Cape withheld 40% of every public school's allocation, about R1.1bn, and is now late in court",
-      "id": "ec-school-funding-withheld",
-      "lat": -33.31,
-      "lon": 26.53,
+      "headline": "National producer has no polyvalent snake antivenom until April as bite season peaks",
+      "id": "antivenom-polyvalent-shortage",
+      "lang": "Afrikaans",
+      "lat": -25.47,
+      "lon": 30.97,
       "momentum": [
         {
-          "date": "2026-11-24",
-          "text": "Second school-funding instalment still paid at only 60%"
+          "date": "2026-12-07",
+          "text": "SAVP confirms no polyvalent antivenom while its plant is shut until April 2027"
         },
         {
-          "date": "2026-11-30",
-          "text": "Department's answering affidavit arrives ten days late"
-        },
-        {
-          "date": "2026-12-03",
-          "text": "Judge postpones case to 15 January; first quarterly report not filed"
+          "date": "2026-12-07",
+          "text": "MTPA herpetologist calls the shortage nationwide; Mpumalanga Health says stock is thin"
         }
       ],
-      "nation": "Eastern Cape",
+      "nation": "Mpumalanga",
       "obscurity": 4,
-      "place": "Makhanda",
+      "place": "Mbombela",
       "region": "Africa",
       "signal": "medium",
-      "source": "GroundUp",
-      "summary": "Eleven school governing bodies are suing the Eastern Cape education department over its decision to hold back 40% of school funding for 2026/27. The department filed papers ten days late, missed a court-ordered progress report, and the case was postponed to 15 January 2027.",
-      "url": "https://groundup.org.za/article/ec-education-department-misses-deadline-in-underspending-court-case/",
-      "watchFor": "The 15 January 2027 hearing in the Makhanda High Court, and whether schools receive the money before 31 March.",
-      "why": "It touches every public school in the province, and a ruling on whether a department can withhold allocations, with National Treasury already a party, could set a national precedent."
+      "source": "Lowvelder",
+      "summary": "South African Vaccine Producers says it has no polyvalent or spider-bite antivenom to supply because its antivenom plant is closed for upgrades until the end of April 2027; monovalent stock is not short. An MTPA herpetologist calls the polyvalent shortage nationwide, and Mpumalanga Health says stocks are thin at hospitals in snake-prone areas.",
+      "url": "https://www.citizen.co.za/lowvelder/news-headlines/local-news/2026/12/07/slangseisoen-laat-kommer-oor-teengiftekort/",
+      "watchFor": "A health department statement on antivenom supply, an emergency import, or hospitals in other provinces reporting they have run out.",
+      "why": "Polyvalent antivenom treats bites from mambas, cobras and puff adders, so a shortage lasting through summer could become a national health story if stocks run out or a death is linked to it."
     }
   ],
   "date": "2026-12-08",
-  "generatedAt": "2026-12-07T23:14:32Z",
+  "generatedAt": "2026-12-08T06:29:57Z",
   "headlines": [
     {
       "category": "Economy",
@@ -161,7 +162,7 @@
       "url": "https://www.timeslive.co.za/news/south-africa/2026-12-07-public-pushes-back-against-proposal-to-rename-pretorias-iconic-union-buildings/"
     }
   ],
-  "note": "Our first South Africa edition. Johannesburg's eight days of cash leads, but keep an eye on KwaZulu-Natal's matric markers and on 20 strongmen pulling a truck towards Paarl.",
+  "note": "Johannesburg's cash crunch still leads. KwaZulu-Natal's Sadtu pickets are suspended, and we are now watching a nationwide shortage of polyvalent snake antivenom as the bite season peaks. In Mbombela, golf balls keep finding windows.",
   "stories": [
     {
       "category": "People",
@@ -265,11 +266,29 @@
       "summary": "A proof 1931 tickey graded PF64 led Bassani's 70-lot online auction; the low mintage is usually blamed on the Great Depression, and circulation examples have fetched more than R300,000. Also on offer was a £10,000 gold certificate specimen from 1920, from before the Reserve Bank existed, said to equal about 73.2kg of gold.",
       "url": "https://theherald.co.za/lifestyle/leisure/2026-12-04-legendary-1931-tickey-and-rare-1920-gold-certificate-lead-major-auction/",
       "why": "A threepenny bit worth more than a house shows how a Depression-era shortage became a collector's legend."
+    },
+    {
+      "category": "Mishaps",
+      "country": "South Africa",
+      "date": "2026-12-07",
+      "headline": "Stray golf balls from a Mbombela fairway keep breaking Nelsville windows, then get sold back to golfers",
+      "id": "nelsville-golf-balls-windows",
+      "lang": "Afrikaans",
+      "lat": -25.46,
+      "lon": 30.98,
+      "nation": "Mpumalanga",
+      "obscurity": 5,
+      "place": "Nelsville, Mbombela",
+      "region": "Africa",
+      "source": "Lowvelder",
+      "summary": "Golfers who slice their tee shots on the narrow par-five second hole at Mbombela Golf Club send balls across Enos Mabuza Drive into Nelsville, about 230m away, where several windows in one house and a neighbour's sliding door have been hit. The resident gives the balls he collects to unemployed young people, who sell them back to golfers; the club says it cannot accept responsibility.",
+      "url": "https://www.citizen.co.za/lowvelder/news-headlines/local-news/2026/12/07/vlieende-gholfballe-saai-verwoesting-in-nelsville/",
+      "why": "A neighbourhood under fire from a fairway has turned the ammunition into a small local trade."
     }
   ],
   "track": {
     "avgLeadDays": null,
-    "flagged": 2,
+    "flagged": 3,
     "mainstream": 0,
     "promoted": [],
     "since": "2026-12-08"
