@@ -1,0 +1,444 @@
+{
+  "bubbling": [
+    {
+      "bigScore": 3,
+      "category": "Environment",
+      "country": "Fiji",
+      "date": "2026-12-05",
+      "firstFlagged": "2026-12-05",
+      "headline": "Fiji will ration power across Viti Levu from 14 December as drought drains its main hydro dam",
+      "id": "fiji-monasavu-dam-critical",
+      "lat": -17.75,
+      "lon": 178.05,
+      "momentum": [
+        {
+          "date": "2026-12-04",
+          "text": "Minister warns Monasavu could hit critical level from mid-December"
+        },
+        {
+          "date": "2026-12-05",
+          "text": "EFL announces rationing across Viti Levu from 14 December in five blocks"
+        }
+      ],
+      "obscurity": 4,
+      "place": "Monasavu Dam, Viti Levu",
+      "region": "Oceania",
+      "signal": "high",
+      "source": "Fiji Sun",
+      "summary": "Energy Fiji Limited chief executive Fatiaki Gibson says planned outages will start on 14 December in five blocks across Viti Levu, with areas and times still to be published, because the El Niño dry spell has cut hydro output and forced heavier use of costly thermal generation. A minister had warned that Monasavu Dam could reach a critical level between mid-December and early January, and drought rules carry fines of up to $50,000.",
+      "url": "https://fijisun.com.fj/news/nation/power-rationing-across-viti-levu-from-december-14",
+      "watchFor": "The start of rationing on 14 December and whether EFL's published schedules hold or cuts deepen.",
+      "why": "Rationing on Fiji's main island over the holiday tourist peak, under a national state of disaster, could hit businesses and the economy and fuel a political row already under way; other drought-hit Pacific grids face similar strain."
+    },
+    {
+      "bigScore": 2,
+      "category": "Economy",
+      "country": "Kyrgyzstan",
+      "date": "2026-12-03",
+      "firstFlagged": "2026-12-05",
+      "headline": "Kyrgyzstan's central bank has sold $2.7bn propping up the som this year, over three times 2025's total",
+      "id": "kyrgyz-som-interventions",
+      "lat": 42.87,
+      "lon": 74.59,
+      "momentum": [
+        {
+          "date": "2026-12-02",
+          "text": "National Bank sells $218m, one of its largest interventions of the year"
+        },
+        {
+          "date": "2026-12-03",
+          "text": "Data show reserves fell about $200m in October; 2026 sales near $2.5bn"
+        }
+      ],
+      "obscurity": 4,
+      "place": "Bishkek",
+      "region": "Asia",
+      "signal": "medium",
+      "source": "24.kg",
+      "summary": "Economist.kg calculates that the National Bank sold about $2.72 billion in 15 interventions between 19 January and 1 December, all of them dollar sales, against $853 million in eight interventions in 2025. The latest, $218 million on 1 December, was the year's second largest, and 24.kg reports gross reserves fell by about $200 million in October after a $711.7 million drop in September. The bank says it is smoothing temporary imbalances rather than fixing the rate.",
+      "url": "https://24.kg/en/article/kyrgyzstans-international-reserves-fall-by-nearly-dollar200-million-in-one-month",
+      "watchFor": "Further large National Bank dollar sales in December, or a sharp fall in the som.",
+      "why": "Selling on this scale steadily drains reserves; if the pressure behind it persists, it could end in a sharper adjustment of the som, which would ripple through a small, import-dependent economy."
+    },
+    {
+      "bigScore": 3,
+      "category": "Environment",
+      "country": "Australia",
+      "date": "2026-12-03",
+      "firstFlagged": "2026-12-05",
+      "headline": "South Australian grain growers warn of a 2027 mouse plague as their strongest bait permit nears expiry",
+      "id": "sa-mice-2027-plague-warning",
+      "lat": -33.68,
+      "lon": 136.92,
+      "momentum": [
+        {
+          "date": "2026-12-03",
+          "text": "Growers seek extension of ZP50 bait permit expiring 15 December"
+        }
+      ],
+      "obscurity": 3,
+      "place": "Eyre Peninsula, South Australia",
+      "region": "Oceania",
+      "signal": "medium",
+      "source": "ABC News (ABC Rural)",
+      "summary": "Grain Producers Australia says mice are a concern across nearly all of South Australia's cropping belt, including the Eyre and Yorke peninsulas, and an expected record harvest is leaving extra grain on the ground for them to eat. The emergency permit for ZP50, a 50 g/kg zinc phosphide bait that CSIRO's Steve Henry says cut numbers by 80% or more in over 80% of trials, expires on 15 December; growers have applied for an extension and the regulator has not yet decided.",
+      "url": "https://www.abc.net.au/news/2026-12-03/mice-emergency-bait-permit-ending/107451050",
+      "watchFor": "The regulator's decision on extending the ZP50 bait permit before it expires on 15 December.",
+      "why": "If numbers stay high through to sowing without the stronger bait, a 2027 plague could hit one of Australia's main grain regions; the regulator's decision in the next fortnight is the thing to watch."
+    },
+    {
+      "bigScore": 3,
+      "category": "Environment",
+      "country": "Northern Mariana Islands",
+      "date": "2026-11-30",
+      "firstFlagged": "2026-12-05",
+      "headline": "A Hawaii judge says the wildlife review behind a Marianas seabed-mining sale broke endangered species law",
+      "id": "marianas-seabed-mining-ruling",
+      "lat": 15.19,
+      "lon": 145.75,
+      "momentum": [
+        {
+          "date": "2026-11-30",
+          "text": "Judge rules wildlife review behind Marianas seabed sale broke the ESA"
+        }
+      ],
+      "obscurity": 4,
+      "place": "Northern Mariana Islands",
+      "region": "Oceania",
+      "signal": "medium",
+      "source": "Public Radio Guam (Isla Public Media)",
+      "summary": "On 25 November a US federal judge in Hawaii vacated the fisheries service's sign-off for selling rights to mine up to about 280,000 square kilometres of seabed near Guam and the Northern Marianas, finding it ignored the effects of mining itself. The ruling does not cancel the sale, set for 16 December; a sister sale off American Samoa went ahead on 19 November after a similar ruling, drawing a combined bid of $6 for about 125,000 square kilometres.",
+      "url": "https://www.islapublic.org/news/2026-11-30/judge-rules-marianas-seabed-mining-lease-assessment-violates-endangered-species-act",
+      "watchFor": "The Marianas lease sale on 16 December, and whether anyone bids or opponents return to court.",
+      "why": "Washington's first deep-sea mining lease sales are going ahead despite two court findings that their wildlife reviews were unlawful, which could set up a larger legal and regional fight over Pacific seabed mining if licences move towards actual extraction."
+    },
+    {
+      "bigScore": 4,
+      "category": "Health",
+      "country": "Nauru",
+      "date": "2026-12-06",
+      "firstFlagged": "2026-12-06",
+      "headline": "Nauru orders HIV tests for everyone arriving from Fiji, citing Fiji's national HIV emergency",
+      "id": "nauru-hiv-tests-fiji",
+      "lat": -0.55,
+      "lon": 166.92,
+      "momentum": [
+        {
+          "date": "2026-12-05",
+          "text": "Nauru gazettes HIV-test rule for arrivals from Fiji; AFP picks it up"
+        },
+        {
+          "date": "2026-12-05",
+          "text": "WHO and UNAIDS jointly warn travel-linked HIV testing is ineffective and stigmatising"
+        }
+      ],
+      "obscurity": 3,
+      "place": "Yaren",
+      "region": "Oceania",
+      "signal": "high",
+      "source": "The Fiji Times",
+      "summary": "New gazetted rules require arrivals from Fiji to show an HIV test from the past three months or be tested within 48 hours; it is unclear whether returning Nauruans are covered or what follows a positive result. WHO and UNAIDS responded with a joint statement saying travel-linked mandatory testing is not effective and could deepen stigma, while Fiji's own figures put adult prevalence at about 1 in 60.",
+      "url": "https://www.fijitimes.com.fj/naoero-imposes-mandatory-hiv-testing-on-travellers-from-fiji/",
+      "watchFor": "Whether Nauru amends the rule after the WHO-UNAIDS criticism, other Pacific states copy it, or Fiji formally objects.",
+      "why": "Screening travellers by origin is a step HIV agencies have long resisted; if other Pacific states copy Nauru, Fiji's epidemic could become a regional travel and diplomatic issue and dent its role as the Pacific's hub."
+    },
+    {
+      "bigScore": 2,
+      "category": "Environment",
+      "country": "Chile",
+      "date": "2026-12-04",
+      "firstFlagged": "2026-12-07",
+      "headline": "Rare-earth exploration claims now cover 132,600 hectares of south-central Chile as firms plan a 2027 plant",
+      "id": "chile-rare-earth-claims",
+      "lat": -36.13,
+      "lon": -72.79,
+      "momentum": [
+        {
+          "date": "2026-12-04",
+          "text": "Mongabay: 422 active rare-earth claims cover 132,600 ha across four regions"
+        }
+      ],
+      "obscurity": 4,
+      "place": "Cobquecura, Ñuble",
+      "region": "Americas",
+      "signal": "medium",
+      "source": "Mongabay",
+      "summary": "Mongabay counts 422 active rare-earth exploration applications across Maule, Ñuble, Biobío and La Araucanía, covering about 132,600 hectares; 70% of the 3,174 filed since 2013 came after 2020. A mine at Penco was approved in June but is tied up in court, NeoRe has applied to exploit 600 hectares near Cobquecura, and the companies aim to start an extraction plant in the first half of 2027.",
+      "url": "https://news.mongabay.com/2026/12/chile-rare-earth-mining-area-larger-than-mexico-city/",
+      "watchFor": "Court rulings on the approved Penco mine and the decision on NeoRe's Cobquecura exploitation concessions.",
+      "why": "Chile signed a critical-minerals declaration with the US in March, so these clay deposits could become a test case for building non-Chinese rare-earth supply; with local opposition and court fights already under way, it could turn into a national political and environmental battle."
+    }
+  ],
+  "date": "2026-12-08",
+  "generatedAt": "2026-12-08T02:09:17Z",
+  "headlines": [
+    {
+      "category": "Politics",
+      "country": "Israel",
+      "coveredBy": [
+        "Al Jazeera",
+        "Reuters"
+      ],
+      "date": "2026-12-07",
+      "headline": "Eisenkot forms an 'emergency' government backed by 46 MPs, short of the 61 needed, with a vote due by Sunday",
+      "id": "israel-eisenkot-emergency-government",
+      "lat": 31.78,
+      "lon": 35.22,
+      "place": "Jerusalem",
+      "region": "Middle East",
+      "source": "Al Jazeera",
+      "summary": "Gadi Eisenkot announced just before Sunday's midnight deadline that he had formed a government, backed by 46 members of the 120-seat Knesset, and will put it to a confidence vote that must be held by next Sunday. Netanyahu stays on as caretaker and is rallying protests against any government that relies on Arab parties.",
+      "url": "https://www.aljazeera.com/news/2026/12/7/israeli-opposition-leader-eisenkot-forms-a-government-whats-next"
+    },
+    {
+      "category": "Conflict",
+      "country": "Iran",
+      "coveredBy": [
+        "Al Jazeera",
+        "AFP",
+        "AP"
+      ],
+      "date": "2026-12-06",
+      "headline": "US says its F-16 lost near the Strait of Hormuz was probably shot down by another American aircraft",
+      "id": "us-f16-friendly-fire-hormuz",
+      "lat": 26.57,
+      "lon": 56.25,
+      "missed": "The US Congressional Budget Office estimated in October that at least 81 US military aircraft had already been lost or damaged in the war.",
+      "place": "Strait of Hormuz",
+      "region": "Middle East",
+      "source": "Al Jazeera",
+      "summary": "Central Command's preliminary assessment found the jet, lost on 4 December, was hit by 'incorrect targeting' from another US aircraft; the pilot was rescued after about an hour in the water, reportedly by an autonomous drone boat. UK maritime monitors say five merchant ships near the strait have been attacked since Friday, as Senate Democrats seek to block war funding before this Friday's shutdown deadline.",
+      "url": "https://www.aljazeera.com/news/2026/12/6/us-says-f-16-likely-downed-by-incorrect-targeting-near-iran"
+    },
+    {
+      "category": "Conflict",
+      "country": "Pakistan",
+      "coveredBy": [
+        "Al Jazeera",
+        "AP",
+        "Reuters"
+      ],
+      "date": "2026-12-07",
+      "headline": "Pakistan says a 2,000 kg car bomb opened the deadly raid on Barrick's Reko Diq mine and blames India",
+      "id": "pakistan-reko-diq-car-bomb",
+      "lat": 29,
+      "lon": 62.05,
+      "missed": "Barrick's own February 2025 technical report rated the risk of terrorism or other attacks at the site 'high' even after mitigation.",
+      "place": "Chagai, Balochistan",
+      "region": "Asia",
+      "source": "Al Jazeera",
+      "summary": "Seven civilians, including an Australian and two South Africans, and a soldier were killed when separatist fighters stormed the camp of one of the world's largest undeveloped copper-gold deposits; India called Pakistan's accusation baseless. Barrick has suspended all operations with no restart date.",
+      "url": "https://www.aljazeera.com/news/2026/12/7/pakistan-says-huge-car-bomb-used-in-mine-attack-blames-india"
+    },
+    {
+      "category": "Conflict",
+      "country": "Nigeria",
+      "coveredBy": [
+        "Al Jazeera",
+        "AFP"
+      ],
+      "date": "2026-12-07",
+      "headline": "Death toll from coordinated attacks on Berom villages in Nigeria's Plateau state rises to 98",
+      "id": "nigeria-plateau-toll-98",
+      "lat": 9.53,
+      "lon": 8.9,
+      "place": "Barkin Ladi, Plateau State",
+      "region": "Africa",
+      "source": "Al Jazeera",
+      "summary": "A Berom youth leader put the toll at 98 with 11 missing after the Thursday-to-Friday attacks, and said more than 2,000 homes were destroyed; the dead were given a mass burial. The governor has restricted motorcycles after 5pm ahead of the 16 January vote.",
+      "url": "https://www.aljazeera.com/news/2026/12/7/death-toll-in-central-nigeria-village-attacks-rises-to-98"
+    },
+    {
+      "category": "Health",
+      "country": "India",
+      "coveredBy": [
+        "Al Jazeera",
+        "Reuters"
+      ],
+      "date": "2026-12-07",
+      "headline": "India sends a team to Hyderabad as Telangana reports Nipah infections linked to palm toddy",
+      "id": "india-nipah-telangana",
+      "lat": 17.39,
+      "lon": 78.49,
+      "place": "Hyderabad, Telangana",
+      "region": "Asia",
+      "source": "Al Jazeera",
+      "summary": "Telangana officials said several people fell ill after drinking contaminated palm toddy, and a 10-member federal health team is overseeing rapid testing. An advisory tells residents not to drink raw date palm juice or climb fruit trees; there is no approved Nipah vaccine or treatment.",
+      "url": "https://www.aljazeera.com/news/2026/12/7/nipah-virus-alert-issued-in-southern-india-amid-new-infections"
+    },
+    {
+      "category": "Society",
+      "country": "Malaysia",
+      "coveredBy": [
+        "Al Jazeera",
+        "AFP",
+        "Reuters"
+      ],
+      "date": "2026-12-07",
+      "headline": "The search for MH370 resumes on a 'no find, no fee' deal worth $70m if the wreck is found",
+      "id": "mh370-search-resumes",
+      "lat": 3.14,
+      "lon": 101.69,
+      "place": "Kuala Lumpur",
+      "region": "Asia",
+      "source": "Al Jazeera",
+      "summary": "Ocean Infinity's vessel Armada 86-05 is back in the southern Indian Ocean for up to 60 days of intermittent searching in an area of about 7,500 sq km. Malaysia extended the contract to June 2027 on the same terms.",
+      "url": "https://www.aljazeera.com/news/2026/12/7/search-for-missing-malaysia-airlines-flight-mh370-resumes"
+    }
+  ],
+  "note": "A storm-scoured wall in Libya and drill cores 37 metres under Ningbo lead a history-heavy start to the day. The watchlist holds at six, with Fiji's power rationing and South Australia's mouse-bait deadline both a week away.",
+  "stories": [
+    {
+      "category": "History",
+      "country": "Libya",
+      "date": "2026-12-05",
+      "headline": "Five-metre storm waves stripped a coastal wall in Libya and exposed a marble horse head built into it",
+      "id": "libya-storm-marble-horse-head",
+      "lat": 32.9,
+      "lead": true,
+      "lon": 21.97,
+      "obscurity": 4,
+      "place": "Susa (ancient Apollonia)",
+      "region": "Africa",
+      "source": "Libya Observer",
+      "summary": "A sea storm with heavy rain and waves of about five metres scoured an ancient wall on the shore at Susa, revealing a finely carved white marble horse head set among its stones. The antiquities office thinks it was reused as building stone in the Byzantine period; it has been moved to storage for study, and about a third of the ancient city already lies underwater.",
+      "url": "https://ar.libyaobserver.ly/article/39721",
+      "why": "The same sea that is slowly drowning Apollonia occasionally hands something back, which is why archaeologists on eroding coasts now race storms as much as diggers."
+    },
+    {
+      "category": "People",
+      "country": "Australia",
+      "date": "2026-12-04",
+      "headline": "A Melbourne teacher's pinhole camera, smaller than a paperclip, is now the world's smallest film camera",
+      "id": "melbourne-paperclip-camera",
+      "lat": -37.81,
+      "lon": 144.96,
+      "obscurity": 3,
+      "place": "Melbourne",
+      "region": "Oceania",
+      "source": "Guinness World Records",
+      "summary": "Visual arts teacher and librarian Luke Fazekas spent almost a year and about 40 versions 3D-printing the Pocket Obscura, a 2.48 x 2.41 x 2.48 cm box with no lens that exposes hand-cut photographic paper loaded in total darkness. Guinness World Records has confirmed it; his first test subject was a cheese grater.",
+      "url": "https://www.guinnessworldrecords.com/news/2026/12/teacher-builds-worlds-smallest-camera-thats-tinier-than-a-paperclip-but-takes-pictures",
+      "why": "It turns photography back into what it was in the Brownie era, a light-tight box and patience, at a size where every millimetre of plastic decides whether it works."
+    },
+    {
+      "category": "Science",
+      "country": "Sri Lanka",
+      "date": "2026-12-04",
+      "headline": "Nearly 70% of a Sri Lankan park's tracked female elephants vanished in 11 years; the rest stopped mixing",
+      "id": "sri-lanka-elephant-networks-fracture",
+      "lat": 6.47,
+      "lon": 80.89,
+      "obscurity": 3,
+      "place": "Udawalawe National Park",
+      "region": "Asia",
+      "source": "Mongabay",
+      "summary": "A 12-year study of 443 female Asian elephants found that by 2018 almost 70% of those identified at the start had died or left, and losses outpaced arrivals after 2012. Past a tipping point, big social communities broke into small isolated groups, even among animals that stayed; researchers blame grassland turning to scrub, invasive lantana and blocked corridors.",
+      "url": "https://news.mongabay.com/2026/12/sri-lankas-wild-elephants-social-networks-are-fracturing-researchers-say-its-a-warning-sign/",
+      "why": "Headcounts can look stable while an elephant society quietly falls apart, so the researchers argue friendships, not just numbers, need monitoring."
+    },
+    {
+      "category": "History",
+      "country": "China",
+      "date": "2026-12-04",
+      "headline": "Drill cores 37 metres under Ningbo found China's oldest coastal shell midden, 10,000 years old",
+      "id": "ningbo-deepest-shell-midden",
+      "lat": 29.97,
+      "lon": 121.45,
+      "obscurity": 4,
+      "place": "Cicheng, Ningbo, Zhejiang",
+      "region": "Asia",
+      "source": "China Ningbo Net (Ningbo government press office)",
+      "summary": "Surveys ahead of a development project hit pottery, shells, animal bones and charcoal 33 to 37 metres underground at the Yunhu site, radiocarbon-dated to about 10,180 to 9,540 years ago. Ningbo announced it as China's earliest and deepest-buried coastal shell mound, about 2,000 years older than the nearby Jingtoushan site.",
+      "url": "https://www.cnnb.com.cn/nbzfxwfbh/system/2026/12/04/030841128.shtml",
+      "why": "A seaside camp now buried under 30-odd metres of sediment shows how far early Holocene sea-level rise and silt have rewritten China's east coast."
+    },
+    {
+      "category": "History",
+      "country": "Spain",
+      "date": "2026-12-07",
+      "headline": "A local's tip led Galician divers to five iron cannons and lead hull sheathing off a rocky point in Cervo",
+      "id": "cervo-five-iron-cannons",
+      "lat": 43.71,
+      "lon": -7.45,
+      "obscurity": 5,
+      "place": "Punta da Besugueira, Cervo, Lugo",
+      "region": "Europe",
+      "source": "Diario Gallego",
+      "summary": "Heritage archaeologists and National Police divers documented five iron guns under thick sediment between Limosa beach and Anxuela islet, with lead sheathing pointing to a ship's hull. The Navy had flagged some pieces back in 2018; candidates include the Flemish carrack Honour (1544) and the Spanish Nuestra Señora de Nazaret (1703).",
+      "url": "https://diariogallego.es/en/a-marina-occidental/cervo/the-xunta-documents-five-iron-cannons-in-an-archaeological-operation-in-cervo",
+      "why": "Two wrecks 159 years apart are in the frame, a reminder of how crowded and unforgiving the Mariña coast has been for shipping."
+    },
+    {
+      "category": "History",
+      "country": "Hungary",
+      "date": "2026-12-07",
+      "headline": "A crypt nobody knew had survived lay beneath the sanctuary of a Lake Balaton cemetery chapel",
+      "id": "keszthely-hidden-crypt",
+      "lat": 46.77,
+      "lon": 17.25,
+      "obscurity": 5,
+      "place": "Keszthely",
+      "region": "Europe",
+      "source": "HeritageDaily (Balaton Museum)",
+      "summary": "Excavating St Nicholas cemetery chapel, on the site of the medieval church of Szentmiklósszeg, archaeologists found a passage from the nave leading to a burial crypt holding human remains. When it was built and who lies there are still unknown; textile conservators have joined the team and the remains will be reburied after study.",
+      "url": "https://www.heritagedaily.com/2026/12/previously-unknown-crypt-discovered-beneath-keszthely/160293",
+      "why": "Nothing in the records hinted at it, which says a lot about how much of village church history is still sitting under the floor."
+    },
+    {
+      "category": "Culture",
+      "country": "Colombia",
+      "date": "2026-12-07",
+      "headline": "Gold offerings from the El Dorado culture were made by many hands, not a royal workshop, a study says",
+      "id": "muisca-el-dorado-many-hands",
+      "lat": 4.91,
+      "lon": -73.94,
+      "obscurity": 4,
+      "place": "Divino Niño, Sopó",
+      "region": "Americas",
+      "source": "HeritageDaily",
+      "summary": "Researchers analysed gold figurines, snakes and emeralds packed into Muisca offering vessels at Divino Niño and found mixed alloys and differing modelling skills within each bundle, suggesting several communities chipped in. Charcoal dates of AD 1304-1365 and 1437-1522 show the spot was used for generations.",
+      "url": "https://www.heritagedaily.com/2026/12/gold-offerings-linked-to-el-dorado-legend-may-reveal-communal-muisca-rituals/160284",
+      "why": "The legend that drew conquistadors was about a gilded ruler, but the gold itself points to ordinary people pooling offerings together."
+    },
+    {
+      "category": "Culture",
+      "country": "Russia",
+      "date": "2026-12-06",
+      "headline": "Russia launched a nuclear icebreaker renamed 'Leningrad', and Putin called the city's people 'Leningraders'",
+      "id": "icebreaker-leningrad-leningraders",
+      "lat": 59.93,
+      "lon": 30.36,
+      "obscurity": 4,
+      "place": "St Petersburg",
+      "region": "Europe",
+      "source": "The Barents Observer",
+      "summary": "The Project 22220 icebreaker, first meant to be called Kamchatka, was renamed at the request of siege veterans; at the 5 December ceremony one official mistakenly called it a sanatorium. Putin later told the governor the 'Leningraders' had approved a drawbridge idea after chatting to a boy on the embankment; a Duma bill to rename the city Leningrad was filed in October.",
+      "url": "https://www.thebarentsobserver.com/news/putin-calls-st-petersburg-residents-leningraders-during-icebreaker-launch-ceremony/463277",
+      "why": "With its sister ship already renamed Stalingrad, Soviet place names are creeping back onto Russia's Arctic fleet, and perhaps onto the map."
+    },
+    {
+      "category": "Science",
+      "country": "Canada",
+      "date": "2026-12-02",
+      "headline": "Toxic algal blooms are turning up in Canada's cold northern lakes, where they were not supposed to thrive",
+      "id": "great-slave-lake-cyanobacteria",
+      "lat": 61.6,
+      "lon": -114,
+      "obscurity": 3,
+      "place": "Great Slave Lake, Northwest Territories",
+      "region": "Americas",
+      "source": "Mongabay",
+      "summary": "Blooms on North America's deepest lake have spread and grown more frequent since 2020, and in 2024 a liver-toxin bloom hit the drinking reservoir of Sambaa K'e, a Dene community of 97, leading to a six-week water advisory. Researchers point to warmer water, less ice and wind, and possibly wildfire smoke and retardants adding nutrients.",
+      "url": "https://news.mongabay.com/2026/12/rising-cyanobacteria-blooms-in-northern-lakes-spur-research-by-indigenous-communities-researchers/",
+      "why": "Blue-green algae are a warm-lake problem in textbooks, so their arrival in nutrient-poor subarctic water is a quiet climate alarm."
+    }
+  ],
+  "track": {
+    "avgLeadDays": null,
+    "flagged": 7,
+    "mainstream": 0,
+    "promoted": [],
+    "since": "2026-12-06"
+  }
+}
