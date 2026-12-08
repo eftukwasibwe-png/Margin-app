@@ -201,11 +201,11 @@
     "basedOn": {
       "ke": "2026-12-08T05:48:46Z",
       "ug": "2026-12-08T05:31:00Z",
-      "uk": "2026-12-08T08:11:39Z",
-      "world": "2026-12-08T06:41:10Z",
+      "uk": "2026-12-08T14:00:24Z",
+      "world": "2026-12-08T14:19:13Z",
       "za": "2026-12-08T06:29:57Z"
     },
-    "generatedAt": "2026-12-08T08:27:54Z",
+    "generatedAt": "2026-12-08T14:27:15Z",
     "quiet": [
       "commute"
     ],
@@ -426,41 +426,42 @@
         "anchor": "work",
         "category": "Politics",
         "ed": "uk",
-        "headline": "Backlash grows over reports the £180 licence fee could be charged to Netflix and Prime Video users",
+        "headline": "Nandy confirms a household levy on bills is back on the table to replace the £180 BBC licence fee",
         "id": "licence-fee-streaming-backlash",
         "impact": {
           "dir": "watch",
           "horizon": "year",
           "size": "small",
-          "sure": 1,
+          "sure": 2,
           "tag": "Reform",
-          "text": "Public-law work could see new BBC funding law if a streaming levy goes ahead",
+          "text": "Public-law work could see new BBC funding rules as the Charter is renewed",
           "when": "2027"
         },
         "place": "Westminster",
         "route": [
           {
-            "node": "The story: licence fee for streamers",
-            "source": "ITV News",
+            "node": "The story: a household levy for the BBC",
+            "source": "BBC News (via Yahoo News)",
             "str": "s",
             "type": "LAW",
-            "url": "https://www.itv.com/news/2026-12-06/backlash-continues-over-proposal-to-extend-bbc-licence-fee-to-streaming-users",
-            "verb": "is set to shape",
-            "why": "Ministers are weighing a streaming licence fee or household levy before a charter White Paper due by Christmas."
+            "url": "https://www.yahoo.com/news/politics/articles/household-levy-being-considered-bbc-121607186.html",
+            "verb": "feeds into the rules of",
+            "why": "Nandy says a flat levy on broadband, utility or council tax bills is an option for a White Paper due before Christmas."
           },
           {
-            "node": "BBC funding rules after the White Paper",
-            "str": "l",
+            "node": "The new BBC Charter from 2028",
+            "source": "GOV.UK",
+            "str": "s",
             "type": "LAW",
-            "verb": "could bring new law to",
-            "weak": true,
-            "why": "Changing who must pay would likely need new legislation, the kind of public-law work government lawyers handle."
+            "url": "https://www.gov.uk/government/news/government-launches-charter-review-to-future-proof-the-bbc",
+            "verb": "brings new rules into",
+            "why": "The current Charter ends in December 2027; a draft of the new one, covering licence fee reform, goes before Parliament."
           }
         ],
         "sec": "head",
-        "short": "Streaming levy",
-        "source": "ITV News",
-        "url": "https://www.itv.com/news/2026-12-06/backlash-continues-over-proposal-to-extend-bbc-licence-fee-to-streaming-users"
+        "short": "BBC levy",
+        "source": "BBC News (via Yahoo News)",
+        "url": "https://www.yahoo.com/news/politics/articles/household-levy-being-considered-bbc-121607186.html"
       },
       {
         "anchor": "my-weekly-shop",
