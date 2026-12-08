@@ -88,7 +88,7 @@
     }
   ],
   "date": "2026-12-08",
-  "generatedAt": "2026-12-07T23:13:40Z",
+  "generatedAt": "2026-12-08T05:48:46Z",
   "headlines": [
     {
       "category": "Society",
@@ -110,6 +110,47 @@
       "source": "KBC",
       "summary": "On his Mount Kenya tour, President William Ruto said in Embu that the state will fully fund tuition and upkeep for university, KMTC and TVET students from January 2027, after MPs passed the Tertiary Education, Placement and Funding Bill. A day earlier in Kenol, Murang'a, he promised to hire 20,000 more teachers this month, starting with those paid by school boards.",
       "url": "https://www.kbc.co.ke/ruto-govt-to-fully-fund-university-kmtc-and-tvet-education-from-january/"
+    },
+    {
+      "category": "Politics",
+      "country": "Kenya",
+      "coveredBy": [
+        "The Star",
+        "Nation"
+      ],
+      "date": "2026-12-07",
+      "headline": "Ruto's 10-day, nine-county Mount Kenya tour becomes a duel with Gachagua, who vows to 'undo' it",
+      "id": "ruto-gachagua-mt-kenya-tour",
+      "lat": 0.05,
+      "lon": 37.65,
+      "missed": "Taifa Leo's breakdown of the tour plan lists 36,279 land title deeds for Meru alone, a land-security pitch that gets far less attention than the road and market pledges.",
+      "nation": "Eastern",
+      "place": "Meru",
+      "region": "Africa",
+      "source": "The Star",
+      "summary": "President Ruto's Mount Kenya tour, running 5-11 and 16-18 December across nine counties, has showcased road pledges such as KSh 40 billion to tarmac 500 km in Meru. DCP leader Rigathi Gachagua told Kameme FM he will follow the president's route, starting in Meru, to reverse his gains.",
+      "url": "https://www.the-star.co.ke/news/2026-12-07-gachagua-vows-to-undo-rutos-gains-in-mt-kenya-after-tour"
+    },
+    {
+      "category": "Society",
+      "country": "Kenya",
+      "coveredBy": [
+        "The Star",
+        "Nation",
+        "Citizen Digital"
+      ],
+      "date": "2026-12-07",
+      "headline": "Panel delivers Ruto's apology to Kiambu family of girl, 12, killed by a stray bullet in 2025 protests",
+      "id": "state-apology-protest-victims",
+      "lat": -1.13,
+      "lon": 36.83,
+      "missed": "The panel says it has processed 1,476 claims, including 236 deaths, and victims at its Nairobi hearing asked for accountability for the violations, not only payouts.",
+      "nation": "Central",
+      "place": "Ndumberi, Kiambu",
+      "region": "Africa",
+      "source": "The Star",
+      "summary": "A compensation panel led by Professor Makau Mutua visited the family of Bridgit Njoki Wainaina in Ndumberi on Monday with a personal apology from President Ruto; she was hit at home during the Saba Saba protests of July 2025. The visits are part of a KSh 2 billion scheme for victims of rights violations between 2017 and 2025, with claims verified by the national human rights commission.",
+      "url": "https://www.the-star.co.ke/news/2026-12-07-ruto-sends-personal-apology-to-family-of-kiambu-girl-killed-by-stray-bullet"
     },
     {
       "category": "Economy",
@@ -153,7 +194,7 @@
       "url": "https://www.the-star.co.ke/counties/north-eastern/2026-12-07-stop-intimidating-iebc-focus-on-voters-duale-to-opposition"
     }
   ],
-  "note": "Our first Kenya edition: Ruto's free-tertiary pledge, a parliamentary row over debt and a fight over election technology lead. In the margins, Kilifi adults race the end of 8-4-4 and Kenya plays street baseball in Puerto Rico.",
+  "note": "Ruto's Mount Kenya tour turns into a duel with Gachagua, and the state takes its apologies door to door to protest victims' families. No new margin finds survived checking this morning, so the watchlist and stories hold.",
   "stories": [
     {
       "category": "People",
