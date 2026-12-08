@@ -142,7 +142,7 @@
     }
   ],
   "date": "2026-12-08",
-  "generatedAt": "2026-12-08T08:11:39Z",
+  "generatedAt": "2026-12-08T14:00:24Z",
   "headlines": [
     {
       "category": "Technology",
@@ -170,6 +170,50 @@
       "category": "Politics",
       "country": "United Kingdom",
       "coveredBy": [
+        "BBC News",
+        "ITV News",
+        "The Guardian",
+        "The Times",
+        "PA Media"
+      ],
+      "date": "2026-12-08",
+      "headline": "Nandy confirms a household levy on bills is back on the table to replace the £180 BBC licence fee",
+      "id": "licence-fee-streaming-backlash",
+      "lat": 51.5,
+      "lon": -0.13,
+      "missed": "A YouGov poll of 4,766 adults found only 7% backed a household levy, while 37% wanted no public funding for the BBC at all.",
+      "nation": "UK-wide",
+      "place": "Westminster",
+      "region": "Europe",
+      "source": "BBC News (via Yahoo News)",
+      "summary": "Culture Secretary Lisa Nandy told BBC Breakfast a flat levy added to broadband, utility or council tax bills is among the options she has not ruled out, five months after calling it too challenging, alongside charging streaming-only households. A White Paper naming a preferred option is due before Christmas; the Conservatives and Reform call the streaming idea a poll tax.",
+      "url": "https://www.yahoo.com/news/politics/articles/household-levy-being-considered-bbc-121607186.html"
+    },
+    {
+      "category": "Conflict",
+      "country": "United Kingdom",
+      "coveredBy": [
+        "ITV News",
+        "PA Media",
+        "The Independent"
+      ],
+      "date": "2026-12-08",
+      "headline": "New IRA suspected over letter bomb at Oxfordshire Army barracks, where two more items were found",
+      "id": "didcot-barracks-package",
+      "lat": 51.61,
+      "lon": -1.24,
+      "missed": "A letter from senior officers reportedly told troops to be wary of mail with Republic of Ireland postmarks, and the barracks is home to the Army's own bomb-disposal regiment.",
+      "nation": "England",
+      "place": "Didcot, Oxfordshire",
+      "region": "Europe",
+      "source": "ITV News",
+      "summary": "The New IRA is suspected of sending the parcel that forced a 100-metre cordon at Vauxhall Barracks in Didcot on Sunday, and two more suspicious items found there on Monday are being examined. Counter-terror police are working with the PSNI after devices were sent to a police officer's home in Co Londonderry and a pipe bomb injured a resident in Lisburn.",
+      "url": "https://www.itv.com/news/utv/2026-12-08/new-ira-thought-to-be-behind-letter-bomb-at-english-barracks"
+    },
+    {
+      "category": "Politics",
+      "country": "United Kingdom",
+      "coveredBy": [
         "PA Media",
         "ITV News"
       ],
@@ -185,26 +229,6 @@
       "source": "PA Media",
       "summary": "The Bill implementing November's UK-EU summit deals passed second reading by a majority of 281 on Monday night, after a Conservative motion to block it fell by 400 votes to 116. It would end most post-Brexit food and drink checks and link the two emissions trading systems; Kemi Badenoch called it a 'Trojan horse' and the Tories say they would repeal it.",
       "url": "https://www.newburytoday.co.uk/national/mps-back-andy-burnham-s-new-eu-deal-as-it-passes-first-commons-hurdle-175246/"
-    },
-    {
-      "category": "Conflict",
-      "country": "United Kingdom",
-      "coveredBy": [
-        "PA Media",
-        "The Independent"
-      ],
-      "date": "2026-12-07",
-      "headline": "Parcel sent to an Oxfordshire Army base matched the make-up of recent letter bombs in Northern Ireland",
-      "id": "didcot-barracks-package",
-      "lat": 51.61,
-      "lon": -1.24,
-      "missed": "Vauxhall Barracks is home to the Army's own bomb-disposal regiment, and two more suspicious items were reported there on Monday afternoon, though police said no evacuation was needed this time.",
-      "nation": "England",
-      "place": "Didcot, Oxfordshire",
-      "region": "Europe",
-      "source": "PA Media",
-      "summary": "An Army notice to personnel said the package that forced an evacuation around Vauxhall Barracks in Didcot on Sunday was of the same make-up as devices found in Northern Ireland over the past week, and counter-terror police are leading the inquiry. In Northern Ireland a device targeted a Catholic police officer's home in Derry and a pipe bomb posted through a Lisburn letterbox injured a resident early on Sunday.",
-      "url": "https://www.irishnews.com/news/uk/counter-terror-police-leading-inquiry-into-suspect-package-sent-to-barracks-R7K4MI5K5VMZZCIMBS4W2TBCXY/"
     },
     {
       "category": "Health",
@@ -225,50 +249,9 @@
       "source": "ITV News",
       "summary": "Health Secretary Yvette Cooper has told hospital leaders to draw up plans by Christmas, aiming to clear A&E corridor care at about 40 trusts by March 2027 and 72 by March 2028, with public league tables ranking the worst. An average of 3,558 patients a day were treated in corridors in October, the highest since records began in May.",
       "url": "https://www.itv.com/news/2026-12-07/yvette-cooper-defends-herself-against-nickname-and-pledges-to-end-corridor-care"
-    },
-    {
-      "category": "Politics",
-      "country": "United Kingdom",
-      "coveredBy": [
-        "ITV News",
-        "The Guardian",
-        "The Times",
-        "PA Media"
-      ],
-      "date": "2026-12-06",
-      "headline": "Backlash grows over reports the £180 licence fee could be charged to Netflix and Prime Video users",
-      "id": "licence-fee-streaming-backlash",
-      "lat": 51.5,
-      "lon": -0.13,
-      "missed": "Commons Library analysis for the SNP estimates about 720,000 Scottish households no longer hold a TV licence, the group a streaming levy would hit.",
-      "nation": "UK-wide",
-      "place": "Westminster",
-      "region": "Europe",
-      "source": "ITV News",
-      "summary": "Reports say ministers are weighing extending the BBC licence fee to streaming subscribers, or reviving a household levy, ahead of a charter White Paper due before Christmas; Downing Street says no decision has been made. Kemi Badenoch has branded it a \"Netflix poll tax\" and the US State Department says it would oppose measures that discriminate against American firms.",
-      "url": "https://www.itv.com/news/2026-12-06/backlash-continues-over-proposal-to-extend-bbc-licence-fee-to-streaming-users"
-    },
-    {
-      "category": "Sport",
-      "country": "United Kingdom",
-      "coveredBy": [
-        "Sky Sports",
-        "PA Media"
-      ],
-      "date": "2026-12-06",
-      "headline": "Full 958-page ruling says Man City ran a 'disguised funding scheme' and senior figures were not truthful",
-      "id": "man-city-verdict-published",
-      "lat": 53.48,
-      "lon": -2.2,
-      "nation": "England",
-      "place": "Manchester",
-      "region": "Europe",
-      "source": "Sky Sports",
-      "summary": "The independent commission's full decision, published on Sunday, says City inflated revenue through sham sponsorship deals from 2009 to 2018, found board member Simon Pearce repeatedly lied, and said the scheme could not have run without chairman Khaldoon Al Mubarak's approval. Sanctions wait on City's fast-tracked appeal, which must be heard by 24 December; the club calls the ruling unsafe.",
-      "url": "https://www.skysports.com/football/news/13620767/premier-league-releases-full-written-reasons-of-man-city-charges-guilty-verdict-judgement"
     }
   ],
-  "note": "Under-16s get a date for leaving social media: 26 May 2027. We start watching Strangeways after the prisons chief appealed to the Justice Secretary, and the Margin heads to Stonehenge, where weddings will be standing-only.",
+  "note": "Nandy reopens the door to a BBC levy on household bills, and police now suspect the New IRA over the Didcot parcel. The Margin adds Northern Ireland: Belfast's night buses run on a Stormont whip-round.",
   "stories": [
     {
       "category": "Animals",
@@ -372,6 +355,23 @@
       "summary": "English Heritage has secured a licence to hold civil ceremonies inside the circle after hours, for a couple and up to 30 guests, at £12,495 plus VAT with the registrar extra. There are just four dates in 2027, bookable from 1 January, and no chairs or decorations are allowed, to protect the stones; critics point out that nearby Avebury can be visited free.",
       "url": "https://www.heritagedaily.com/2026/12/stonehenge-for-the-super-rich-15000-weddings-spark-debate-over-access-to-britains-prehistoric-heritage/160281",
       "why": "A 5,000-year-old monument has become a wedding venue with a dress code set by archaeology, and the price has reopened an old argument over who gets access to prehistory."
+    },
+    {
+      "category": "Places",
+      "country": "United Kingdom",
+      "date": "2026-12-05",
+      "headline": "Belfast's late-night buses survive on a whip-round of Stormont departments, at about £22 a boarding",
+      "id": "belfast-night-buses-whip-round",
+      "lat": 54.6,
+      "lon": -5.93,
+      "nation": "Northern Ireland",
+      "obscurity": 4,
+      "place": "Belfast",
+      "region": "Europe",
+      "source": "The Irish News",
+      "summary": "Belfast had no late-night public transport until a pilot began in November 2025, and keeping its weekend buses running to the end of March now costs £9,240 a night, up from £6,190. With no single budget able to pay, most Stormont departments chipped in about £40,000 each and Belfast City Council a similar sum, working out at roughly £22 for every boarding on top of fares.",
+      "url": "https://www.irishnews.com/news/northern-ireland/translink-bill-for-belfast-late-night-buses-rises-by-half-to-more-than-9000-a-night-BU7GSN5XRFDLNLWDKSB4GMD7WA/",
+      "why": "A city's night-time economy hanging on an ad hoc collection plate shows how thinly Northern Ireland's no-budget government is stretched."
     }
   ],
   "track": {
