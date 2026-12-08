@@ -195,13 +195,13 @@
     ],
     "anchorsAt": "2026-12-08T00:02:41.034Z",
     "basedOn": {
-      "ke": "2026-12-07T23:13:40Z",
-      "ug": "2026-12-07T23:11:17Z",
-      "uk": "2026-12-08T02:08:59Z",
-      "world": "2026-12-08T02:09:17Z",
-      "za": "2026-12-07T23:14:32Z"
+      "ke": "2026-12-08T05:48:46Z",
+      "ug": "2026-12-08T05:31:00Z",
+      "uk": "2026-12-08T08:11:39Z",
+      "world": "2026-12-08T06:41:10Z",
+      "za": "2026-12-08T06:29:57Z"
     },
-    "generatedAt": "2026-12-08T02:33:26Z",
+    "generatedAt": "2026-12-08T08:27:54Z",
     "quiet": [
       "commute"
     ],
@@ -219,7 +219,7 @@
           "watch": 0
         },
         "my-weekly-shop": {
-          "cost": 0,
+          "cost": 1,
           "favour": 1,
           "watch": 0
         },
@@ -236,11 +236,11 @@
         "work": {
           "cost": 0,
           "favour": 0,
-          "watch": 3
+          "watch": 4
         }
       },
       "days": 2,
-      "line": "Over two days Uganda bonds and Work took the most routes, mostly things to watch, with one small favour for the weekly shop."
+      "line": "Over two days Work and Uganda bonds took the most routes, mostly things to watch; the weekly shop saw one small favour and one likely cost."
     },
     "you": [
       {
@@ -457,10 +457,101 @@
         "short": "Streaming levy",
         "source": "ITV News",
         "url": "https://www.itv.com/news/2026-12-06/backlash-continues-over-proposal-to-extend-bbc-licence-fee-to-streaming-users"
+      },
+      {
+        "anchor": "my-weekly-shop",
+        "category": "Conflict",
+        "ed": "world",
+        "headline": "Trump says the US 'doesn't need to deal with' Iran as Tehran sets seven conditions to reopen Hormuz",
+        "id": "iran-trump-hormuz-terms",
+        "impact": {
+          "dir": "cost",
+          "horizon": "months",
+          "size": "noticeable",
+          "sure": 3,
+          "tag": "Prices",
+          "text": "Food prices are likely to keep rising into 2027 while Gulf energy stays dear",
+          "when": "into mid-2027"
+        },
+        "place": "Strait of Hormuz",
+        "route": [
+          {
+            "node": "The story: Hormuz stays shut on terms",
+            "source": "Al Jazeera",
+            "str": "s",
+            "type": "SUPPLY",
+            "url": "https://aljazeera.com/amp/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh",
+            "verb": "keeps up the price of",
+            "why": "Trump rejected Iran's terms for reopening Hormuz, and three more tankers hit mines there, so the strait stays shut."
+          },
+          {
+            "node": "Brent crude near $95 a barrel",
+            "source": "Nation Thailand",
+            "str": "s",
+            "type": "MONEY",
+            "url": "https://www.nationthailand.com/news/world/40074201",
+            "verb": "raises energy costs for",
+            "why": "Brent rose above $95 on 2 December after tankers hit mines in Hormuz, stoking fears of Gulf supply disruption."
+          },
+          {
+            "node": "UK food makers and hauliers",
+            "source": "The Grocer",
+            "str": "s",
+            "type": "SUPPLY",
+            "url": "https://www.thegrocer.co.uk/news/christmas-reprieve-as-fdf-slashes-food-inflation-estimates/723386.article",
+            "verb": "pass costs on to",
+            "why": "Food makers expect food inflation to climb to 6.4% by July 2027, citing energy costs lifted by the Iran war."
+          }
+        ],
+        "sec": "head",
+        "short": "Hormuz terms",
+        "source": "Al Jazeera",
+        "url": "https://aljazeera.com/amp/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh"
+      },
+      {
+        "anchor": "work",
+        "category": "Technology",
+        "ed": "uk",
+        "headline": "Under-16s will be barred from YouTube, TikTok, Instagram and other social media from 26 May 2027",
+        "id": "social-media-ban-may-2027",
+        "impact": {
+          "dir": "watch",
+          "horizon": "months",
+          "size": "small",
+          "sure": 2,
+          "tag": "New rules",
+          "text": "The ban's regulations may draw legal challenges before they start in May 2027",
+          "when": "by May 2027"
+        },
+        "place": "Westminster",
+        "route": [
+          {
+            "node": "The story: under-16 social media ban date",
+            "source": "AFP (via Arab News)",
+            "str": "s",
+            "type": "LAW",
+            "url": "https://www.arabnews.com/world/uk-social-media-ban-for-under-16s-set-for-may-2027-3015596",
+            "verb": "is set by regulations under",
+            "why": "The ban starts on 26 May 2027, and services that fail age checks face Ofcom fines of up to 10% of global turnover."
+          },
+          {
+            "node": "Online Safety Act regulations",
+            "source": "CMS",
+            "str": "s",
+            "type": "LAW",
+            "url": "https://cms.law/en/gbr/legal-updates/the-uk-social-media-ban-for-children-scope-implementation-and-outstanding-questions",
+            "verb": "raise legal questions for",
+            "why": "As secondary legislation the ban could face judicial review and free-expression (Article 10) challenges, lawyers note."
+          }
+        ],
+        "sec": "head",
+        "short": "Under-16 ban",
+        "source": "AFP (via Arab News)",
+        "url": "https://www.arabnews.com/world/uk-social-media-ban-for-under-16s-set-for-may-2027-3015596"
       }
     ]
   },
-  "generatedAt": "2026-12-08T06:08:47Z",
+  "generatedAt": "2026-12-08T06:41:10Z",
   "headlines": [
     {
       "category": "Conflict",
@@ -576,7 +667,7 @@
       "url": "https://www.aljazeera.com/news/2026/12/7/search-for-missing-malaysia-airlines-flight-mh370-resumes"
     }
   ],
-  "note": "A storm-scoured wall in Libya and drill cores 37 metres under Ningbo lead a history-heavy start to the day. The watchlist holds at six, with Fiji's power rationing and South Australia's mouse-bait deadline both a week away.",
+  "note": "Seoul's otters, back from local extinction, and a tropical turtle nesting on a Los Angeles beach in December join a history-heavy day. The watchlist holds at six, with Fiji's rationing, South Australia's bait deadline and the Marianas seabed sale all due within ten days.",
   "stories": [
     {
       "category": "History",
@@ -722,6 +813,54 @@
       "summary": "Blooms on North America's deepest lake have spread and grown more frequent since 2020, and in 2024 a liver-toxin bloom hit the drinking reservoir of Sambaa K'e, a Dene community of 97, leading to a six-week water advisory. Researchers point to warmer water, less ice and wind, and possibly wildfire smoke and retardants adding nutrients.",
       "url": "https://news.mongabay.com/2026/12/rising-cyanobacteria-blooms-in-northern-lakes-spur-research-by-indigenous-communities-researchers/",
       "why": "Blue-green algae are a warm-lake problem in textbooks, so their arrival in nutrient-poor subarctic water is a quiet climate alarm."
+    },
+    {
+      "category": "Animals",
+      "country": "South Korea",
+      "date": "2026-12-08",
+      "headline": "Seoul's otters were gone by the late 1980s. A census of their droppings now counts 27, three under one bridge",
+      "id": "seoul-otters-return",
+      "lat": 37.52,
+      "lon": 127.11,
+      "obscurity": 4,
+      "place": "Seoul (Han River)",
+      "region": "Asia",
+      "source": "Mongabay",
+      "summary": "Researchers at Korea's National Institute of Biological Resources identified at least 27 Eurasian otters in Seoul this year by analysing droppings, up about 80% from at least 15 in 2022. The animals had been considered extinct in the city after the last trace, a carcass on the Han River's banks, was found in 1986; a lone otter reappeared in 2016. Seongnae Creek holds at least five, and three live under Jamsil Bridge.",
+      "url": "https://news.mongabay.com/2026/12/seoul-welcomes-back-growing-number-of-otters-after-habitat-rehabilitation/",
+      "why": "A predator that needs clean water and quiet banks is raising families beneath the traffic of a megacity, a rare measurable win for river restoration."
+    },
+    {
+      "category": "Mishaps",
+      "country": "United States",
+      "date": "2026-12-04",
+      "headline": "A 9-metre sinkhole shut a Massachusetts street, so the town made T-shirts, costumes and maybe a beer about it",
+      "id": "easthampton-sinkhole-attraction",
+      "lat": 42.27,
+      "lon": -72.67,
+      "obscurity": 3,
+      "place": "Easthampton, Massachusetts",
+      "region": "Americas",
+      "source": "The Boston Globe",
+      "summary": "In early October a water pipe more than a century old, carrying water from the Lower Mill Pond Dam to the town's old mills, failed under Ferry Street and opened a hole nearly 9 metres deep, with repairs now estimated at up to $1 million, double the first estimate. A local artist's sinkhole T-shirts sold out, including to repair contractors, two friends went to a Halloween party dressed as the hole and its road closure, and Mayor Salem Derby has pitched a sinkhole beer to local breweries.",
+      "url": "https://www.bostonglobe.com/2026/12/03/metro/easthampton-sinkhole/",
+      "why": "A small town's answer to a million-dollar infrastructure failure was to turn it into merchandise, a cheerful case study in civic coping."
+    },
+    {
+      "category": "Animals",
+      "country": "United States",
+      "date": "2026-12-05",
+      "headline": "A tropical sea turtle crawled up a Los Angeles beach in December and laid her eggs beside the lifeguards",
+      "id": "torrance-olive-ridley-nest",
+      "lat": 33.8,
+      "lon": -118.39,
+      "obscurity": 2,
+      "place": "RAT Beach, Torrance, California",
+      "region": "Americas",
+      "source": "Spectrum News 1 (City News Service)",
+      "summary": "Beachgoers watched a large olive ridley sea turtle nest on RAT Beach, just south of Torrance, on Friday morning; lifeguards cordoned it off with cones and tape and called in the US Fish and Wildlife Service and a marine mammal centre. It follows two nests at Seal Beach and Huntington Beach in September, whose more than 200 eggs were moved to the Aquarium of the Pacific and hatched last month, and another found recently in Ventura County.",
+      "url": "https://spectrumlocalnews.com/ca/california/environment/2026/12/05/officials-protect-sea-turtle-nest-at-rat-beach-near-torrance",
+      "why": "Nests of a turtle that normally breeds on tropical beaches keep turning up along Southern California this year, and now in Los Angeles in December."
     }
   ],
   "track": {
