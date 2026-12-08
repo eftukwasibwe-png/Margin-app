@@ -556,7 +556,7 @@
       }
     ]
   },
-  "generatedAt": "2026-12-08T18:41:15Z",
+  "generatedAt": "2026-12-08T22:09:54Z",
   "headlines": [
     {
       "category": "Conflict",
@@ -567,16 +567,16 @@
         "Reuters"
       ],
       "date": "2026-12-08",
-      "headline": "Trump says the US 'doesn't need to deal with' Iran as Tehran sets seven conditions to reopen Hormuz",
-      "id": "iran-trump-hormuz-terms",
+      "headline": "Iran hits a Qatari LNG tanker in the Gulf as Trump says the US 'doesn't need to deal with' Tehran",
+      "id": "iran-qatar-tanker-hormuz",
       "lat": 26.57,
       "lon": 56.25,
       "missed": "Further down the day's updates, the US confirmed eight suicide deaths and 59 attempts across five carrier groups deployed for the war.",
       "place": "Strait of Hormuz",
       "region": "Middle East",
       "source": "Al Jazeera",
-      "summary": "Trump called Tehran's terms unacceptable and said Iran was at the end of the road, while Foreign Minister Abbas Araghchi offered to reopen the Strait of Hormuz within two days if the US lifts sanctions, releases frozen funds and ends its naval blockade. Vice-President JD Vance said the US is not in a stage of major combat operations, and incoming Senate Majority Leader Chuck Schumer told AP he wants to stop funding the war.",
-      "url": "https://aljazeera.com/amp/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh"
+      "summary": "Qatar condemned Iran for striking its LNG carrier Umm Slal in the Gulf on Monday night, calling it a flagrant breach of international law; no crew injuries were reported. Trump said Washington no longer needs to deal with Iran, while Foreign Minister Abbas Araghchi offered to reopen the Strait of Hormuz within two days if the US lifts sanctions, releases frozen funds and ends its naval blockade.",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh"
     },
     {
       "category": "Politics",
@@ -644,7 +644,7 @@
         "AFP"
       ],
       "date": "2026-12-07",
-      "headline": "Fighting between Somali troops and an ousted regional leader's forces in Baidoa kills dozens",
+      "headline": "Fighting for Somalia's Baidoa between troops and an ousted regional leader's forces kills up to 100",
       "id": "somalia-baidoa-clashes",
       "lat": 3.11,
       "lon": 43.65,
