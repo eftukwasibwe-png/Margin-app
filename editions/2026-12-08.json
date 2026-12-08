@@ -116,7 +116,7 @@
       "bigScore": 4,
       "category": "Health",
       "country": "Nauru",
-      "date": "2026-12-06",
+      "date": "2026-12-07",
       "firstFlagged": "2026-12-06",
       "headline": "Nauru orders HIV tests for everyone arriving from Fiji, citing Fiji's national HIV emergency",
       "id": "nauru-hiv-tests-fiji",
@@ -130,16 +130,20 @@
         {
           "date": "2026-12-05",
           "text": "WHO and UNAIDS jointly warn travel-linked HIV testing is ineffective and stigmatising"
+        },
+        {
+          "date": "2026-12-07",
+          "text": "Fiji's foreign minister raises the HIV-test rule with Nauru at talks in Suva"
         }
       ],
       "obscurity": 3,
       "place": "Yaren",
       "region": "Oceania",
       "signal": "high",
-      "source": "The Fiji Times",
-      "summary": "New gazetted rules require arrivals from Fiji to show an HIV test from the past three months or be tested within 48 hours; it is unclear whether returning Nauruans are covered or what follows a positive result. WHO and UNAIDS responded with a joint statement saying travel-linked mandatory testing is not effective and could deepen stigma, while Fiji's own figures put adult prevalence at about 1 in 60.",
-      "url": "https://www.fijitimes.com.fj/naoero-imposes-mandatory-hiv-testing-on-travellers-from-fiji/",
-      "watchFor": "Whether Nauru amends the rule after the WHO-UNAIDS criticism, other Pacific states copy it, or Fiji formally objects.",
+      "source": "PINA (PACNEWS)",
+      "summary": "New gazetted rules require arrivals from Fiji to show an HIV test from the past three months or be tested within 48 hours; WHO and UNAIDS have jointly called travel-linked mandatory testing ineffective and stigmatising. On 7 December Fiji's Foreign Minister Sakiasi Ditoka raised the rule with Nauru's Vice-President Lionel Aingimea at talks in Suva, asking for clarity on procedures, confidentiality and protection from stigma; no change was announced.",
+      "url": "https://pina.com.fj/2026/12/07/fiji-raises-hiv-testing-concerns-in-talks-with-naoero/",
+      "watchFor": "Whether Nauru amends the rule after Fiji's diplomatic protest and the WHO-UNAIDS criticism, or other Pacific states copy it.",
       "why": "Screening travellers by origin is a step HIV agencies have long resisted; if other Pacific states copy Nauru, Fiji's epidemic could become a regional travel and diplomatic issue and dent its role as the Pacific's hub."
     },
     {
@@ -551,7 +555,7 @@
       }
     ]
   },
-  "generatedAt": "2026-12-08T10:13:52Z",
+  "generatedAt": "2026-12-08T14:19:13Z",
   "headlines": [
     {
       "category": "Conflict",
@@ -575,6 +579,26 @@
     },
     {
       "category": "Politics",
+      "country": "United States",
+      "coveredBy": [
+        "Al Jazeera",
+        "Guardian",
+        "Reuters"
+      ],
+      "date": "2026-12-08",
+      "headline": "Trump threatens to pull US troops worldwide and halt Ukraine aid if federal funding runs out on Friday",
+      "id": "us-shutdown-troops-ukraine-aid",
+      "lat": 38.9,
+      "lon": -77.04,
+      "missed": "Analysts note that US bases in Europe are key staging points for operations in the Middle East, so a broad pullback could weaken the very Iran campaign the budget row is about.",
+      "place": "Washington, DC",
+      "region": "Americas",
+      "source": "Al Jazeera",
+      "summary": "Trump said a funding lapse would force troops to be moved out of Asia, Europe and Africa and would end further foreign aid, including to Ukraine, as Democrats use Friday's deadline to press for a wind-down of the Iran war. Reuters reported a draft memo from Pete Hegseth setting out an end to Ukraine support and a withdrawal from Europe if no spending deal is reached.",
+      "url": "https://aljazeera.com/news/2026/12/8/us-shutdown-threat-can-trump-pull-troops-globally-cut-ukraine-aid"
+    },
+    {
+      "category": "Politics",
       "country": "Israel",
       "coveredBy": [
         "Al Jazeera",
@@ -590,24 +614,6 @@
       "source": "Al Jazeera",
       "summary": "Gadi Eisenkot announced just before Sunday's midnight deadline that he had formed a government, backed by 46 members of the 120-seat Knesset, and will put it to a confidence vote that must be held by next Sunday. Netanyahu stays on as caretaker and is rallying protests against any government that relies on Arab parties.",
       "url": "https://www.aljazeera.com/news/2026/12/7/israeli-opposition-leader-eisenkot-forms-a-government-whats-next"
-    },
-    {
-      "category": "Conflict",
-      "country": "Indonesia",
-      "coveredBy": [
-        "Al Jazeera",
-        "Reuters"
-      ],
-      "date": "2026-12-08",
-      "headline": "Indonesia airlifts 3,664 people out of Wamena in Papua after the worst riots in decades killed over 60",
-      "id": "indonesia-wamena-airlift",
-      "lat": -4.1,
-      "lon": 138.95,
-      "place": "Wamena, Papua",
-      "region": "Asia",
-      "source": "Al Jazeera",
-      "summary": "Military planes flew 3,664 civilians out of Wamena late on Monday to other parts of Papua, Java and Sulawesi, after last week's riots left at least 62 people dead. The violence followed rumours that Papuan students on Sulawesi had been killed while marking the anniversary of Papua's 1961 independence declaration, and police have named eight suspects for spreading misinformation.",
-      "url": "https://www.aljazeera.com/news/2026/12/8/indonesia-evacuates-more-than-3600-from-riot-hit-city-in-papua"
     },
     {
       "category": "Conflict",
@@ -631,6 +637,24 @@
     },
     {
       "category": "Conflict",
+      "country": "Indonesia",
+      "coveredBy": [
+        "Al Jazeera",
+        "Reuters"
+      ],
+      "date": "2026-12-08",
+      "headline": "Indonesia airlifts 3,664 people out of Wamena in Papua after the worst riots in decades killed over 60",
+      "id": "indonesia-wamena-airlift",
+      "lat": -4.1,
+      "lon": 138.95,
+      "place": "Wamena, Papua",
+      "region": "Asia",
+      "source": "Al Jazeera",
+      "summary": "Military planes flew 3,664 civilians out of Wamena late on Monday to other parts of Papua, Java and Sulawesi, after last week's riots left at least 62 people dead. The violence followed rumours that Papuan students on Sulawesi had been killed while marking the anniversary of Papua's 1961 independence declaration, and police have named eight suspects for spreading misinformation.",
+      "url": "https://www.aljazeera.com/news/2026/12/8/indonesia-evacuates-more-than-3600-from-riot-hit-city-in-papua"
+    },
+    {
+      "category": "Conflict",
       "country": "Nigeria",
       "coveredBy": [
         "Al Jazeera",
@@ -646,6 +670,25 @@
       "source": "Al Jazeera",
       "summary": "A Berom youth leader put the toll at 98 with 11 missing after the Thursday-to-Friday attacks, and said more than 2,000 homes were destroyed; the dead were given a mass burial. The governor has restricted motorcycles after 5pm ahead of the 16 January vote.",
       "url": "https://www.aljazeera.com/news/2026/12/7/death-toll-in-central-nigeria-village-attacks-rises-to-98"
+    },
+    {
+      "category": "Science",
+      "country": "United States",
+      "coveredBy": [
+        "Al Jazeera",
+        "BBC",
+        "Guardian"
+      ],
+      "date": "2026-12-08",
+      "headline": "NASA's Roman telescope sends its first images, including a Milky Way core mosaic of 300 million stars",
+      "id": "nasa-roman-first-images",
+      "lat": 37.77,
+      "lon": -122.42,
+      "place": "San Francisco",
+      "region": "Americas",
+      "source": "Al Jazeera",
+      "summary": "NASA unveiled the first pictures from the Nancy Grace Roman Space Telescope on Monday at the American Geophysical Union meeting in San Francisco, including a 10-billion-pixel mosaic around the black hole at the Milky Way's centre. Launched in August and now about 1.6 million km away at Lagrange Point 2, it has a field of view 100 times Hubble's and begins full science operations next month.",
+      "url": "https://www.aljazeera.com/news/2026/12/8/nasa-reveals-breathtaking-first-images-from-roman-space-telescope"
     },
     {
       "category": "Health",
@@ -664,28 +707,9 @@
       "source": "Al Jazeera",
       "summary": "Telangana officials said several people fell ill after drinking contaminated palm toddy, and a 10-member federal health team is overseeing rapid testing. An advisory tells residents not to drink raw date palm juice or climb fruit trees; there is no approved Nipah vaccine or treatment.",
       "url": "https://www.aljazeera.com/news/2026/12/7/nipah-virus-alert-issued-in-southern-india-amid-new-infections"
-    },
-    {
-      "category": "Society",
-      "country": "Malaysia",
-      "coveredBy": [
-        "Al Jazeera",
-        "AFP",
-        "Reuters"
-      ],
-      "date": "2026-12-07",
-      "headline": "The search for MH370 resumes on a 'no find, no fee' deal worth $70m if the wreck is found",
-      "id": "mh370-search-resumes",
-      "lat": 3.14,
-      "lon": 101.69,
-      "place": "Kuala Lumpur",
-      "region": "Asia",
-      "source": "Al Jazeera",
-      "summary": "Ocean Infinity's vessel Armada 86-05 is back in the southern Indian Ocean for up to 60 days of intermittent searching in an area of about 7,500 sq km. Malaysia extended the contract to June 2027 on the same terms.",
-      "url": "https://www.aljazeera.com/news/2026/12/7/search-for-missing-malaysia-airlines-flight-mh370-resumes"
     }
   ],
-  "note": "Seoul's otters, back from local extinction, and a tropical turtle nesting on a Los Angeles beach in December join a history-heavy day. The watchlist holds at six, with Fiji's rationing, South Australia's bait deadline and the Marianas seabed sale all due within ten days.",
+  "note": "Fiji has now raised Nauru's HIV-test rule face to face, and the watchlist holds at six. In the Margin, Kagoshima's first December 'summer day' has mango growers cooling greenhouses, and a Bronze Age Iranian goat was buried like a person.",
   "stories": [
     {
       "category": "History",
@@ -879,6 +903,38 @@
       "summary": "Beachgoers watched a large olive ridley sea turtle nest on RAT Beach, just south of Torrance, on Friday morning; lifeguards cordoned it off with cones and tape and called in the US Fish and Wildlife Service and a marine mammal centre. It follows two nests at Seal Beach and Huntington Beach in September, whose more than 200 eggs were moved to the Aquarium of the Pacific and hatched last month, and another found recently in Ventura County.",
       "url": "https://spectrumlocalnews.com/ca/california/environment/2026/12/05/officials-protect-sea-turtle-nest-at-rat-beach-near-torrance",
       "why": "Nests of a turtle that normally breeds on tropical beaches keep turning up along Southern California this year, and now in Los Angeles in December."
+    },
+    {
+      "category": "Science",
+      "country": "Japan",
+      "date": "2026-12-07",
+      "headline": "Kagoshima had its first December 'summer day' on record, so mango growers switched on the air conditioning",
+      "id": "kagoshima-mango-aircon-december",
+      "lat": 31.9,
+      "lon": 130.45,
+      "obscurity": 4,
+      "place": "Satsuma, Kagoshima",
+      "region": "Asia",
+      "source": "KTS Kagoshima (FNN Prime Online)",
+      "summary": "Kagoshima city logged a 'summer day' of 25C or more on 6 December, the first in December on record, and Amami followed on the 7th. Mango flower buds need cool nights to form, so a grower in the town of Satsuma has been cooling his greenhouse since November, at more than double the usual electricity bill. Local shops report heater sales down and bottled-water sales 1.3 times normal.",
+      "url": "https://www.fnn.jp/articles/-/1167064",
+      "why": "Farmers in Japan's warm south now pay to manufacture winter, a small, very concrete cost of a climate that no longer delivers the cold their crops expect."
+    },
+    {
+      "category": "History",
+      "country": "Iran",
+      "date": "2026-12-08",
+      "headline": "A young goat buried 4,000 years ago in Iran wore two bronze bracelets and lay with 28 grave goods, like a person",
+      "id": "iran-goat-burial-jewellery",
+      "lat": 36.97,
+      "lon": 56.6,
+      "obscurity": 4,
+      "place": "Tepe Chalow, Jajarm Plain, North Khorasan",
+      "region": "Middle East",
+      "source": "HeritageDaily",
+      "summary": "At Tepe Chalow, a Bronze Age settlement of more than 40 hectares in north-eastern Iran, Grave 25 held a goat under a year old laid on its right side, with bronze bracelets on a foreleg and a stone-bead necklace. Its 28 offerings included pots, a bronze knife under a food bowl and a chlorite pot of pyrolusite, possibly a kohl-like cosmetic. The researchers' preferred reading is a substitute burial, the goat standing in for a human whose body was never recovered.",
+      "url": "https://www.heritagedaily.com/2026/12/4000-year-old-goat-buried-with-jewellery-and-ceremonial-objects-in-iran/160298",
+      "why": "Animal burials are common; one furnished like a person's tomb hints that some Bronze Age communities could give a body-less funeral to someone lost far from home."
     }
   ],
   "track": {
