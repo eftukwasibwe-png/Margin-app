@@ -1,0 +1,358 @@
+{
+  "bubbling": [
+    {
+      "bigScore": 3,
+      "category": "Economy",
+      "country": "United Kingdom",
+      "date": "2026-12-04",
+      "firstFlagged": "2026-12-06",
+      "headline": "Retired teachers report missing pensions after Tata took over the two-million-member scheme",
+      "id": "teachers-pensions-tcs",
+      "lat": 51.5,
+      "lon": -0.13,
+      "momentum": [
+        {
+          "date": "2026-11-29",
+          "text": "Retired teachers say payments stopped after the 1 November handover to TCS"
+        },
+        {
+          "date": "2026-12-03",
+          "text": "Unions press the Education Secretary to intervene"
+        },
+        {
+          "date": "2026-12-04",
+          "text": "NASUWT demands urgent government action on the pension \"breakdown\""
+        }
+      ],
+      "nation": "UK-wide",
+      "obscurity": 3,
+      "place": "England and Wales",
+      "region": "Europe",
+      "signal": "high",
+      "source": "Schools Week",
+      "summary": "Tata Consultancy Services took over the Teachers' Pension Scheme from Capita on 1 November under a £233m contract meant to fix years of poor service. Some retired teachers say payments have stopped and accounts are locked, unions call it a significant service failure, and the NASUWT has told the government to take urgent action.",
+      "url": "https://schoolsweek.co.uk/pressure-mounts-on-powell-to-intervene-in-teachers-pensions-fiasco/",
+      "watchFor": "Whether the Education Secretary intervenes, and whether December pension payments arrive on time.",
+      "why": "If December payments go astray for retirees across England and Wales, a contract the Department for Education owns becomes a national political problem."
+    },
+    {
+      "bigScore": 3,
+      "category": "Politics",
+      "country": "United Kingdom",
+      "date": "2026-12-07",
+      "firstFlagged": "2026-12-06",
+      "headline": "Northern Ireland still has no budget eight months into the year, and a union warns of January job losses",
+      "id": "stormont-budget-stalemate",
+      "lat": 54.6,
+      "lon": -5.83,
+      "momentum": [
+        {
+          "date": "2026-12-03",
+          "text": "First and deputy first ministers meet the PM in Glasgow"
+        },
+        {
+          "date": "2026-12-04",
+          "text": "Nipsa warns of public-sector job losses in January without a budget"
+        },
+        {
+          "date": "2026-12-04",
+          "text": "Finance minister says No 10 accepts a 'strategic intervention' is needed; talks run on"
+        },
+        {
+          "date": "2026-12-07",
+          "text": "Deputy FM says Executive is in the 'last days' of talks; UUP expects new Treasury offer"
+        },
+        {
+          "date": "2026-12-07",
+          "text": "O'Neill calls it a 'very critical week' as revised UK offer is expected imminently"
+        }
+      ],
+      "nation": "Northern Ireland",
+      "obscurity": 3,
+      "place": "Stormont, Belfast",
+      "region": "Europe",
+      "signal": "high",
+      "source": "PA Media (via Lynn News)",
+      "summary": "Nine months into the financial year the Executive still has no 2026-27 budget, so departments run at 95% of last year's spending and are predicted to run out of money early in the new year. The UK has offered about £1.5bn over three years, £525m of it this year, which the parties say is not enough; First Minister Michelle O'Neill says a revised offer is expected imminently, while an unpaid public-sector pay rise would cost about £500m this year.",
+      "url": "https://www.lynnnews.co.uk/national/stormont-facing-critical-week-with-revised-budget-offer-imminent-o-neill-175231/",
+      "watchFor": "Whether the revised Treasury offer, through a reserve claim or front-loading the £1.5bn, lands this week and unlocks public-sector pay awards.",
+      "why": "Without a deal, Westminster could end up setting Northern Ireland's budget over the heads of a sitting Executive, a rare and politically charged step."
+    },
+    {
+      "bigScore": 1,
+      "category": "Economy",
+      "country": "United Kingdom",
+      "date": "2026-12-05",
+      "firstFlagged": "2026-12-07",
+      "headline": "Islander plane maker Britten-Norman collapses again, axing 125 jobs on the Isle of Wight",
+      "id": "britten-norman-administration",
+      "lat": 50.68,
+      "lon": -1.07,
+      "momentum": [
+        {
+          "date": "2026-12-01",
+          "text": "PwC appointed; 125 of 150 jobs cut at Bembridge"
+        },
+        {
+          "date": "2026-12-02",
+          "text": "Aviation trade press and Falklands media report the collapse"
+        },
+        {
+          "date": "2026-12-05",
+          "text": "Orkney council and Loganair say inter-island Islander service unaffected for now"
+        }
+      ],
+      "nation": "England",
+      "obscurity": 4,
+      "place": "Bembridge, Isle of Wight",
+      "region": "Europe",
+      "signal": "medium",
+      "source": "AIN",
+      "summary": "PwC was appointed administrator on 1 December and laid off 125 of the 150 staff, keeping 25 for a wind-down while it looks to sell parts of the business. The firm, rescued from administration in 2024 and back building Islanders at Bembridge since 2023, blamed too few orders and rising energy and wage costs; Loganair, which flies two Islanders between the Orkney isles, says that service is unaffected.",
+      "url": "https://www.ainonline.com/aviation-news/aerospace/2026-12-01/britains-britten-norman-appoints-administrators",
+      "watchFor": "Whether PwC finds a buyer for the Islander line, and any statement from Isle of Wight MPs or ministers on aerospace jobs.",
+      "why": "If no buyer emerges, island air services from Orkney to the Falklands could lose the maker behind their aircraft, a jobs and support question that could reach ministers."
+    }
+  ],
+  "date": "2026-12-08",
+  "generatedAt": "2026-12-08T02:08:59Z",
+  "headlines": [
+    {
+      "category": "Politics",
+      "country": "United Kingdom",
+      "coveredBy": [
+        "PA Media",
+        "ITV News"
+      ],
+      "date": "2026-12-07",
+      "headline": "MPs back Burnham's EU Partnership Bill by 397 to 116, clearing its first Commons hurdle",
+      "id": "eu-partnership-bill-vote",
+      "lat": 51.5,
+      "lon": -0.13,
+      "missed": "Labour's Liam Byrne, who chairs the business and trade committee, used the debate to press for a better steel deal, a reminder that the reset leaves one exposed industry still waiting.",
+      "nation": "UK-wide",
+      "place": "Westminster",
+      "region": "Europe",
+      "source": "PA Media",
+      "summary": "The Bill implementing November's UK-EU summit deals passed second reading by a majority of 281 on Monday night, after a Conservative motion to block it fell by 400 votes to 116. It would end most post-Brexit food and drink checks and link the two emissions trading systems; Kemi Badenoch called it a 'Trojan horse' and the Tories say they would repeal it.",
+      "url": "https://www.newburytoday.co.uk/national/mps-back-andy-burnham-s-new-eu-deal-as-it-passes-first-commons-hurdle-175246/"
+    },
+    {
+      "category": "Conflict",
+      "country": "United Kingdom",
+      "coveredBy": [
+        "PA Media",
+        "The Independent"
+      ],
+      "date": "2026-12-07",
+      "headline": "Parcel sent to an Oxfordshire Army base matched the make-up of recent letter bombs in Northern Ireland",
+      "id": "didcot-barracks-package",
+      "lat": 51.61,
+      "lon": -1.24,
+      "missed": "Vauxhall Barracks is home to the Army's own bomb-disposal regiment, and two more suspicious items were reported there on Monday afternoon, though police said no evacuation was needed this time.",
+      "nation": "England",
+      "place": "Didcot, Oxfordshire",
+      "region": "Europe",
+      "source": "PA Media",
+      "summary": "An Army notice to personnel said the package that forced an evacuation around Vauxhall Barracks in Didcot on Sunday was of the same make-up as devices found in Northern Ireland over the past week, and counter-terror police are leading the inquiry. In Northern Ireland a device targeted a Catholic police officer's home in Derry and a pipe bomb posted through a Lisburn letterbox injured a resident early on Sunday.",
+      "url": "https://www.irishnews.com/news/uk/counter-terror-police-leading-inquiry-into-suspect-package-sent-to-barracks-R7K4MI5K5VMZZCIMBS4W2TBCXY/"
+    },
+    {
+      "category": "Health",
+      "country": "United Kingdom",
+      "coveredBy": [
+        "ITV News",
+        "Evening Standard"
+      ],
+      "date": "2026-12-07",
+      "headline": "Hospitals in England told to end corridor care by December 2028, with league tables naming the worst",
+      "id": "corridor-care-2028-pledge",
+      "lat": 51.5,
+      "lon": -0.13,
+      "missed": "The Whittington, which Cooper singled out as under huge pressure, recorded 7% corridor care from August to October, below the 8% average for English acute trusts.",
+      "nation": "England",
+      "place": "Westminster",
+      "region": "Europe",
+      "source": "ITV News",
+      "summary": "Health Secretary Yvette Cooper has told hospital leaders to draw up plans by Christmas, aiming to clear A&E corridor care at about 40 trusts by March 2027 and 72 by March 2028, with public league tables ranking the worst. An average of 3,558 patients a day were treated in corridors in October, the highest since records began in May.",
+      "url": "https://www.itv.com/news/2026-12-07/yvette-cooper-defends-herself-against-nickname-and-pledges-to-end-corridor-care"
+    },
+    {
+      "category": "Sport",
+      "country": "United Kingdom",
+      "coveredBy": [
+        "Sky Sports",
+        "PA Media"
+      ],
+      "date": "2026-12-06",
+      "headline": "Full 958-page ruling says Man City ran a 'disguised funding scheme' and senior figures were not truthful",
+      "id": "man-city-verdict-published",
+      "lat": 53.48,
+      "lon": -2.2,
+      "nation": "England",
+      "place": "Manchester",
+      "region": "Europe",
+      "source": "Sky Sports",
+      "summary": "The independent commission's full decision, published on Sunday, says City inflated revenue through sham sponsorship deals from 2009 to 2018, found board member Simon Pearce repeatedly lied, and said the scheme could not have run without chairman Khaldoon Al Mubarak's approval. Sanctions wait on City's fast-tracked appeal, which must be heard by 24 December; the club calls the ruling unsafe.",
+      "url": "https://www.skysports.com/football/news/13620767/premier-league-releases-full-written-reasons-of-man-city-charges-guilty-verdict-judgement"
+    },
+    {
+      "category": "Politics",
+      "country": "United Kingdom",
+      "coveredBy": [
+        "ITV News",
+        "The Guardian",
+        "The Times",
+        "PA Media"
+      ],
+      "date": "2026-12-06",
+      "headline": "Backlash grows over reports the £180 licence fee could be charged to Netflix and Prime Video users",
+      "id": "licence-fee-streaming-backlash",
+      "lat": 51.5,
+      "lon": -0.13,
+      "missed": "Commons Library analysis for the SNP estimates about 720,000 Scottish households no longer hold a TV licence, the group a streaming levy would hit.",
+      "nation": "UK-wide",
+      "place": "Westminster",
+      "region": "Europe",
+      "source": "ITV News",
+      "summary": "Reports say ministers are weighing extending the BBC licence fee to streaming subscribers, or reviving a household levy, ahead of a charter White Paper due before Christmas; Downing Street says no decision has been made. Kemi Badenoch has branded it a \"Netflix poll tax\" and the US State Department says it would oppose measures that discriminate against American firms.",
+      "url": "https://www.itv.com/news/2026-12-06/backlash-continues-over-proposal-to-extend-bbc-licence-fee-to-streaming-users"
+    },
+    {
+      "category": "Society",
+      "country": "United Kingdom",
+      "coveredBy": [
+        "ITV News",
+        "PA Media"
+      ],
+      "date": "2026-12-06",
+      "headline": "An 11-year-old girl and two men die in separate Channel crossings in two days",
+      "id": "channel-crossing-deaths-dec",
+      "lat": 51.12,
+      "lon": 1.31,
+      "missed": "French police detained two Press Association journalists for more than an hour as they reported on boats launching from Hardelot-Plage.",
+      "nation": "England",
+      "place": "Dover, Kent",
+      "region": "Europe",
+      "source": "ITV News",
+      "summary": "A Turkish girl travelling with her mother and younger sibling died after being airlifted from a small boat on Friday, and two men were confirmed dead at Dover's Western Docks on Saturday after a Coastguard-led rescue. The deaths came as 303 people crossed on Friday, the first arrivals since 14 November; 24,286 have crossed this year, down 38%.",
+      "url": "https://www.itv.com/news/2026-12-05/girl-11-among-three-dead-in-channel-crossings-in-two-days"
+    },
+    {
+      "category": "Politics",
+      "country": "United Kingdom",
+      "coveredBy": [
+        "ITV News",
+        "The Telegraph"
+      ],
+      "date": "2026-12-06",
+      "headline": "Ryan Cornelius, 72, home after 18 years held in Dubai, a decade past the end of his sentence",
+      "id": "cornelius-freed-dubai",
+      "lat": 51.47,
+      "lon": -0.45,
+      "missed": "Pressure for release grew after the Dubai Islamic Bank chairman, described as Cornelius's chief accuser, resigned in September.",
+      "nation": "England",
+      "place": "Heathrow, London",
+      "region": "Europe",
+      "source": "ITV News",
+      "summary": "The British businessman and his partner Charles Ridley landed at Heathrow on Saturday evening after their release from detention in the UAE, which followed personal interventions by Foreign Secretary Ed Miliband and envoy Alistair Burt. Cornelius was convicted over a £372m loan in 2008; his 10-year sentence ended in 2018 but was extended by 20 years.",
+      "url": "https://www.itv.com/news/2026-12-05/british-man-ryan-cornelius-freed-after-18-years-detained-in-dubai"
+    }
+  ],
+  "note": "Tuesday's edition opens with MPs backing Burnham's EU Bill by 281 votes and Didcot's parcel linked to Northern Ireland's letter bombs. The Margin goes to sea: Hebridean dolphins have multiplied eighty-fold in two decades.",
+  "stories": [
+    {
+      "category": "Animals",
+      "country": "United Kingdom",
+      "date": "2026-12-04",
+      "headline": "Common dolphins are now seen 80 times as often off the Hebrides as in 2003, and some stay all winter",
+      "id": "hebrides-common-dolphins-80x",
+      "lat": 56.62,
+      "lead": true,
+      "lon": -6.07,
+      "nation": "Scotland",
+      "obscurity": 4,
+      "place": "Sea of the Hebrides, off Mull",
+      "region": "Europe",
+      "source": "Third Force News",
+      "summary": "The Hebridean Whale and Dolphin Trust logged 3,213 common dolphins in 418 encounters in 2025, against 50 in four encounters when monitoring began in 2003, a sighting rate up from 0.05 to 4.07 per 100km surveyed. Its yacht Silurian also met them 24 times near Mull during winter surveys, suggesting some no longer head south, while harbour porpoise sightings hit a record low.",
+      "url": "https://tfn.scot/news/dolphin-sightings-hit-record-high-off-western-scotland",
+      "why": "A once-occasional visitor has become the west coast's most-seen cetacean, a vivid sign of warming seas reshaping who lives where."
+    },
+    {
+      "category": "Animals",
+      "country": "United Kingdom",
+      "date": "2026-12-01",
+      "headline": "A tame grey phalarope at Hove Lagoon is its rarest bird since a bittern was rescued off the A259 in 1988",
+      "id": "hove-lagoon-grey-phalarope",
+      "lat": 50.83,
+      "lon": -0.2,
+      "nation": "England",
+      "obscurity": 5,
+      "place": "Hove, East Sussex",
+      "region": "Europe",
+      "source": "Brighton and Hove News",
+      "summary": "Birdwatchers have crowded the boating lake at Hove Lagoon to see a grey phalarope, a small Arctic-breeding wader of which only a few hundred are seen in the UK each year, mostly in the west. Sussex Wildlife Trust says the birds can be remarkably tame and this one may simply like the spot; the lagoon's previous star rarity was a little bittern picked up from the A259 on 30 March 1988.",
+      "url": "https://www.brightonandhovenews.org/2026/12/01/rare-bird-spotted-at-hove-lagoon/",
+      "why": "An Arctic seabird has chosen a seafront paddling lake, and the last bird to cause such a stir there was rescued from a main road."
+    },
+    {
+      "category": "History",
+      "country": "United Kingdom",
+      "date": "2026-12-05",
+      "headline": "A 500-year-old gold ring with a blue heart-shaped stone, dug up in a Nunthorpe garden, is going on show",
+      "id": "nunthorpe-heart-ring-kirkleatham",
+      "lat": 54.53,
+      "lon": -1.17,
+      "nation": "England",
+      "obscurity": 4,
+      "place": "Nunthorpe, Teesside",
+      "region": "Europe",
+      "source": "BBC News",
+      "summary": "The gold ring, thought to date from between 1500 and 1700, has leaf-patterned shoulders and a heart-shaped setting holding a dark blue stone that may be sapphire or imitation glass. Declared treasure after it turned up in a Nunthorpe garden, it has been bought for £15,000 by Kirkleatham Museum using two grants of £6,250, and will be displayed after the gallery is redeveloped.",
+      "url": "https://www.bbc.com/news/articles/cwz0kpzd3dmdo",
+      "why": "People of the time wore sapphires to ward off illness and misfortune, and this charm spent centuries a few centimetres under a suburban lawn."
+    },
+    {
+      "category": "Animals",
+      "country": "United Kingdom",
+      "date": "2026-12-08",
+      "headline": "Two beavers orphaned in Scotland reached a Welsh farm via a Cornish seal sanctuary",
+      "id": "vale-glamorgan-orphan-beavers",
+      "lat": 51.45,
+      "lon": -3.33,
+      "nation": "Wales",
+      "obscurity": 4,
+      "place": "Amelia Trust Farm, Vale of Glamorgan",
+      "region": "Europe",
+      "source": "Nation.Cymru",
+      "summary": "Bryn and Beti arrived at Amelia Trust Farm on 10 November after six years of planning, and now have a 3.4-hectare enclosure of woodland, streams, wetland and a large pond, with a hide for visitors and schools. The Vale of Glamorgan Council says it is the first time beavers have lived in the county in centuries, and Wales only recognised the Eurasian beaver as a protected native species in March.",
+      "url": "https://nation.cymru/news/orphaned-beavers-find-new-home-on-a-welsh-farm/",
+      "why": "Two orphans have travelled the length of Britain to become their county's first beavers in centuries, and researchers will now watch how they reshape the land."
+    },
+    {
+      "category": "People",
+      "country": "United Kingdom",
+      "date": "2026-12-06",
+      "headline": "Cars with a nose like a dog's drive every gas main in the East of England six times, mostly at night",
+      "id": "cadent-gas-sniffing-cars-east",
+      "lat": 52.33,
+      "lon": -0.18,
+      "nation": "England",
+      "obscurity": 4,
+      "place": "Huntingdon, Cambridgeshire",
+      "region": "Europe",
+      "source": "BBC News (via Yahoo News)",
+      "summary": "Four adapted Cadent cars carrying a gas analyser, an anemometer and GPS are working through more than 21,500km of mains in the region, passing over each pipe six times across two or three nights. When the sensors catch a leak an alarm sounds and the screen flashes red; driver Tim Bamford says some weeks bring nothing and some nights bring two.",
+      "url": "https://www.yahoo.com/news/world/articles/gas-sniffing-cars-deployed-across-062841668.html",
+      "why": "Leak-hunting that once relied on handheld detectors and passers-by noticing a smell is now done by cars quietly sniffing the roads while everyone sleeps."
+    }
+  ],
+  "track": {
+    "avgLeadDays": null,
+    "flagged": 3,
+    "mainstream": 0,
+    "promoted": [],
+    "since": "2026-12-06"
+  }
+}
