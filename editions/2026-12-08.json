@@ -556,7 +556,7 @@
       }
     ]
   },
-  "generatedAt": "2026-12-08T14:19:13Z",
+  "generatedAt": "2026-12-08T18:14:03Z",
   "headlines": [
     {
       "category": "Conflict",
@@ -618,23 +618,42 @@
     },
     {
       "category": "Conflict",
-      "country": "Pakistan",
+      "country": "Afghanistan",
       "coveredBy": [
         "Al Jazeera",
-        "AP",
         "Reuters"
       ],
-      "date": "2026-12-07",
-      "headline": "Pakistan says a 2,000 kg car bomb opened the deadly raid on Barrick's Reko Diq mine and blames India",
-      "id": "pakistan-reko-diq-car-bomb",
-      "lat": 29,
-      "lon": 62.05,
-      "missed": "Barrick's own February 2025 technical report rated the risk of terrorism or other attacks at the site 'high' even after mitigation.",
-      "place": "Chagai, Balochistan",
+      "date": "2026-12-08",
+      "headline": "Pakistan strikes Afghanistan's Nimroz province, saying it killed a planner of the Reko Diq mine attack",
+      "id": "pakistan-nimroz-strikes",
+      "lat": 30.96,
+      "lon": 61.86,
+      "place": "Zaranj, Nimroz",
       "region": "Asia",
       "source": "Al Jazeera",
-      "summary": "Seven civilians, including an Australian and two South Africans, and a soldier were killed when separatist fighters stormed the camp of one of the world's largest undeveloped copper-gold deposits; India called Pakistan's accusation baseless. Barrick has suspended all operations with no restart date.",
-      "url": "https://www.aljazeera.com/news/2026/12/7/pakistan-says-huge-car-bomb-used-in-mine-attack-blames-india"
+      "summary": "Pakistan said overnight air attacks on a militant planning complex in Nimroz killed more than three dozen fighters, including Sudais Baloch, whom it links to last week's deadly raid on Barrick's Reko Diq copper-gold mine. An Afghan official said the strikes hit an intelligence building in Zaranj, killing three soldiers and wounding four, while the Taliban deny backing armed groups and India rejects any role in the mine attack.",
+      "url": "https://www.aljazeera.com/news/2026/12/8/pakistani-air-strike-kills-three-afghan-soldiers-in-nimroz-official-says"
+    },
+    {
+      "category": "Conflict",
+      "country": "Somalia",
+      "coveredBy": [
+        "Al Jazeera",
+        "Reuters",
+        "AP",
+        "AFP"
+      ],
+      "date": "2026-12-07",
+      "headline": "Fighting between Somali troops and an ousted regional leader's forces in Baidoa kills dozens",
+      "id": "somalia-baidoa-clashes",
+      "lat": 3.11,
+      "lon": 43.65,
+      "missed": "Baidoa is a major aid hub sheltering more than half a million people displaced by conflict and drought, so the fighting threatens relief far beyond the city.",
+      "place": "Baidoa, South West State",
+      "region": "Africa",
+      "source": "Al Jazeera",
+      "summary": "Forces loyal to Abdiaziz Laftagareen, removed as head of South West state in March, have fought government troops for Baidoa since Sunday; residents told Reuters at least 40 people were killed and an army officer told AP that nearly 80 soldiers died. Laftagareen opposes President Hassan Sheikh Mohamud's push to replace the clan-elder system with direct elections, and about 70 wounded soldiers have been flown to Mogadishu.",
+      "url": "https://www.aljazeera.com/news/2026/12/7/dozens-reported-killed-in-second-day-of-clashes-in-somalia"
     },
     {
       "category": "Conflict",
@@ -690,24 +709,6 @@
       "source": "Al Jazeera",
       "summary": "NASA unveiled the first pictures from the Nancy Grace Roman Space Telescope on Monday at the American Geophysical Union meeting in San Francisco, including a 10-billion-pixel mosaic around the black hole at the Milky Way's centre. Launched in August and now about 1.6 million km away at Lagrange Point 2, it has a field of view 100 times Hubble's and begins full science operations next month.",
       "url": "https://www.aljazeera.com/news/2026/12/8/nasa-reveals-breathtaking-first-images-from-roman-space-telescope"
-    },
-    {
-      "category": "Health",
-      "country": "India",
-      "coveredBy": [
-        "Al Jazeera",
-        "Reuters"
-      ],
-      "date": "2026-12-07",
-      "headline": "India sends a team to Hyderabad as Telangana reports Nipah infections linked to palm toddy",
-      "id": "india-nipah-telangana",
-      "lat": 17.39,
-      "lon": 78.49,
-      "place": "Hyderabad, Telangana",
-      "region": "Asia",
-      "source": "Al Jazeera",
-      "summary": "Telangana officials said several people fell ill after drinking contaminated palm toddy, and a 10-member federal health team is overseeing rapid testing. An advisory tells residents not to drink raw date palm juice or climb fruit trees; there is no approved Nipah vaccine or treatment.",
-      "url": "https://www.aljazeera.com/news/2026/12/7/nipah-virus-alert-issued-in-southern-india-amid-new-infections"
     }
   ],
   "note": "Fiji has now raised Nauru's HIV-test rule face to face, and the watchlist holds at six. In the Margin, Kagoshima's first December 'summer day' has mango growers cooling greenhouses, and a Bronze Age Iranian goat was buried like a person.",
