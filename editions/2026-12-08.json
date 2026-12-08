@@ -201,11 +201,11 @@
     "basedOn": {
       "ke": "2026-12-08T05:48:46Z",
       "ug": "2026-12-08T05:31:00Z",
-      "uk": "2026-12-08T14:00:24Z",
-      "world": "2026-12-08T14:19:13Z",
+      "uk": "2026-12-08T20:05:24Z",
+      "world": "2026-12-08T18:41:15Z",
       "za": "2026-12-08T06:29:57Z"
     },
-    "generatedAt": "2026-12-08T14:27:15Z",
+    "generatedAt": "2026-12-08T20:26:52Z",
     "quiet": [
       "commute"
     ],
@@ -360,7 +360,7 @@
           "size": "noticeable",
           "sure": 3,
           "tag": "New law",
-          "text": "Public-law work may see new questions on EU alignment as the Bill advances",
+          "text": "Work touching UK-EU rules may change as the Bill advances",
           "when": "2027"
         },
         "place": "Westminster",
@@ -434,7 +434,7 @@
           "size": "small",
           "sure": 2,
           "tag": "Reform",
-          "text": "Public-law work could see new BBC funding rules as the Charter is renewed",
+          "text": "Work touching broadcasting rules may change as the BBC Charter is renewed",
           "when": "2027"
         },
         "place": "Westminster",
@@ -556,7 +556,7 @@
       }
     ]
   },
-  "generatedAt": "2026-12-08T18:14:03Z",
+  "generatedAt": "2026-12-08T18:41:15Z",
   "headlines": [
     {
       "category": "Conflict",
@@ -711,7 +711,7 @@
       "url": "https://www.aljazeera.com/news/2026/12/8/nasa-reveals-breathtaking-first-images-from-roman-space-telescope"
     }
   ],
-  "note": "Fiji has now raised Nauru's HIV-test rule face to face, and the watchlist holds at six. In the Margin, Kagoshima's first December 'summer day' has mango growers cooling greenhouses, and a Bronze Age Iranian goat was buried like a person.",
+  "note": "Evening top-up: a toy otter flown home in North Dakota, a long-lived coastal wolf named after a TV chef, and Roman paperwork seals in the Nile Delta. The watchlist holds at six ahead of mid-December deadlines in Fiji, Australia and the Marianas.",
   "stories": [
     {
       "category": "History",
@@ -937,6 +937,54 @@
       "summary": "At Tepe Chalow, a Bronze Age settlement of more than 40 hectares in north-eastern Iran, Grave 25 held a goat under a year old laid on its right side, with bronze bracelets on a foreleg and a stone-bead necklace. Its 28 offerings included pots, a bronze knife under a food bowl and a chlorite pot of pyrolusite, possibly a kohl-like cosmetic. The researchers' preferred reading is a substitute burial, the goat standing in for a human whose body was never recovered.",
       "url": "https://www.heritagedaily.com/2026/12/4000-year-old-goat-buried-with-jewellery-and-ceremonial-objects-in-iran/160298",
       "why": "Animal burials are common; one furnished like a person's tomb hints that some Bronze Age communities could give a body-less funeral to someone lost far from home."
+    },
+    {
+      "category": "People",
+      "country": "United States",
+      "date": "2026-12-04",
+      "headline": "A lost toy otter at Bismarck airport was 'forklift certified' by a mechanic, then flown home to her owner",
+      "id": "bismarck-pinky-otter-airport",
+      "lat": 46.81,
+      "lon": -100.78,
+      "obscurity": 3,
+      "place": "Bismarck, North Dakota",
+      "region": "Americas",
+      "source": "KFYR-TV",
+      "summary": "Maintenance mechanic Kolton Reis found a pink stuffed otter called Pinky on the pavement outside baggage claim at Bismarck Airport. Instead of binning her, he put her to work in the maintenance shop, posing her on tool carts and with a torch, and rated her work ethic nine and a half out of 10 because she naps. Once her owner, five-year-old Sophie, who had been writing letters asking for her back, was traced, pilot Lilly Paxton of Bismarck Aero Center flew Pinky to Beulah Municipal Airport, where the family was waiting.",
+      "url": "https://www.kfyrtv.com/2026/12/04/lost-found-pinkys-airport-adventure/",
+      "why": "A small airport turned a routine lost-property job into a running joke the whole building joined, and it ended with a real aircraft delivering one toy to one child."
+    },
+    {
+      "category": "Animals",
+      "country": "Canada",
+      "date": "2026-12-07",
+      "headline": "A wolf nicknamed 'Guy Fieri' lived to at least 11, almost twice the usual span, beside a Heiltsuk village",
+      "id": "bella-bella-guy-fieri-wolf",
+      "lat": 52.16,
+      "lon": -128.15,
+      "obscurity": 4,
+      "place": "Bella Bella, British Columbia",
+      "region": "Americas",
+      "source": "Mongabay",
+      "summary": "Researchers on British Columbia's central coast knew a wolf nicknamed Guy Fieri, for the white hair on his head and neck, from fieldwork and camera traps near Bella Bella, home of the Heiltsuk (Haíɫzaqv) people. Wolves are thought to live about six years on average, but he reached at least 11 before he was seen emaciated and confused in August 2023. A new study led by Kyle Artelle of the State University of New York's College of Environmental Science and Forestry suggests wolves that live alongside Indigenous communities that coexist with them may live longer.",
+      "url": "https://news.mongabay.com/short-article/2026/12/wolves-like-guy-fieri-that-coexist-with-indigenous-groups-may-live-longer-study-suggests/",
+      "why": "If wolves near tolerant neighbours routinely outlive the textbook average, part of what we call a wolf's natural lifespan may really be a measure of how people treat them."
+    },
+    {
+      "category": "History",
+      "country": "Egypt",
+      "date": "2026-12-07",
+      "headline": "One trench in a lost Roman building in the Nile Delta held 741 coins, lead seals and rows of storage jars",
+      "id": "thmouis-roman-granite-building",
+      "lat": 30.94,
+      "lon": 31.52,
+      "obscurity": 4,
+      "place": "Tell Timai (ancient Thmouis)",
+      "region": "Africa",
+      "source": "Arkeonews",
+      "summary": "At Tell Timai, ancient Thmouis in Egypt's eastern Nile Delta, archaeologists have traced a monumental Roman public building whose pink Aswan granite columns, architraves and a Corinthian capital lie spread over about 50 by 30 metres, behind walls more than four metres thick. A single excavation unit produced 741 coins, mostly from the 5th and 6th centuries, along with lead document seals, stone weights and upright rows of amphorae, yet only about 15% of the building has been dug. Writing in the Journal of Field Archaeology, the team favours an administrative and economic role over a temple or fort.",
+      "url": "https://arkeonews.net/monumental-roman-building-discovered-in-egypts-nile-delta/",
+      "why": "Seals, weights and loose change are the leftovers of everyday government, showing how Rome actually ran a provincial Egyptian town rather than how it advertised itself in stone."
     }
   ],
   "track": {
