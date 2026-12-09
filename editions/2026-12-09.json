@@ -205,11 +205,11 @@
     "basedOn": {
       "ke": "2026-12-09T05:56:59Z",
       "ug": "2026-12-09T05:28:00Z",
-      "uk": "2026-12-09T08:00:25Z",
-      "world": "2026-12-09T06:41:12Z",
+      "uk": "2026-12-09T14:20:00Z",
+      "world": "2026-12-09T14:09:34Z",
       "za": "2026-12-09T06:28:31Z"
     },
-    "generatedAt": "2026-12-09T08:32:49Z",
+    "generatedAt": "2026-12-09T14:28:45Z",
     "quiet": [
       "ug-bonds",
       "commute"
@@ -228,7 +228,7 @@
           "watch": 0
         },
         "my-weekly-shop": {
-          "cost": 1,
+          "cost": 2,
           "favour": 2,
           "watch": 0
         },
@@ -249,7 +249,7 @@
         }
       },
       "days": 3,
-      "line": "Over three days Work took the most routes, all things to watch; the weekly shop saw one likely cost and two small favours."
+      "line": "Over three days Work took the most routes, all things to watch; the weekly shop saw two small likely costs and two small favours."
     },
     "you": [
       {
@@ -345,12 +345,12 @@
         "route": [
           {
             "node": "The story: Stormont's £600m budget standoff",
-            "source": "BBC News NI (via Yahoo News)",
+            "source": "The Irish Times",
             "str": "s",
             "type": "LAW",
-            "url": "https://www.yahoo.com/news/politics/articles/ministers-told-must-raise-550m-140104904.html",
+            "url": "https://irishtimes.com/ireland/2026/12/09/stalemate-over-stormonts-budget-continues-despite-updated-uk-government-offer",
             "verb": "could bring new law on",
-            "why": "The NIO says it may take powers to raise the money itself if Stormont ministers refuse to find it."
+            "why": "London wants £600m raised, and an NIO paper said it may take powers to raise the money itself."
           },
           {
             "node": "Westminster powers over NI revenue",
@@ -425,12 +425,12 @@
         "route": [
           {
             "node": "The story: a household levy for the BBC",
-            "source": "BBC News (via Yahoo News)",
+            "source": "ITV News",
             "str": "s",
             "type": "LAW",
-            "url": "https://www.yahoo.com/news/politics/articles/household-levy-being-considered-bbc-121607186.html",
+            "url": "https://www.itv.com/news/2026-12-08/household-levy-to-fund-bbc-is-being-considered-lisa-nandy-confirms",
             "verb": "feeds into the rules of",
-            "why": "Nandy says a flat levy on broadband, utility or council tax bills is an option for a White Paper due before Christmas."
+            "why": "Nandy says a household levy is still an option; a White Paper on BBC funding from 2028 is due before Christmas."
           },
           {
             "node": "The new BBC Charter from 2028",
@@ -446,6 +446,55 @@
         "short": "BBC levy",
         "source": "ITV News",
         "url": "https://www.itv.com/news/2026-12-08/household-levy-to-fund-bbc-is-being-considered-lisa-nandy-confirms"
+      },
+      {
+        "anchor": "my-weekly-shop",
+        "category": "Places",
+        "ed": "world",
+        "headline": "It is December, and 14 spots in Brabant still ban pumping water from ditches because of the summer drought",
+        "id": "brabant-december-pumping-ban",
+        "impact": {
+          "dir": "cost",
+          "horizon": "months",
+          "size": "small",
+          "sure": 2,
+          "tag": "Veg",
+          "text": "Onions and potatoes in UK shops could cost slightly more this winter",
+          "when": "this winter"
+        },
+        "place": "Central and West Brabant",
+        "route": [
+          {
+            "node": "The story: Brabant's drought pumping bans",
+            "source": "Omroep Brabant",
+            "str": "s",
+            "type": "CLIMATE",
+            "url": "https://www.omroepbrabant.nl/nieuws/6037723/winter-staat-voor-de-deur-maar-in-brabant-mag-je-nog-geen-water-oppompen",
+            "verb": "cut yields of",
+            "why": "Brabant has barred pumping from ditches since April; 14 spots still are, later in the year than ever before."
+          },
+          {
+            "node": "Dutch potato and onion harvests",
+            "source": "NOS",
+            "str": "s",
+            "type": "SUPPLY",
+            "url": "https://nos.nl/l/2628767",
+            "verb": "have pushed up prices of",
+            "why": "Dutch yields fell 10-30%, worst where pumping was banned, and prices rose as north-west Europe harvested less."
+          },
+          {
+            "node": "North-west European vegetables",
+            "str": "l",
+            "type": "MONEY",
+            "verb": "can add a little to",
+            "weak": true,
+            "why": "The UK buys many Dutch onions and potatoes, so firmer prices can reach shelves, though they remain below recent years."
+          }
+        ],
+        "sec": "margin",
+        "short": "Brabant drought",
+        "source": "Omroep Brabant",
+        "url": "https://www.omroepbrabant.nl/nieuws/6037723/winter-staat-voor-de-deur-maar-in-brabant-mag-je-nog-geen-water-oppompen"
       }
     ]
   },
