@@ -598,24 +598,43 @@
       }
     ]
   },
-  "generatedAt": "2026-12-09T02:14:48Z",
+  "generatedAt": "2026-12-09T06:09:39Z",
   "headlines": [
     {
       "category": "Conflict",
-      "country": "Iran",
+      "country": "Saudi Arabia",
+      "coveredBy": [
+        "Al Jazeera",
+        "AFP",
+        "Reuters"
+      ],
+      "date": "2026-12-09",
+      "headline": "A Houthi missile hits Riyadh's Kingdom Tower, injuring 13, as the US tightens sanctions on Iran",
+      "id": "houthi-riyadh-kingdom-tower",
+      "lat": 24.71,
+      "lon": 46.67,
+      "place": "Riyadh",
+      "region": "Middle East",
+      "source": "Al Jazeera",
+      "summary": "Saudi Civil Defence said seven Saudis and six foreign residents were hurt when a projectile struck the landmark tower on Wednesday, a day after the Houthis called it a legitimate target, while air defences destroyed two ballistic missiles aimed at the city. It follows a run of Houthi strikes on Riyadh towers, as Washington announced new sanctions on dozens of people, entities and vessels linked to Iran.",
+      "url": "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site"
+    },
+    {
+      "category": "Politics",
+      "country": "United States",
       "coveredBy": [
         "Al Jazeera"
       ],
       "date": "2026-12-08",
-      "headline": "Iran is blamed for hitting a Qatari LNG tanker in the Gulf as a Houthi missile strikes a tower in Riyadh",
-      "id": "iran-qatar-tanker-hormuz",
-      "lat": 26.57,
-      "lon": 56.25,
-      "place": "Strait of Hormuz",
-      "region": "Middle East",
+      "headline": "Trump threatens to pull troops abroad and halt Ukraine aid as a US shutdown looms on Friday",
+      "id": "us-shutdown-troops-ukraine-aid",
+      "lat": 38.9,
+      "lon": -77.04,
+      "place": "Washington, DC",
+      "region": "Americas",
       "source": "Al Jazeera",
-      "summary": "Qatar condemned the strike on the Nakilat-owned LNG tanker Um Salal, which was damaged while crossing the Gulf with no crew hurt, and the Saudi-led coalition said a tower in Riyadh was hit after the Houthis fired two ballistic missiles at the city. Washington announced sanctions on dozens more people, entities and vessels, saying Iran's economy is in an 'acceleration phase' of collapse.",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh"
+      "summary": "Congress must pass a spending deal by midnight on Friday 11 December, and Trump says troops would be moved out of Asia, Europe and Africa and foreign aid including Ukraine's halted if the government shuts down. Funding for the Iran war is the main sticking point, with progressive Democrats seeking to cut it off and House Republicans weighing a smaller bill than the Senate's package.",
+      "url": "https://www.aljazeera.com/news/2026/12/7/trump-threatens-ukraine-aid-military-shift-over-budget-row-with-democrats"
     },
     {
       "category": "Conflict",
@@ -636,23 +655,6 @@
       "url": "https://sg.news.yahoo.com/afghanistan-launches-strikes-pakistan-225129701.html"
     },
     {
-      "category": "Politics",
-      "country": "United States",
-      "coveredBy": [
-        "Al Jazeera"
-      ],
-      "date": "2026-12-07",
-      "headline": "Trump threatens to pull US troops abroad and halt Ukraine aid if Democrats block Friday's funding deal",
-      "id": "us-shutdown-troops-ukraine-aid",
-      "lat": 38.9,
-      "lon": -77.04,
-      "place": "Washington, DC",
-      "region": "Americas",
-      "source": "Al Jazeera",
-      "summary": "Trump said troops would be moved out of Asia, Europe and Africa and foreign aid including Ukraine's would stop if Congress fails to pass a budget before Friday's shutdown deadline. Democratic senators are weighing an amendment to cut off funding for military operations against Iran, which some Republicans are also reportedly examining.",
-      "url": "https://www.aljazeera.com/news/2026/12/7/trump-threatens-ukraine-aid-military-shift-over-budget-row-with-democrats"
-    },
-    {
       "category": "Conflict",
       "country": "Somalia",
       "coveredBy": [
@@ -669,8 +671,27 @@
       "place": "Baidoa",
       "region": "Africa",
       "source": "Al Jazeera",
-      "summary": "Fighters loyal to Abdiaziz Laftagareen, removed as South West state leader by federal troops in March, held most of Baidoa by Monday, leaving government forces in pockets around the airfield and the president's office. Military and medical sources put the death toll since Sunday at up to 100 in a city that shelters more than half a million displaced people.",
+      "summary": "Fighters loyal to Abdiaziz Laftagareen, removed as South West state leader after federal troops took the city in March, claim more than 85% of Baidoa, leaving government forces around the presidential palace, university and airport under Ethiopian AU protection. Dozens have been killed since Sunday, and AU officers have proposed a ceasefire in which the cut-off federal troops would withdraw.",
       "url": "https://www.aljazeera.com/news/2026/12/7/dozens-reported-killed-in-second-day-of-clashes-in-somalia"
+    },
+    {
+      "category": "Technology",
+      "country": "United States",
+      "coveredBy": [
+        "Al Jazeera",
+        "Reuters",
+        "AP"
+      ],
+      "date": "2026-12-08",
+      "headline": "Lawmakers release Nvidia lawyer's testimony on Megaspeed, a Singapore firm accused of sending chips to China",
+      "id": "nvidia-megaspeed-transcript",
+      "lat": 38.89,
+      "lon": -77.01,
+      "place": "Washington, DC",
+      "region": "Americas",
+      "source": "Al Jazeera",
+      "summary": "A 183-page transcript shows general counsel Tim Teter saying Nvidia found no red flags when it onboarded Megaspeed in 2023, and that the US government was not told when Nvidia blocked the firm in October 2025 after a failed inspection in Malaysia. Chief executive Jensen Huang is expected to testify on Capitol Hill on Thursday.",
+      "url": "https://www.aljazeera.com/news/2026/12/8/us-lawmakers-release-transcript-of-talk-with-nvidias-top-lawyer-tim-teter"
     },
     {
       "category": "Conflict",
@@ -726,24 +747,6 @@
       "source": "Al Jazeera",
       "summary": "NASA unveiled the Nancy Grace Roman Space Telescope's first pictures at the American Geophysical Union meeting, among them a 10-billion-pixel mosaic around the black hole at the galaxy's centre. With a field of view 100 times Hubble's, it is expected to find about 100,000 exoplanets and starts full science operations next month.",
       "url": "https://www.aljazeera.com/news/2026/12/8/nasa-reveals-breathtaking-first-images-from-roman-space-telescope"
-    },
-    {
-      "category": "Climate",
-      "country": "Brazil",
-      "coveredBy": [
-        "Al Jazeera",
-        "Reuters"
-      ],
-      "date": "2026-12-08",
-      "headline": "Brazilian scientists map the world's largest tropical marine forest, at least 14,500 sq km off Bahia",
-      "id": "brazil-tropical-marine-forest",
-      "lat": -17.96,
-      "lon": -38.7,
-      "place": "Abrolhos region, Bahia",
-      "region": "Americas",
-      "source": "Al Jazeera",
-      "summary": "A team from UFRJ, PUC-Rio and UFES spent nearly a decade mapping the underwater forest off southern Bahia and northern Espírito Santo, reporting in Current Biology that it may reach 20,000 sq km. Researchers say it helps capture carbon and shows how much of Brazil's seabed remains unknown.",
-      "url": "https://www.aljazeera.com/news/2026/12/8/brazilian-scientists-discover-worlds-largest-tropical-marine-forest"
     }
   ],
   "note": "Today's Margin is mostly things that sat out of sight: a boatload of Iron Age iron in Danube gravel, a wolf in forests long closed by insurgency, and 1960s Arctic photos saved from a bin. Samoa joins Nauru in weighing HIV tests for travellers.",
