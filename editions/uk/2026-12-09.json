@@ -146,7 +146,7 @@
     }
   ],
   "date": "2026-12-09",
-  "generatedAt": "2026-12-09T08:00:25Z",
+  "generatedAt": "2026-12-09T20:05:07Z",
   "headlines": [
     {
       "category": "Conflict",
@@ -168,6 +168,26 @@
       "source": "PA Media (via Yahoo News UK)",
       "summary": "Police said packages delivered on Tuesday to premises in Portadown, near an Army Reserve Centre, and on Belfast Road in Newry were viable devices; nearby homes were evacuated and no one was hurt. The New IRA is suspected over a parcel sent to Vauxhall Barracks in Didcot on Sunday, and two men arrested in Derry are being questioned over earlier devices sent to a police officer and a hotel.",
       "url": "https://uk.news.yahoo.com/devices-two-northern-ireland-security-232318162.html"
+    },
+    {
+      "category": "Society",
+      "country": "United Kingdom",
+      "coveredBy": [
+        "Sky News",
+        "BBC News"
+      ],
+      "date": "2026-12-09",
+      "headline": "Fifteen English universities could go bust within a year, putting 44,000 students at risk, says NAO",
+      "id": "universities-closure-risk-nao",
+      "lat": 51.5,
+      "lon": -0.13,
+      "missed": "The regulator's own December update shows the driver: international postgraduate recruitment fell almost 19% this year, and 102 providers now forecast a deficit.",
+      "nation": "England",
+      "place": "England",
+      "region": "Europe",
+      "source": "Sky News (via Yahoo News UK)",
+      "summary": "The National Audit Office says English higher-education providers judged at financial risk have risen from 30 to 73 in two years, with 15 facing possible exit within 12 months. Students at a collapsing provider would still owe their loans, and the Department for Education does not guarantee them a place elsewhere.",
+      "url": "https://uk.news.yahoo.com/dozens-universities-risk-closure-leaving-020400534.html"
     },
     {
       "category": "Politics",
@@ -276,7 +296,7 @@
       "url": "https://www.itv.com/news/2026-12-07/yvette-cooper-defends-herself-against-nickname-and-pledges-to-end-corridor-care"
     }
   ],
-  "note": "Stormont rejects London's £600m revenue conditions with contingency cash due to run out in January, and two more letter bombs prove viable. The Margin adds a £5 bust now worth £3.1m and a coin hoard from Rome's invasion.",
+  "note": "Evening update: the NAO's warning that 15 English universities could fail within a year joins the headlines. The watchlist holds steady, with Stormont's budget standoff still the one to watch, and the Margin's six stories stand.",
   "stories": [
     {
       "category": "History",
