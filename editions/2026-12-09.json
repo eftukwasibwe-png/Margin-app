@@ -203,14 +203,15 @@
     ],
     "anchorsAt": "2026-12-08T00:02:41.034Z",
     "basedOn": {
-      "ke": "2026-12-08T05:48:46Z",
-      "ug": "2026-12-08T05:31:00Z",
-      "uk": "2026-12-09T02:14:48Z",
-      "world": "2026-12-09T02:14:48Z",
-      "za": "2026-12-08T06:29:57Z"
+      "ke": "2026-12-09T05:56:59Z",
+      "ug": "2026-12-09T05:28:00Z",
+      "uk": "2026-12-09T08:00:25Z",
+      "world": "2026-12-09T06:41:12Z",
+      "za": "2026-12-09T06:28:31Z"
     },
-    "generatedAt": "2026-12-09T02:27:58Z",
+    "generatedAt": "2026-12-09T08:32:49Z",
     "quiet": [
+      "ug-bonds",
       "commute"
     ],
     "v": 2,
@@ -227,7 +228,7 @@
           "watch": 0
         },
         "my-weekly-shop": {
-          "cost": 2,
+          "cost": 1,
           "favour": 2,
           "watch": 0
         },
@@ -239,7 +240,7 @@
         "ug-bonds": {
           "cost": 0,
           "favour": 0,
-          "watch": 5
+          "watch": 3
         },
         "work": {
           "cost": 0,
@@ -248,108 +249,9 @@
         }
       },
       "days": 3,
-      "line": "Over three days Work took the most routes, all things to watch; the weekly shop saw two likely costs and two small favours."
+      "line": "Over three days Work took the most routes, all things to watch; the weekly shop saw one likely cost and two small favours."
     },
     "you": [
-      {
-        "anchor": "my-weekly-shop",
-        "category": "Conflict",
-        "ed": "world",
-        "headline": "Iran is blamed for hitting a Qatari LNG tanker in the Gulf as a Houthi missile strikes a tower in Riyadh",
-        "id": "iran-qatar-tanker-hormuz",
-        "impact": {
-          "dir": "cost",
-          "horizon": "months",
-          "size": "noticeable",
-          "sure": 3,
-          "tag": "Prices",
-          "text": "Food prices are likely to keep rising into 2027 while Gulf energy stays dear",
-          "when": "6-12 months"
-        },
-        "place": "Strait of Hormuz",
-        "route": [
-          {
-            "node": "The story: Qatari LNG tanker hit in Gulf",
-            "source": "Euronews",
-            "str": "s",
-            "type": "SUPPLY",
-            "url": "https://euronews.com/2026/12/08/iran-strikes-qatari-tanker-as-gulf-states-project-new-regional-security-reality",
-            "verb": "is part of attacks on",
-            "why": "An object hit the Qatari LNG carrier Umm Slal; Iran is striking shipping through Hormuz almost daily."
-          },
-          {
-            "node": "Shipping through the Strait of Hormuz",
-            "str": "l",
-            "type": "SUPPLY",
-            "verb": "keeps up energy costs in",
-            "weak": true,
-            "why": "Repeated attacks on Gulf tankers can keep fuel and gas costs high for food makers and hauliers."
-          },
-          {
-            "node": "UK food price inflation",
-            "source": "City AM",
-            "str": "s",
-            "type": "MONEY",
-            "url": "https://cityam.com/food-inflation-gathers-pace-in-run-up-to-christmas",
-            "verb": "raises the cost of",
-            "why": "BRC says food inflation rose to 3.3% in November, with Iran-war energy costs starting to bite; 6.4% is tipped by mid-2027."
-          }
-        ],
-        "sec": "head",
-        "short": "Gulf tanker hit",
-        "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh"
-      },
-      {
-        "anchor": "ug-bonds",
-        "category": "Economy",
-        "ed": "ug",
-        "headline": "Inflation at 7.2% squeezes Kampala traders' festive season",
-        "id": "inflation-festive-trade",
-        "impact": {
-          "dir": "watch",
-          "horizon": "months",
-          "size": "noticeable",
-          "sure": 3,
-          "tag": "Yields",
-          "text": "New Uganda treasury bonds may keep offering high yields while inflation climbs",
-          "when": "next few months"
-        },
-        "place": "Kampala",
-        "route": [
-          {
-            "node": "The story: Uganda inflation hits 7.2%",
-            "source": "Nile Post",
-            "str": "s",
-            "type": "MONEY",
-            "url": "https://nilepost.co.ug/businesses/393396/kampala-traders-struggle-as-inflation-changing-consumer-habits-hit-festive-sales",
-            "verb": "keeps pressure on",
-            "why": "Headline inflation rose to 7.2% in November from 5.8%, driven by food and transport, the highest since 2022."
-          },
-          {
-            "node": "Bank of Uganda's 12% policy rate",
-            "source": "AllAfrica",
-            "str": "s",
-            "type": "MONEY",
-            "url": "https://allafrica.com/stories/202611100498.html",
-            "verb": "has pushed up",
-            "why": "The bank held its rate at 12% in November and expects 7.5-8% inflation, well above its 5% target."
-          },
-          {
-            "node": "Uganda treasury bond yields",
-            "source": "Daily Monitor",
-            "str": "s",
-            "type": "MONEY",
-            "url": "https://www.monitor.co.ug/uganda/business/finance/bond-yields-rise-squeezing-holders-and-raising-govt-s-costs-of-borrowing--5680540",
-            "verb": "set the return on",
-            "why": "Since the October hike yields have risen and most bonds trade below face value; a 25-year bond yields about 18%."
-          }
-        ],
-        "sec": "head",
-        "short": "Uganda inflation",
-        "source": "Nile Post",
-        "url": "https://nilepost.co.ug/businesses/393396/kampala-traders-struggle-as-inflation-changing-consumer-habits-hit-festive-sales"
-      },
       {
         "anchor": "work",
         "category": "Politics",
@@ -460,59 +362,8 @@
         ],
         "sec": "bub",
         "short": "Stormont budget",
-        "source": "BBC News NI (via Yahoo News)",
-        "url": "https://www.yahoo.com/news/politics/articles/ministers-told-must-raise-550m-140104904.html"
-      },
-      {
-        "anchor": "ug-bonds",
-        "category": "Economy",
-        "ed": "ug",
-        "headline": "Power distributor UEDCL asks the regulator for a 14% tariff rise in 2027 as its network strains",
-        "id": "uedcl-tariff-2027",
-        "impact": {
-          "dir": "watch",
-          "horizon": "year",
-          "size": "small",
-          "sure": 2,
-          "tag": "Power",
-          "text": "Uganda bond yields may stay high for longer if power price rises feed inflation",
-          "when": "2027"
-        },
-        "place": "Kampala",
-        "route": [
-          {
-            "node": "The story: UEDCL's 14% tariff bid",
-            "source": "The Independent (Uganda)",
-            "str": "s",
-            "type": "MONEY",
-            "url": "https://www.independent.co.ug/uedcl-seeks-14-electricity-tariff-increase-in-2027/",
-            "verb": "could raise",
-            "why": "UEDCL wants its price raised from UGX 87 to UGX 99.60 per kWh in the 2027 tariff review."
-          },
-          {
-            "node": "Uganda electricity prices in 2027",
-            "source": "AllAfrica",
-            "str": "s",
-            "type": "MONEY",
-            "url": "https://allafrica.com/stories/202611100498.html",
-            "verb": "add to inflation behind",
-            "weak": true,
-            "why": "The Bank of Uganda names rising energy prices as an inflation risk behind its tight 12% rate."
-          },
-          {
-            "node": "Bank of Uganda's 12% policy rate",
-            "source": "Daily Monitor",
-            "str": "s",
-            "type": "MONEY",
-            "url": "https://www.monitor.co.ug/uganda/business/finance/bond-yields-rise-squeezing-holders-and-raising-govt-s-costs-of-borrowing--5680540",
-            "verb": "keeps up yields on",
-            "why": "Bond yields rose and prices fell after the rate went to 12%, so a tight rate tends to keep yields high."
-          }
-        ],
-        "sec": "head",
-        "short": "Uganda power tariff",
-        "source": "The Independent (Uganda)",
-        "url": "https://www.independent.co.ug/uedcl-seeks-14-electricity-tariff-increase-in-2027/"
+        "source": "The Irish Times",
+        "url": "https://irishtimes.com/ireland/2026/12/09/stalemate-over-stormonts-budget-continues-despite-updated-uk-government-offer"
       },
       {
         "anchor": "work",
@@ -593,12 +444,12 @@
         ],
         "sec": "head",
         "short": "BBC levy",
-        "source": "BBC News (via Yahoo News)",
-        "url": "https://www.yahoo.com/news/politics/articles/household-levy-being-considered-bbc-121607186.html"
+        "source": "ITV News",
+        "url": "https://www.itv.com/news/2026-12-08/household-levy-to-fund-bbc-is-being-considered-lisa-nandy-confirms"
       }
     ]
   },
-  "generatedAt": "2026-12-09T06:09:39Z",
+  "generatedAt": "2026-12-09T06:41:12Z",
   "headlines": [
     {
       "category": "Conflict",
@@ -749,7 +600,7 @@
       "url": "https://www.aljazeera.com/news/2026/12/8/nasa-reveals-breathtaking-first-images-from-roman-space-telescope"
     }
   ],
-  "note": "Today's Margin is mostly things that sat out of sight: a boatload of Iron Age iron in Danube gravel, a wolf in forests long closed by insurgency, and 1960s Arctic photos saved from a bin. Samoa joins Nauru in weighing HIV tests for travellers.",
+  "note": "A quiet morning on the edges: today's Margin still runs from Danube iron to a Finnish font that AI can't read, while the Pacific watchlist waits on Fiji's power cuts from 14 December and the Marianas seabed sale on the 16th.",
   "stories": [
     {
       "category": "History",
