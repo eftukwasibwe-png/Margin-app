@@ -1,0 +1,354 @@
+{
+  "bubbling": [
+    {
+      "bigScore": 4,
+      "category": "Politics",
+      "country": "United Kingdom",
+      "date": "2026-12-08",
+      "firstFlagged": "2026-12-06",
+      "headline": "Stormont ministers refuse London's demand to raise £600m, as the NIO threatens to take revenue powers itself",
+      "id": "stormont-budget-stalemate",
+      "lat": 54.6,
+      "lon": -5.83,
+      "momentum": [
+        {
+          "date": "2026-12-04",
+          "text": "Finance minister says No 10 accepts a 'strategic intervention' is needed; talks run on"
+        },
+        {
+          "date": "2026-12-07",
+          "text": "Deputy FM says Executive is in the 'last days' of talks; UUP expects new Treasury offer"
+        },
+        {
+          "date": "2026-12-07",
+          "text": "O'Neill calls it a 'very critical week' as revised UK offer is expected imminently"
+        },
+        {
+          "date": "2026-12-08",
+          "text": "NIO's revised offer asks Stormont to raise £600m in extra revenue over 2027-29"
+        },
+        {
+          "date": "2026-12-08",
+          "text": "BBC: ministers refuse the £600m demand; NIO says it may take revenue powers itself"
+        }
+      ],
+      "nation": "Northern Ireland",
+      "obscurity": 3,
+      "place": "Stormont, Belfast",
+      "region": "Europe",
+      "signal": "high",
+      "source": "BBC News NI (via Yahoo News)",
+      "summary": "A Northern Ireland Office document seen by the BBC asks the Executive to raise £250m in 2027/28 and £350m a year from 2028/29, through options such as higher rates, tuition fees, prescription charges or fares, and to bind itself to the deal in a budget bill that would outlast the next election. Ministers are understood to be refusing and want another meeting with Andy Burnham, while the document says the government may take powers to raise the money if they say no; unions are protesting over an unpaid pay award worth about £500m.",
+      "url": "https://www.yahoo.com/news/politics/articles/ministers-told-must-raise-550m-140104904.html",
+      "watchFor": "A second Burnham meeting, any move by the NIO to legislate for revenue-raising, or Nipsa strike dates for January.",
+      "why": "If Westminster uses its own powers to raise revenue in Northern Ireland over the heads of a sitting Executive, it would be a constitutional first that London outlets could not ignore."
+    },
+    {
+      "bigScore": 3,
+      "category": "Economy",
+      "country": "United Kingdom",
+      "date": "2026-12-04",
+      "firstFlagged": "2026-12-06",
+      "headline": "Retired teachers report missing pensions after Tata took over the two-million-member scheme",
+      "id": "teachers-pensions-tcs",
+      "lat": 51.5,
+      "lon": -0.13,
+      "momentum": [
+        {
+          "date": "2026-11-29",
+          "text": "Retired teachers say payments stopped after the 1 November handover to TCS"
+        },
+        {
+          "date": "2026-12-03",
+          "text": "Unions press the Education Secretary to intervene"
+        },
+        {
+          "date": "2026-12-04",
+          "text": "NASUWT demands urgent government action on the pension \"breakdown\""
+        }
+      ],
+      "nation": "UK-wide",
+      "obscurity": 3,
+      "place": "England and Wales",
+      "region": "Europe",
+      "signal": "high",
+      "source": "Schools Week",
+      "summary": "Tata Consultancy Services took over the Teachers' Pension Scheme from Capita on 1 November under a £233m contract meant to fix years of poor service. Some retired teachers say payments have stopped and accounts are locked, unions call it a significant service failure, and the NASUWT has told the government to take urgent action.",
+      "url": "https://schoolsweek.co.uk/pressure-mounts-on-powell-to-intervene-in-teachers-pensions-fiasco/",
+      "watchFor": "Whether the Education Secretary intervenes, and whether December pension payments arrive on time.",
+      "why": "If December payments go astray for retirees across England and Wales, a contract the Department for Education owns becomes a national political problem."
+    },
+    {
+      "bigScore": 2,
+      "category": "Society",
+      "country": "United Kingdom",
+      "date": "2026-12-08",
+      "firstFlagged": "2026-12-08",
+      "headline": "Prisons chief urges the Justice Secretary to step in at Strangeways, now Britain's most violent jail",
+      "id": "hmp-manchester-norris-letter",
+      "lat": 53.49,
+      "lon": -2.25,
+      "momentum": [
+        {
+          "date": "2026-12-08",
+          "text": "Chief inspector writes to Justice Secretary urging him to intervene"
+        }
+      ],
+      "nation": "England",
+      "obscurity": 3,
+      "place": "HMP Manchester (Strangeways)",
+      "region": "Europe",
+      "signal": "medium",
+      "source": "ITV News Granada",
+      "summary": "Chief Inspector of Prisons Charlie Taylor has written to Justice Secretary Alex Norris after a progress review found HMP Manchester running at about 65% of the officers it needs, with violence up 39% and incidents against staff up about 50% since January's inspection. Serious assault rates for staff and prisoners are the highest of any adult male prison, about 60% of prisoners have no regular purposeful activity, and inspectors found drones, drugs and rats.",
+      "url": "https://www.itv.com/news/granada/2026-12-08/justice-secretary-urged-to-intervene-at-uks-most-violent-prison",
+      "watchFor": "Whether Alex Norris responds publicly or announces new measures, and whether national outlets or MPs take up the review.",
+      "why": "A direct appeal from the chief inspector to a new Justice Secretary, more than two years after an urgent notification, puts pressure on ministers to explain why special measures have not worked."
+    },
+    {
+      "bigScore": 1,
+      "category": "Economy",
+      "country": "United Kingdom",
+      "date": "2026-12-05",
+      "firstFlagged": "2026-12-07",
+      "headline": "Islander plane maker Britten-Norman collapses again, axing 125 jobs on the Isle of Wight",
+      "id": "britten-norman-administration",
+      "lat": 50.68,
+      "lon": -1.07,
+      "momentum": [
+        {
+          "date": "2026-12-01",
+          "text": "PwC appointed; 125 of 150 jobs cut at Bembridge"
+        },
+        {
+          "date": "2026-12-02",
+          "text": "Aviation trade press and Falklands media report the collapse"
+        },
+        {
+          "date": "2026-12-05",
+          "text": "Orkney council and Loganair say inter-island Islander service unaffected for now"
+        }
+      ],
+      "nation": "England",
+      "obscurity": 4,
+      "place": "Bembridge, Isle of Wight",
+      "region": "Europe",
+      "signal": "medium",
+      "source": "AIN",
+      "summary": "PwC was appointed administrator on 1 December and laid off 125 of the 150 staff, keeping 25 for a wind-down while it looks to sell parts of the business. The firm, rescued from administration in 2024 and back building Islanders at Bembridge since 2023, blamed too few orders and rising energy and wage costs; Loganair, which flies two Islanders between the Orkney isles, says that service is unaffected.",
+      "url": "https://www.ainonline.com/aviation-news/aerospace/2026-12-01/britains-britten-norman-appoints-administrators",
+      "watchFor": "Whether PwC finds a buyer for the Islander line, and any statement from Isle of Wight MPs or ministers on aerospace jobs.",
+      "why": "If no buyer emerges, island air services from Orkney to the Falklands could lose the maker behind their aircraft, a jobs and support question that could reach ministers."
+    }
+  ],
+  "date": "2026-12-09",
+  "generatedAt": "2026-12-09T02:14:48Z",
+  "headlines": [
+    {
+      "category": "Conflict",
+      "country": "United Kingdom",
+      "coveredBy": [
+        "ITV News",
+        "PA Media",
+        "The Independent"
+      ],
+      "date": "2026-12-08",
+      "headline": "New IRA suspected over Didcot barracks letter bomb as a Portadown Army centre is evacuated",
+      "id": "didcot-barracks-package",
+      "lat": 51.61,
+      "lon": -1.24,
+      "missed": "The Didcot parcel was addressed to 11 Explosive Ordnance Disposal and Search Regiment, the Army's own bomb-disposal unit, with a warning that more devices might follow.",
+      "nation": "England",
+      "place": "Didcot, Oxfordshire",
+      "region": "Europe",
+      "source": "ITV News",
+      "summary": "The New IRA is suspected of sending the parcel that forced a cordon at Vauxhall Barracks in Didcot on Sunday, and two more suspicious items found there on Monday are being examined. On Tuesday homes were evacuated near an Army reserve centre in Portadown after a suspicious object arrived in the post, and two men, aged 42 and 58, were arrested over letter bombs sent to a police officer and a hotel in Derry.",
+      "url": "https://www.itv.com/news/utv/2026-12-08/new-ira-thought-to-be-behind-letter-bomb-at-english-barracks"
+    },
+    {
+      "category": "Politics",
+      "country": "United Kingdom",
+      "coveredBy": [
+        "BBC News",
+        "ITV News",
+        "The Guardian",
+        "The Times",
+        "PA Media"
+      ],
+      "date": "2026-12-08",
+      "headline": "Nandy confirms a household levy on bills is back on the table to replace the £180 BBC licence fee",
+      "id": "licence-fee-streaming-backlash",
+      "lat": 51.5,
+      "lon": -0.13,
+      "missed": "The government's green paper also floats switching off terrestrial TV from the mid-2030s, though three-quarters of adults want the BBC kept on aerials until at least 2044.",
+      "nation": "UK-wide",
+      "place": "Westminster",
+      "region": "Europe",
+      "source": "ITV News",
+      "summary": "Culture Secretary Lisa Nandy has confirmed a household levy is still being considered to replace the £180 licence fee, with only full commercialisation and direct funding from general taxation ruled out. A White Paper on the BBC's funding, governance and regulation from 2028 is due before Christmas, a year before the current charter expires.",
+      "url": "https://www.itv.com/news/2026-12-08/household-levy-to-fund-bbc-is-being-considered-lisa-nandy-confirms"
+    },
+    {
+      "category": "Conflict",
+      "country": "United Kingdom",
+      "coveredBy": [
+        "ITV News",
+        "BBC News",
+        "The Guardian"
+      ],
+      "date": "2026-12-07",
+      "headline": "Burnham tells Zelenskyy Britain will send a 'significant' new package of Storm Shadow missiles in January",
+      "id": "storm-shadow-ukraine-january",
+      "lat": 51.5,
+      "lon": -0.13,
+      "missed": "Britain had already handed Ukraine classified blueprints in August for the British-made parts of SCALP, the French twin of Storm Shadow.",
+      "nation": "UK-wide",
+      "place": "Downing Street, London",
+      "region": "Europe",
+      "source": "ITV News (AP)",
+      "summary": "Andy Burnham told Volodymyr Zelenskyy in Downing Street that a significant package of long-range cruise missiles, including more Storm Shadows, will be delivered next month, without saying how many. The pledge followed a warning from MI6 chief Blaise Metreweli that Russia is stepping up sabotage, espionage, cyber-attacks and AI-driven misinformation to deter Ukraine's European backers.",
+      "url": "https://www.itv.com/news/2026-12-07/britain-to-give-ukraine-more-long-range-missiles-burnham-tells-zelenskyy"
+    },
+    {
+      "category": "Technology",
+      "country": "United Kingdom",
+      "coveredBy": [
+        "BBC News",
+        "The Guardian",
+        "The Independent",
+        "Evening Standard"
+      ],
+      "date": "2026-12-07",
+      "headline": "Under-16s will be barred from YouTube, TikTok, Instagram and other social media from 26 May 2027",
+      "id": "social-media-ban-may-2027",
+      "lat": 51.5,
+      "lon": -0.13,
+      "missed": "An estimate made for Ofcom by CitizenCard suggests about 150,000 UK 16- and 17-year-olds have no passport or driving licence, so some old enough to stay could struggle to prove it.",
+      "nation": "UK-wide",
+      "place": "Westminster",
+      "region": "Europe",
+      "source": "AFP (via Arab News)",
+      "summary": "The government has set the start date for its under-16 ban, covering platforms built around other people's content and engagement features such as infinite scroll and visible likes, while messaging, gaming and audio streaming are exempt. Services must use highly effective age checks or face Ofcom fines of up to 10% of global turnover, and Ofcom will publish the final list of platforms on 7 May.",
+      "url": "https://www.arabnews.com/world/uk-social-media-ban-for-under-16s-set-for-may-2027-3015596"
+    },
+    {
+      "category": "Politics",
+      "country": "United Kingdom",
+      "coveredBy": [
+        "PA Media",
+        "ITV News"
+      ],
+      "date": "2026-12-07",
+      "headline": "MPs back Burnham's EU Partnership Bill by 397 to 116, clearing its first Commons hurdle",
+      "id": "eu-partnership-bill-vote",
+      "lat": 51.5,
+      "lon": -0.13,
+      "missed": "Labour's Liam Byrne, who chairs the business and trade committee, used the debate to press for a better steel deal, a reminder that the reset leaves one exposed industry still waiting.",
+      "nation": "UK-wide",
+      "place": "Westminster",
+      "region": "Europe",
+      "source": "PA Media",
+      "summary": "The Bill implementing November's UK-EU summit deals passed second reading by a majority of 281 on Monday night, after a Conservative motion to block it fell by 400 votes to 116. It would end most post-Brexit food and drink checks and link the two emissions trading systems; Kemi Badenoch called it a 'Trojan horse' and the Tories say they would repeal it.",
+      "url": "https://www.newburytoday.co.uk/national/mps-back-andy-burnham-s-new-eu-deal-as-it-passes-first-commons-hurdle-175246/"
+    },
+    {
+      "category": "Health",
+      "country": "United Kingdom",
+      "coveredBy": [
+        "ITV News",
+        "Evening Standard"
+      ],
+      "date": "2026-12-07",
+      "headline": "Hospitals in England told to end corridor care by December 2028, with league tables naming the worst",
+      "id": "corridor-care-2028-pledge",
+      "lat": 51.5,
+      "lon": -0.13,
+      "missed": "The Whittington, which Cooper singled out as under huge pressure, recorded 7% corridor care from August to October, below the 8% average for English acute trusts.",
+      "nation": "England",
+      "place": "Westminster",
+      "region": "Europe",
+      "source": "ITV News",
+      "summary": "Health Secretary Yvette Cooper has told hospital leaders to draw up plans by Christmas, aiming to clear A&E corridor care at about 40 trusts by March 2027 and 72 by March 2028, with public league tables ranking the worst. An average of 3,558 patients a day were treated in corridors in October, the highest since records began in May.",
+      "url": "https://www.itv.com/news/2026-12-07/yvette-cooper-defends-herself-against-nickname-and-pledges-to-end-corridor-care"
+    }
+  ],
+  "note": "Westminster tells Stormont to find £600m itself and ministers refuse, as the New IRA letter-bomb inquiry widens. The Margin finds a Bronze Age axe with no British twin and rope bridges for Anglesey's squirrels.",
+  "stories": [
+    {
+      "category": "History",
+      "country": "United Kingdom",
+      "date": "2026-12-08",
+      "headline": "A spade-shaped Bronze Age axe found at a Shropshire detecting rally has no known match in Britain",
+      "id": "hinstock-unparalleled-bronze-age-axe",
+      "lat": 52.84,
+      "lead": true,
+      "lon": -2.46,
+      "nation": "England",
+      "obscurity": 4,
+      "place": "Hinstock, Shropshire",
+      "region": "Europe",
+      "source": "HeritageDaily",
+      "summary": "Detectorist Paul Pritchard found the copper-alloy socketed axe head at a club rally near Hinstock in north Shropshire, and it was reported to the local Finds Liaison Officer. Dated to about 1140-950 BC, it has a square socket, a raised collar on all four sides and a broad, semicircular blade just 33.7mm wide that looks almost like a spade; the preliminary assessment says no exact parallel is known from the British record, with only a few similar axes from Ireland and the Continent.",
+      "url": "https://www.heritagedaily.com/2026/12/unique-3000-year-old-bronze-age-axe-head-found-in-shropshire/160301",
+      "why": "One odd tool hints that Late Bronze Age smiths in Shropshire were borrowing shapes from Ireland and mainland Europe."
+    },
+    {
+      "category": "Animals",
+      "country": "United Kingdom",
+      "date": "2026-12-04",
+      "headline": "Anglesey is weighing two rope bridges strung between telegraph poles so red squirrels can cross a road",
+      "id": "anglesey-red-squirrel-rope-bridges",
+      "lat": 53.35,
+      "lon": -4.24,
+      "nation": "Wales",
+      "obscurity": 4,
+      "place": "A5025 near Moelfre, Anglesey",
+      "region": "Europe",
+      "source": "Nation.Cymru (Local Democracy Reporting)",
+      "summary": "A full planning application to Anglesey County Council proposes two squirrel bridges, 25 metres apart, over the A5025 at Alltfor near Moelfre, between Brynrefail and Llanallgo. Each would be a net of synthetic hemp rope reinforced with UV-resistant zip ties, slung between new wooden telegraph poles high enough for traffic to pass beneath, with no trees or hedgerows felled.",
+      "url": "https://nation.cymru/news/plans-to-help-red-squirrels-cross-the-road-safely-revealed/",
+      "why": "A council planning committee formally weighing a crossing built only for squirrels shows how far road design now bends for wildlife."
+    },
+    {
+      "category": "Animals",
+      "country": "United Kingdom",
+      "date": "2026-12-03",
+      "headline": "A first full count finds just 255 wild goats on the Langholm hills, where up to 900 were estimated last year",
+      "id": "langholm-wild-goats-255",
+      "lat": 55.18,
+      "lon": -2.92,
+      "nation": "Scotland",
+      "obscurity": 4,
+      "place": "Uplands between Langholm and Newcastleton",
+      "region": "Europe",
+      "source": "ITV News Border",
+      "summary": "The Wild Goat Conservation Trust sent ten field ecologists along more than 100 miles of routes across 50,000 acres of upland and counted 255 goats. Tarras Valley Nature Reserve had estimated 800-900 in 2025, which led to significant culling; the trust says Britain now has about 4,000 wild goats in 45 herds, down from some 200 herds 150 years ago, but in law they are classed as non-native and invasive.",
+      "url": "https://www.itv.com/news/border/2026-12-03/rarer-and-rarer-wild-goat-population-under-threat",
+      "why": "Whether these goats are ancient residents or invasive pests is now a live argument, and the count suggests time to settle it is running short."
+    },
+    {
+      "category": "Mishaps",
+      "country": "United Kingdom",
+      "date": "2026-12-08",
+      "headline": "Christmas decorations from a cargo spill that wash up on Cornish beaches have now reached the Bahamas",
+      "id": "cornwall-festive-flotsam-bahamas",
+      "lat": 50.55,
+      "lon": -4.85,
+      "nation": "England",
+      "obscurity": 5,
+      "place": "North Cornwall coast",
+      "region": "Europe",
+      "source": "CornishStuff",
+      "summary": "Lego Lost At Sea, which tracks objects from a cargo spill, says festive lighting decorations from it have been picked up for years by beachcombers in the UK, Ireland, the Channel Islands, France and the Canary Islands, including a Father Christmas it found on a north Cornwall beach in March 2021. Last week Denise Mizell found a fragment on Abaco in the Bahamas, on the far side of the Atlantic.",
+      "url": "https://cornishstuff.com/environment/festive-flotsam-found-in-cornwall-has-now-turned-up-in-the-bahamas",
+      "why": "Plastic Santas lost overboard are quietly mapping the Atlantic's currents, and showing how long sea litter keeps travelling."
+    }
+  ],
+  "track": {
+    "avgLeadDays": null,
+    "flagged": 4,
+    "mainstream": 0,
+    "promoted": [],
+    "since": "2026-12-06"
+  }
+}
