@@ -1,0 +1,278 @@
+{
+  "bubbling": [
+    {
+      "bigScore": 3,
+      "category": "Technology",
+      "country": "Uganda",
+      "date": "2026-12-07",
+      "firstFlagged": "2026-12-08",
+      "headline": "Thousands of informal Wi-Fi hotspot sellers face a 12 December deadline to register and pay tax",
+      "id": "wifi-hotspot-amnesty",
+      "lat": 0.35,
+      "lon": 32.58,
+      "momentum": [
+        {
+          "date": "2026-10-01",
+          "text": "Hotspot operators petition the Speaker over arrests and equipment seizures"
+        },
+        {
+          "date": "2026-10-20",
+          "text": "Parliament takes up the operators' petition"
+        },
+        {
+          "date": "2026-12-07",
+          "text": "ICT committee: about 1,500 of ~4,000 operators agree to register; amnesty to 12 Dec"
+        }
+      ],
+      "nation": "Uganda-wide",
+      "obscurity": 3,
+      "place": "Uganda-wide",
+      "region": "Africa",
+      "signal": "medium",
+      "source": "The Observer",
+      "summary": "Parliament's ICT committee says only about 1,500 of an estimated 4,000 unlicensed public Wi-Fi hotspot operators have agreed to register with the Uganda Communications Commission and pay extra taxes; Kampala traders put the true number nearer 40,000. A further 30-day amnesty runs to 12 December, after operators petitioned the Speaker over arrests and equipment seizures.",
+      "url": "https://observer.ug/technology/over-1500-public-wi-fi-hotspot-operators-agree-to-pay-extra-taxes",
+      "watchFor": "Arrests or equipment seizures after 12 December, or the UCC and URA report to Parliament on the UGX 148bn figure due within 60 days.",
+      "why": "Cheap hotspot Wi-Fi is how many low-income Ugandans get online, so enforcement after the amnesty could cut access in neighbourhoods nationwide and test a disputed UGX 148 billion lost-tax claim."
+    },
+    {
+      "bigScore": 3,
+      "category": "Economy",
+      "country": "Uganda",
+      "date": "2026-12-05",
+      "firstFlagged": "2026-12-08",
+      "headline": "Cane growers in Buganda and Busoga halt deliveries to mills, demanding UGX 170,000 a tonne",
+      "id": "sugarcane-supply-halt",
+      "lat": 0.6,
+      "lon": 33.47,
+      "momentum": [
+        {
+          "date": "2026-12-01",
+          "text": "Greater Mukono outgrowers suspend cane deliveries for two weeks"
+        },
+        {
+          "date": "2026-12-01",
+          "text": "Minister of State Diana Mutasingwa pledges talks and a Cabinet briefing"
+        },
+        {
+          "date": "2026-12-05",
+          "text": "Buganda and Busoga growers vow to continue and appeal to Museveni"
+        }
+      ],
+      "nation": "Eastern",
+      "obscurity": 3,
+      "place": "Busoga and Buganda cane belt",
+      "region": "Africa",
+      "signal": "medium",
+      "source": "Uganda Broadcasting Corporation",
+      "summary": "The Greater Mukono Sugarcane Outgrowers Co-operative announced a two-week suspension of cane deliveries on 1 December, demanding UGX 170,000 a tonne against the current UGX 140,000 and blaming soaring diesel costs. On 5 December growers' chairman Julius Katerevu said the action would continue until millers and government respond, and appealed to President Museveni to intervene.",
+      "url": "https://ubc.go.ug/2026/12/05/sugarcane-growers-vow-to-continue-protest-over-low-prices",
+      "watchFor": "The suspension being extended past mid-December, a Cabinet decision on cane pricing, or mills reporting supply shortfalls.",
+      "why": "A prolonged supply halt across two sugar regions could hit mill output and sugar prices at a time of rising inflation, and a minister has already promised to take the dispute to Cabinet."
+    },
+    {
+      "bigScore": 2,
+      "category": "Environment",
+      "country": "Uganda",
+      "date": "2026-12-06",
+      "firstFlagged": "2026-12-08",
+      "headline": "NEMA demolishes more than 30 lakeshore homes at Lake Kachera, and four districts plan to follow",
+      "id": "lake-kachera-evictions",
+      "lat": -0.62,
+      "lon": 31.08,
+      "momentum": [
+        {
+          "date": "2026-12-06",
+          "text": "NEMA demolishes 30+ houses in Nyakashashara Sub-county, Kiruhura"
+        },
+        {
+          "date": "2026-12-06",
+          "text": "Officers from four lakeshore districts agree to remove all encroachers"
+        }
+      ],
+      "nation": "Western",
+      "obscurity": 4,
+      "place": "Nyakashashara, Kiruhura",
+      "region": "Africa",
+      "signal": "low",
+      "source": "Nile Post",
+      "summary": "A police-backed NEMA operation in Nyakashashara Sub-county, Kiruhura, demolished more than 30 houses and destroyed crops including coffee, bananas and tomatoes inside the 100-metre buffer zone around Lake Kachera. Officials say officers from Kiruhura, Rakai, Isingiro and Lyantonde have agreed to remove all encroachers, while residents asked for time to harvest first.",
+      "url": "https://nilepost.co.ug/news/393036/nema-demolishes-over-30-houses-in-lake-kachera-protection-drive",
+      "watchFor": "Demolitions on the Rakai, Isingiro or Lyantonde shores, or MPs or the environment ministry intervening.",
+      "why": "If clearances spread along all four districts' shores, the clash between protecting the lake and farmers' food security could draw in MPs and national ministries."
+    },
+    {
+      "bigScore": 2,
+      "category": "Economy",
+      "country": "Uganda",
+      "date": "2026-12-07",
+      "firstFlagged": "2026-12-08",
+      "headline": "Report warns Kitgum's graphite project risks repeating the oil sector's land and compensation failures",
+      "id": "kitgum-graphite-report",
+      "lat": 3.4,
+      "lon": 33.2,
+      "momentum": [
+        {
+          "date": "2026-12-07",
+          "text": "EGI, AFIEGO and Fem Earth publish a case study on Orom-Cross graphite"
+        }
+      ],
+      "nation": "Northern",
+      "obscurity": 4,
+      "place": "Orom, Kitgum",
+      "region": "Africa",
+      "signal": "low",
+      "source": "The Observer",
+      "summary": "A study by EGI, AFIEGO and Fem Earth of Blencowe Resources' Orom-Cross graphite project says some women were paid UGX 400,000 to 650,000 an acre in 2019, and that women hold none of the 60 trustee seats on the local communal land association. Residents reported five water sources shrinking or drying up; the London-listed company has yet to secure most of the roughly US$170 million needed to build the mine.",
+      "url": "https://observer.ug/news/ugandas-graphite-boom-could-repeat-oil-sector-injustices-new-report-warns",
+      "watchFor": "A response from Blencowe or the energy ministry, construction finance being secured, or new community complaints over compensation or water.",
+      "why": "Graphite is a battery mineral drawing international finance, including a US$5 million US DFC grant, so disputes over land, pay-outs or water could make a northern mine a national test of critical-minerals governance."
+    },
+    {
+      "bigScore": 2,
+      "category": "Economy",
+      "country": "Uganda",
+      "date": "2026-12-08",
+      "firstFlagged": "2026-12-09",
+      "headline": "Airtel's Quick Loan has been down for days, locking out even borrowers who repaid",
+      "id": "airtel-quick-loan-outage",
+      "lat": 0.35,
+      "lon": 32.58,
+      "momentum": [
+        {
+          "date": "2026-12-07",
+          "text": "Airtel acknowledges a Quick Loan 'service disruption' on social media"
+        },
+        {
+          "date": "2026-12-08",
+          "text": "Airtel PR blames a system upgrade and reconciliation; no restoration date"
+        }
+      ],
+      "nation": "Uganda-wide",
+      "obscurity": 3,
+      "place": "Uganda-wide",
+      "region": "Africa",
+      "signal": "medium",
+      "source": "Nile Post",
+      "summary": "Airtel Money's Quick Loan, underwritten by Housing Finance Bank, has been unavailable for several days, with customers who say they cleared loans of UGX 230,000 to UGX 800,000 getting the error \"Payer is not allowed to send payments\". Airtel acknowledged a service disruption on Monday and told Red Pepper the service was switched off for a system upgrade and reconciliation that has taken longer than expected.",
+      "url": "https://nilepost.co.ug/businesses/393406/we-promise-to-behave-ugandans-plead-online-as-airtels-quick-loan-goes-silent",
+      "watchFor": "The service staying off past this week, a cause or restoration date from Airtel, or Bank of Uganda, UCC or MPs commenting.",
+      "why": "Mobile-money credit is now a daily lifeline for millions, and the Prime Minister raised concerns about mobile-money borrowing in Parliament in November, so a lengthy outage could draw in MPs or regulators."
+    }
+  ],
+  "date": "2026-12-09",
+  "generatedAt": "2026-12-09T05:28:00Z",
+  "headlines": [
+    {
+      "category": "Society",
+      "country": "Uganda",
+      "coveredBy": [
+        "The Observer",
+        "New Vision",
+        "Nile Post",
+        "NTV Uganda"
+      ],
+      "date": "2026-12-08",
+      "headline": "Three men convicted of murdering prosecutor Joan Kagezi, 11 years after she was shot in Kiwatule",
+      "id": "kagezi-murder-convictions",
+      "lat": 0.31,
+      "lon": 32.58,
+      "missed": "The court heard the killers were promised US$200,000 but paid only about UGX 2 million, and New Vision notes two former police officers, Nixon Agasirwe and Abdul Noor Ssemujju, were charged in Nakawa in May 2025 in connection with the killing.",
+      "nation": "Central",
+      "place": "Kampala",
+      "region": "Africa",
+      "source": "The Observer",
+      "summary": "A four-judge High Court panel on Tuesday convicted gunman John Kibuuka, motorcycle rider John Masajjage and backup-team member Abdallah Nasur Mugonole of murdering Assistant DPP Joan Kagezi in March 2015. Prosecutors have asked for the death penalty, and sentencing is expected today.",
+      "url": "https://observer.ug/news/three-convicted-over-joan-kagezi-murder/"
+    },
+    {
+      "category": "Society",
+      "country": "Uganda",
+      "coveredBy": [
+        "Nile Post",
+        "Daily Monitor",
+        "NTV Uganda",
+        "ChimpReports",
+        "New Vision"
+      ],
+      "date": "2026-12-08",
+      "headline": "Chameleone buried in Mityana as a stampede disrupts the service and police arrest 12",
+      "id": "chameleone-laid-to-rest",
+      "lat": 0.5,
+      "lon": 31.98,
+      "nation": "Central",
+      "place": "Busaato, Kalangaalo, Mityana",
+      "region": "Africa",
+      "source": "Nile Post",
+      "summary": "Jose Chameleone was buried on Tuesday at his family's ancestral home in Busaato village, Kalangaalo Sub-county, after a state-backed farewell. A stampede near the end of the church service disrupted proceedings; police arrested 12 people, including nine screened over drugs, nuisance and phone snatching, and reported no deaths or injuries.",
+      "url": "https://nilepost.co.ug/crime/393515/police-arrest-12-as-chameleone-burial-turns-chaotic"
+    },
+    {
+      "category": "Economy",
+      "country": "Uganda",
+      "coveredBy": [
+        "Nile Post",
+        "ChimpReports"
+      ],
+      "date": "2026-12-08",
+      "headline": "Museveni orders a house-to-house wealth drive in Teso and a parish-by-parish PDM audit",
+      "id": "museveni-teso-house-to-house",
+      "lat": 1.89,
+      "lon": 33.97,
+      "missed": "The same visit announced a Uganda–Algeria partnership to rebuild Katakwi District General Hospital, adding two new two-storey blocks with emergency care, theatres and intensive-care facilities.",
+      "nation": "Eastern",
+      "place": "Katakwi",
+      "region": "Africa",
+      "source": "Nile Post",
+      "summary": "Speaking at Vice President Jessica Alupo's thanksgiving in Katakwi, President Museveni told Teso leaders to list which households have and have not benefited from the Parish Development Model, saying each parish has received about UGX 400 million over four years. He urged farmers to move from cotton to fruit on small plots and warned against land grabbing around a proposed Teso industrial park.",
+      "url": "https://nilepost.co.ug/news/393758/museveni-orders-house-to-house-wealth-creation-campaigns-in-teso"
+    },
+    {
+      "category": "Society",
+      "country": "Uganda",
+      "coveredBy": [
+        "Nile Post",
+        "New Vision"
+      ],
+      "date": "2026-12-08",
+      "headline": "Army returns 34 Karamoja women and children stranded in Ngora after a search for work",
+      "id": "updf-ngora-karamoja-rescue",
+      "lat": 1.46,
+      "lon": 33.77,
+      "nation": "Eastern",
+      "place": "Ngora and Kotido",
+      "region": "Africa",
+      "source": "Nile Post",
+      "summary": "The UPDF has taken 18 women and 16 children from Karamoja, who had travelled to Ngora District looking for work and ended up stranded, back home to Panyangara Sub-county in Kotido. The rescue followed an alert from the Kotido District Woman MP, and the army provided food, medical care and transport.",
+      "url": "https://nilepost.co.ug/news/393431/updf-rescues-34-women-children-stranded-in-ngora"
+    }
+  ],
+  "note": "The Kagezi verdict leads: three men convicted eleven years on, with sentencing due today. A thin day for verifiable local finds, so the Margin carries a single story rather than padding. A mobile-loan outage joins the watchlist.",
+  "stories": [
+    {
+      "category": "Mishaps",
+      "country": "Uganda",
+      "date": "2026-12-08",
+      "headline": "Minister opens a UGX 6bn power line with a warning not to fry chips and chapati in transformer oil",
+      "id": "transformer-oil-chapati-warning",
+      "lat": 0.42,
+      "lead": true,
+      "lon": 32.04,
+      "nation": "Central",
+      "obscurity": 3,
+      "place": "Mityana",
+      "region": "Africa",
+      "source": "NTV Uganda",
+      "summary": "Energy Minister Monica Musenero used the unveiling of the upgraded 55 km Mutundwe–Mityana feeder to warn against cooking with transformer oil, singling out chips and chapati as a health risk. The UGX 6 billion upgrade is meant to steady voltage for homes, businesses, hospitals and water works across Mityana, Kassanda, Butambala and parts of Kiboga and Mpigi.",
+      "url": "https://ntv.co.ug/news/hundreds-attend-jose-chameleone-colourful-yet-chaotic-burial-2",
+      "why": "That a minister felt the need to raise it at a ribbon-cutting suggests an old street-food hazard has not gone away."
+    }
+  ],
+  "track": {
+    "avgLeadDays": null,
+    "flagged": 5,
+    "mainstream": 0,
+    "promoted": [],
+    "since": "2026-12-08"
+  }
+}
