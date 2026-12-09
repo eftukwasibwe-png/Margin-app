@@ -449,7 +449,7 @@
       }
     ]
   },
-  "generatedAt": "2026-12-09T10:14:12Z",
+  "generatedAt": "2026-12-09T14:09:34Z",
   "headlines": [
     {
       "category": "Conflict",
@@ -473,6 +473,25 @@
     },
     {
       "category": "Politics",
+      "country": "United States",
+      "coveredBy": [
+        "Al Jazeera",
+        "CNN",
+        "Reuters"
+      ],
+      "date": "2026-12-08",
+      "headline": "Trump threatens to pull troops abroad and halt Ukraine aid as a US shutdown looms on Friday",
+      "id": "us-shutdown-troops-ukraine-aid",
+      "lat": 38.9,
+      "lon": -77.04,
+      "place": "Washington, DC",
+      "region": "Americas",
+      "source": "Al Jazeera",
+      "summary": "Congress must pass a spending deal by midnight on Friday 11 December, and Trump says troops would be moved out of Asia, Europe and Africa and foreign aid including Ukraine's halted if the government shuts down; a draft Pentagon memo would withdraw US troops from Europe and suspend all military support to Kyiv. Funding for the Iran war is the main sticking point, with progressive Democrats seeking to cut it off and House Republicans weighing a smaller bill than the Senate's package.",
+      "url": "https://www.aljazeera.com/news/2026/12/7/trump-threatens-ukraine-aid-military-shift-over-budget-row-with-democrats"
+    },
+    {
+      "category": "Politics",
       "country": "Germany",
       "coveredBy": [
         "Reuters",
@@ -488,24 +507,6 @@
       "source": "Reuters",
       "summary": "Ulrich Siegmund, 36, was elected premier by Saxony-Anhalt's parliament in Magdeburg on Tuesday in a secret ballot, with five members of other parties backing him, after the AfD won 43.8% in September's state election. It is the first time a far-right party has governed a German state since the Nazi era; Chancellor Friedrich Merz called it a turning point, and the state's security agency has described the regional AfD as the greatest threat to democracy there.",
       "url": "https://www.timesofisrael.com/germanys-far-right-afd-seeks-to-install-its-first-state-premier-cementing-rise/amp/"
-    },
-    {
-      "category": "Politics",
-      "country": "United States",
-      "coveredBy": [
-        "Al Jazeera",
-        "CNN"
-      ],
-      "date": "2026-12-08",
-      "headline": "Trump threatens to pull troops abroad and halt Ukraine aid as a US shutdown looms on Friday",
-      "id": "us-shutdown-troops-ukraine-aid",
-      "lat": 38.9,
-      "lon": -77.04,
-      "place": "Washington, DC",
-      "region": "Americas",
-      "source": "Al Jazeera",
-      "summary": "Congress must pass a spending deal by midnight on Friday 11 December, and Trump says troops would be moved out of Asia, Europe and Africa and foreign aid including Ukraine's halted if the government shuts down; a draft Pentagon memo would withdraw US troops from Europe and suspend all military support to Kyiv. Funding for the Iran war is the main sticking point, with progressive Democrats seeking to cut it off and House Republicans weighing a smaller bill than the Senate's package.",
-      "url": "https://www.aljazeera.com/news/2026/12/7/trump-threatens-ukraine-aid-military-shift-over-budget-row-with-democrats"
     },
     {
       "category": "Conflict",
@@ -525,6 +526,25 @@
       "source": "AFP",
       "summary": "Afghanistan's defence ministry said its forces hit Pakistani intelligence and military installations in Balochistan late on Tuesday, claiming 24 officers were killed or wounded, while Pakistan had not commented. Kabul says Pakistan's raid on Nimroz the night before killed three soldiers; Islamabad launched it after a separatist attack on the Canadian-run Reko Diq mine killed eight people.",
       "url": "https://sg.news.yahoo.com/afghanistan-launches-strikes-pakistan-225129701.html"
+    },
+    {
+      "category": "Politics",
+      "country": "Lebanon",
+      "coveredBy": [
+        "AFP",
+        "Al Jazeera"
+      ],
+      "date": "2026-12-09",
+      "headline": "Hezbollah supporters block Beirut roads after Lebanon sends an explosives case to its top court",
+      "id": "lebanon-hezbollah-road-blocks",
+      "lat": 33.89,
+      "lon": 35.5,
+      "missed": "The American University of Beirut postponed final exams set for Wednesday as the blockades spread across the west of the city.",
+      "place": "Beirut",
+      "region": "Middle East",
+      "source": "AFP",
+      "summary": "Protesters burned tyres and blocked the airport road, Hamra, Raouche and other routes in Beirut on Wednesday, and security forces fired tear gas near the Grand Serail, after the cabinet referred the case of a seized Hezbollah explosives shipment to the Judicial Council. More than 115 security personnel have been hurt since the unrest began, 32 detained protesters face proceedings, and Hezbollah leader Naim Qassem says the protests will continue indefinitely.",
+      "url": "https://www.arabnews.pk/middle-east/hezbollah-supporters-block-roads-across-beirut-as-lebanon-president-vows-to-press-explosives-case-3009414"
     },
     {
       "category": "Conflict",
@@ -585,7 +605,7 @@
       "url": "https://www.aljazeera.com/news/2026/12/8/nasa-reveals-breathtaking-first-images-from-roman-space-telescope"
     }
   ],
-  "note": "A quiet morning on the edges: today's Margin still runs from Danube iron to a Finnish font that AI can't read, while the Pacific watchlist waits on Fiji's power cuts from 14 December and the Marianas seabed sale on the 16th.",
+  "note": "This afternoon the Margin reaches Africa and Oceania: red-striped turbine blades that spare Western Cape raptors, a Sydney macadamia carrying Brisbane's lost genes and a gingerbread village that needed zoning. The Pacific watchlist still waits on 14 and 16 December.",
   "stories": [
     {
       "category": "History",
@@ -715,6 +735,54 @@
       "summary": "Paul Pritchard found the copper-alloy socketed axe at a local detecting club's rally and reported it to the Finds Liaison Officer; it has a square socket, a raised collar on all four sides, a loop and a broad 33.7 mm semicircular blade that gives it a spade-like look. It is provisionally dated to the Wilburton phase of the Late Bronze Age, about 1140-950 BC, with parallels only in Ireland and continental Europe.",
       "url": "https://www.heritagedaily.com/2026/12/unique-3000-year-old-bronze-age-axe-head-found-in-shropshire/160301",
       "why": "A one-off tool shape in the Welsh Marches hints at Late Bronze Age smiths borrowing designs from across the Irish Sea and the Channel."
+    },
+    {
+      "category": "Science",
+      "country": "Australia",
+      "date": "2026-12-07",
+      "headline": "A macadamia planted near Sydney around 1840 may be the oldest cultivated, and carries lost Brisbane genes",
+      "id": "camden-park-macadamia",
+      "lat": -34.09,
+      "lon": 150.72,
+      "obscurity": 4,
+      "place": "Camden Park Estate, New South Wales",
+      "region": "Oceania",
+      "source": "ABC Rural",
+      "summary": "At Camden Park Estate, 69 km south-west of Sydney, a multi-trunked macadamia 17 metres high and 15 metres wide still bears nuts; it stands in a garden bed dating to 1840, which would make it about 180 years old, though no document yet proves it. Leaf samples sent to Wild Macadamia Conservation showed about 78% of its genetic traits match trees that once grew wild south of the Brisbane River, where only two small populations survive. The oldest documented cultivated macadamia, in Brisbane's botanic gardens, dates from 1858.",
+      "url": "https://www.abc.net.au/news/rural/2026-12-07/lost-brisbane-macadamias-wild-conservation-camden-park/107458590",
+      "why": "An old garden tree may turn out to be a living seed bank for wild macadamias that development has all but erased, from the species that went on to found a global nut industry."
+    },
+    {
+      "category": "Animals",
+      "country": "South Africa",
+      "date": "2026-12-08",
+      "headline": "Two red bands painted on one blade of four Western Cape wind turbines cut bird deaths by about 83%",
+      "id": "umoya-red-stripe-turbines",
+      "lat": -33.07,
+      "lon": 18.33,
+      "obscurity": 4,
+      "place": "Umoya wind farm, near Hopefield",
+      "region": "Africa",
+      "source": "GroundUp",
+      "summary": "At the Umoya Energy wind farm near Hopefield, workers hand-painted two broad red bands across one of the three white blades on four of its deadliest turbines in early 2023, using about 24 kg of paint per blade at a cost of R2.4 million. Comparing 24 months before with 32 months after, a study in Scientific Reports estimates bird deaths fell by about 83% and raptor deaths by about 87%, though the authors stress the numbers are small. About 20 South African wind farms now have patterned blades.",
+      "url": "https://groundup.org.za/article/red-stripes-on-wind-turbine-blades-cut-bird-deaths-sa-study-finds/",
+      "why": "If it holds up, a few kilograms of paint could make wind power far safer for raptors such as the endangered Black Harrier; a Dutch trial that found no effect is the caveat."
+    },
+    {
+      "category": "People",
+      "country": "Australia",
+      "date": "2026-12-07",
+      "headline": "A Wheatbelt town of 700 beat New York's gingerbread village record by turning surplus houses into shops",
+      "id": "pingelly-gingerbread-village",
+      "lat": -32.53,
+      "lon": 117.08,
+      "obscurity": 4,
+      "place": "Pingelly, Western Australia",
+      "region": "Oceania",
+      "source": "ABC News (ABC Great Southern)",
+      "summary": "Volunteers in Pingelly, about 150 km south of Perth, spent two months baking and icing more than 8,000 gingerbread sheets to build a 1,280-building village, beating the 1,251 that gingerbread artist Jon Lovitch set in New York in 2017. Guinness rules cap homes at 90% of the buildings, so with too many houses the volunteers converted some into shops and cafés, finishing in 40°C heat. The adjudicator said he had never seen a record this tight.",
+      "url": "https://www.abc.net.au/news/2026-12-07/pingelly-sets-world-record-for-largest-gingerbread-village/107466796",
+      "why": "Even a Christmas confection has zoning rules, and a farming town of a few hundred people out-baked a professional who had broken the record four times."
     }
   ],
   "track": {
