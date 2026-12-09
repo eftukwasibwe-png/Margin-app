@@ -634,7 +634,7 @@
       }
     ]
   },
-  "generatedAt": "2026-12-09T18:41:13Z",
+  "generatedAt": "2026-12-09T22:10:26Z",
   "headlines": [
     {
       "category": "Politics",
@@ -656,6 +656,24 @@
       "source": "Al Jazeera",
       "summary": "Speaker Matan Kahana has called the vote for 14:00 on Thursday, four days before a Monday deadline, and Gadi Eisenkot needs 61 of 120 seats while his own bloc holds 47, so he is relying on Arab-led parties and possibly United Torah Judaism. On Wednesday the new majority voted 65-44 to repeal a 2025 judicial overhaul law, as caretaker prime minister Benjamin Netanyahu urged right-wing supporters to protest outside the Knesset.",
       "url": "https://www.aljazeera.com/news/2026/12/9/israels-knesset-to-hold-confidence-vote-on-new-eisenkot-government"
+    },
+    {
+      "category": "Economy",
+      "country": "United States",
+      "coveredBy": [
+        "Reuters",
+        "Bloomberg"
+      ],
+      "date": "2026-12-09",
+      "headline": "US Federal Reserve raises rates by a quarter point to 4.00-4.25% and signals more hikes in 2027",
+      "id": "fed-hike-december-2026",
+      "lat": 38.89,
+      "lon": -77.05,
+      "place": "Washington, DC",
+      "region": "Americas",
+      "source": "Reuters",
+      "summary": "The Fed's policymakers voted 12-0 for the year's second rise, despite Donald Trump urging cuts, with projections pointing to at least another half-point of increases next year as core PCE inflation reached 3.3% in October. Rising oil and gas prices tied to the Iran war, tariffs and strong growth have pushed inflation further above the 2% target; US stocks dipped about 0.5% and the dollar firmed as chair Kevin Warsh spoke.",
+      "url": "https://finance.yahoo.com/economy/policy/articles/instant-view-fed-unanimously-raises-191427709.html"
     },
     {
       "category": "Conflict",
@@ -686,15 +704,15 @@
         "Al Jazeera"
       ],
       "date": "2026-12-09",
-      "headline": "US House votes on a stopgap to 19 March as Iran war funding stalls Senate talks before Friday's deadline",
+      "headline": "US House passes a stopgap to 19 March by 344-74, but Iran war funding splits the Senate before Friday",
       "id": "us-shutdown-troops-ukraine-aid",
       "lat": 38.89,
       "lon": -77.01,
       "place": "Washington, DC",
       "region": "Americas",
-      "source": "Reuters",
-      "summary": "The House was due to vote on Wednesday on a bill keeping the government funded largely at current levels until 19 March 2027, with extra money for navy shipbuilding and military cyber and AI work, before funding runs out at midnight on Friday. The Senate has its own version with $12.5bn for the FAA after last month's national ground stop, but talks have snagged on Democratic demands to limit Iran war funding, and a shutdown would be the fourth since Trump returned to office.",
-      "url": "https://www.yahoo.com/news/politics/articles/us-house-tees-vote-avert-111048416.html"
+      "source": "Al Jazeera",
+      "summary": "The House voted 344-74 on Wednesday to keep most of the government funded until 19 March 2027, with funding due to run out at midnight on Friday. In the Senate, Democrats led by Tammy Duckworth want to bar money for offensive operations against Iran, including the naval blockade, without congressional approval, while Republicans are pushing larger bills on defence and farming.",
+      "url": "https://www.aljazeera.com/news/2026/12/9/us-house-passes-stopgap-funding-bill-as-government-shutdown-looms"
     },
     {
       "category": "Conflict",
@@ -711,7 +729,7 @@
       "place": "Moscow",
       "region": "Europe",
       "source": "Al Jazeera",
-      "summary": "In a televised meeting, Putin told army chief Valery Gerasimov that Russia would eventually seize the whole of Zaporizhzhia region and that taking the rest of Donetsk, where Ukraine holds about 8%, is a priority; Gerasimov said Russian forces gain about 1,000 sq km a month. Ukrainian, US and European officials were due to meet on Wednesday on ending the war, without Russia, while Russian strikes injured seven people in Zaporizhzhia.",
+      "summary": "In a televised meeting, Putin told army chief Valery Gerasimov that Russia would eventually seize all of Zaporizhzhia region and that taking the rest of Donetsk, where Ukraine holds about 8%, is a priority. Ukrainian, US and European officials held their weekly virtual meeting without Russia on Wednesday and, according to Kyiv's negotiator Rustem Umerov, agreed positions on the next stage of talks, while a Ukrainian strike on Taganrog left people dead and injured.",
       "url": "https://www.aljazeera.com/news/2026/12/9/putin-says-russia-will-take-all-of-zaporizhzhia-donetsk-regions"
     },
     {
@@ -732,25 +750,6 @@
       "source": "AFP",
       "summary": "Afghanistan's defence ministry said its forces hit Pakistani intelligence and military installations in Balochistan late on Tuesday, claiming 24 officers were killed or wounded, while Pakistan had not commented. Kabul says Pakistan's raid on Nimroz the night before killed three soldiers; Islamabad launched it after a separatist attack on the Canadian-run Reko Diq mine killed eight people.",
       "url": "https://sg.news.yahoo.com/afghanistan-launches-strikes-pakistan-225129701.html"
-    },
-    {
-      "category": "Politics",
-      "country": "Lebanon",
-      "coveredBy": [
-        "AFP",
-        "Al Jazeera"
-      ],
-      "date": "2026-12-09",
-      "headline": "Hezbollah supporters block Beirut roads after Lebanon sends an explosives case to its top court",
-      "id": "lebanon-hezbollah-road-blocks",
-      "lat": 33.89,
-      "lon": 35.5,
-      "missed": "The American University of Beirut postponed final exams set for Wednesday as the blockades spread across the west of the city.",
-      "place": "Beirut",
-      "region": "Middle East",
-      "source": "AFP",
-      "summary": "Protesters burned tyres and blocked the airport road, Hamra, Raouche and other routes in Beirut on Wednesday, and security forces fired tear gas near the Grand Serail, after the cabinet referred the case of a seized Hezbollah explosives shipment to the Judicial Council. More than 115 security personnel have been hurt since the unrest began, 32 detained protesters face proceedings, and Hezbollah leader Naim Qassem says the protests will continue indefinitely.",
-      "url": "https://www.arabnews.pk/middle-east/hezbollah-supporters-block-roads-across-beirut-as-lebanon-president-vows-to-press-explosives-case-3009414"
     },
     {
       "category": "Conflict",
