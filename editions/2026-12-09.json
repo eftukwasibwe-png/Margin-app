@@ -154,7 +154,7 @@
       "bigScore": 2,
       "category": "Environment",
       "country": "Chile",
-      "date": "2026-12-04",
+      "date": "2026-12-06",
       "firstFlagged": "2026-12-07",
       "headline": "Rare-earth exploration claims now cover 132,600 hectares of south-central Chile as firms plan a 2027 plant",
       "id": "chile-rare-earth-claims",
@@ -164,16 +164,20 @@
         {
           "date": "2026-12-04",
           "text": "Mongabay: 422 active rare-earth claims cover 132,600 ha across four regions"
+        },
+        {
+          "date": "2026-12-06",
+          "text": "Ministers uphold Penco mine permit; mayor pledges support for court appeals"
         }
       ],
       "obscurity": 4,
       "place": "Cobquecura, Ñuble",
       "region": "Americas",
       "signal": "medium",
-      "source": "Mongabay",
-      "summary": "Mongabay counts 422 active rare-earth exploration applications across Maule, Ñuble, Biobío and La Araucanía, covering about 132,600 hectares; 70% of the 3,174 filed since 2013 came after 2020. A mine at Penco was approved in June but is tied up in court, NeoRe has applied to exploit 600 hectares near Cobquecura, and the companies aim to start an extraction plant in the first half of 2027.",
-      "url": "https://news.mongabay.com/2026/12/chile-rare-earth-mining-area-larger-than-mexico-city/",
-      "watchFor": "Court rulings on the approved Penco mine and the decision on NeoRe's Cobquecura exploitation concessions.",
+      "source": "Duplos",
+      "summary": "Mongabay counts 422 active rare-earth exploration applications across Maule, Ñuble, Biobío and La Araucanía, covering about 132,600 hectares, and NeoRe has applied to exploit 600 hectares near Cobquecura. On 30 November a committee of ministers rejected appeals against Aclara's approved mine at Penco and upheld its environmental permit; Penco's mayor says the council will back groups taking the case to the environmental court in Valdivia.",
+      "url": "https://duplos.cl/actualidad/tierras-raras-penco-aclara-proyecto-minero-alcalde-rodrigo-vera/291159/2026/12/06/",
+      "watchFor": "Appeals to the environmental court in Valdivia against the Penco mine, and the decision on NeoRe's Cobquecura concessions.",
       "why": "Chile signed a critical-minerals declaration with the US in March, so these clay deposits could become a test case for building non-Chinese rare-earth supply; with local opposition and court fights already under way, it could turn into a national political and environmental battle."
     }
   ],
@@ -205,13 +209,12 @@
     "basedOn": {
       "ke": "2026-12-09T05:56:59Z",
       "ug": "2026-12-09T05:28:00Z",
-      "uk": "2026-12-09T14:20:00Z",
-      "world": "2026-12-09T14:09:34Z",
+      "uk": "2026-12-09T20:05:07Z",
+      "world": "2026-12-09T18:41:13Z",
       "za": "2026-12-09T06:28:31Z"
     },
-    "generatedAt": "2026-12-09T14:28:45Z",
+    "generatedAt": "2026-12-09T20:28:03Z",
     "quiet": [
-      "ug-bonds",
       "commute"
     ],
     "v": 2,
@@ -230,7 +233,7 @@
         "my-weekly-shop": {
           "cost": 2,
           "favour": 2,
-          "watch": 0
+          "watch": 1
         },
         "phone": {
           "cost": 0,
@@ -240,18 +243,67 @@
         "ug-bonds": {
           "cost": 0,
           "favour": 0,
-          "watch": 3
+          "watch": 4
         },
         "work": {
           "cost": 0,
           "favour": 0,
-          "watch": 8
+          "watch": 9
         }
       },
       "days": 3,
-      "line": "Over three days Work took the most routes, all things to watch; the weekly shop saw two small likely costs and two small favours."
+      "line": "Over three days Work took the most routes, all to watch; the weekly shop saw two likely costs, two favours and one to watch, and Uganda bonds four to watch."
     },
     "you": [
+      {
+        "anchor": "my-weekly-shop",
+        "category": "Places",
+        "ed": "world",
+        "headline": "It is December, and 14 spots in Brabant still ban pumping water from ditches because of the summer drought",
+        "id": "brabant-december-pumping-ban",
+        "impact": {
+          "dir": "cost",
+          "horizon": "months",
+          "size": "small",
+          "sure": 2,
+          "tag": "Veg",
+          "text": "Onions and potatoes in UK shops could cost slightly more this winter",
+          "when": "this winter"
+        },
+        "place": "Central and West Brabant",
+        "route": [
+          {
+            "node": "The story: Brabant's drought pumping bans",
+            "source": "Omroep Brabant",
+            "str": "s",
+            "type": "CLIMATE",
+            "url": "https://www.omroepbrabant.nl/nieuws/6037723/winter-staat-voor-de-deur-maar-in-brabant-mag-je-nog-geen-water-oppompen",
+            "verb": "cut yields of",
+            "why": "Brabant has barred pumping from ditches since April; 14 spots still are, later in the year than ever before."
+          },
+          {
+            "node": "Dutch potato and onion harvests",
+            "source": "NOS",
+            "str": "s",
+            "type": "SUPPLY",
+            "url": "https://nos.nl/l/2628767",
+            "verb": "have pushed up prices of",
+            "why": "Dutch yields fell 10-30%, worst where pumping was banned, and prices rose as north-west Europe harvested less."
+          },
+          {
+            "node": "North-west European vegetables",
+            "str": "l",
+            "type": "MONEY",
+            "verb": "can add a little to",
+            "weak": true,
+            "why": "The UK buys many Dutch onions and potatoes, so firmer prices can reach shelves, though they remain below recent years."
+          }
+        ],
+        "sec": "margin",
+        "short": "Brabant drought",
+        "source": "Omroep Brabant",
+        "url": "https://www.omroepbrabant.nl/nieuws/6037723/winter-staat-voor-de-deur-maar-in-brabant-mag-je-nog-geen-water-oppompen"
+      },
       {
         "anchor": "work",
         "category": "Politics",
@@ -448,57 +500,141 @@
         "url": "https://www.itv.com/news/2026-12-08/household-levy-to-fund-bbc-is-being-considered-lisa-nandy-confirms"
       },
       {
-        "anchor": "my-weekly-shop",
-        "category": "Places",
-        "ed": "world",
-        "headline": "It is December, and 14 spots in Brabant still ban pumping water from ditches because of the summer drought",
-        "id": "brabant-december-pumping-ban",
+        "anchor": "work",
+        "category": "Society",
+        "ed": "uk",
+        "headline": "Fifteen English universities could go bust within a year, putting 44,000 students at risk, says NAO",
+        "id": "universities-closure-risk-nao",
         "impact": {
-          "dir": "cost",
+          "dir": "watch",
           "horizon": "months",
           "size": "small",
           "sure": 2,
-          "tag": "Veg",
-          "text": "Onions and potatoes in UK shops could cost slightly more this winter",
-          "when": "this winter"
+          "tag": "Unis",
+          "text": "Legal questions on university failure and student protection may grow",
+          "when": "2027"
         },
-        "place": "Central and West Brabant",
+        "place": "England",
         "route": [
           {
-            "node": "The story: Brabant's drought pumping bans",
-            "source": "Omroep Brabant",
+            "node": "The story: 15 universities near exit",
+            "source": "Sky News (via Yahoo News UK)",
             "str": "s",
-            "type": "CLIMATE",
-            "url": "https://www.omroepbrabant.nl/nieuws/6037723/winter-staat-voor-de-deur-maar-in-brabant-mag-je-nog-geen-water-oppompen",
-            "verb": "cut yields of",
-            "why": "Brabant has barred pumping from ditches since April; 14 spots still are, later in the year than ever before."
+            "type": "LAW",
+            "url": "https://uk.news.yahoo.com/dozens-universities-risk-closure-leaving-020400534.html",
+            "verb": "tests the rules on",
+            "why": "The NAO says 73 providers are at financial risk and 15 could exit within a year; students would not be guaranteed a place."
           },
           {
-            "node": "Dutch potato and onion harvests",
-            "source": "NOS",
+            "node": "What happens when a university fails",
+            "source": "Times Higher Education",
             "str": "s",
-            "type": "SUPPLY",
-            "url": "https://nos.nl/l/2628767",
-            "verb": "have pushed up prices of",
-            "why": "Dutch yields fell 10-30%, worst where pumping was banned, and prices rose as north-west Europe harvested less."
-          },
-          {
-            "node": "North-west European vegetables",
-            "str": "l",
-            "type": "MONEY",
-            "verb": "can add a little to",
+            "type": "LAW",
+            "url": "https://www.timeshighereducation.com/node/744087",
+            "verb": "could raise questions for",
             "weak": true,
-            "why": "The UK buys many Dutch onions and potatoes, so firmer prices can reach shelves, though they remain below recent years."
+            "why": "Ministers rejected a special insolvency regime in July, admitting some uncertainty over what happens if a university fails."
           }
         ],
-        "sec": "margin",
-        "short": "Brabant drought",
-        "source": "Omroep Brabant",
-        "url": "https://www.omroepbrabant.nl/nieuws/6037723/winter-staat-voor-de-deur-maar-in-brabant-mag-je-nog-geen-water-oppompen"
+        "sec": "head",
+        "short": "University failures",
+        "source": "Sky News (via Yahoo News UK)",
+        "url": "https://uk.news.yahoo.com/dozens-universities-risk-closure-leaving-020400534.html"
+      },
+      {
+        "anchor": "ug-bonds",
+        "category": "Economy",
+        "ed": "ug",
+        "headline": "Cane growers in Buganda and Busoga halt deliveries to mills, demanding UGX 170,000 a tonne",
+        "id": "sugarcane-supply-halt",
+        "impact": {
+          "dir": "watch",
+          "horizon": "months",
+          "size": "small",
+          "sure": 2,
+          "tag": "Inflation",
+          "text": "Rising Ugandan inflation trims the real return on shilling bonds",
+          "when": "next few months"
+        },
+        "place": "Busoga and Buganda cane belt",
+        "route": [
+          {
+            "node": "The story: cane growers halt deliveries",
+            "source": "Uganda Broadcasting Corporation",
+            "str": "s",
+            "type": "SUPPLY",
+            "url": "https://ubc.go.ug/2026/12/05/sugarcane-growers-vow-to-continue-protest-over-low-prices",
+            "verb": "could raise the price of",
+            "why": "Growers in Buganda and Busoga stopped supplying mills from 1 December, demanding more per tonne and blaming diesel costs."
+          },
+          {
+            "node": "Sugar in Ugandan shops",
+            "str": "l",
+            "type": "MONEY",
+            "verb": "adds to",
+            "weak": true,
+            "why": "A long halt can cut mill output and lift sugar prices, a household staple, adding a little to price rises."
+          },
+          {
+            "node": "Uganda's 7.2% inflation",
+            "source": "Daba Finance",
+            "str": "s",
+            "type": "MONEY",
+            "url": "https://dabafinance.com/en/news/uganda-inflation-hits-three-year-high-as-food-and-energy-prices-rise",
+            "verb": "shapes the real return on",
+            "why": "Inflation hit 7.2% in November, core is above the 5% target, and the central bank raised its rate to 12% in October."
+          }
+        ],
+        "sec": "bub",
+        "short": "Cane halt",
+        "source": "Uganda Broadcasting Corporation",
+        "url": "https://ubc.go.ug/2026/12/05/sugarcane-growers-vow-to-continue-protest-over-low-prices"
+      },
+      {
+        "anchor": "my-weekly-shop",
+        "category": "Economy",
+        "ed": "za",
+        "headline": "Malware attack on Transnet's terminal operating system disrupts five container terminals and builds backlogs",
+        "id": "transnet-ports-cyberattack",
+        "impact": {
+          "dir": "watch",
+          "horizon": "weeks",
+          "size": "small",
+          "sure": 1,
+          "tag": "Fruit",
+          "text": "South African fruit in UK shops could be a little patchier into Christmas",
+          "when": "next 2-3 weeks"
+        },
+        "place": "Ports of Durban, Cape Town and Nelson Mandela Bay",
+        "route": [
+          {
+            "node": "The story: malware hits SA container ports",
+            "source": "Business Day",
+            "str": "s",
+            "type": "TECH",
+            "url": "https://www.businessday.co.za/economy/2026-12-07-transnet-restores-operating-system-after-cyberattack-hits-container-terminals/",
+            "verb": "delays shipments of",
+            "why": "Malware in Transnet's terminal system disrupted five container terminals for four days, and backlogs are still being cleared."
+          },
+          {
+            "node": "SA grapes, stone fruit and apples",
+            "source": "FreshPlaza",
+            "str": "s",
+            "type": "SUPPLY",
+            "url": "https://www.freshplaza.com/asia/article/9900085/western-cape-urges-transnet-to-restore-navis-amid-fruit-export-season/",
+            "verb": "could thin supply to",
+            "weak": true,
+            "why": "It struck in the fruit export season; refrigerated boxes were prioritised, but officials warn of delays and higher costs."
+          }
+        ],
+        "sec": "head",
+        "short": "Port cyberattack",
+        "source": "Business Day",
+        "url": "https://www.businessday.co.za/economy/2026-12-07-transnet-restores-operating-system-after-cyberattack-hits-container-terminals/"
       }
     ]
   },
-  "generatedAt": "2026-12-09T18:13:59Z",
+  "generatedAt": "2026-12-09T18:41:13Z",
   "headlines": [
     {
       "category": "Politics",
@@ -655,7 +791,7 @@
       "url": "https://www.aljazeera.com/news/2026/12/9/north-korea-fires-possible-ballistic-missile-into-the-sea"
     }
   ],
-  "note": "This afternoon the Margin reaches Africa and Oceania: red-striped turbine blades that spare Western Cape raptors, a Sydney macadamia carrying Brisbane's lost genes and a gingerbread village that needed zoning. The Pacific watchlist still waits on 14 and 16 December.",
+  "note": "This evening the Margin heads to Belo Horizonte, where a homeless former bus driver lights his viaduct for Christmas, and to Johannesburg's six-tonne rubber band ball. On the watchlist, Chilean ministers have upheld the Penco rare-earth mine, and courts come next.",
   "stories": [
     {
       "category": "History",
@@ -833,6 +969,38 @@
       "summary": "Volunteers in Pingelly, about 150 km south of Perth, spent two months baking and icing more than 8,000 gingerbread sheets to build a 1,280-building village, beating the 1,251 that gingerbread artist Jon Lovitch set in New York in 2017. Guinness rules cap homes at 90% of the buildings, so with too many houses the volunteers converted some into shops and cafés, finishing in 40°C heat. The adjudicator said he had never seen a record this tight.",
       "url": "https://www.abc.net.au/news/2026-12-07/pingelly-sets-world-record-for-largest-gingerbread-village/107466796",
       "why": "Even a Christmas confection has zoning rules, and a farming town of a few hundred people out-baked a professional who had broken the record four times."
+    },
+    {
+      "category": "People",
+      "country": "Brazil",
+      "date": "2026-12-08",
+      "headline": "An ex-bus driver who once hesitated to let homeless people board now decorates the viaduct he lives under",
+      "id": "bh-viaduct-christmas-lights",
+      "lat": -19.9,
+      "lon": -43.94,
+      "obscurity": 5,
+      "place": "Viaduto Angola, Lagoinha, Belo Horizonte",
+      "region": "Americas",
+      "source": "O Tempo",
+      "summary": "José Augusto, 42, used to drive the 9502 bus along Belo Horizonte's Avenida Antônio Carlos; since losing his home in a court case 20 months ago he has lived beneath the Angola viaduct on the same road. With friends Wagner and Flávia he hangs battery-powered Christmas lights there, topped up this year by students' donations, and last Christmas the trio cooked stroganoff for other homeless people, a dinner they plan to repeat despite a city clean-up on 4 December that tangled the lights.",
+      "url": "https://www.otempo.com.br/cidades/2026/12/8/onde-o-natal-dura-o-ano-inteiro-pessoas-em-situacao-de-rua-decoram-viaduto-em-bh",
+      "why": "A festive novelty that doubles as a portrait of how thin the line can be between serving a city and sleeping under one of its bridges."
+    },
+    {
+      "category": "People",
+      "country": "South Africa",
+      "date": "2026-12-06",
+      "headline": "A 6,045 kg rubber band ball, rolled from bands sent in across South Africa and Botswana, set a world record",
+      "id": "fourways-rubber-band-ball-record",
+      "lat": -26.02,
+      "lon": 28.01,
+      "obscurity": 4,
+      "place": "Fourways, Johannesburg",
+      "region": "Africa",
+      "source": "Fourways Review (The Citizen)",
+      "summary": "A Guinness World Records adjudicator weighed the ball at Fourways Mall on 6 December at 6,045 kg, beating the previous record of 5,251.69 kg by almost 800 kg. The weeks-long build for the fast-food chain Chicken Licken was led by comedian and voice artist Tyson Ngubeni, using rubber bands contributed by members of the public in South Africa and Botswana.",
+      "url": "https://www.citizen.co.za/fourways-review/news-headlines/local-news/2026/12/06/fourways-witnesses-a-giant-leap-into-world-record-history/",
+      "why": "A crowd-sourced record in the most literal sense: more than six tonnes assembled from objects that each weigh well under a gram."
     }
   ],
   "track": {
