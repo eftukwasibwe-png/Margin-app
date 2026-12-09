@@ -1,0 +1,468 @@
+{
+  "bubbling": [
+    {
+      "bigScore": 3,
+      "category": "Environment",
+      "country": "Fiji",
+      "date": "2026-12-05",
+      "firstFlagged": "2026-12-05",
+      "headline": "Fiji will ration power across Viti Levu from 14 December as drought drains its main hydro dam",
+      "id": "fiji-monasavu-dam-critical",
+      "lat": -17.75,
+      "lon": 178.05,
+      "momentum": [
+        {
+          "date": "2026-12-04",
+          "text": "Minister warns Monasavu could hit critical level from mid-December"
+        },
+        {
+          "date": "2026-12-05",
+          "text": "EFL announces rationing across Viti Levu from 14 December in five blocks"
+        }
+      ],
+      "obscurity": 4,
+      "place": "Monasavu Dam, Viti Levu",
+      "region": "Oceania",
+      "signal": "high",
+      "source": "Fiji Sun",
+      "summary": "Energy Fiji Limited chief executive Fatiaki Gibson says planned outages will start on 14 December in five blocks across Viti Levu, with areas and times still to be published, because the El Niño dry spell has cut hydro output and forced heavier use of costly thermal generation. A minister had warned that Monasavu Dam could reach a critical level between mid-December and early January, and drought rules carry fines of up to $50,000.",
+      "url": "https://fijisun.com.fj/news/nation/power-rationing-across-viti-levu-from-december-14",
+      "watchFor": "The start of rationing on 14 December and whether EFL's published schedules hold or cuts deepen.",
+      "why": "Rationing on Fiji's main island over the holiday tourist peak, under a national state of disaster, could hit businesses and the economy and fuel a political row already under way; other drought-hit Pacific grids face similar strain."
+    },
+    {
+      "bigScore": 2,
+      "category": "Economy",
+      "country": "Kyrgyzstan",
+      "date": "2026-12-03",
+      "firstFlagged": "2026-12-05",
+      "headline": "Kyrgyzstan's central bank has sold $2.7bn propping up the som this year, over three times 2025's total",
+      "id": "kyrgyz-som-interventions",
+      "lat": 42.87,
+      "lon": 74.59,
+      "momentum": [
+        {
+          "date": "2026-12-02",
+          "text": "National Bank sells $218m, one of its largest interventions of the year"
+        },
+        {
+          "date": "2026-12-03",
+          "text": "Data show reserves fell about $200m in October; 2026 sales near $2.5bn"
+        }
+      ],
+      "obscurity": 4,
+      "place": "Bishkek",
+      "region": "Asia",
+      "signal": "medium",
+      "source": "24.kg",
+      "summary": "Economist.kg calculates that the National Bank sold about $2.72 billion in 15 interventions between 19 January and 1 December, all of them dollar sales, against $853 million in eight interventions in 2025. The latest, $218 million on 1 December, was the year's second largest, and 24.kg reports gross reserves fell by about $200 million in October after a $711.7 million drop in September. The bank says it is smoothing temporary imbalances rather than fixing the rate.",
+      "url": "https://24.kg/en/article/kyrgyzstans-international-reserves-fall-by-nearly-dollar200-million-in-one-month",
+      "watchFor": "Further large National Bank dollar sales in December, or a sharp fall in the som.",
+      "why": "Selling on this scale steadily drains reserves; if the pressure behind it persists, it could end in a sharper adjustment of the som, which would ripple through a small, import-dependent economy."
+    },
+    {
+      "bigScore": 3,
+      "category": "Environment",
+      "country": "Australia",
+      "date": "2026-12-03",
+      "firstFlagged": "2026-12-05",
+      "headline": "South Australian grain growers warn of a 2027 mouse plague as their strongest bait permit nears expiry",
+      "id": "sa-mice-2027-plague-warning",
+      "lat": -33.68,
+      "lon": 136.92,
+      "momentum": [
+        {
+          "date": "2026-12-03",
+          "text": "Growers seek extension of ZP50 bait permit expiring 15 December"
+        }
+      ],
+      "obscurity": 3,
+      "place": "Eyre Peninsula, South Australia",
+      "region": "Oceania",
+      "signal": "medium",
+      "source": "ABC News (ABC Rural)",
+      "summary": "Grain Producers Australia says mice are a concern across nearly all of South Australia's cropping belt, including the Eyre and Yorke peninsulas, and an expected record harvest is leaving extra grain on the ground for them to eat. The emergency permit for ZP50, a 50 g/kg zinc phosphide bait that CSIRO's Steve Henry says cut numbers by 80% or more in over 80% of trials, expires on 15 December; growers have applied for an extension and the regulator has not yet decided.",
+      "url": "https://www.abc.net.au/news/2026-12-03/mice-emergency-bait-permit-ending/107451050",
+      "watchFor": "The regulator's decision on extending the ZP50 bait permit before it expires on 15 December.",
+      "why": "If numbers stay high through to sowing without the stronger bait, a 2027 plague could hit one of Australia's main grain regions; the regulator's decision in the next fortnight is the thing to watch."
+    },
+    {
+      "bigScore": 3,
+      "category": "Environment",
+      "country": "Northern Mariana Islands",
+      "date": "2026-11-30",
+      "firstFlagged": "2026-12-05",
+      "headline": "A Hawaii judge says the wildlife review behind a Marianas seabed-mining sale broke endangered species law",
+      "id": "marianas-seabed-mining-ruling",
+      "lat": 15.19,
+      "lon": 145.75,
+      "momentum": [
+        {
+          "date": "2026-11-30",
+          "text": "Judge rules wildlife review behind Marianas seabed sale broke the ESA"
+        }
+      ],
+      "obscurity": 4,
+      "place": "Northern Mariana Islands",
+      "region": "Oceania",
+      "signal": "medium",
+      "source": "Public Radio Guam (Isla Public Media)",
+      "summary": "On 25 November a US federal judge in Hawaii vacated the fisheries service's sign-off for selling rights to mine up to about 280,000 square kilometres of seabed near Guam and the Northern Marianas, finding it ignored the effects of mining itself. The ruling does not cancel the sale, set for 16 December; a sister sale off American Samoa went ahead on 19 November after a similar ruling, drawing a combined bid of $6 for about 125,000 square kilometres.",
+      "url": "https://www.islapublic.org/news/2026-11-30/judge-rules-marianas-seabed-mining-lease-assessment-violates-endangered-species-act",
+      "watchFor": "The Marianas lease sale on 16 December, and whether anyone bids or opponents return to court.",
+      "why": "Washington's first deep-sea mining lease sales are going ahead despite two court findings that their wildlife reviews were unlawful, which could set up a larger legal and regional fight over Pacific seabed mining if licences move towards actual extraction."
+    },
+    {
+      "bigScore": 4,
+      "category": "Health",
+      "country": "Nauru",
+      "date": "2026-12-09",
+      "firstFlagged": "2026-12-06",
+      "headline": "Nauru orders HIV tests for everyone arriving from Fiji, citing Fiji's national HIV emergency",
+      "id": "nauru-hiv-tests-fiji",
+      "lat": -0.55,
+      "lon": 166.92,
+      "momentum": [
+        {
+          "date": "2026-12-05",
+          "text": "Nauru gazettes HIV-test rule for arrivals from Fiji; AFP picks it up"
+        },
+        {
+          "date": "2026-12-05",
+          "text": "WHO and UNAIDS jointly warn travel-linked HIV testing is ineffective and stigmatising"
+        },
+        {
+          "date": "2026-12-07",
+          "text": "Fiji's foreign minister raises the HIV-test rule with Nauru at talks in Suva"
+        },
+        {
+          "date": "2026-12-09",
+          "text": "Samoa's health ministry weighed airport HIV tests; Attorney General says law doesn't allow it"
+        }
+      ],
+      "obscurity": 3,
+      "place": "Yaren",
+      "region": "Oceania",
+      "signal": "high",
+      "source": "Samoa Observer",
+      "summary": "Nauru's gazetted rules require arrivals from Fiji to show an HIV test from the past three months or be tested within 48 hours, and Fiji raised the rule with Nauru at talks in Suva on 7 December. Now the Samoa Observer reports that Samoa's Ministry of Health also considered mandatory HIV testing at Faleolo International Airport because of Fiji's epidemic, though an Attorney General's opinion of 23 October found existing law does not allow testing all arriving travellers.",
+      "url": "https://www.samoaobserver.ws/category/samoa/123530",
+      "watchFor": "Whether Samoa or another Pacific state changes its law to copy Nauru, or Nauru amends its rule after Fiji's protest and the WHO-UNAIDS criticism.",
+      "why": "A second Pacific government weighing origin-based HIV screening suggests Nauru's rule could spread; if it does, Fiji's epidemic could become a regional travel and diplomatic issue and dent its role as the Pacific's hub."
+    },
+    {
+      "bigScore": 2,
+      "category": "Environment",
+      "country": "Chile",
+      "date": "2026-12-04",
+      "firstFlagged": "2026-12-07",
+      "headline": "Rare-earth exploration claims now cover 132,600 hectares of south-central Chile as firms plan a 2027 plant",
+      "id": "chile-rare-earth-claims",
+      "lat": -36.13,
+      "lon": -72.79,
+      "momentum": [
+        {
+          "date": "2026-12-04",
+          "text": "Mongabay: 422 active rare-earth claims cover 132,600 ha across four regions"
+        }
+      ],
+      "obscurity": 4,
+      "place": "Cobquecura, Ñuble",
+      "region": "Americas",
+      "signal": "medium",
+      "source": "Mongabay",
+      "summary": "Mongabay counts 422 active rare-earth exploration applications across Maule, Ñuble, Biobío and La Araucanía, covering about 132,600 hectares; 70% of the 3,174 filed since 2013 came after 2020. A mine at Penco was approved in June but is tied up in court, NeoRe has applied to exploit 600 hectares near Cobquecura, and the companies aim to start an extraction plant in the first half of 2027.",
+      "url": "https://news.mongabay.com/2026/12/chile-rare-earth-mining-area-larger-than-mexico-city/",
+      "watchFor": "Court rulings on the approved Penco mine and the decision on NeoRe's Cobquecura exploitation concessions.",
+      "why": "Chile signed a critical-minerals declaration with the US in March, so these clay deposits could become a test case for building non-Chinese rare-earth supply; with local opposition and court fights already under way, it could turn into a national political and environmental battle."
+    }
+  ],
+  "date": "2026-12-09",
+  "generatedAt": "2026-12-09T02:14:48Z",
+  "headlines": [
+    {
+      "category": "Conflict",
+      "country": "Iran",
+      "coveredBy": [
+        "Al Jazeera"
+      ],
+      "date": "2026-12-08",
+      "headline": "Iran is blamed for hitting a Qatari LNG tanker in the Gulf as a Houthi missile strikes a tower in Riyadh",
+      "id": "iran-qatar-tanker-hormuz",
+      "lat": 26.57,
+      "lon": 56.25,
+      "place": "Strait of Hormuz",
+      "region": "Middle East",
+      "source": "Al Jazeera",
+      "summary": "Qatar condemned the strike on the Nakilat-owned LNG tanker Um Salal, which was damaged while crossing the Gulf with no crew hurt, and the Saudi-led coalition said a tower in Riyadh was hit after the Houthis fired two ballistic missiles at the city. Washington announced sanctions on dozens more people, entities and vessels, saying Iran's economy is in an 'acceleration phase' of collapse.",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh"
+    },
+    {
+      "category": "Conflict",
+      "country": "Pakistan",
+      "coveredBy": [
+        "AFP",
+        "Al Jazeera"
+      ],
+      "date": "2026-12-09",
+      "headline": "Afghanistan says it struck military sites in Pakistan's Balochistan in revenge for an air raid on Nimroz",
+      "id": "afghanistan-strikes-balochistan",
+      "lat": 28.49,
+      "lon": 65.1,
+      "place": "Balochistan",
+      "region": "Asia",
+      "source": "AFP",
+      "summary": "Afghanistan's defence ministry said its forces hit Pakistani intelligence and military installations in Balochistan late on Tuesday, claiming 24 officers were killed or wounded, while Pakistan had not commented. Kabul says Pakistan's raid on Nimroz the night before killed three soldiers; Islamabad launched it after a separatist attack on the Canadian-run Reko Diq mine killed eight people.",
+      "url": "https://sg.news.yahoo.com/afghanistan-launches-strikes-pakistan-225129701.html"
+    },
+    {
+      "category": "Politics",
+      "country": "United States",
+      "coveredBy": [
+        "Al Jazeera"
+      ],
+      "date": "2026-12-07",
+      "headline": "Trump threatens to pull US troops abroad and halt Ukraine aid if Democrats block Friday's funding deal",
+      "id": "us-shutdown-troops-ukraine-aid",
+      "lat": 38.9,
+      "lon": -77.04,
+      "place": "Washington, DC",
+      "region": "Americas",
+      "source": "Al Jazeera",
+      "summary": "Trump said troops would be moved out of Asia, Europe and Africa and foreign aid including Ukraine's would stop if Congress fails to pass a budget before Friday's shutdown deadline. Democratic senators are weighing an amendment to cut off funding for military operations against Iran, which some Republicans are also reportedly examining.",
+      "url": "https://www.aljazeera.com/news/2026/12/7/trump-threatens-ukraine-aid-military-shift-over-budget-row-with-democrats"
+    },
+    {
+      "category": "Conflict",
+      "country": "Somalia",
+      "coveredBy": [
+        "Al Jazeera",
+        "Reuters",
+        "AP"
+      ],
+      "date": "2026-12-08",
+      "headline": "Forces of an ousted regional leader seize most of Somalia's Baidoa in fighting that has killed up to 100",
+      "id": "somalia-baidoa-clashes",
+      "lat": 3.11,
+      "lon": 43.65,
+      "missed": "Bay Regional Hospital, which is supported by Doctors Without Borders and had treated at least 59 wounded, was shelled again on Tuesday morning, local reports say.",
+      "place": "Baidoa",
+      "region": "Africa",
+      "source": "Al Jazeera",
+      "summary": "Fighters loyal to Abdiaziz Laftagareen, removed as South West state leader by federal troops in March, held most of Baidoa by Monday, leaving government forces in pockets around the airfield and the president's office. Military and medical sources put the death toll since Sunday at up to 100 in a city that shelters more than half a million displaced people.",
+      "url": "https://www.aljazeera.com/news/2026/12/7/dozens-reported-killed-in-second-day-of-clashes-in-somalia"
+    },
+    {
+      "category": "Conflict",
+      "country": "Indonesia",
+      "coveredBy": [
+        "Al Jazeera",
+        "Reuters"
+      ],
+      "date": "2026-12-08",
+      "headline": "Indonesia airlifts 3,664 people out of Wamena in Papua after riots that killed more than 60",
+      "id": "indonesia-wamena-airlift",
+      "lat": -4.1,
+      "lon": 138.95,
+      "place": "Wamena, Papua",
+      "region": "Asia",
+      "source": "Al Jazeera",
+      "summary": "Military planes flew 3,664 civilians out of Wamena to other parts of Papua, Java and Sulawesi after last week's riots, sparked by rumours that Papuan students on Sulawesi had been killed. Police have named eight suspects for spreading misinformation and rights groups want an independent inquiry.",
+      "url": "https://www.aljazeera.com/news/2026/12/8/indonesia-evacuates-more-than-3600-from-riot-hit-city-in-papua"
+    },
+    {
+      "category": "Technology",
+      "country": "United Kingdom",
+      "coveredBy": [
+        "Al Jazeera",
+        "AFP"
+      ],
+      "date": "2026-12-08",
+      "headline": "Britain will bar under-16s from algorithm-driven social media from 26 May 2027",
+      "id": "uk-under-16-social-media-ban",
+      "lat": 51.51,
+      "lon": -0.13,
+      "place": "London",
+      "region": "Europe",
+      "source": "Al Jazeera",
+      "summary": "Platforms with autoplay, infinite scrolling or recommendation feeds, expected to include YouTube, TikTok, Instagram and Snapchat, must verify ages or face fines of up to £18m or 10% of global revenue, with Ofcom enforcing. Messaging, games and educational services are exempt, and the UK follows Australia's ban of December 2025.",
+      "url": "https://www.aljazeera.com/news/2026/12/8/uk-to-enforce-under-16-social-media-ban-from-may-2027"
+    },
+    {
+      "category": "Science",
+      "country": "United States",
+      "coveredBy": [
+        "Al Jazeera",
+        "AFP",
+        "Reuters"
+      ],
+      "date": "2026-12-08",
+      "headline": "NASA's Roman telescope sends its first images, including a Milky Way core mosaic of 300 million stars",
+      "id": "nasa-roman-first-images",
+      "lat": 37.77,
+      "lon": -122.42,
+      "place": "San Francisco",
+      "region": "Americas",
+      "source": "Al Jazeera",
+      "summary": "NASA unveiled the Nancy Grace Roman Space Telescope's first pictures at the American Geophysical Union meeting, among them a 10-billion-pixel mosaic around the black hole at the galaxy's centre. With a field of view 100 times Hubble's, it is expected to find about 100,000 exoplanets and starts full science operations next month.",
+      "url": "https://www.aljazeera.com/news/2026/12/8/nasa-reveals-breathtaking-first-images-from-roman-space-telescope"
+    },
+    {
+      "category": "Climate",
+      "country": "Brazil",
+      "coveredBy": [
+        "Al Jazeera",
+        "Reuters"
+      ],
+      "date": "2026-12-08",
+      "headline": "Brazilian scientists map the world's largest tropical marine forest, at least 14,500 sq km off Bahia",
+      "id": "brazil-tropical-marine-forest",
+      "lat": -17.96,
+      "lon": -38.7,
+      "place": "Abrolhos region, Bahia",
+      "region": "Americas",
+      "source": "Al Jazeera",
+      "summary": "A team from UFRJ, PUC-Rio and UFES spent nearly a decade mapping the underwater forest off southern Bahia and northern Espírito Santo, reporting in Current Biology that it may reach 20,000 sq km. Researchers say it helps capture carbon and shows how much of Brazil's seabed remains unknown.",
+      "url": "https://www.aljazeera.com/news/2026/12/8/brazilian-scientists-discover-worlds-largest-tropical-marine-forest"
+    }
+  ],
+  "note": "Today's Margin is mostly things that sat out of sight: a boatload of Iron Age iron in Danube gravel, a wolf in forests long closed by insurgency, and 1960s Arctic photos saved from a bin. Samoa joins Nauru in weighing HIV tests for travellers.",
+  "stories": [
+    {
+      "category": "History",
+      "country": "Austria",
+      "date": "2026-12-08",
+      "headline": "A gravel digger on the Danube pulled up a tonne of Iron Age iron bars, apparently a sunken boat's cargo",
+      "id": "danube-iron-age-iron-cargo",
+      "lat": 48.37,
+      "lead": true,
+      "lon": 13.99,
+      "obscurity": 4,
+      "place": "Deinham, near Hartkirchen",
+      "region": "Europe",
+      "source": "HeritageDaily",
+      "summary": "Workers extracting gravel beside the Danube in Upper Austria noticed odd objects in their excavator bucket and reported them; the haul came to at least 500 double-pointed iron bars, 193 of them complete, averaging 28.5 cm and just over 2 kg each. Researchers estimate the original load at about 1,035 kg, radiocarbon-date it to between the 4th and 1st centuries BC, and say it may be the cargo of a vessel that sank around 2,200 years ago.",
+      "url": "https://www.heritagedaily.com/2026/12/submerged-cargo-of-500-iron-age-bars-discovered-in-the-danube/160310",
+      "why": "Iron semi-finished bars like these were the raw material of Celtic smiths, so a single lost boatload offers a rare snapshot of how metal actually moved along Europe's great river highway."
+    },
+    {
+      "category": "Science",
+      "country": "Saudi Arabia",
+      "date": "2026-12-08",
+      "headline": "People burned incense in an Arabian stone monument 7,000 years ago, a millennium before the previous oldest trace",
+      "id": "arabia-oldest-incense-mustatil",
+      "lat": 28,
+      "lon": 38.5,
+      "obscurity": 4,
+      "place": "Jebel Dhaya, northern Saudi Arabia",
+      "region": "Middle East",
+      "source": "HeritageDaily",
+      "summary": "Chemical analysis of five small ash deposits in a chamber of a mustatil, a monumental Neolithic stone structure, shows aromatic substances were burned there between 4938 and 4728 BC, alongside over 500 bone and tooth fragments from sacrificed cattle, sheep and goats. The resins came from pistachio trees and conifers rather than frankincense or myrrh; the previous earliest evidence of incense, from Maadi in Egypt, dates to around 3900 BC.",
+      "url": "https://www.heritagedaily.com/2026/12/worlds-oldest-known-incense-traces-identified-in-neolithic-arabia/160307",
+      "why": "Long before Arabia became the frankincense capital of the ancient world, its herders were already burning fragrant resins in ritual, using whatever trees were to hand."
+    },
+    {
+      "category": "Animals",
+      "country": "India",
+      "date": "2026-12-08",
+      "headline": "A forest guard filmed what he took for a big dog. It was the first wolf recorded in Indravati in about 60 years",
+      "id": "chhattisgarh-grey-wolf-indravati",
+      "lat": 18.95,
+      "lon": 80.6,
+      "obscurity": 4,
+      "place": "Sendra Range, Indravati Tiger Reserve, Bijapur",
+      "region": "Asia",
+      "source": "The Hitavada",
+      "summary": "Beat guard Rajiv Kode recorded a large dog-like animal on routine patrol in Chhattisgarh's Indravati Tiger Reserve and sent the clip to his range officer; experts from the Nova Nature Welfare Society identified it as an Indian grey wolf, which the forest department says has been documented there after nearly six decades. The area was long dominated by Naxal insurgents, and receding Naxal influence is opening forests that had gone without sustained wildlife monitoring for decades.",
+      "url": "https://www.thehitavada.com/Encyc/2026/12/8/rare-indian-grey-wolf-sighted-in-indravati-after-six-decades.html",
+      "why": "As a decades-long insurgency fades, central India's no-go forests are being surveyed again, and nobody knows quite what has been living in them."
+    },
+    {
+      "category": "History",
+      "country": "Canada",
+      "date": "2026-12-07",
+      "headline": "Photos of 1960s Kugaaruk, rescued from an Ontario trash room in the 1980s, are back with the family in them",
+      "id": "kugaaruk-photos-trash-room",
+      "lat": 68.53,
+      "lon": -89.82,
+      "obscurity": 5,
+      "place": "Kugaaruk, Nunavut",
+      "region": "Americas",
+      "source": "Nunatsiaq News",
+      "summary": "Jim Miller of Peterborough inherited the pictures this year from his grandmother, who had pulled them out of her apartment building's trash room in the 1980s; they were taken for a documentary filmed in Kugaaruk between 1963 and 1965 and show people building an igloo, drying fish and sitting by a qulliq. Social media contacts identified the subjects, and his brother, an RCMP corporal on relief duty in Nunavut, handed them to Sidonie Nirlungayuk and her daughter during a layover on 29 November.",
+      "url": "https://nunatsiaq.com/stories/article/kugaaruk-family-reunites-with-historical-photos-saved-from-trash/",
+      "why": "Nirlungayuk recognised her late husband and youngest child in the prints; as the corporal put it, his family had simply been 'borrowing them for the past 45 years'."
+    },
+    {
+      "category": "Mishaps",
+      "country": "Netherlands",
+      "date": "2026-12-06",
+      "headline": "Two footballers in Best handed police a plastic bag holding their rival club's stolen centre spot",
+      "id": "best-centre-spot-handed-in",
+      "lat": 51.51,
+      "lon": 5.39,
+      "obscurity": 5,
+      "place": "Best, North Brabant",
+      "region": "Europe",
+      "source": "Omroep Brabant",
+      "summary": "After a club party, two men linked to Wilhelmina Boys walked into Best police station on Sunday and confessed to taking the centre spot from the artificial pitch of their local rival, Best Vooruit, producing it from a plastic bag at the counter. Replacing a centre spot can cost between €500 and €3,000 depending on damage to the underlay and drainage; the pair say they will pay for all of it, and Best Vooruit took it in good humour.",
+      "url": "https://www.omroepbrabant.nl/nieuws/6037606/kater-komt-later-spelers-melden-zich-op-bureau-met-middenstip-aartsrivaal",
+      "why": "A derby rivalry in a town of one name, settled not on the pitch but at the police front desk the morning after."
+    },
+    {
+      "category": "Places",
+      "country": "Netherlands",
+      "date": "2026-12-07",
+      "headline": "It is December, and 14 spots in Brabant still ban pumping water from ditches because of the summer drought",
+      "id": "brabant-december-pumping-ban",
+      "lat": 51.59,
+      "lon": 4.78,
+      "obscurity": 5,
+      "place": "Central and West Brabant",
+      "region": "Europe",
+      "source": "Omroep Brabant",
+      "summary": "Water authority Brabantse Delta began banning extraction from ditches and streams in seven areas at the end of April, and two of those areas have been under a ban since 2025; 14 locations are still covered even though autumn rain has come. The Dutch Water Authorities association said it had never seen a temporary pumping ban stay in force this late in the year.",
+      "url": "https://www.omroepbrabant.nl/nieuws/6037723/winter-staat-voor-de-deur-maar-in-brabant-mag-je-nog-geen-water-oppompen",
+      "why": "In one of the wettest-reputed corners of Europe, groundwater is now so slow to recover that drought rules are outlasting the drought."
+    },
+    {
+      "category": "Culture",
+      "country": "Finland",
+      "date": "2026-12-07",
+      "headline": "A Finnish type designer co-created a Courier-like font that people can read but AI scrapers are meant not to",
+      "id": "sans-ai-font-finland",
+      "lat": 60.17,
+      "lon": 24.94,
+      "obscurity": 3,
+      "place": "Helsinki",
+      "region": "Europe",
+      "source": "Yle News",
+      "summary": "Eino Korkala and South African designer Daniel Coull built 'Sans AI' with Australia's RMIT University, altering the font's underlying code so text stays legible to humans while frustrating machines that harvest writers' work. Partly inspired by the 2023 Hollywood writers' strike, it mimics screenwriters' Courier, though it also trips up screen readers for visually impaired people and Korkala expects AI firms could get around it within days.",
+      "url": "https://yle.fi/a/74-20261066",
+      "why": "The arms race over AI training data has reached the shapes of letters themselves, with the same duo behind a newspaper font that melts like Arctic ice."
+    },
+    {
+      "category": "History",
+      "country": "United Kingdom",
+      "date": "2026-12-08",
+      "headline": "A detectorist's club rally in Shropshire turned up a 3,000-year-old axe with no known British twin",
+      "id": "hinstock-spade-axe",
+      "lat": 52.83,
+      "lon": -2.46,
+      "obscurity": 4,
+      "place": "Hinstock, North Shropshire",
+      "region": "Europe",
+      "source": "HeritageDaily",
+      "summary": "Paul Pritchard found the copper-alloy socketed axe at a local detecting club's rally and reported it to the Finds Liaison Officer; it has a square socket, a raised collar on all four sides, a loop and a broad 33.7 mm semicircular blade that gives it a spade-like look. It is provisionally dated to the Wilburton phase of the Late Bronze Age, about 1140-950 BC, with parallels only in Ireland and continental Europe.",
+      "url": "https://www.heritagedaily.com/2026/12/unique-3000-year-old-bronze-age-axe-head-found-in-shropshire/160301",
+      "why": "A one-off tool shape in the Welsh Marches hints at Late Bronze Age smiths borrowing designs from across the Irish Sea and the Channel."
+    }
+  ],
+  "track": {
+    "avgLeadDays": null,
+    "flagged": 7,
+    "mainstream": 0,
+    "promoted": [],
+    "since": "2026-12-06"
+  }
+}
