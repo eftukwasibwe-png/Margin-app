@@ -178,6 +178,426 @@
     }
   ],
   "date": "2026-12-09",
+  "degrees": {
+    "anchors": [
+      {
+        "id": "ug-bonds",
+        "kind": "money",
+        "label": "Uganda bonds"
+      },
+      {
+        "id": "commute",
+        "kind": "place",
+        "label": "Commute"
+      },
+      {
+        "id": "work",
+        "kind": "work",
+        "label": "Work"
+      },
+      {
+        "id": "my-weekly-shop",
+        "kind": "money",
+        "label": "My weekly shop"
+      }
+    ],
+    "anchorsAt": "2026-12-08T00:02:41.034Z",
+    "basedOn": {
+      "ke": "2026-12-08T05:48:46Z",
+      "ug": "2026-12-08T05:31:00Z",
+      "uk": "2026-12-09T02:14:48Z",
+      "world": "2026-12-09T02:14:48Z",
+      "za": "2026-12-08T06:29:57Z"
+    },
+    "generatedAt": "2026-12-09T02:27:58Z",
+    "quiet": [
+      "commute"
+    ],
+    "v": 2,
+    "week": {
+      "byAnchor": {
+        "isa": {
+          "cost": 0,
+          "favour": 0,
+          "watch": 1
+        },
+        "mongolia": {
+          "cost": 1,
+          "favour": 0,
+          "watch": 0
+        },
+        "my-weekly-shop": {
+          "cost": 2,
+          "favour": 2,
+          "watch": 0
+        },
+        "phone": {
+          "cost": 0,
+          "favour": 0,
+          "watch": 1
+        },
+        "ug-bonds": {
+          "cost": 0,
+          "favour": 0,
+          "watch": 5
+        },
+        "work": {
+          "cost": 0,
+          "favour": 0,
+          "watch": 8
+        }
+      },
+      "days": 3,
+      "line": "Over three days Work took the most routes, all things to watch; the weekly shop saw two likely costs and two small favours."
+    },
+    "you": [
+      {
+        "anchor": "my-weekly-shop",
+        "category": "Conflict",
+        "ed": "world",
+        "headline": "Iran is blamed for hitting a Qatari LNG tanker in the Gulf as a Houthi missile strikes a tower in Riyadh",
+        "id": "iran-qatar-tanker-hormuz",
+        "impact": {
+          "dir": "cost",
+          "horizon": "months",
+          "size": "noticeable",
+          "sure": 3,
+          "tag": "Prices",
+          "text": "Food prices are likely to keep rising into 2027 while Gulf energy stays dear",
+          "when": "6-12 months"
+        },
+        "place": "Strait of Hormuz",
+        "route": [
+          {
+            "node": "The story: Qatari LNG tanker hit in Gulf",
+            "source": "Euronews",
+            "str": "s",
+            "type": "SUPPLY",
+            "url": "https://euronews.com/2026/12/08/iran-strikes-qatari-tanker-as-gulf-states-project-new-regional-security-reality",
+            "verb": "is part of attacks on",
+            "why": "An object hit the Qatari LNG carrier Umm Slal; Iran is striking shipping through Hormuz almost daily."
+          },
+          {
+            "node": "Shipping through the Strait of Hormuz",
+            "str": "l",
+            "type": "SUPPLY",
+            "verb": "keeps up energy costs in",
+            "weak": true,
+            "why": "Repeated attacks on Gulf tankers can keep fuel and gas costs high for food makers and hauliers."
+          },
+          {
+            "node": "UK food price inflation",
+            "source": "City AM",
+            "str": "s",
+            "type": "MONEY",
+            "url": "https://cityam.com/food-inflation-gathers-pace-in-run-up-to-christmas",
+            "verb": "raises the cost of",
+            "why": "BRC says food inflation rose to 3.3% in November, with Iran-war energy costs starting to bite; 6.4% is tipped by mid-2027."
+          }
+        ],
+        "sec": "head",
+        "short": "Gulf tanker hit",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh"
+      },
+      {
+        "anchor": "ug-bonds",
+        "category": "Economy",
+        "ed": "ug",
+        "headline": "Inflation at 7.2% squeezes Kampala traders' festive season",
+        "id": "inflation-festive-trade",
+        "impact": {
+          "dir": "watch",
+          "horizon": "months",
+          "size": "noticeable",
+          "sure": 3,
+          "tag": "Yields",
+          "text": "New Uganda treasury bonds may keep offering high yields while inflation climbs",
+          "when": "next few months"
+        },
+        "place": "Kampala",
+        "route": [
+          {
+            "node": "The story: Uganda inflation hits 7.2%",
+            "source": "Nile Post",
+            "str": "s",
+            "type": "MONEY",
+            "url": "https://nilepost.co.ug/businesses/393396/kampala-traders-struggle-as-inflation-changing-consumer-habits-hit-festive-sales",
+            "verb": "keeps pressure on",
+            "why": "Headline inflation rose to 7.2% in November from 5.8%, driven by food and transport, the highest since 2022."
+          },
+          {
+            "node": "Bank of Uganda's 12% policy rate",
+            "source": "AllAfrica",
+            "str": "s",
+            "type": "MONEY",
+            "url": "https://allafrica.com/stories/202611100498.html",
+            "verb": "has pushed up",
+            "why": "The bank held its rate at 12% in November and expects 7.5-8% inflation, well above its 5% target."
+          },
+          {
+            "node": "Uganda treasury bond yields",
+            "source": "Daily Monitor",
+            "str": "s",
+            "type": "MONEY",
+            "url": "https://www.monitor.co.ug/uganda/business/finance/bond-yields-rise-squeezing-holders-and-raising-govt-s-costs-of-borrowing--5680540",
+            "verb": "set the return on",
+            "why": "Since the October hike yields have risen and most bonds trade below face value; a 25-year bond yields about 18%."
+          }
+        ],
+        "sec": "head",
+        "short": "Uganda inflation",
+        "source": "Nile Post",
+        "url": "https://nilepost.co.ug/businesses/393396/kampala-traders-struggle-as-inflation-changing-consumer-habits-hit-festive-sales"
+      },
+      {
+        "anchor": "work",
+        "category": "Politics",
+        "ed": "uk",
+        "headline": "MPs back Burnham's EU Partnership Bill by 397 to 116, clearing its first Commons hurdle",
+        "id": "eu-partnership-bill-vote",
+        "impact": {
+          "dir": "watch",
+          "horizon": "months",
+          "size": "noticeable",
+          "sure": 3,
+          "tag": "New law",
+          "text": "Work touching UK-EU rules may change as the Bill advances",
+          "when": "2027"
+        },
+        "place": "Westminster",
+        "route": [
+          {
+            "node": "The story: EU Partnership Bill vote",
+            "source": "PA Media",
+            "str": "s",
+            "type": "LAW",
+            "url": "https://www.newburytoday.co.uk/national/mps-back-andy-burnham-s-new-eu-deal-as-it-passes-first-commons-hurdle-175246/",
+            "verb": "brings new law into",
+            "why": "MPs backed the Bill 397-116; it puts the UK-EU deals into law, and the Conservatives say they would repeal it."
+          }
+        ],
+        "sec": "head",
+        "short": "EU Partnership Bill",
+        "source": "PA Media",
+        "url": "https://www.newburytoday.co.uk/national/mps-back-andy-burnham-s-new-eu-deal-as-it-passes-first-commons-hurdle-175246/"
+      },
+      {
+        "anchor": "my-weekly-shop",
+        "category": "Politics",
+        "ed": "uk",
+        "headline": "MPs back Burnham's EU Partnership Bill by 397 to 116, clearing its first Commons hurdle",
+        "id": "eu-partnership-bill-vote",
+        "impact": {
+          "dir": "favour",
+          "horizon": "years",
+          "size": "small",
+          "sure": 2,
+          "tag": "Prices",
+          "text": "Food from the EU could get slightly cheaper once checks end, if savings pass on",
+          "when": "1-2 years"
+        },
+        "place": "Westminster",
+        "route": [
+          {
+            "node": "The story: EU Partnership Bill vote",
+            "source": "PA Media",
+            "str": "s",
+            "type": "LAW",
+            "url": "https://www.newburytoday.co.uk/national/mps-back-andy-burnham-s-new-eu-deal-as-it-passes-first-commons-hurdle-175246/",
+            "verb": "would scrap most checks on",
+            "why": "The Bill, backed 397-116 by MPs, would end most post-Brexit food and drink checks."
+          },
+          {
+            "node": "EU meat, fish, fruit and veg imports",
+            "source": "GOV.UK",
+            "str": "s",
+            "type": "SUPPLY",
+            "url": "https://www.gov.uk/government/news/new-eu-deal-to-reduce-pressure-on-food-prices-for-supermarket-shoppers",
+            "verb": "could trim the cost of",
+            "weak": true,
+            "why": "Ending checks and up-to-£200 health certificates per load should help keep the weekly shop down, the government says."
+          }
+        ],
+        "sec": "head",
+        "short": "EU Partnership Bill",
+        "source": "PA Media",
+        "url": "https://www.newburytoday.co.uk/national/mps-back-andy-burnham-s-new-eu-deal-as-it-passes-first-commons-hurdle-175246/"
+      },
+      {
+        "anchor": "work",
+        "category": "Politics",
+        "ed": "uk",
+        "headline": "Stormont ministers refuse London's demand to raise £600m, as the NIO threatens to take revenue powers itself",
+        "id": "stormont-budget-stalemate",
+        "impact": {
+          "dir": "watch",
+          "horizon": "months",
+          "size": "small",
+          "sure": 2,
+          "tag": "Devolution",
+          "text": "Devolution law questions may arise if London takes NI revenue powers",
+          "when": "2027"
+        },
+        "place": "Stormont, Belfast",
+        "route": [
+          {
+            "node": "The story: Stormont's £600m budget standoff",
+            "source": "BBC News NI (via Yahoo News)",
+            "str": "s",
+            "type": "LAW",
+            "url": "https://www.yahoo.com/news/politics/articles/ministers-told-must-raise-550m-140104904.html",
+            "verb": "could bring new law on",
+            "why": "The NIO says it may take powers to raise the money itself if Stormont ministers refuse to find it."
+          },
+          {
+            "node": "Westminster powers over NI revenue",
+            "str": "l",
+            "type": "LAW",
+            "verb": "raises questions for",
+            "why": "Taking over devolved revenue-raising would likely need legislation and could test devolution conventions."
+          }
+        ],
+        "sec": "bub",
+        "short": "Stormont budget",
+        "source": "BBC News NI (via Yahoo News)",
+        "url": "https://www.yahoo.com/news/politics/articles/ministers-told-must-raise-550m-140104904.html"
+      },
+      {
+        "anchor": "ug-bonds",
+        "category": "Economy",
+        "ed": "ug",
+        "headline": "Power distributor UEDCL asks the regulator for a 14% tariff rise in 2027 as its network strains",
+        "id": "uedcl-tariff-2027",
+        "impact": {
+          "dir": "watch",
+          "horizon": "year",
+          "size": "small",
+          "sure": 2,
+          "tag": "Power",
+          "text": "Uganda bond yields may stay high for longer if power price rises feed inflation",
+          "when": "2027"
+        },
+        "place": "Kampala",
+        "route": [
+          {
+            "node": "The story: UEDCL's 14% tariff bid",
+            "source": "The Independent (Uganda)",
+            "str": "s",
+            "type": "MONEY",
+            "url": "https://www.independent.co.ug/uedcl-seeks-14-electricity-tariff-increase-in-2027/",
+            "verb": "could raise",
+            "why": "UEDCL wants its price raised from UGX 87 to UGX 99.60 per kWh in the 2027 tariff review."
+          },
+          {
+            "node": "Uganda electricity prices in 2027",
+            "source": "AllAfrica",
+            "str": "s",
+            "type": "MONEY",
+            "url": "https://allafrica.com/stories/202611100498.html",
+            "verb": "add to inflation behind",
+            "weak": true,
+            "why": "The Bank of Uganda names rising energy prices as an inflation risk behind its tight 12% rate."
+          },
+          {
+            "node": "Bank of Uganda's 12% policy rate",
+            "source": "Daily Monitor",
+            "str": "s",
+            "type": "MONEY",
+            "url": "https://www.monitor.co.ug/uganda/business/finance/bond-yields-rise-squeezing-holders-and-raising-govt-s-costs-of-borrowing--5680540",
+            "verb": "keeps up yields on",
+            "why": "Bond yields rose and prices fell after the rate went to 12%, so a tight rate tends to keep yields high."
+          }
+        ],
+        "sec": "head",
+        "short": "Uganda power tariff",
+        "source": "The Independent (Uganda)",
+        "url": "https://www.independent.co.ug/uedcl-seeks-14-electricity-tariff-increase-in-2027/"
+      },
+      {
+        "anchor": "work",
+        "category": "Technology",
+        "ed": "uk",
+        "headline": "Under-16s will be barred from YouTube, TikTok, Instagram and other social media from 26 May 2027",
+        "id": "social-media-ban-may-2027",
+        "impact": {
+          "dir": "watch",
+          "horizon": "months",
+          "size": "small",
+          "sure": 2,
+          "tag": "New rules",
+          "text": "The ban's regulations may draw legal challenges before they start in May 2027",
+          "when": "by May 2027"
+        },
+        "place": "Westminster",
+        "route": [
+          {
+            "node": "The story: under-16 social media ban date",
+            "source": "AFP (via Arab News)",
+            "str": "s",
+            "type": "LAW",
+            "url": "https://www.arabnews.com/world/uk-social-media-ban-for-under-16s-set-for-may-2027-3015596",
+            "verb": "is set by regulations under",
+            "why": "The ban starts on 26 May 2027, and services that fail age checks face Ofcom fines of up to 10% of global turnover."
+          },
+          {
+            "node": "Online Safety Act regulations",
+            "source": "CMS",
+            "str": "s",
+            "type": "LAW",
+            "url": "https://cms.law/en/gbr/legal-updates/the-uk-social-media-ban-for-children-scope-implementation-and-outstanding-questions",
+            "verb": "raise legal questions for",
+            "why": "As secondary legislation the ban could face judicial review and free-expression (Article 10) challenges, lawyers note."
+          }
+        ],
+        "sec": "head",
+        "short": "Under-16 ban",
+        "source": "AFP (via Arab News)",
+        "url": "https://www.arabnews.com/world/uk-social-media-ban-for-under-16s-set-for-may-2027-3015596"
+      },
+      {
+        "anchor": "work",
+        "category": "Politics",
+        "ed": "uk",
+        "headline": "Nandy confirms a household levy on bills is back on the table to replace the £180 BBC licence fee",
+        "id": "licence-fee-streaming-backlash",
+        "impact": {
+          "dir": "watch",
+          "horizon": "year",
+          "size": "small",
+          "sure": 2,
+          "tag": "Reform",
+          "text": "Work touching broadcasting rules may change as the BBC Charter is renewed",
+          "when": "2027"
+        },
+        "place": "Westminster",
+        "route": [
+          {
+            "node": "The story: a household levy for the BBC",
+            "source": "BBC News (via Yahoo News)",
+            "str": "s",
+            "type": "LAW",
+            "url": "https://www.yahoo.com/news/politics/articles/household-levy-being-considered-bbc-121607186.html",
+            "verb": "feeds into the rules of",
+            "why": "Nandy says a flat levy on broadband, utility or council tax bills is an option for a White Paper due before Christmas."
+          },
+          {
+            "node": "The new BBC Charter from 2028",
+            "source": "GOV.UK",
+            "str": "s",
+            "type": "LAW",
+            "url": "https://www.gov.uk/government/news/government-launches-charter-review-to-future-proof-the-bbc",
+            "verb": "brings new rules into",
+            "why": "The current Charter ends in December 2027; a draft of the new one, covering licence fee reform, goes before Parliament."
+          }
+        ],
+        "sec": "head",
+        "short": "BBC levy",
+        "source": "BBC News (via Yahoo News)",
+        "url": "https://www.yahoo.com/news/politics/articles/household-levy-being-considered-bbc-121607186.html"
+      }
+    ]
+  },
   "generatedAt": "2026-12-09T02:14:48Z",
   "headlines": [
     {
