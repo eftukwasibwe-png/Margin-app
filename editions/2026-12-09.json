@@ -449,7 +449,7 @@
       }
     ]
   },
-  "generatedAt": "2026-12-09T06:41:12Z",
+  "generatedAt": "2026-12-09T10:14:12Z",
   "headlines": [
     {
       "category": "Conflict",
@@ -457,7 +457,8 @@
       "coveredBy": [
         "Al Jazeera",
         "AFP",
-        "Reuters"
+        "Reuters",
+        "CNN"
       ],
       "date": "2026-12-09",
       "headline": "A Houthi missile hits Riyadh's Kingdom Tower, injuring 13, as the US tightens sanctions on Iran",
@@ -472,9 +473,28 @@
     },
     {
       "category": "Politics",
+      "country": "Germany",
+      "coveredBy": [
+        "Reuters",
+        "NYT"
+      ],
+      "date": "2026-12-08",
+      "headline": "Germany's far-right AfD takes power in Saxony-Anhalt as Ulrich Siegmund is elected state premier",
+      "id": "afd-saxony-anhalt-premier",
+      "lat": 52.13,
+      "lon": 11.63,
+      "place": "Magdeburg",
+      "region": "Europe",
+      "source": "Reuters",
+      "summary": "Ulrich Siegmund, 36, was elected premier by Saxony-Anhalt's parliament in Magdeburg on Tuesday in a secret ballot, with five members of other parties backing him, after the AfD won 43.8% in September's state election. It is the first time a far-right party has governed a German state since the Nazi era; Chancellor Friedrich Merz called it a turning point, and the state's security agency has described the regional AfD as the greatest threat to democracy there.",
+      "url": "https://www.timesofisrael.com/germanys-far-right-afd-seeks-to-install-its-first-state-premier-cementing-rise/amp/"
+    },
+    {
+      "category": "Politics",
       "country": "United States",
       "coveredBy": [
-        "Al Jazeera"
+        "Al Jazeera",
+        "CNN"
       ],
       "date": "2026-12-08",
       "headline": "Trump threatens to pull troops abroad and halt Ukraine aid as a US shutdown looms on Friday",
@@ -484,7 +504,7 @@
       "place": "Washington, DC",
       "region": "Americas",
       "source": "Al Jazeera",
-      "summary": "Congress must pass a spending deal by midnight on Friday 11 December, and Trump says troops would be moved out of Asia, Europe and Africa and foreign aid including Ukraine's halted if the government shuts down. Funding for the Iran war is the main sticking point, with progressive Democrats seeking to cut it off and House Republicans weighing a smaller bill than the Senate's package.",
+      "summary": "Congress must pass a spending deal by midnight on Friday 11 December, and Trump says troops would be moved out of Asia, Europe and Africa and foreign aid including Ukraine's halted if the government shuts down; a draft Pentagon memo would withdraw US troops from Europe and suspend all military support to Kyiv. Funding for the Iran war is the main sticking point, with progressive Democrats seeking to cut it off and House Republicans weighing a smaller bill than the Senate's package.",
       "url": "https://www.aljazeera.com/news/2026/12/7/trump-threatens-ukraine-aid-military-shift-over-budget-row-with-democrats"
     },
     {
@@ -492,7 +512,8 @@
       "country": "Pakistan",
       "coveredBy": [
         "AFP",
-        "Al Jazeera"
+        "Al Jazeera",
+        "Reuters"
       ],
       "date": "2026-12-09",
       "headline": "Afghanistan says it struck military sites in Pakistan's Balochistan in revenge for an air raid on Nimroz",
@@ -526,59 +547,23 @@
       "url": "https://www.aljazeera.com/news/2026/12/7/dozens-reported-killed-in-second-day-of-clashes-in-somalia"
     },
     {
-      "category": "Technology",
-      "country": "United States",
-      "coveredBy": [
-        "Al Jazeera",
-        "Reuters",
-        "AP"
-      ],
-      "date": "2026-12-08",
-      "headline": "Lawmakers release Nvidia lawyer's testimony on Megaspeed, a Singapore firm accused of sending chips to China",
-      "id": "nvidia-megaspeed-transcript",
-      "lat": 38.89,
-      "lon": -77.01,
-      "place": "Washington, DC",
-      "region": "Americas",
-      "source": "Al Jazeera",
-      "summary": "A 183-page transcript shows general counsel Tim Teter saying Nvidia found no red flags when it onboarded Megaspeed in 2023, and that the US government was not told when Nvidia blocked the firm in October 2025 after a failed inspection in Malaysia. Chief executive Jensen Huang is expected to testify on Capitol Hill on Thursday.",
-      "url": "https://www.aljazeera.com/news/2026/12/8/us-lawmakers-release-transcript-of-talk-with-nvidias-top-lawyer-tim-teter"
-    },
-    {
       "category": "Conflict",
       "country": "Indonesia",
       "coveredBy": [
         "Al Jazeera",
-        "Reuters"
+        "Reuters",
+        "BBC"
       ],
-      "date": "2026-12-08",
-      "headline": "Indonesia airlifts 3,664 people out of Wamena in Papua after riots that killed more than 60",
+      "date": "2026-12-09",
+      "headline": "Papua unrest leaves at least 64 dead and 11,000 displaced as Indonesia airlifts 3,664 out of Wamena",
       "id": "indonesia-wamena-airlift",
       "lat": -4.1,
       "lon": 138.95,
       "place": "Wamena, Papua",
       "region": "Asia",
       "source": "Al Jazeera",
-      "summary": "Military planes flew 3,664 civilians out of Wamena to other parts of Papua, Java and Sulawesi after last week's riots, sparked by rumours that Papuan students on Sulawesi had been killed. Police have named eight suspects for spreading misinformation and rights groups want an independent inquiry.",
+      "summary": "Indonesia's worst unrest in Papua in over a decade began after an attack on a Papuan student dormitory in Kendari, Sulawesi, on 1 December, and false death-toll claims on social media fuelled retaliatory violence. Military planes have flown 3,664 civilians out of Wamena, authorities have identified 17 suspects, and rights groups want an independent inquiry.",
       "url": "https://www.aljazeera.com/news/2026/12/8/indonesia-evacuates-more-than-3600-from-riot-hit-city-in-papua"
-    },
-    {
-      "category": "Technology",
-      "country": "United Kingdom",
-      "coveredBy": [
-        "Al Jazeera",
-        "AFP"
-      ],
-      "date": "2026-12-08",
-      "headline": "Britain will bar under-16s from algorithm-driven social media from 26 May 2027",
-      "id": "uk-under-16-social-media-ban",
-      "lat": 51.51,
-      "lon": -0.13,
-      "place": "London",
-      "region": "Europe",
-      "source": "Al Jazeera",
-      "summary": "Platforms with autoplay, infinite scrolling or recommendation feeds, expected to include YouTube, TikTok, Instagram and Snapchat, must verify ages or face fines of up to £18m or 10% of global revenue, with Ofcom enforcing. Messaging, games and educational services are exempt, and the UK follows Australia's ban of December 2025.",
-      "url": "https://www.aljazeera.com/news/2026/12/8/uk-to-enforce-under-16-social-media-ban-from-may-2027"
     },
     {
       "category": "Science",
