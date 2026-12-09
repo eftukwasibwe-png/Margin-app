@@ -1,0 +1,223 @@
+{
+  "bubbling": [
+    {
+      "bigScore": 2,
+      "category": "Society",
+      "country": "Kenya",
+      "date": "2026-11-24",
+      "firstFlagged": "2026-12-08",
+      "headline": "Over 1,300 of 3,300 people making way for Turkana oil were still awaiting compensation as drilling began",
+      "id": "lokichar-oil-compensation",
+      "lang": "Swahili",
+      "lat": 2.38,
+      "lon": 35.65,
+      "momentum": [
+        {
+          "date": "2026-11-24",
+          "text": "Taifa Leo: Gulf Energy says 1,300+ of 3,300 affected residents not yet reached"
+        },
+        {
+          "date": "2026-11-24",
+          "text": "Friends of Lake Turkana says house payouts ignore communal land value"
+        }
+      ],
+      "nation": "Rift Valley",
+      "obscurity": 4,
+      "place": "Lokichar, Turkana",
+      "region": "Africa",
+      "signal": "medium",
+      "source": "Taifa Leo",
+      "summary": "As crude production starts in Turkana's South Lokichar basin, about 3,300 people are due to move for the project, and Gulf Energy said more than 1,300 had not yet been reached for compensation. Payments range from KSh 1.5-2.8 million for some houses to KSh 1,500-5,000 for those without verifiable structures, and herders fear being pushed onto bandit-prone grazing land.",
+      "url": "https://taifaleo.nation.co.ke/habari/habari-za-kaunti/familia-zalilia-fidia-na-hatima-yao-uchimbaji-mafuta-ukianza-turkana/",
+      "watchFor": "A court petition or NLC statement on unpaid households or communal-land compensation in South Lokichar.",
+      "why": "Kenya's first commercial oil is a national story; a dispute over communal land and grazing compensation could become its first big test, drawing in the National Land Commission or the courts."
+    },
+    {
+      "bigScore": 1,
+      "category": "Politics",
+      "country": "Kenya",
+      "date": "2026-12-05",
+      "firstFlagged": "2026-12-08",
+      "headline": "Kilifi strikes more than KSh 1 billion of unverifiable pending bills off its books",
+      "id": "kilifi-fake-pending-bills",
+      "lat": -3.22,
+      "lon": 40.12,
+      "momentum": [
+        {
+          "date": "2026-12-05",
+          "text": "Governor tells assembly audit found KSh 1bn+ in bills that cannot be ascertained"
+        }
+      ],
+      "nation": "Coast",
+      "obscurity": 4,
+      "place": "Malindi, Kilifi",
+      "region": "Africa",
+      "signal": "low",
+      "source": "The Star",
+      "summary": "Governor Gideon Mung'aro told the county assembly in Malindi that an audit found more than KSh 1 billion of the county's estimated KSh 7 billion in pending bills could not be substantiated, and those claims were removed. The county says it will pay only verified suppliers and contractors.",
+      "url": "https://www.the-star.co.ke/counties/coast/2026-12-05-kilifi-county-now-identifies-sh1bn-in-fake-pending-bills",
+      "watchFor": "An Auditor-General or EACC follow-up, named suppliers, or another county announcing a similar purge.",
+      "why": "Pending bills are a national sore point; if Kilifi's purge prompts the Auditor-General, anti-graft investigators or other counties to run similar checks, padded claims could become a national accountability story."
+    },
+    {
+      "bigScore": 2,
+      "category": "Economy",
+      "country": "Kenya",
+      "date": "2026-12-06",
+      "firstFlagged": "2026-12-08",
+      "headline": "Uganda ties every parcel on Nairobi-Kampala buses and trucks to an importer's tax number",
+      "id": "uganda-nairobi-cargo-rules",
+      "lat": -1.28,
+      "lon": 36.83,
+      "momentum": [
+        {
+          "date": "2026-12-06",
+          "text": "URA public notice sets new clearance rules for consolidated cargo from Nairobi"
+        },
+        {
+          "date": "2026-12-06",
+          "text": "Business Radar details three URA clearance routes, one needing a KRA C2 document"
+        }
+      ],
+      "nation": "Nairobi",
+      "obscurity": 3,
+      "place": "Nairobi",
+      "region": "Africa",
+      "signal": "medium",
+      "source": "Kenyans.co.ke",
+      "summary": "A Uganda Revenue Authority notice requires consolidated cargo from Nairobi to be linked to each importer's tax identification number, with traders able to pay taxes in Nairobi where URA officers inspect and seal vehicles. Flagged goods face physical checks by URA, Uganda's standards bureau and its agriculture ministry.",
+      "url": "https://www.kenyans.co.ke/news/130047-uganda-introduces-new-checks-goods-leaving-nairobi-kampala",
+      "watchFor": "Trader protests in Nairobi, border delays, or a Kenyan trade ministry response to the URA rules.",
+      "why": "Kenya overhauled its own consolidated-cargo rules after protests by small traders; extra costs or delays on the Nairobi-Kampala route could revive those protests and become a cross-border trade dispute."
+    },
+    {
+      "bigScore": 2,
+      "category": "Society",
+      "country": "Kenya",
+      "date": "2026-11-28",
+      "firstFlagged": "2026-12-09",
+      "headline": "A Kiambu court order cuts 72 million litres a day of bulk water to six utilities around Ruiru and Juja",
+      "id": "kiambu-bulk-water-court-order",
+      "lat": -1.15,
+      "lon": 36.96,
+      "momentum": [
+        {
+          "date": "2026-11-18",
+          "text": "Kiambu High Court issues conservatory orders on county's Water Act petition"
+        },
+        {
+          "date": "2026-11-28",
+          "text": "AWWDA says it is compelled to comply, cutting supply to six utilities"
+        }
+      ],
+      "nation": "Central",
+      "obscurity": 3,
+      "place": "Ruiru, Kiambu",
+      "region": "Africa",
+      "signal": "medium",
+      "source": "The Standard",
+      "summary": "Conservatory orders won by Kiambu County, which is challenging Water Act provisions that let the Athi Water Works Development Agency sell bulk water directly to licensed providers, have halted about 72 million of the 213.5 million litres the agency produces each day. Ruiru-Juja alone lost 47.5 million litres, with Kiambu, Gatundu, Tatu City, Githunguri and Karuri water companies also cut, and the orders stand until a mention on 26 January 2027.",
+      "url": "https://www.standardmedia.co.ke/central/article/2001563242/kiambu-faces-acute-water-shortage-as-court-order-halts-72-million-litres-daily-supply",
+      "watchFor": "Court filings due 11 and 18 December, a Water ministry or regulator intervention, or protests by Ruiru and Juja residents.",
+      "why": "A county-versus-state fight over who controls bulk water is leaving homes, schools and hospitals dry; the outcome could set a precedent for water governance well beyond Kiambu."
+    }
+  ],
+  "date": "2026-12-09",
+  "generatedAt": "2026-12-09T05:56:59Z",
+  "headlines": [
+    {
+      "category": "Health",
+      "country": "Kenya",
+      "coveredBy": [
+        "The Standard",
+        "Citizen Digital",
+        "Nation",
+        "Capital FM News",
+        "AP"
+      ],
+      "date": "2026-12-08",
+      "headline": "High Court voids Kenya's US health and data-sharing deals and refuses to pause its ruling for an appeal",
+      "id": "kenya-us-health-deal-voided",
+      "lat": -1.29,
+      "lon": 36.82,
+      "missed": "The ruling turned on data as much as process: the judge found the pact let personal health data be shared without the impact assessment the Data Protection Act requires, exposing people living with HIV and children to stigma.",
+      "nation": "Kenya-wide",
+      "place": "Milimani Law Courts, Nairobi",
+      "region": "Africa",
+      "source": "The Standard",
+      "summary": "Justice Patricia Nyaundi ruled on 8 December that the health cooperation framework signed with the US in December 2025, worth about $2.45 billion including $850 million from Kenya, and a companion health data-sharing pact were made without the public participation and data safeguards the Constitution requires. Health CS Aden Duale says the state will comply, appeal, and keep HIV, TB and malaria services running.",
+      "url": "https://www.standardmedia.co.ke/article/2001563858/court-nullifies-sh208b-kenya-us-health-deal-over-constitutional-breaches"
+    },
+    {
+      "category": "Politics",
+      "country": "Kenya",
+      "coveredBy": [
+        "The Standard",
+        "The Star",
+        "Nation"
+      ],
+      "date": "2026-12-08",
+      "headline": "IEBC warns that court petitions over election technology are costing it time it cannot recover before 2027",
+      "id": "iebc-petitions-warning",
+      "lat": -1.29,
+      "lon": 36.82,
+      "missed": "The same statement said a petition that stalled recruitment of a new IEBC chief executive has ended; a Malindi High Court case had blocked November interviews, claiming foreigners were shortlisted.",
+      "nation": "Kenya-wide",
+      "place": "Nairobi",
+      "region": "Africa",
+      "source": "The Standard",
+      "summary": "The electoral commission said on 8 December that persistent petitions, chiefly against its procurement of critical election technology, threaten preparations for the August 2027 General Election, and insisted it had followed the procurement review board's rules. Opposition leaders including Rigathi Gachagua have demanded it drop a planned contract with South Korea's Miru Systems, and Gachagua has threatened a January march on IEBC offices.",
+      "url": "https://standardmedia.co.ke/article/2001563910/iebc-why-court-petitions-could-derail-2027-polls-preparations"
+    },
+    {
+      "category": "Politics",
+      "country": "Kenya",
+      "coveredBy": [
+        "The Standard",
+        "Citizen Digital",
+        "The Star"
+      ],
+      "date": "2026-12-08",
+      "headline": "Ruto's Mount Kenya tour reaches Meru with a KSh 7.5bn bridge as Gachagua says the opposition won't rush",
+      "id": "ruto-gachagua-mt-kenya-tour",
+      "lat": 0.2,
+      "lon": 37.8,
+      "missed": "In Meru, Mithika Linturi pressed Ruto to compensate Nyambene families who lost relatives and thousands of livestock to cattle rustlers, while the president gave no figures for the struggling miraa sector.",
+      "nation": "Eastern",
+      "place": "Tigania West, Meru",
+      "region": "Africa",
+      "source": "The Standard",
+      "summary": "President William Ruto and Deputy President Kithure Kindiki inspected road works in Tigania West on 8 December, days after launching an 880-metre, KSh 7.5 billion Nithi Bridge to replace a 1985 crossing blamed for many fatal crashes. Rigathi Gachagua told Citizen the opposition is in no hurry to name a 2027 challenger, saying about 100 days before the vote is enough.",
+      "url": "https://standardmedia.co.ke/central/article/2001563892/linturi-asks-ruto-to-compensate-victims-of-cattle-rustling-in-meru"
+    }
+  ],
+  "note": "A court voids the US health pact and the IEBC warns about lost time. Only one new Margin find survived checking: Kajiado's border villages fighting FGM in song. Kiambu's bulk-water fight joins the watchlist.",
+  "stories": [
+    {
+      "category": "Culture",
+      "country": "Kenya",
+      "date": "2026-12-08",
+      "headline": "Kajiado border villages turn to Maa songs and poems to stop girls being taken to Tanzania for FGM",
+      "id": "maasai-songs-fgm-kajiado",
+      "lang": "Swahili",
+      "lat": -2.85,
+      "lead": true,
+      "lon": 37.25,
+      "nation": "Rift Valley",
+      "obscurity": 5,
+      "place": "Olgulului, Kajiado",
+      "region": "Africa",
+      "source": "Taifa Leo",
+      "summary": "In Olgulului and five other villages along the Tanzanian border, the Free Pentecostal Fellowship in Kenya and local elders are using traditional Maa songs and poems to campaign against FGM and early marriage, reaching people who cannot read; about 30% of Kajiado residents could not read or write at the 2019 census. More than 160 children joined a three-day forum timed for the December school holiday, when some families take girls across the border, and former cutters are being helped into other livelihoods. The local chief puts the campaign's success at about 70%, with most remaining cases crossing into Tanzania.",
+      "url": "https://taifaleo.nation.co.ke/makala/nyimbo-na-mashairi-ya-kimaasai-yageuka-silaha-ya-kupiga-vita-ukeketaji-wasichana/",
+      "why": "An oral tradition is being turned against a harmful practice in places that leaflets cannot reach."
+    }
+  ],
+  "track": {
+    "avgLeadDays": null,
+    "flagged": 4,
+    "mainstream": 0,
+    "promoted": [],
+    "since": "2026-12-08"
+  }
+}
