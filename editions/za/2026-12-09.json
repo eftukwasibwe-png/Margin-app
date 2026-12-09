@@ -1,0 +1,320 @@
+{
+  "bubbling": [
+    {
+      "bigScore": 1,
+      "category": "Society",
+      "country": "South Africa",
+      "date": "2026-12-07",
+      "firstFlagged": "2026-12-08",
+      "headline": "Sadtu suspends KwaZulu-Natal pickets over matric marking conditions but says it will monitor the deal",
+      "id": "kzn-sadtu-matric-marking",
+      "lat": -29.6,
+      "lon": 30.38,
+      "momentum": [
+        {
+          "date": "2026-12-06",
+          "text": "Sadtu starts indefinite pickets at all 12 KZN district offices"
+        },
+        {
+          "date": "2026-12-06",
+          "text": "Umalusi warns the action could disrupt and delay KZN marking"
+        },
+        {
+          "date": "2026-12-07",
+          "text": "Sadtu says it will intensify action; department says progress is being made"
+        },
+        {
+          "date": "2026-12-07",
+          "text": "Sadtu suspends pickets after department talks; members back at work"
+        }
+      ],
+      "nation": "KwaZulu-Natal",
+      "obscurity": 3,
+      "place": "KwaZulu-Natal",
+      "region": "Africa",
+      "signal": "low",
+      "source": "Daily News (IOL)",
+      "summary": "After talks with the provincial education department, Sadtu in KwaZulu-Natal suspended its pickets, including at matric marking centres, and members returned to work on 7 December. The union says its provincial working committee will check that the department keeps its commitments, which include paying markers on time.",
+      "url": "https://dailynews.co.za/news/2026-12-07-sadtu-halts-planned-pickets-at-kzn-matric-marking-centres/",
+      "watchFor": "Sadtu's promised detailed statement and its follow-up meeting with the department, or any resumed pickets before marking ends.",
+      "why": "The immediate threat to marking has eased, but if the department misses its commitments the pickets could resume and delay results from one of the country's largest matric cohorts."
+    },
+    {
+      "bigScore": 2,
+      "category": "Health",
+      "country": "South Africa",
+      "date": "2026-12-07",
+      "firstFlagged": "2026-12-08",
+      "headline": "National producer has no polyvalent snake antivenom until April as bite season peaks",
+      "id": "antivenom-polyvalent-shortage",
+      "lang": "Afrikaans",
+      "lat": -25.47,
+      "lon": 30.97,
+      "momentum": [
+        {
+          "date": "2026-12-07",
+          "text": "SAVP confirms no polyvalent antivenom while its plant is shut until April 2027"
+        },
+        {
+          "date": "2026-12-07",
+          "text": "MTPA herpetologist calls the shortage nationwide; Mpumalanga Health says stock is thin"
+        }
+      ],
+      "nation": "Mpumalanga",
+      "obscurity": 4,
+      "place": "Mbombela",
+      "region": "Africa",
+      "signal": "medium",
+      "source": "Lowvelder",
+      "summary": "South African Vaccine Producers says it has no polyvalent or spider-bite antivenom to supply because its antivenom plant is closed for upgrades until the end of April 2027; monovalent stock is not short. An MTPA herpetologist calls the polyvalent shortage nationwide, and Mpumalanga Health says stocks are thin at hospitals in snake-prone areas.",
+      "url": "https://www.citizen.co.za/lowvelder/news-headlines/local-news/2026/12/07/slangseisoen-laat-kommer-oor-teengiftekort/",
+      "watchFor": "A health department statement on antivenom supply, an emergency import, or hospitals in other provinces reporting they have run out.",
+      "why": "Polyvalent antivenom treats bites from mambas, cobras and puff adders, so a shortage lasting through summer could become a national health story if stocks run out or a death is linked to it."
+    },
+    {
+      "bigScore": 1,
+      "category": "Economy",
+      "country": "South Africa",
+      "date": "2026-12-07",
+      "firstFlagged": "2026-12-09",
+      "headline": "Macadamia pest now on about 34,000ha of orchards and confirmed in Limpopo as officials draft a control plan",
+      "id": "macadamia-felted-coccid",
+      "lat": -25.79,
+      "lon": 31.05,
+      "momentum": [
+        {
+          "date": "2026-11-19",
+          "text": "Department steering committee sets up task groups on chemical trials and surveys"
+        },
+        {
+          "date": "2026-11-20",
+          "text": "Farmer's Weekly: about 34,000ha affected; first detection in Ohrigstad, Limpopo"
+        },
+        {
+          "date": "2026-12-07",
+          "text": "Department outlines pest plan, with curbs on moving plant material"
+        }
+      ],
+      "nation": "Mpumalanga",
+      "obscurity": 4,
+      "place": "Barberton",
+      "region": "Africa",
+      "signal": "medium",
+      "source": "Lowvelder",
+      "summary": "The macadamia felted coccid, a scale insect first found in the Barberton Valley in 2017, now affects about 34,000 hectares, nearly half the country's macadamia orchards, and was confirmed at Ohrigstad in Limpopo in November, Farmer's Weekly reports. The agriculture department says a steering committee is running chemical trials and surveys, and will restrict moving plant material out of infested areas.",
+      "url": "https://www.citizen.co.za/lowvelder/news-headlines/local-news/2026/12/07/department-outlines-pest-relief-plan-for-lowveld-macadamia-farmers/",
+      "watchFor": "Gazetted movement restrictions or quarantine zones, emergency pesticide registrations, or SAMAC reporting harvest losses.",
+      "why": "An industry scenario warns a severe spread could cut yields by up to 70% and put about 5,950 Mpumalanga jobs at risk, so quarantine rules or a poor harvest could take this to the national business pages."
+    }
+  ],
+  "date": "2026-12-09",
+  "generatedAt": "2026-12-09T06:28:31Z",
+  "headlines": [
+    {
+      "category": "Economy",
+      "country": "South Africa",
+      "coveredBy": [
+        "Business Day",
+        "Daily Maverick"
+      ],
+      "date": "2026-12-07",
+      "headline": "Malware attack on Transnet's terminal operating system disrupts five container terminals and builds backlogs",
+      "id": "transnet-ports-cyberattack",
+      "lat": -25.75,
+      "lon": 28.19,
+      "missed": "Durban's privately run Gateway Terminal escaped only because it switched to a different Navis system in August, but it has moved to manual processes and is still clearing the backlog from that switch.",
+      "nation": "South Africa-wide",
+      "place": "Ports of Durban, Cape Town and Nelson Mandela Bay",
+      "region": "Africa",
+      "source": "Business Day",
+      "summary": "Transnet Port Terminals detected malicious software in its Navis terminal operating system on 5 December and declared force majeure, disrupting container terminals in Durban, Cape Town, Ngqura and Gqeberha. It says no data was compromised and all container terminals had resumed waterside operations by Tuesday, though backlogs built up over four days are still being cleared.",
+      "url": "https://www.businessday.co.za/economy/2026-12-07-transnet-restores-operating-system-after-cyberattack-hits-container-terminals/"
+    },
+    {
+      "category": "Economy",
+      "country": "South Africa",
+      "coveredBy": [
+        "Mail & Guardian",
+        "Daily Maverick",
+        "TimesLIVE",
+        "Business Day",
+        "eNCA"
+      ],
+      "date": "2026-12-07",
+      "headline": "Mashaba says Johannesburg has eight days of operating cash as he unveils a 100-day rescue plan",
+      "id": "joburg-eight-days-cash",
+      "lat": -26.2,
+      "lon": 28.05,
+      "missed": "The water goal is only to stabilise supply within two years, against a daily shortfall of about 200 million litres and more than 10,000 leaks and bursts a month.",
+      "nation": "Gauteng",
+      "place": "Johannesburg",
+      "region": "Africa",
+      "source": "Mail & Guardian",
+      "summary": "Mayor Herman Mashaba says the city owes creditors R14bn, is owed R78bn by debtors and faces a R220bn infrastructure backlog against an annual capital budget of R8.78bn. His 100-day plan promises a water crisis plan, a management skills audit and a metro police unit to protect infrastructure.",
+      "url": "https://mg.co.za/news/south-africa/2026-12-07-water-electricity-and-infrastructure-top-mashaba-s-100-day-plan-for-joburg/"
+    },
+    {
+      "category": "Society",
+      "country": "South Africa",
+      "coveredBy": [
+        "Mail & Guardian",
+        "eNCA",
+        "SABC News",
+        "IOL"
+      ],
+      "date": "2026-12-08",
+      "headline": "Police trace 78 families as Cape Town funeral fraud probe into 122 bodies widens",
+      "id": "cape-town-funeral-parlour-bodies",
+      "lat": -33.9,
+      "lon": 18.6,
+      "missed": "Police are also examining a September case at Paarl's Nieuwedrift Cemetery, where an undertaker's burial papers did not match cemetery records, though no link has been established.",
+      "nation": "Western Cape",
+      "place": "Parow Valley, Cape Town",
+      "region": "Africa",
+      "source": "Mail & Guardian",
+      "summary": "Police found 112 bodies at a funeral parlour's storage facility in Parow Valley and 10 more at Welmoed and Maitland cemeteries, and are investigating seven fraud cases; a 68-year-old man has appeared in court and is due back on 28 January. By 5 December police had contacted 78 families, with 29 bodies unidentified and DNA results expected to take about 20 days.",
+      "url": "https://mg.co.za/news/south-africa/2026-12-08-cape-town-funeral-scandal-deepens-as-families-seek-answers-over-loved-ones-remains/"
+    },
+    {
+      "category": "Conflict",
+      "country": "South Africa",
+      "coveredBy": [
+        "TimesLIVE",
+        "IOL",
+        "eNCA",
+        "Reuters",
+        "AP"
+      ],
+      "date": "2026-12-08",
+      "headline": "Brother of South African killed at Pakistan mine says militants sent a hostage video aimed at Pretoria",
+      "id": "reko-diq-south-africans-killed",
+      "lat": -25.75,
+      "lon": 28.19,
+      "nation": "South Africa-wide",
+      "place": "Pretoria (attack in Balochistan, Pakistan)",
+      "region": "Africa",
+      "source": "TimesLIVE",
+      "summary": "Brendan Enslin told Reuters that militants used his brother Juan's phone to send their father a WhatsApp video demanding that the South African government negotiate a pullback of Pakistani troops; the family has not released it. Juan Enslin, 38, and Rudi Rossouw were among eight people killed in the 24-hour assault and hostage standoff at Barrick's Reko Diq project, claimed by the Baloch Liberation Front.",
+      "url": "https://www.sundaytimes.timeslive.co.za/news/2026-12-08-brother-of-south-african-killed-in-pakistan-mine-assault-says-militants-sent-hostage-video/"
+    },
+    {
+      "category": "Disaster",
+      "country": "South Africa",
+      "coveredBy": [
+        "TimesLIVE",
+        "IOL",
+        "Daily Maverick",
+        "eNCA"
+      ],
+      "date": "2026-12-08",
+      "headline": "Witsand fire leaves 2,000 people homeless weeks before Christmas, with IDs and school uniforms lost",
+      "id": "witsands-atlantis-fire",
+      "lat": -33.57,
+      "lon": 18.49,
+      "missed": "Safety MMC JP Smith says it was one of 44 informal-settlement fires in Cape Town that weekend, and disputes claims that the response was slow.",
+      "nation": "Western Cape",
+      "place": "Witsand, Atlantis",
+      "region": "Africa",
+      "source": "TimesLIVE",
+      "summary": "About 500 structures burnt in Witsand, Atlantis, from Saturday evening until after 2am on Sunday, destroying identity documents, school uniforms and Christmas clothes some families had bought for trips to the Eastern Cape; the cause is unknown. A separate fire in Kosovo, Philippi, left hundreds more people homeless.",
+      "url": "https://www.timeslive.co.za/news/south-africa/2026-12-08-christmas-clothes-family-homes-and-dreams-go-up-in-flames-as-2000-displaced/"
+    }
+  ],
+  "note": "Malware at Transnet's container terminals leads today, alongside Johannesburg's cash crunch. On the watchlist, a macadamia pest now covers nearly half the country's orchards. In the Margin, red paint is saving raptors at a West Coast wind farm.",
+  "stories": [
+    {
+      "category": "Science",
+      "country": "South Africa",
+      "date": "2026-12-08",
+      "headline": "Painting red bands on one blade cut bird deaths by about 83% at a West Coast wind farm",
+      "id": "red-stripes-wind-turbines-hopefield",
+      "lat": -33.07,
+      "lead": true,
+      "lon": 18.33,
+      "nation": "Western Cape",
+      "obscurity": 4,
+      "place": "Umoya Energy Wind Farm, near Hopefield",
+      "region": "Africa",
+      "source": "GroundUp",
+      "summary": "Researchers painted two broad red bands across one blade on each of four of the Umoya farm's deadliest turbines in early 2023, at a cost of R2.4 million, then compared 32 months of fatality data with the 24 months before. Estimated deaths fell by 83% overall and about 87% for raptors such as jackal buzzards and the endangered black harrier, though the authors stress the numbers are small.",
+      "url": "https://groundup.org.za/article/red-stripes-on-wind-turbine-blades-cut-bird-deaths-sa-study-finds/",
+      "why": "A coat of paint may be one of the cheapest ways to make wind power safer for birds of prey, and about 20 South African wind farms have already tried patterned blades."
+    },
+    {
+      "category": "People",
+      "country": "South Africa",
+      "date": "2026-12-09",
+      "headline": "A Pimville family home had become 'Nomsa's Tavern' until SAB saw the owner's title deed and took its fridges",
+      "id": "pimville-nomsas-tavern-house",
+      "lat": -26.27,
+      "lon": 27.89,
+      "nation": "Gauteng",
+      "obscurity": 4,
+      "place": "Pimville, Soweto",
+      "region": "Africa",
+      "source": "GroundUp",
+      "summary": "Talina Rorwana, 68, says her name was crossed out on municipal records after her brother died in 2006, and the house her father was given in 1973 was painted red and run as a tavern. After seeing her title deed, SAB stopped supplying it and collected its fridges and freezer in October; she got the keys back with a locksmith and police help, and Amstel repainted the house.",
+      "url": "https://groundup.org.za/article/pimville-grandmothers-reclaim-childhood-homes/",
+      "why": "It puts a human face on alleged fraud at the Pimville housing office, which the Hawks began probing in 2019 and where one accused official has yet to plead."
+    },
+    {
+      "category": "Culture",
+      "country": "South Africa",
+      "date": "2026-12-06",
+      "headline": "A 68-year-old Polokwane church organ is being taken apart pipe by pipe, its pipes laid out on the pews",
+      "id": "polokwane-ng-kerk-organ",
+      "lang": "Afrikaans",
+      "lat": -23.88,
+      "lon": 29.45,
+      "nation": "Limpopo",
+      "obscurity": 5,
+      "place": "NG Kerk Pietersburg-Noord, Polokwane",
+      "region": "Africa",
+      "source": "Polokwane Review",
+      "summary": "The organ at NG Kerk Pietersburg-Noord has fallen silent while organ builder Archie Devere dismantles it to clean, straighten and repair every pipe and replace its old analogue system; the pipes were last removed in 2010. The congregation's music committee raised the money through its own fundraising, with R41,000 due on completion, expected by the end of December.",
+      "url": "https://www.citizen.co.za/review-online/news-headlines/local-news/2026/12/06/historiese-pyporrel-by-ng-kerk-pietersburg-noord-kry-tweede-asem/",
+      "why": "Keeping a pipe organ alive in a provincial town is a quiet act of congregational stubbornness, funded entirely by the congregation's own fundraising."
+    },
+    {
+      "category": "Science",
+      "country": "South Africa",
+      "date": "2026-12-09",
+      "headline": "Rhodes University is sending tiny cochineal 'crawlers' to fight the invasive torch cactus in the Eastern Cape",
+      "id": "torch-cactus-cochineal-makhanda",
+      "lat": -33.31,
+      "lon": 26.53,
+      "nation": "Eastern Cape",
+      "obscurity": 4,
+      "place": "Makhanda",
+      "region": "Africa",
+      "source": "Daily Dispatch",
+      "summary": "Cochineal insects held in quarantine at Rhodes University's Centre for Biological Control are being deployed against the torch cactus, an invasive South American species spreading in the Eastern Cape. Deputy environment minister Narend Singh helped box the insects; the baby 'crawlers' will be put on the cactus before moving to a mass-rearing facility.",
+      "url": "https://dailydispatch.co.za/news/2026-12-09-crack-bioagent-deployed-to-do-battle-with-alien-cactus-plague/",
+      "why": "Biological control lets a sap-sucking insect do the work of herbicide against an alien plant, with no spraying required."
+    },
+    {
+      "category": "People",
+      "country": "South Africa",
+      "date": "2026-12-04",
+      "headline": "Saxon Hotel chef becomes the first woman to captain South Africa's junior team at the Culinary World Cup",
+      "id": "elizabeth-ncube-culinary-world-cup",
+      "lat": -26.11,
+      "lon": 28.05,
+      "nation": "Gauteng",
+      "obscurity": 4,
+      "place": "Sandton, Johannesburg",
+      "region": "Africa",
+      "source": "Sandton Chronicle",
+      "summary": "Elizabeth Ncube led Team Masakhane at the RAK Culinary World Cup in Luxembourg from 21 to 25 November, where 15 junior national teams competed among entrants from 61 countries, and came home with two bronze medals. She credits her grandmother's Sunday 'seven colours' meals for sparking her love of cooking.",
+      "url": "https://www.citizen.co.za/network-news/lnn/article/johannesburg-chef-elizabeth-ncube-makes-history-at-culinary-world-cup/",
+      "why": "The contest comes round only every four years, and a family Sunday-lunch tradition ended up feeding a world-stage first."
+    }
+  ],
+  "track": {
+    "avgLeadDays": null,
+    "flagged": 4,
+    "mainstream": 0,
+    "promoted": [],
+    "since": "2026-12-08"
+  }
+}
