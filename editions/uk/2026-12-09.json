@@ -4,7 +4,7 @@
       "bigScore": 4,
       "category": "Politics",
       "country": "United Kingdom",
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "firstFlagged": "2026-12-06",
       "headline": "Stormont ministers refuse London's demand to raise £600m, as the NIO threatens to take revenue powers itself",
       "id": "stormont-budget-stalemate",
@@ -30,6 +30,10 @@
         {
           "date": "2026-12-08",
           "text": "BBC: ministers refuse the £600m demand; NIO says it may take revenue powers itself"
+        },
+        {
+          "date": "2026-12-09",
+          "text": "Irish Times: deadlock holds; 95% contingency budget runs out in January"
         }
       ],
       "nation": "Northern Ireland",
@@ -37,9 +41,9 @@
       "place": "Stormont, Belfast",
       "region": "Europe",
       "signal": "high",
-      "source": "BBC News NI (via Yahoo News)",
-      "summary": "A Northern Ireland Office document seen by the BBC asks the Executive to raise £250m in 2027/28 and £350m a year from 2028/29, through options such as higher rates, tuition fees, prescription charges or fares, and to bind itself to the deal in a budget bill that would outlast the next election. Ministers are understood to be refusing and want another meeting with Andy Burnham, while the document says the government may take powers to raise the money if they say no; unions are protesting over an unpaid pay award worth about £500m.",
-      "url": "https://www.yahoo.com/news/politics/articles/ministers-told-must-raise-550m-140104904.html",
+      "source": "The Irish Times",
+      "summary": "London's revised offer of about £1.5bn over three years comes with conditions, including raising more than £600m over two years through options such as higher tuition fees, rates and public transport fares, and ministers have so far rejected it. Stormont is running on contingency funding capped at 95% of last year's budget, which runs out in January, while nurses take action short of a strike and some schools have told pupils to wear more clothes to save on heating. An earlier NIO paper seen by the BBC said the government may take powers to raise the money itself.",
+      "url": "https://irishtimes.com/ireland/2026/12/09/stalemate-over-stormonts-budget-continues-despite-updated-uk-government-offer",
       "watchFor": "A second Burnham meeting, any move by the NIO to legislate for revenue-raising, or Nipsa strike dates for January.",
       "why": "If Westminster uses its own powers to raise revenue in Northern Ireland over the heads of a sitting Executive, it would be a constitutional first that London outlets could not ignore."
     },
@@ -142,7 +146,7 @@
     }
   ],
   "date": "2026-12-09",
-  "generatedAt": "2026-12-09T02:14:48Z",
+  "generatedAt": "2026-12-09T08:00:25Z",
   "headlines": [
     {
       "category": "Conflict",
@@ -153,17 +157,17 @@
         "The Independent"
       ],
       "date": "2026-12-08",
-      "headline": "New IRA suspected over Didcot barracks letter bomb as a Portadown Army centre is evacuated",
+      "headline": "Letter bombs sent to Newry and Portadown were viable, as the New IRA is suspected over a Didcot parcel",
       "id": "didcot-barracks-package",
-      "lat": 51.61,
-      "lon": -1.24,
+      "lat": 54.42,
+      "lon": -6.44,
       "missed": "The Didcot parcel was addressed to 11 Explosive Ordnance Disposal and Search Regiment, the Army's own bomb-disposal unit, with a warning that more devices might follow.",
-      "nation": "England",
-      "place": "Didcot, Oxfordshire",
+      "nation": "Northern Ireland",
+      "place": "Portadown, Co Armagh",
       "region": "Europe",
-      "source": "ITV News",
-      "summary": "The New IRA is suspected of sending the parcel that forced a cordon at Vauxhall Barracks in Didcot on Sunday, and two more suspicious items found there on Monday are being examined. On Tuesday homes were evacuated near an Army reserve centre in Portadown after a suspicious object arrived in the post, and two men, aged 42 and 58, were arrested over letter bombs sent to a police officer and a hotel in Derry.",
-      "url": "https://www.itv.com/news/utv/2026-12-08/new-ira-thought-to-be-behind-letter-bomb-at-english-barracks"
+      "source": "PA Media (via Yahoo News UK)",
+      "summary": "Police said packages delivered on Tuesday to premises in Portadown, near an Army Reserve Centre, and on Belfast Road in Newry were viable devices; nearby homes were evacuated and no one was hurt. The New IRA is suspected over a parcel sent to Vauxhall Barracks in Didcot on Sunday, and two men arrested in Derry are being questioned over earlier devices sent to a police officer and a hotel.",
+      "url": "https://uk.news.yahoo.com/devices-two-northern-ireland-security-232318162.html"
     },
     {
       "category": "Politics",
@@ -272,7 +276,7 @@
       "url": "https://www.itv.com/news/2026-12-07/yvette-cooper-defends-herself-against-nickname-and-pledges-to-end-corridor-care"
     }
   ],
-  "note": "Westminster tells Stormont to find £600m itself and ministers refuse, as the New IRA letter-bomb inquiry widens. The Margin finds a Bronze Age axe with no British twin and rope bridges for Anglesey's squirrels.",
+  "note": "Stormont rejects London's £600m revenue conditions with contingency cash due to run out in January, and two more letter bombs prove viable. The Margin adds a £5 bust now worth £3.1m and a coin hoard from Rome's invasion.",
   "stories": [
     {
       "category": "History",
@@ -342,6 +346,40 @@
       "summary": "Lego Lost At Sea, which tracks objects from a cargo spill, says festive lighting decorations from it have been picked up for years by beachcombers in the UK, Ireland, the Channel Islands, France and the Canary Islands, including a Father Christmas it found on a north Cornwall beach in March 2021. Last week Denise Mizell found a fragment on Abaco in the Bahamas, on the far side of the Atlantic.",
       "url": "https://cornishstuff.com/environment/festive-flotsam-found-in-cornwall-has-now-turned-up-in-the-bahamas",
       "why": "Plastic Santas lost overboard are quietly mapping the Atlantic's currents, and showing how long sea litter keeps travelling."
+    },
+    {
+      "category": "Culture",
+      "country": "United Kingdom",
+      "date": "2026-12-04",
+      "headline": "A bust Invergordon bought for £5 in 1930 is now worth £3.1m, and councillors have voted to let it go abroad",
+      "id": "invergordon-bouchardon-bust-sale",
+      "lat": 57.69,
+      "lon": -4.17,
+      "nation": "Scotland",
+      "obscurity": 4,
+      "place": "Invergordon, Easter Ross",
+      "region": "Europe",
+      "source": "STV News (Local Democracy Reporting)",
+      "summary": "Edmé Bouchardon's bust of Sir John Gordon of Invergordon was bought for £5 in 1930 and has belonged to the town's common good fund ever since; Highland Council agreed in 2024 to sell it, now valued at £3.1m, to a private overseas bidder. The local museum missed a 1 December deadline to match the price under a temporary export bar, because funders would not back buying a publicly owned item, and councillors voted 37-20 not to extend it after a heated 90-minute meeting.",
+      "url": "https://news.stv.tv/highlands-islands/invergordon-bust-worth-3-1m-set-for-private-sale-after-heated-council-meeting",
+      "why": "A town is selling its own heirloom to pay into its own fund, and the rules meant to keep treasures in Britain left its museum unable to save it."
+    },
+    {
+      "category": "History",
+      "country": "United Kingdom",
+      "date": "2026-12-08",
+      "headline": "Britain's largest Nero-era hoard, perhaps a farmer's profits from feeding Rome's army, is staying put",
+      "id": "worcestershire-conquest-hoard-acquired",
+      "lat": 52.18,
+      "lon": -2.3,
+      "nation": "England",
+      "obscurity": 4,
+      "place": "Leigh and Bransford, Worcestershire",
+      "region": "Europe",
+      "source": "Museums Association (Museums Journal)",
+      "summary": "Worcestershire's museum service has bought the Worcestershire Conquest Hoard, about 1,368 coins buried around AD 55 in a pot probably made near the Malvern Hills, for just under £200,000 with help from the Art Fund and public donations. Most are Roman silver denarii minted between 157 BC and Nero's reign, and the only gold coin was struck for the local Dobunni tribe; one theory is that it was the savings of a wealthy farmer who sold grain and livestock to the Roman army.",
+      "url": "https://www.museumsassociation.org/museums-journal/news/2026/12/worcestershire-conquest-hoard-acquired-for-county/",
+      "why": "It hints that some Britons did very nicely out of the conquest, banking the invaders' silver within about a decade of their arrival."
     }
   ],
   "track": {
