@@ -1,0 +1,480 @@
+{
+  "bubbling": [
+    {
+      "bigScore": 3,
+      "category": "Environment",
+      "country": "Fiji",
+      "date": "2026-12-05",
+      "firstFlagged": "2026-12-05",
+      "headline": "Fiji will ration power across Viti Levu from 14 December as drought drains its main hydro dam",
+      "id": "fiji-monasavu-dam-critical",
+      "lat": -17.75,
+      "lon": 178.05,
+      "momentum": [
+        {
+          "date": "2026-12-04",
+          "text": "Minister warns Monasavu could hit critical level from mid-December"
+        },
+        {
+          "date": "2026-12-05",
+          "text": "EFL announces rationing across Viti Levu from 14 December in five blocks"
+        }
+      ],
+      "obscurity": 4,
+      "place": "Monasavu Dam, Viti Levu",
+      "region": "Oceania",
+      "signal": "high",
+      "source": "Fiji Sun",
+      "summary": "Energy Fiji Limited chief executive Fatiaki Gibson says planned outages will start on 14 December in five blocks across Viti Levu, with areas and times still to be published, because the El Niño dry spell has cut hydro output and forced heavier use of costly thermal generation. A minister had warned that Monasavu Dam could reach a critical level between mid-December and early January, and drought rules carry fines of up to $50,000.",
+      "url": "https://fijisun.com.fj/news/nation/power-rationing-across-viti-levu-from-december-14",
+      "watchFor": "The start of rationing on 14 December and whether EFL's published schedules hold or cuts deepen.",
+      "why": "Rationing on Fiji's main island over the holiday tourist peak, under a national state of disaster, could hit businesses and the economy and fuel a political row already under way; other drought-hit Pacific grids face similar strain."
+    },
+    {
+      "bigScore": 2,
+      "category": "Economy",
+      "country": "Kyrgyzstan",
+      "date": "2026-12-03",
+      "firstFlagged": "2026-12-05",
+      "headline": "Kyrgyzstan's central bank has sold $2.7bn propping up the som this year, over three times 2025's total",
+      "id": "kyrgyz-som-interventions",
+      "lat": 42.87,
+      "lon": 74.59,
+      "momentum": [
+        {
+          "date": "2026-12-02",
+          "text": "National Bank sells $218m, one of its largest interventions of the year"
+        },
+        {
+          "date": "2026-12-03",
+          "text": "Data show reserves fell about $200m in October; 2026 sales near $2.5bn"
+        }
+      ],
+      "obscurity": 4,
+      "place": "Bishkek",
+      "region": "Asia",
+      "signal": "medium",
+      "source": "24.kg",
+      "summary": "Economist.kg calculates that the National Bank sold about $2.72 billion in 15 interventions between 19 January and 1 December, all of them dollar sales, against $853 million in eight interventions in 2025. The latest, $218 million on 1 December, was the year's second largest, and 24.kg reports gross reserves fell by about $200 million in October after a $711.7 million drop in September. The bank says it is smoothing temporary imbalances rather than fixing the rate.",
+      "url": "https://24.kg/en/article/kyrgyzstans-international-reserves-fall-by-nearly-dollar200-million-in-one-month",
+      "watchFor": "Further large National Bank dollar sales in December, or a sharp fall in the som.",
+      "why": "Selling on this scale steadily drains reserves; if the pressure behind it persists, it could end in a sharper adjustment of the som, which would ripple through a small, import-dependent economy."
+    },
+    {
+      "bigScore": 3,
+      "category": "Environment",
+      "country": "Australia",
+      "date": "2026-12-03",
+      "firstFlagged": "2026-12-05",
+      "headline": "South Australian grain growers warn of a 2027 mouse plague as their strongest bait permit nears expiry",
+      "id": "sa-mice-2027-plague-warning",
+      "lat": -33.68,
+      "lon": 136.92,
+      "momentum": [
+        {
+          "date": "2026-12-03",
+          "text": "Growers seek extension of ZP50 bait permit expiring 15 December"
+        }
+      ],
+      "obscurity": 3,
+      "place": "Eyre Peninsula, South Australia",
+      "region": "Oceania",
+      "signal": "medium",
+      "source": "ABC News (ABC Rural)",
+      "summary": "Grain Producers Australia says mice are a concern across nearly all of South Australia's cropping belt, including the Eyre and Yorke peninsulas, and an expected record harvest is leaving extra grain on the ground for them to eat. The emergency permit for ZP50, a 50 g/kg zinc phosphide bait that CSIRO's Steve Henry says cut numbers by 80% or more in over 80% of trials, expires on 15 December; growers have applied for an extension and the regulator has not yet decided.",
+      "url": "https://www.abc.net.au/news/2026-12-03/mice-emergency-bait-permit-ending/107451050",
+      "watchFor": "The regulator's decision on extending the ZP50 bait permit before it expires on 15 December.",
+      "why": "If numbers stay high through to sowing without the stronger bait, a 2027 plague could hit one of Australia's main grain regions; the regulator's decision in the next fortnight is the thing to watch."
+    },
+    {
+      "bigScore": 3,
+      "category": "Environment",
+      "country": "Northern Mariana Islands",
+      "date": "2026-11-30",
+      "firstFlagged": "2026-12-05",
+      "headline": "A Hawaii judge says the wildlife review behind a Marianas seabed-mining sale broke endangered species law",
+      "id": "marianas-seabed-mining-ruling",
+      "lat": 15.19,
+      "lon": 145.75,
+      "momentum": [
+        {
+          "date": "2026-11-30",
+          "text": "Judge rules wildlife review behind Marianas seabed sale broke the ESA"
+        }
+      ],
+      "obscurity": 4,
+      "place": "Northern Mariana Islands",
+      "region": "Oceania",
+      "signal": "medium",
+      "source": "Public Radio Guam (Isla Public Media)",
+      "summary": "On 25 November a US federal judge in Hawaii vacated the fisheries service's sign-off for selling rights to mine up to about 280,000 square kilometres of seabed near Guam and the Northern Marianas, finding it ignored the effects of mining itself. The ruling does not cancel the sale, set for 16 December; a sister sale off American Samoa went ahead on 19 November after a similar ruling, drawing a combined bid of $6 for about 125,000 square kilometres.",
+      "url": "https://www.islapublic.org/news/2026-11-30/judge-rules-marianas-seabed-mining-lease-assessment-violates-endangered-species-act",
+      "watchFor": "The Marianas lease sale on 16 December, and whether anyone bids or opponents return to court.",
+      "why": "Washington's first deep-sea mining lease sales are going ahead despite two court findings that their wildlife reviews were unlawful, which could set up a larger legal and regional fight over Pacific seabed mining if licences move towards actual extraction."
+    },
+    {
+      "bigScore": 4,
+      "category": "Health",
+      "country": "Nauru",
+      "date": "2026-12-09",
+      "firstFlagged": "2026-12-06",
+      "headline": "Nauru orders HIV tests for everyone arriving from Fiji, citing Fiji's national HIV emergency",
+      "id": "nauru-hiv-tests-fiji",
+      "lat": -0.55,
+      "lon": 166.92,
+      "momentum": [
+        {
+          "date": "2026-12-05",
+          "text": "Nauru gazettes HIV-test rule for arrivals from Fiji; AFP picks it up"
+        },
+        {
+          "date": "2026-12-05",
+          "text": "WHO and UNAIDS jointly warn travel-linked HIV testing is ineffective and stigmatising"
+        },
+        {
+          "date": "2026-12-07",
+          "text": "Fiji's foreign minister raises the HIV-test rule with Nauru at talks in Suva"
+        },
+        {
+          "date": "2026-12-09",
+          "text": "Samoa's health ministry weighed airport HIV tests; Attorney General says law doesn't allow it"
+        }
+      ],
+      "obscurity": 3,
+      "place": "Yaren",
+      "region": "Oceania",
+      "signal": "high",
+      "source": "Samoa Observer",
+      "summary": "Nauru's gazetted rules require arrivals from Fiji to show an HIV test from the past three months or be tested within 48 hours, and Fiji raised the rule with Nauru at talks in Suva on 7 December. Now the Samoa Observer reports that Samoa's Ministry of Health also considered mandatory HIV testing at Faleolo International Airport because of Fiji's epidemic, though an Attorney General's opinion of 23 October found existing law does not allow testing all arriving travellers.",
+      "url": "https://www.samoaobserver.ws/category/samoa/123530",
+      "watchFor": "Whether Samoa or another Pacific state changes its law to copy Nauru, or Nauru amends its rule after Fiji's protest and the WHO-UNAIDS criticism.",
+      "why": "A second Pacific government weighing origin-based HIV screening suggests Nauru's rule could spread; if it does, Fiji's epidemic could become a regional travel and diplomatic issue and dent its role as the Pacific's hub."
+    },
+    {
+      "bigScore": 2,
+      "category": "Environment",
+      "country": "Chile",
+      "date": "2026-12-06",
+      "firstFlagged": "2026-12-07",
+      "headline": "Rare-earth exploration claims now cover 132,600 hectares of south-central Chile as firms plan a 2027 plant",
+      "id": "chile-rare-earth-claims",
+      "lat": -36.13,
+      "lon": -72.79,
+      "momentum": [
+        {
+          "date": "2026-12-04",
+          "text": "Mongabay: 422 active rare-earth claims cover 132,600 ha across four regions"
+        },
+        {
+          "date": "2026-12-06",
+          "text": "Ministers uphold Penco mine permit; mayor pledges support for court appeals"
+        }
+      ],
+      "obscurity": 4,
+      "place": "Cobquecura, Ñuble",
+      "region": "Americas",
+      "signal": "medium",
+      "source": "Duplos",
+      "summary": "Mongabay counts 422 active rare-earth exploration applications across Maule, Ñuble, Biobío and La Araucanía, covering about 132,600 hectares, and NeoRe has applied to exploit 600 hectares near Cobquecura. On 30 November a committee of ministers rejected appeals against Aclara's approved mine at Penco and upheld its environmental permit; Penco's mayor says the council will back groups taking the case to the environmental court in Valdivia.",
+      "url": "https://duplos.cl/actualidad/tierras-raras-penco-aclara-proyecto-minero-alcalde-rodrigo-vera/291159/2026/12/06/",
+      "watchFor": "Appeals to the environmental court in Valdivia against the Penco mine, and the decision on NeoRe's Cobquecura concessions.",
+      "why": "Chile signed a critical-minerals declaration with the US in March, so these clay deposits could become a test case for building non-Chinese rare-earth supply; with local opposition and court fights already under way, it could turn into a national political and environmental battle."
+    }
+  ],
+  "date": "2026-12-10",
+  "generatedAt": "2026-12-10T02:10:42Z",
+  "headlines": [
+    {
+      "category": "Politics",
+      "country": "Israel",
+      "coveredBy": [
+        "Al Jazeera",
+        "Reuters",
+        "AFP",
+        "AP"
+      ],
+      "date": "2026-12-09",
+      "headline": "Israel's Knesset votes on Thursday on Gadi Eisenkot's government, needing 61 of 120 seats to oust Netanyahu",
+      "id": "israel-eisenkot-confidence-vote",
+      "lat": 31.78,
+      "lon": 35.21,
+      "missed": "A former Joint List MP says Arab lawmakers, whose votes the minority government depends on, have been told to restrain themselves amid fears of political violence.",
+      "place": "Jerusalem",
+      "region": "Middle East",
+      "source": "Al Jazeera",
+      "summary": "Speaker Matan Kahana, an Eisenkot ally, has called the confidence vote for Thursday, four days before a Monday deadline; Eisenkot's bloc holds 47 seats and is counting on Arab-led parties and possibly United Torah Judaism, with whom he is negotiating over military service. Caretaker prime minister Benjamin Netanyahu called the line-up a 'government of destruction' and urged supporters to rally outside the Knesset, while Yashar MP Hili Tropper resigned on Tuesday.",
+      "url": "https://www.aljazeera.com/news/2026/12/9/israels-knesset-to-hold-confidence-vote-on-new-eisenkot-government"
+    },
+    {
+      "category": "Conflict",
+      "country": "Saudi Arabia",
+      "coveredBy": [
+        "Al Jazeera",
+        "AFP",
+        "Reuters",
+        "CNN"
+      ],
+      "date": "2026-12-09",
+      "headline": "A Houthi missile hits Riyadh's Kingdom Tower, injuring 13, as the US tightens sanctions on Iran",
+      "id": "houthi-riyadh-kingdom-tower",
+      "lat": 24.71,
+      "lon": 46.67,
+      "place": "Riyadh",
+      "region": "Middle East",
+      "source": "Al Jazeera",
+      "summary": "Saudi Civil Defence said seven Saudis and six foreign residents were hurt when a projectile struck the landmark tower on Wednesday, a day after the Houthis called it a legitimate target, while air defences destroyed two ballistic missiles aimed at the city. It follows a run of Houthi strikes on Riyadh towers, as Washington announced new sanctions on dozens of people, entities and vessels linked to Iran.",
+      "url": "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site"
+    },
+    {
+      "category": "Conflict",
+      "country": "Russia",
+      "coveredBy": [
+        "Al Jazeera",
+        "Reuters"
+      ],
+      "date": "2026-12-09",
+      "headline": "Putin vows Russia will take all of Zaporizhzhia and Donetsk as US, European and Ukrainian officials meet",
+      "id": "putin-zaporizhzhia-donetsk-pledge",
+      "lat": 55.75,
+      "lon": 37.62,
+      "place": "Moscow",
+      "region": "Europe",
+      "source": "Al Jazeera",
+      "summary": "In a televised meeting, Putin told army chief Valery Gerasimov that Russia would eventually seize all of Zaporizhzhia region and that taking the rest of Donetsk, where Ukraine holds about 8%, is a priority. Ukrainian, US and European officials held their weekly virtual meeting without Russia on Wednesday and, according to Kyiv's negotiator Rustem Umerov, agreed positions on the next stage of talks, while a Ukrainian strike on Taganrog left people dead and injured.",
+      "url": "https://www.aljazeera.com/news/2026/12/9/putin-says-russia-will-take-all-of-zaporizhzhia-donetsk-regions"
+    },
+    {
+      "category": "Politics",
+      "country": "United States",
+      "coveredBy": [
+        "Reuters",
+        "Bloomberg",
+        "Al Jazeera"
+      ],
+      "date": "2026-12-09",
+      "headline": "US House passes a stopgap to 19 March by 344-74, but Iran war funding splits the Senate before Friday",
+      "id": "us-shutdown-troops-ukraine-aid",
+      "lat": 38.89,
+      "lon": -77.01,
+      "place": "Washington, DC",
+      "region": "Americas",
+      "source": "Al Jazeera",
+      "summary": "The House voted 344-74 on Wednesday to keep most of the government funded until 19 March 2027, with funding due to run out at midnight on Friday. In the Senate, Democrats led by Tammy Duckworth want to bar money for offensive operations against Iran, including the naval blockade, without congressional approval, while Republicans are pushing larger bills on defence and farming.",
+      "url": "https://www.aljazeera.com/news/2026/12/9/us-house-passes-stopgap-funding-bill-as-government-shutdown-looms"
+    },
+    {
+      "category": "Economy",
+      "country": "United States",
+      "coveredBy": [
+        "Reuters",
+        "Bloomberg"
+      ],
+      "date": "2026-12-09",
+      "headline": "US Federal Reserve raises rates by a quarter point to 4.00-4.25% and signals more hikes in 2027",
+      "id": "fed-hike-december-2026",
+      "lat": 38.89,
+      "lon": -77.05,
+      "place": "Washington, DC",
+      "region": "Americas",
+      "source": "Reuters",
+      "summary": "The Fed's policymakers voted 12-0 for the year's second rise, despite Donald Trump urging cuts, with projections pointing to at least another half-point of increases next year as core PCE inflation reached 3.3% in October. Rising oil and gas prices tied to the Iran war, tariffs and strong growth have pushed inflation further above the 2% target; US stocks dipped about 0.5% and the dollar firmed as chair Kevin Warsh spoke.",
+      "url": "https://finance.yahoo.com/economy/policy/articles/instant-view-fed-unanimously-raises-191427709.html"
+    },
+    {
+      "category": "Conflict",
+      "country": "Indonesia",
+      "coveredBy": [
+        "Al Jazeera",
+        "Reuters",
+        "BBC"
+      ],
+      "date": "2026-12-09",
+      "headline": "Papua unrest leaves at least 64 dead and 11,000 displaced as Indonesia airlifts 3,664 out of Wamena",
+      "id": "indonesia-wamena-airlift",
+      "lat": -4.1,
+      "lon": 138.95,
+      "place": "Wamena, Papua",
+      "region": "Asia",
+      "source": "Al Jazeera",
+      "summary": "Indonesia's worst unrest in Papua in over a decade began after an attack on a Papuan student dormitory in Kendari, Sulawesi, on 1 December, and false death-toll claims on social media fuelled retaliatory violence. Military planes have flown 3,664 civilians out of Wamena, authorities have identified 17 suspects, and rights groups want an independent inquiry.",
+      "url": "https://www.aljazeera.com/news/2026/12/8/indonesia-evacuates-more-than-3600-from-riot-hit-city-in-papua"
+    },
+    {
+      "category": "Disaster",
+      "country": "Paraguay",
+      "coveredBy": [
+        "AP",
+        "AFP"
+      ],
+      "date": "2026-12-09",
+      "headline": "Storms kill at least 11 in Paraguay and leave 80% of greater Asunción without power",
+      "id": "paraguay-asuncion-storm",
+      "lat": -25.26,
+      "lon": -57.58,
+      "missed": "The storm struck a city already fighting floods: about 3,000 riverside families had been evacuated after the Paraguay River reached its 5.5-metre red-alert level on Tuesday.",
+      "place": "Asunción",
+      "region": "Americas",
+      "source": "AP",
+      "summary": "Overnight winds of up to 120 km/h toppled more than 200 trees, tore off roofs and brought down homes in and around the capital, with most victims killed by falling trees or collapsing buildings. The blackout cut drinking water to about 800,000 people, and President Pedro Alliana declared a 30-day emergency in the capital and five departments and cancelled a trip to the Vatican.",
+      "url": "https://www.ksat.com/news/world/2026/12/09/storms-tear-through-paraguays-capital-killing-at-least-11-and-cutting-power-to-most-of-the-city/"
+    },
+    {
+      "category": "Conflict",
+      "country": "Pakistan",
+      "coveredBy": [
+        "AFP",
+        "Al Jazeera",
+        "Reuters"
+      ],
+      "date": "2026-12-09",
+      "headline": "Afghanistan says it struck military sites in Pakistan's Balochistan in revenge for an air raid on Nimroz",
+      "id": "afghanistan-strikes-balochistan",
+      "lat": 28.49,
+      "lon": 65.1,
+      "place": "Balochistan",
+      "region": "Asia",
+      "source": "AFP",
+      "summary": "Afghanistan's defence ministry said its forces hit Pakistani intelligence and military installations in Balochistan late on Tuesday, claiming 24 officers were killed or wounded, while Pakistan had not commented. Kabul says Pakistan's raid on Nimroz the night before killed three soldiers; Islamabad launched it after a separatist attack on the Canadian-run Reko Diq mine killed eight people.",
+      "url": "https://sg.news.yahoo.com/afghanistan-launches-strikes-pakistan-225129701.html"
+    }
+  ],
+  "note": "The Margin opens with a Honolulu plaza Taiwan has owned since 1979 and a Brazilian amphibian named after Maria, an enslaved woman who helped replant Rio's forest. On the watchlist, South Australia's mouse-bait permit expires on 15 December.",
+  "stories": [
+    {
+      "category": "Places",
+      "country": "United States",
+      "date": "2026-12-09",
+      "headline": "Taiwan has owned a four-acre plaza in Honolulu's Chinatown since 1979. Now it will pay about US$9.8m to knock it down",
+      "id": "taiwan-honolulu-chinatown-plaza",
+      "lat": 21.31,
+      "lead": true,
+      "lon": -157.86,
+      "obscurity": 4,
+      "place": "Chinatown, Honolulu, Hawaii",
+      "region": "Americas",
+      "source": "Focus Taiwan (CNA)",
+      "summary": "Overseas Chinese community groups built the Chinatown Cultural Plaza in 1974, and Taiwan's government took it over in 1979 when it fell into financial trouble, partly to cushion the community as Washington cut diplomatic ties with Taipei. Honolulu's mayor has called the ageing complex a magnet for crime and wrote to President Lai Ching-te in 2025; Taiwan's foreign ministry has now budgeted NT$324m for legal fees, demolition and a redevelopment tender, with residents to leave by the end of March 2027.",
+      "url": "https://focustaiwan.tw/politics/202612090011",
+      "why": "It is a little-known leftover of the 1979 diplomatic break: a government Washington does not recognise has spent decades as landlord of a slice of an American city."
+    },
+    {
+      "category": "Animals",
+      "country": "Brazil",
+      "date": "2026-12-08",
+      "headline": "A legless, burrowing amphibian from Rio's mountains is named after Maria, an enslaved woman who helped replant Tijuca Forest",
+      "id": "siphonops-maria-tijuca-caecilian",
+      "lat": -22.45,
+      "lon": -43,
+      "obscurity": 4,
+      "place": "Serra dos Órgãos National Park, Rio de Janeiro",
+      "region": "Americas",
+      "source": "Mongabay",
+      "summary": "Siphonops maria, a caecilian often mistaken for a 'blind snake', was described from a specimen collected in 2015 in Serra dos Órgãos National Park and appears to live only in Rio de Janeiro state. Its name honours Maria, the only woman among 11 enslaved people who planted more than 100,000 trees in Tijuca Forest between 1861 and 1874; almost nothing else is known about her.",
+      "url": "https://news.mongabay.com/2026/12/new-blind-snake-species-honors-an-enslaved-woman-who-helped-restore-rios-forest/",
+      "why": "Rio's famous city forest was replanted by enslaved people whose names were barely recorded; a hidden burrower now carries one of them."
+    },
+    {
+      "category": "Science",
+      "country": "Australia",
+      "date": "2026-12-08",
+      "headline": "Visits to Australia's weather bureau website fell by 326 million in a year, and its chief partly blames AI summaries",
+      "id": "bom-website-visits-ai",
+      "lat": -37.81,
+      "lon": 144.96,
+      "obscurity": 4,
+      "place": "Melbourne, Victoria",
+      "region": "Oceania",
+      "source": "ABC Rural",
+      "summary": "The Bureau of Meteorology's A$96.5m redesigned site drew 359 million visits in the year to 21 October 2026, down from 685 million the year before, a fall of almost 48%. Chief executive Stuart Minchin cited calmer weather, unpopular design changes and people getting forecasts from AI overviews, noting that most Google searches no longer end in a click.",
+      "url": "https://www.abc.net.au/news/2026-12-08/bureau-of-meteorology-new-website-visits-down-326-million/107457012",
+      "why": "When even the official weather forecast loses half its visitors to AI answers, it hints at how quickly public institutions are losing direct contact with the people they serve."
+    },
+    {
+      "category": "Culture",
+      "country": "Australia",
+      "date": "2026-12-06",
+      "headline": "An isolated salt lake on Groote Eylandt holds about A$2m of sea cucumbers, reviving a trade Australia banned in 1907",
+      "id": "groote-trepang-salt-lake",
+      "lat": -13.98,
+      "lon": 136.6,
+      "obscurity": 4,
+      "place": "Miyaramba, Groote Eylandt, Northern Territory",
+      "region": "Oceania",
+      "source": "ABC News",
+      "summary": "Groote Aqua wild-harvests trepang under strict quotas at Miyaramba, a salt lake on Indigenous protected land, and took about 600 kg in two days while the ABC watched. Traditional owner Jason Yantarrnga's ancestors traded trepang with Makassan sailors from Indonesia until Australia shut the trade down in 1907; with the island's manganese mine nearing its end, the business hopes to export to China by late 2027.",
+      "url": "https://www.abc.net.au/news/2026-12-06/sea-cucumbers-trepang-hold-key-to-groote-eylandt-economic-future/107379544",
+      "why": "Australia's oldest international trade, with Asia rather than Britain, may be what replaces the mine that has kept the island going for decades."
+    },
+    {
+      "category": "Culture",
+      "country": "United Kingdom",
+      "date": "2026-12-07",
+      "headline": "Couples can marry inside Stonehenge's stone circle from 2027, on four dates, for £12,495 plus VAT",
+      "id": "stonehenge-weddings-2027",
+      "lat": 51.18,
+      "lon": -1.83,
+      "obscurity": 2,
+      "place": "Stonehenge, Wiltshire",
+      "region": "Europe",
+      "source": "ITV News West Country",
+      "summary": "English Heritage has been granted a licence for civil ceremonies at Stonehenge, the first time couples can legally wed there, with after-hours ceremonies for up to 30 guests on 22 May, 3 July, 14 August and 11 September 2027. Bookings open on 1 January, couples must arrange their own registrar, and the charity says the income helps care for more than 400 historic sites.",
+      "url": "https://www.itv.com/news/westcountry/2026-12-07/stonehenge-to-become-wedding-venue-from-next-year",
+      "why": "An ancient monument whose purpose is still debated gets a very modern one: a licensed wedding venue that helps pay for England's heritage."
+    },
+    {
+      "category": "History",
+      "country": "Serbia",
+      "date": "2026-12-08",
+      "headline": "A grand church in a city Emperor Justinian founded fell down almost as soon as it was built, and locals built houses on the ruins",
+      "id": "justiniana-prima-church-collapse",
+      "lat": 42.96,
+      "lon": 21.67,
+      "obscurity": 4,
+      "place": "Caričin Grad (Justiniana Prima), near Lebane",
+      "region": "Europe",
+      "source": "Arkeonews",
+      "summary": "Serbia's Institute of Archaeology and the French School in Rome found that a sixth-century four-apsed church and the semicircular public square beside it were largely finished before they collapsed, probably from structural faults. Residents then built over the damaged area and turned part of the public square into private space; the church may have been a martyr's shrine, though no relics have been found.",
+      "url": "https://arkeonews.net/rare-byzantine-church-in-justinians-ancient-city-may-have-housed-a-christian-martyrs-relics/",
+      "why": "An imperial showpiece city that vanished within a century has left evidence that its grandest building failed early, and that ordinary people simply moved in."
+    },
+    {
+      "category": "People",
+      "country": "Kyrgyzstan",
+      "date": "2026-12-09",
+      "headline": "Bishkek banned cash fares and bus revenue rose by up to 50m som a month, but around 300 drivers quit",
+      "id": "bishkek-bus-drivers-cashless",
+      "lat": 42.87,
+      "lon": 74.59,
+      "obscurity": 5,
+      "place": "Bishkek",
+      "region": "Asia",
+      "source": "24.kg",
+      "summary": "Officials of the city's bus company told a council commission that 200 to 300 drivers have left since cash payments were abolished, while monthly revenue rose by 40 to 50 million som. The city is now more than 400 drivers short, is housing 30 drivers from outside Bishkek at a depot, and a councillor wants half the extra money spent on pay and bonuses.",
+      "url": "https://24.kg/en/article/around-300-bishkek-bus-drivers-quit-after-cash-payments-abolished",
+      "why": "The numbers suggest how much cash used to vanish between the fare box and the city's accounts, and what it was quietly paying for."
+    },
+    {
+      "category": "People",
+      "country": "South Africa",
+      "date": "2026-12-09",
+      "headline": "Two Soweto grandmothers, title deeds in hand, have moved back into childhood homes, one of which had become a tavern",
+      "id": "pimville-grandmothers-homes",
+      "lat": -26.27,
+      "lon": 27.89,
+      "obscurity": 5,
+      "place": "Pimville, Soweto",
+      "region": "Africa",
+      "source": "GroundUp",
+      "summary": "Talina Rorwana's name was struck from municipal records after her brother died in 2006, and her family house was painted red and run as Nomsa's Tavern; she regained the keys in October 2026 after the brewer pulled its supplies on seeing her deed. Tozi Luthuli won an eviction order in 2025, only for occupiers to break back in within an hour of the sheriff leaving; more than a dozen Pimville families allege fraud at the municipal housing office.",
+      "url": "https://groundup.org.za/article/pimville-grandmothers-reclaim-childhood-homes/",
+      "why": "Houses handed out under apartheid relocations are still being fought over decades later, and getting a court order can be the easy part."
+    }
+  ],
+  "track": {
+    "avgLeadDays": null,
+    "flagged": 7,
+    "mainstream": 0,
+    "promoted": [],
+    "since": "2026-12-06"
+  }
+}
