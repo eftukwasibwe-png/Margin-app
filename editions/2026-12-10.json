@@ -683,7 +683,7 @@
       }
     ]
   },
-  "generatedAt": "2026-12-10T02:10:42Z",
+  "generatedAt": "2026-12-10T06:15:30Z",
   "headlines": [
     {
       "category": "Politics",
@@ -694,8 +694,8 @@
         "AFP",
         "AP"
       ],
-      "date": "2026-12-09",
-      "headline": "Israel's Knesset votes on Thursday on Gadi Eisenkot's government, needing 61 of 120 seats to oust Netanyahu",
+      "date": "2026-12-10",
+      "headline": "Israel's Knesset votes at 17:30 on Thursday on Gadi Eisenkot's government after his deal with UTJ",
       "id": "israel-eisenkot-confidence-vote",
       "lat": 31.78,
       "lon": 35.21,
@@ -703,7 +703,7 @@
       "place": "Jerusalem",
       "region": "Middle East",
       "source": "Al Jazeera",
-      "summary": "Speaker Matan Kahana, an Eisenkot ally, has called the confidence vote for Thursday, four days before a Monday deadline; Eisenkot's bloc holds 47 seats and is counting on Arab-led parties and possibly United Torah Judaism, with whom he is negotiating over military service. Caretaker prime minister Benjamin Netanyahu called the line-up a 'government of destruction' and urged supporters to rally outside the Knesset, while Yashar MP Hili Tropper resigned on Tuesday.",
+      "summary": "Eisenkot's Yashar party has signed a coalition deal with United Torah Judaism, improving his chances of reaching the 61 of 120 votes needed to oust caretaker prime minister Benjamin Netanyahu, though reports say a few bloc MKs, including UTJ's Eliakim Stark, may vote against or abstain. The Knesset session to approve and swear in the minority government was pushed back from 15:30 to 17:30 local time, while Netanyahu claims Arab-led parties will control the incoming government.",
       "url": "https://www.aljazeera.com/news/2026/12/9/israels-knesset-to-hold-confidence-vote-on-new-eisenkot-government"
     },
     {
@@ -723,7 +723,7 @@
       "place": "Riyadh",
       "region": "Middle East",
       "source": "Al Jazeera",
-      "summary": "Saudi Civil Defence said seven Saudis and six foreign residents were hurt when a projectile struck the landmark tower on Wednesday, a day after the Houthis called it a legitimate target, while air defences destroyed two ballistic missiles aimed at the city. It follows a run of Houthi strikes on Riyadh towers, as Washington announced new sanctions on dozens of people, entities and vessels linked to Iran.",
+      "summary": "Saudi Civil Defence said seven Saudis and six foreign residents were hurt when a projectile struck the 300-metre landmark in the Olaya district early on Wednesday, while the Saudi-led coalition said it intercepted two ballistic missiles. It was the sixth Houthi strike on a tall building in Riyadh since November, part of a spillover from the US and Israeli war on Iran that has unravelled the 2022 truce in Yemen, as Washington announced new Iran-linked sanctions.",
       "url": "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site"
     },
     {
@@ -752,15 +752,15 @@
         "Bloomberg",
         "Al Jazeera"
       ],
-      "date": "2026-12-09",
-      "headline": "US House passes a stopgap to 19 March by 344-74, but Iran war funding splits the Senate before Friday",
+      "date": "2026-12-10",
+      "headline": "US Senate stalls 50-45 on a funding package as Iran war limits split it ahead of Friday's shutdown deadline",
       "id": "us-shutdown-troops-ukraine-aid",
       "lat": 38.89,
       "lon": -77.01,
       "place": "Washington, DC",
       "region": "Americas",
       "source": "Al Jazeera",
-      "summary": "The House voted 344-74 on Wednesday to keep most of the government funded until 19 March 2027, with funding due to run out at midnight on Friday. In the Senate, Democrats led by Tammy Duckworth want to bar money for offensive operations against Iran, including the naval blockade, without congressional approval, while Republicans are pushing larger bills on defence and farming.",
+      "summary": "The House voted 344-74 on Wednesday for a short-term bill keeping most of the government funded until 19 March, but a procedural vote on Majority Leader John Thune's broader Senate package, which bundles in the defence and farm bills, failed 50-45 as Democrats held out. Democrats led by Tammy Duckworth want to bar money for offensive operations against Iran without congressional approval, and talks with the White House had produced no firm deal by the time of the vote.",
       "url": "https://www.aljazeera.com/news/2026/12/9/us-house-passes-stopgap-funding-bill-as-government-shutdown-looms"
     },
     {
