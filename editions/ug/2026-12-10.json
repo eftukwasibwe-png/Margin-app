@@ -1,0 +1,289 @@
+{
+  "bubbling": [
+    {
+      "bigScore": 3,
+      "category": "Technology",
+      "country": "Uganda",
+      "date": "2026-12-07",
+      "firstFlagged": "2026-12-08",
+      "headline": "Thousands of informal Wi-Fi hotspot sellers face a 12 December deadline to register and pay tax",
+      "id": "wifi-hotspot-amnesty",
+      "lat": 0.35,
+      "lon": 32.58,
+      "momentum": [
+        {
+          "date": "2026-10-01",
+          "text": "Hotspot operators petition the Speaker over arrests and equipment seizures"
+        },
+        {
+          "date": "2026-10-20",
+          "text": "Parliament takes up the operators' petition"
+        },
+        {
+          "date": "2026-12-07",
+          "text": "ICT committee: about 1,500 of ~4,000 operators agree to register; amnesty to 12 Dec"
+        }
+      ],
+      "nation": "Uganda-wide",
+      "obscurity": 3,
+      "place": "Uganda-wide",
+      "region": "Africa",
+      "signal": "medium",
+      "source": "The Observer",
+      "summary": "Parliament's ICT committee says only about 1,500 of an estimated 4,000 unlicensed public Wi-Fi hotspot operators have agreed to register with the Uganda Communications Commission and pay extra taxes; Kampala traders put the true number nearer 40,000. A further 30-day amnesty runs to 12 December, after operators petitioned the Speaker over arrests and equipment seizures.",
+      "url": "https://observer.ug/technology/over-1500-public-wi-fi-hotspot-operators-agree-to-pay-extra-taxes",
+      "watchFor": "Arrests or equipment seizures after 12 December, or the UCC and URA report to Parliament on the UGX 148bn figure due within 60 days.",
+      "why": "Cheap hotspot Wi-Fi is how many low-income Ugandans get online, so enforcement after the amnesty could cut access in neighbourhoods nationwide and test a disputed UGX 148 billion lost-tax claim."
+    },
+    {
+      "bigScore": 3,
+      "category": "Economy",
+      "country": "Uganda",
+      "date": "2026-12-05",
+      "firstFlagged": "2026-12-08",
+      "headline": "Cane growers in Buganda and Busoga halt deliveries to mills, demanding UGX 170,000 a tonne",
+      "id": "sugarcane-supply-halt",
+      "lat": 0.6,
+      "lon": 33.47,
+      "momentum": [
+        {
+          "date": "2026-12-01",
+          "text": "Greater Mukono outgrowers suspend cane deliveries for two weeks"
+        },
+        {
+          "date": "2026-12-01",
+          "text": "Minister of State Diana Mutasingwa pledges talks and a Cabinet briefing"
+        },
+        {
+          "date": "2026-12-05",
+          "text": "Buganda and Busoga growers vow to continue and appeal to Museveni"
+        }
+      ],
+      "nation": "Eastern",
+      "obscurity": 3,
+      "place": "Busoga and Buganda cane belt",
+      "region": "Africa",
+      "signal": "medium",
+      "source": "Uganda Broadcasting Corporation",
+      "summary": "The Greater Mukono Sugarcane Outgrowers Co-operative announced a two-week suspension of cane deliveries on 1 December, demanding UGX 170,000 a tonne against the current UGX 140,000 and blaming soaring diesel costs. On 5 December growers' chairman Julius Katerevu said the action would continue until millers and government respond, and appealed to President Museveni to intervene.",
+      "url": "https://ubc.go.ug/2026/12/05/sugarcane-growers-vow-to-continue-protest-over-low-prices",
+      "watchFor": "The suspension being extended past mid-December, a Cabinet decision on cane pricing, or mills reporting supply shortfalls.",
+      "why": "A prolonged supply halt across two sugar regions could hit mill output and sugar prices at a time of rising inflation, and a minister has already promised to take the dispute to Cabinet."
+    },
+    {
+      "bigScore": 2,
+      "category": "Environment",
+      "country": "Uganda",
+      "date": "2026-12-06",
+      "firstFlagged": "2026-12-08",
+      "headline": "NEMA demolishes more than 30 lakeshore homes at Lake Kachera, and four districts plan to follow",
+      "id": "lake-kachera-evictions",
+      "lat": -0.62,
+      "lon": 31.08,
+      "momentum": [
+        {
+          "date": "2026-12-06",
+          "text": "NEMA demolishes 30+ houses in Nyakashashara Sub-county, Kiruhura"
+        },
+        {
+          "date": "2026-12-06",
+          "text": "Officers from four lakeshore districts agree to remove all encroachers"
+        }
+      ],
+      "nation": "Western",
+      "obscurity": 4,
+      "place": "Nyakashashara, Kiruhura",
+      "region": "Africa",
+      "signal": "low",
+      "source": "Nile Post",
+      "summary": "A police-backed NEMA operation in Nyakashashara Sub-county, Kiruhura, demolished more than 30 houses and destroyed crops including coffee, bananas and tomatoes inside the 100-metre buffer zone around Lake Kachera. Officials say officers from Kiruhura, Rakai, Isingiro and Lyantonde have agreed to remove all encroachers, while residents asked for time to harvest first.",
+      "url": "https://nilepost.co.ug/news/393036/nema-demolishes-over-30-houses-in-lake-kachera-protection-drive",
+      "watchFor": "Demolitions on the Rakai, Isingiro or Lyantonde shores, or MPs or the environment ministry intervening.",
+      "why": "If clearances spread along all four districts' shores, the clash between protecting the lake and farmers' food security could draw in MPs and national ministries."
+    },
+    {
+      "bigScore": 2,
+      "category": "Economy",
+      "country": "Uganda",
+      "date": "2026-12-07",
+      "firstFlagged": "2026-12-08",
+      "headline": "Report warns Kitgum's graphite project risks repeating the oil sector's land and compensation failures",
+      "id": "kitgum-graphite-report",
+      "lat": 3.4,
+      "lon": 33.2,
+      "momentum": [
+        {
+          "date": "2026-12-07",
+          "text": "EGI, AFIEGO and Fem Earth publish a case study on Orom-Cross graphite"
+        }
+      ],
+      "nation": "Northern",
+      "obscurity": 4,
+      "place": "Orom, Kitgum",
+      "region": "Africa",
+      "signal": "low",
+      "source": "The Observer",
+      "summary": "A study by EGI, AFIEGO and Fem Earth of Blencowe Resources' Orom-Cross graphite project says some women were paid UGX 400,000 to 650,000 an acre in 2019, and that women hold none of the 60 trustee seats on the local communal land association. Residents reported five water sources shrinking or drying up; the London-listed company has yet to secure most of the roughly US$170 million needed to build the mine.",
+      "url": "https://observer.ug/news/ugandas-graphite-boom-could-repeat-oil-sector-injustices-new-report-warns",
+      "watchFor": "A response from Blencowe or the energy ministry, construction finance being secured, or new community complaints over compensation or water.",
+      "why": "Graphite is a battery mineral drawing international finance, including a US$5 million US DFC grant, so disputes over land, pay-outs or water could make a northern mine a national test of critical-minerals governance."
+    },
+    {
+      "bigScore": 2,
+      "category": "Economy",
+      "country": "Uganda",
+      "date": "2026-12-08",
+      "firstFlagged": "2026-12-09",
+      "headline": "Airtel's Quick Loan has been down for days, locking out even borrowers who repaid",
+      "id": "airtel-quick-loan-outage",
+      "lat": 0.35,
+      "lon": 32.58,
+      "momentum": [
+        {
+          "date": "2026-12-07",
+          "text": "Airtel acknowledges a Quick Loan 'service disruption' on social media"
+        },
+        {
+          "date": "2026-12-08",
+          "text": "Airtel PR blames a system upgrade and reconciliation; no restoration date"
+        }
+      ],
+      "nation": "Uganda-wide",
+      "obscurity": 3,
+      "place": "Uganda-wide",
+      "region": "Africa",
+      "signal": "medium",
+      "source": "Nile Post",
+      "summary": "Airtel Money's Quick Loan, underwritten by Housing Finance Bank, has been unavailable for several days, with customers who say they cleared loans of UGX 230,000 to UGX 800,000 getting the error \"Payer is not allowed to send payments\". Airtel acknowledged a service disruption on Monday and told Red Pepper the service was switched off for a system upgrade and reconciliation that has taken longer than expected.",
+      "url": "https://nilepost.co.ug/businesses/393406/we-promise-to-behave-ugandans-plead-online-as-airtels-quick-loan-goes-silent",
+      "watchFor": "The service staying off past this week, a cause or restoration date from Airtel, or Bank of Uganda, UCC or MPs commenting.",
+      "why": "Mobile-money credit is now a daily lifeline for millions, and the Prime Minister raised concerns about mobile-money borrowing in Parliament in November, so a lengthy outage could draw in MPs or regulators."
+    },
+    {
+      "bigScore": 3,
+      "category": "Economy",
+      "country": "Uganda",
+      "date": "2026-12-09",
+      "firstFlagged": "2026-12-10",
+      "headline": "With three weeks to EU deforestation rules, only about 40% of Uganda's coffee farms have been mapped",
+      "id": "eudr-coffee-countdown",
+      "lat": 0.35,
+      "lon": 32.58,
+      "momentum": [
+        {
+          "date": "2026-12-09",
+          "text": "Ministry: 1.65m of ~4m coffee farms mapped, about 40% of target"
+        },
+        {
+          "date": "2026-12-09",
+          "text": "SEATINI disputes government claim that second registration phase has begun"
+        }
+      ],
+      "nation": "Uganda-wide",
+      "obscurity": 3,
+      "place": "Uganda-wide",
+      "region": "Africa",
+      "signal": "medium",
+      "source": "Nile Post",
+      "summary": "The EU Deforestation Regulation takes effect on 30 December, requiring coffee sold into Europe to be traceable to a deforestation-free farm. The agriculture ministry says 1.65 million of an estimated 4 million coffee farms have been mapped, about 40% of its target, and that a second registration phase has started; the trade-policy group SEATINI Uganda says that phase has not yet rolled out.",
+      "url": "https://nilepost.co.ug/environment/394070/uganda-faces-21-day-countdown-to-eu-deforestation-rules-as-coffee-traceability-gaps-persist",
+      "watchFor": "Exporters reporting delayed or rejected EU consignments after 30 December, or official confirmation of how far the second farm-mapping phase has got.",
+      "why": "Coffee is one of Uganda's biggest exports and is grown by millions of smallholders, so any shipments held up or farmers shut out of the EU market after 30 December would quickly become a national economic story."
+    }
+  ],
+  "date": "2026-12-10",
+  "generatedAt": "2026-12-10T05:35:17Z",
+  "headlines": [
+    {
+      "category": "Society",
+      "country": "Uganda",
+      "coveredBy": [
+        "Nile Post",
+        "The Observer",
+        "New Vision",
+        "ChimpReports"
+      ],
+      "date": "2026-12-09",
+      "headline": "Three men jailed for life over the 2015 murder of state prosecutor Joan Kagezi",
+      "id": "kagezi-killers-life-sentences",
+      "lat": 0.35,
+      "lon": 32.58,
+      "missed": "Prosecutors described the three as hired hands, and former police officer Nixon Agasirwe and a suspect named Minaana have still not been tried, so who paid for the killing remains unanswered.",
+      "nation": "Central",
+      "place": "Kampala",
+      "region": "Africa",
+      "source": "The Observer",
+      "summary": "A four-judge panel of the High Court's International Crimes Division sentenced John Kibuuka, John Masajjage and Nasur Abdul Mugonole to life imprisonment, a day after convicting them of the March 2015 shooting of Principal State Attorney Joan Kagezi in Kiwatule. Prosecutors had asked for the death penalty; the court called the paid killing, carried out in front of her children, ruthless.",
+      "url": "https://observer.ug/news/high-court-jails-joan-kagezis-killers-for-life/"
+    },
+    {
+      "category": "Economy",
+      "country": "Uganda",
+      "coveredBy": [
+        "New Vision",
+        "Nile Post",
+        "ChimpReports"
+      ],
+      "date": "2026-12-09",
+      "headline": "Uganda signs a tungsten deal with US firm Kennametal, promising Africa's first tungsten refinery",
+      "id": "uganda-us-tungsten-deal",
+      "lat": -1.19,
+      "lon": 29.85,
+      "missed": "Neither the State House coverage nor the reports gave a value, tonnage or jobs figure, or any word from host communities in Rubanda and Kisoro: the same gaps a new report flags at Kitgum's graphite project.",
+      "nation": "Western",
+      "place": "Rubanda and Kisoro (signed at State House, Entebbe)",
+      "region": "Africa",
+      "source": "New Vision",
+      "summary": "President Museveni witnessed a multi-year offtake agreement under which US toolmaker Kennametal will buy tungsten concentrate from Ugandan firm KI3R Minerals, which is developing the Nyamuliro and Kirwa wolfram mines in Kigezi. The deal also provides for a tungsten refinery in Uganda within three years, billed as the first in Africa.",
+      "url": "https://www.newvision.co.ug/category/news/museveni-witnesses-signing-of-uganda-us-landm-NV_245570_122026"
+    },
+    {
+      "category": "Politics",
+      "country": "Uganda",
+      "coveredBy": [
+        "Nile Post",
+        "Uganda Radio Network"
+      ],
+      "date": "2026-12-09",
+      "headline": "Museveni brands corrupt officials 'parasites' as Uganda marks Anti-Corruption Day",
+      "id": "anti-corruption-day-parasites",
+      "lat": 0.35,
+      "lon": 32.58,
+      "missed": "Civil-society figures show money ordered for recovery jumped from UGX 2.23bn to UGX 41.59bn in the first half of 2026, yet cash actually recovered fell from UGX 8.09bn to UGX 5.72bn.",
+      "nation": "Uganda-wide",
+      "place": "Kampala",
+      "region": "Africa",
+      "source": "Nile Post",
+      "summary": "In a speech read by Vice President Jessica Alupo, Museveni said corruption had spread into the army, the public service, the political class and the judiciary, citing stolen army rations, fuel and funds. Anti-graft agencies told a briefing they had recovered UGX 48.8 billion and secured 82 convictions over the past year, while Uganda's Transparency International score slipped to 25 out of 100.",
+      "url": "https://nilepost.co.ug/news/393968/museveni-warns-of-parasites-in-government-calls-for-collective-fight-against-corruption"
+    }
+  ],
+  "note": "The Kagezi killers get life and a US tungsten deal lands. A thin morning for verifiable local finds, so three headlines and one Margin story rather than padding. The EU's coffee deforestation deadline joins the watchlist; the Wi-Fi amnesty ends Saturday.",
+  "stories": [
+    {
+      "category": "Culture",
+      "country": "Uganda",
+      "date": "2026-12-10",
+      "headline": "Ntungamo cattle keepers once shunned fish for fear it would dry up their cows' milk; now it's a daily meal",
+      "id": "ntungamo-fish-taboo",
+      "lat": -0.88,
+      "lead": true,
+      "lon": 30.26,
+      "nation": "Western",
+      "obscurity": 4,
+      "place": "Ntungamo",
+      "region": "Africa",
+      "source": "Nile Post",
+      "summary": "In cattle-keeping parts of Ntungamo such as Rugarama, Kitwe and Rubaare, elders long warned that eating fish would cut a herd's milk yield, and some families would not even touch it. Local leaders say nutrition programmes and a new generation have turned it into an everyday food, and the district spent UGX 44.9 million in February restocking valley dams and community waters after recording 97 malnourished children.",
+      "url": "https://nilepost.co.ug/features/394104/fish-from-taboo-to-family-tables-in-ntungamo",
+      "why": "A taboo built to protect the herd is quietly giving way to fish ponds as a cattle district looks for the cheapest protein for its children."
+    }
+  ],
+  "track": {
+    "avgLeadDays": null,
+    "flagged": 6,
+    "mainstream": 0,
+    "promoted": [],
+    "since": "2026-12-08"
+  }
+}
