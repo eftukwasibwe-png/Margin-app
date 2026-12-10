@@ -182,6 +182,507 @@
     }
   ],
   "date": "2026-12-10",
+  "degrees": {
+    "anchors": [
+      {
+        "id": "ug-bonds",
+        "kind": "money",
+        "label": "Uganda bonds"
+      },
+      {
+        "id": "commute",
+        "kind": "place",
+        "label": "Commute"
+      },
+      {
+        "id": "work",
+        "kind": "work",
+        "label": "Work"
+      },
+      {
+        "id": "my-weekly-shop",
+        "kind": "money",
+        "label": "My weekly shop"
+      }
+    ],
+    "anchorsAt": "2026-12-08T00:02:41.034Z",
+    "basedOn": {
+      "ke": "2026-12-09T05:56:59Z",
+      "ug": "2026-12-09T05:28:00Z",
+      "uk": "2026-12-09T20:05:07Z",
+      "world": "2026-12-10T02:10:42Z",
+      "za": "2026-12-09T06:28:31Z"
+    },
+    "generatedAt": "2026-12-10T02:27:51Z",
+    "quiet": [
+      "commute"
+    ],
+    "v": 2,
+    "week": {
+      "byAnchor": {
+        "isa": {
+          "cost": 0,
+          "favour": 0,
+          "watch": 1
+        },
+        "mongolia": {
+          "cost": 1,
+          "favour": 0,
+          "watch": 0
+        },
+        "my-weekly-shop": {
+          "cost": 3,
+          "favour": 3,
+          "watch": 2
+        },
+        "phone": {
+          "cost": 0,
+          "favour": 0,
+          "watch": 1
+        },
+        "ug-bonds": {
+          "cost": 0,
+          "favour": 0,
+          "watch": 6
+        },
+        "work": {
+          "cost": 0,
+          "favour": 0,
+          "watch": 14
+        }
+      },
+      "days": 4,
+      "line": "Over four days Work took the most routes, all to watch; the weekly shop saw three likely costs, three favours and two to watch, and Uganda bonds six to watch."
+    },
+    "you": [
+      {
+        "anchor": "ug-bonds",
+        "category": "Economy",
+        "ed": "world",
+        "headline": "US Federal Reserve raises rates by a quarter point to 4.00-4.25% and signals more hikes in 2027",
+        "id": "fed-hike-december-2026",
+        "impact": {
+          "dir": "watch",
+          "horizon": "weeks",
+          "size": "small",
+          "sure": 2,
+          "tag": "Yields",
+          "text": "Uganda Treasury bond yields could edge higher as US rates rise",
+          "when": "next few auctions"
+        },
+        "place": "Washington, DC",
+        "route": [
+          {
+            "node": "The story: Fed hikes to 4.00-4.25%",
+            "source": "Reuters",
+            "str": "s",
+            "type": "MONEY",
+            "url": "https://finance.yahoo.com/economy/policy/articles/instant-view-fed-unanimously-raises-191427709.html",
+            "verb": "raises US returns for",
+            "why": "The Fed raised rates 12-0 to 4.00-4.25% and pointed to at least another half-point of rises in 2027."
+          },
+          {
+            "node": "Offshore holders of Uganda bonds",
+            "source": "Daily Monitor",
+            "str": "s",
+            "type": "MONEY",
+            "url": "https://www.monitor.co.ug/uganda/business/finance/bond-yields-rise-squeezing-holders-and-raising-govt-s-costs-of-borrowing--5680540",
+            "verb": "may ask more at",
+            "why": "Foreign investors hold about 13.5% of Uganda's Treasury bonds and have pulled back and returned as yields moved."
+          },
+          {
+            "node": "Uganda Treasury bond auctions",
+            "str": "l",
+            "type": "MONEY",
+            "verb": "sets the return on",
+            "weak": true,
+            "why": "With dollar returns higher, offshore buyers could want more to hold shilling debt, nudging auction yields up."
+          }
+        ],
+        "sec": "head",
+        "short": "Fed rate hike",
+        "source": "Reuters",
+        "url": "https://finance.yahoo.com/economy/policy/articles/instant-view-fed-unanimously-raises-191427709.html"
+      },
+      {
+        "anchor": "my-weekly-shop",
+        "category": "Economy",
+        "ed": "world",
+        "headline": "US Federal Reserve raises rates by a quarter point to 4.00-4.25% and signals more hikes in 2027",
+        "id": "fed-hike-december-2026",
+        "impact": {
+          "dir": "cost",
+          "horizon": "months",
+          "size": "small",
+          "sure": 2,
+          "tag": "Prices",
+          "text": "Dollar-area holidays and some imported food may cost a little more",
+          "when": "next few months"
+        },
+        "place": "Washington, DC",
+        "route": [
+          {
+            "node": "The story: Fed hikes to 4.00-4.25%",
+            "source": "Reuters",
+            "str": "s",
+            "type": "MONEY",
+            "url": "https://finance.yahoo.com/economy/policy/articles/instant-view-fed-unanimously-raises-191427709.html",
+            "verb": "firms the dollar against",
+            "why": "The Fed raised rates and signalled more in 2027; the dollar firmed on the decision."
+          },
+          {
+            "node": "The pound-dollar exchange rate",
+            "source": "Pound Sterling Live",
+            "str": "s",
+            "type": "MONEY",
+            "url": "https://www.poundsterlinglive.com/usd/23986-pound-to-dollar-fresh-2026-lows-below-1-30-fed-hike-bets",
+            "verb": "raises the cost of",
+            "why": "Pricing in the hike, the pound fell through $1.30 to a 2026 low of 1.2954 on 3 December."
+          },
+          {
+            "node": "Dollar-priced holidays and imports",
+            "str": "l",
+            "type": "MONEY",
+            "verb": "adds a little to",
+            "weak": true,
+            "why": "A weaker pound often makes trips to dollar destinations and some imported food slightly dearer."
+          }
+        ],
+        "sec": "head",
+        "short": "Fed rate hike",
+        "source": "Reuters",
+        "url": "https://finance.yahoo.com/economy/policy/articles/instant-view-fed-unanimously-raises-191427709.html"
+      },
+      {
+        "anchor": "work",
+        "category": "Politics",
+        "ed": "uk",
+        "headline": "MPs back Burnham's EU Partnership Bill by 397 to 116, clearing its first Commons hurdle",
+        "id": "eu-partnership-bill-vote",
+        "impact": {
+          "dir": "watch",
+          "horizon": "months",
+          "size": "noticeable",
+          "sure": 3,
+          "tag": "New law",
+          "text": "Work touching UK-EU rules may change as the Bill advances",
+          "when": "2027"
+        },
+        "place": "Westminster",
+        "route": [
+          {
+            "node": "The story: EU Partnership Bill vote",
+            "source": "PA Media",
+            "str": "s",
+            "type": "LAW",
+            "url": "https://www.newburytoday.co.uk/national/mps-back-andy-burnham-s-new-eu-deal-as-it-passes-first-commons-hurdle-175246/",
+            "verb": "brings new law into",
+            "why": "MPs backed the Bill 397-116; it puts the UK-EU deals into law, and the Conservatives say they would repeal it."
+          }
+        ],
+        "sec": "head",
+        "short": "EU Partnership Bill",
+        "source": "PA Media",
+        "url": "https://www.newburytoday.co.uk/national/mps-back-andy-burnham-s-new-eu-deal-as-it-passes-first-commons-hurdle-175246/"
+      },
+      {
+        "anchor": "my-weekly-shop",
+        "category": "Politics",
+        "ed": "uk",
+        "headline": "MPs back Burnham's EU Partnership Bill by 397 to 116, clearing its first Commons hurdle",
+        "id": "eu-partnership-bill-vote",
+        "impact": {
+          "dir": "favour",
+          "horizon": "years",
+          "size": "small",
+          "sure": 2,
+          "tag": "Prices",
+          "text": "Food from the EU could get slightly cheaper once checks end, if savings pass on",
+          "when": "1-2 years"
+        },
+        "place": "Westminster",
+        "route": [
+          {
+            "node": "The story: EU Partnership Bill vote",
+            "source": "PA Media",
+            "str": "s",
+            "type": "LAW",
+            "url": "https://www.newburytoday.co.uk/national/mps-back-andy-burnham-s-new-eu-deal-as-it-passes-first-commons-hurdle-175246/",
+            "verb": "would scrap most checks on",
+            "why": "The Bill, backed 397-116 by MPs, would end most post-Brexit food and drink checks."
+          },
+          {
+            "node": "EU meat, fish, fruit and veg imports",
+            "source": "GOV.UK",
+            "str": "s",
+            "type": "SUPPLY",
+            "url": "https://www.gov.uk/government/news/new-eu-deal-to-reduce-pressure-on-food-prices-for-supermarket-shoppers",
+            "verb": "could trim the cost of",
+            "weak": true,
+            "why": "Ending checks and up-to-£200 health certificates per load should help keep the weekly shop down, the government says."
+          }
+        ],
+        "sec": "head",
+        "short": "EU Partnership Bill",
+        "source": "PA Media",
+        "url": "https://www.newburytoday.co.uk/national/mps-back-andy-burnham-s-new-eu-deal-as-it-passes-first-commons-hurdle-175246/"
+      },
+      {
+        "anchor": "work",
+        "category": "Politics",
+        "ed": "uk",
+        "headline": "Stormont ministers refuse London's demand to raise £600m, as the NIO threatens to take revenue powers itself",
+        "id": "stormont-budget-stalemate",
+        "impact": {
+          "dir": "watch",
+          "horizon": "months",
+          "size": "small",
+          "sure": 2,
+          "tag": "Devolution",
+          "text": "Devolution law questions may arise if London takes NI revenue powers",
+          "when": "2027"
+        },
+        "place": "Stormont, Belfast",
+        "route": [
+          {
+            "node": "The story: Stormont's £600m budget standoff",
+            "source": "The Irish Times",
+            "str": "s",
+            "type": "LAW",
+            "url": "https://irishtimes.com/ireland/2026/12/09/stalemate-over-stormonts-budget-continues-despite-updated-uk-government-offer",
+            "verb": "could bring new law on",
+            "why": "London wants £600m raised, and an NIO paper said it may take powers to raise the money itself."
+          },
+          {
+            "node": "Westminster powers over NI revenue",
+            "str": "l",
+            "type": "LAW",
+            "verb": "raises questions for",
+            "why": "Taking over devolved revenue-raising would likely need legislation and could test devolution conventions."
+          }
+        ],
+        "sec": "bub",
+        "short": "Stormont budget",
+        "source": "The Irish Times",
+        "url": "https://irishtimes.com/ireland/2026/12/09/stalemate-over-stormonts-budget-continues-despite-updated-uk-government-offer"
+      },
+      {
+        "anchor": "work",
+        "category": "Technology",
+        "ed": "uk",
+        "headline": "Under-16s will be barred from YouTube, TikTok, Instagram and other social media from 26 May 2027",
+        "id": "social-media-ban-may-2027",
+        "impact": {
+          "dir": "watch",
+          "horizon": "months",
+          "size": "small",
+          "sure": 2,
+          "tag": "New rules",
+          "text": "The ban's regulations may draw legal challenges before they start in May 2027",
+          "when": "by May 2027"
+        },
+        "place": "Westminster",
+        "route": [
+          {
+            "node": "The story: under-16 social media ban date",
+            "source": "AFP (via Arab News)",
+            "str": "s",
+            "type": "LAW",
+            "url": "https://www.arabnews.com/world/uk-social-media-ban-for-under-16s-set-for-may-2027-3015596",
+            "verb": "is set by regulations under",
+            "why": "The ban starts on 26 May 2027, and services that fail age checks face Ofcom fines of up to 10% of global turnover."
+          },
+          {
+            "node": "Online Safety Act regulations",
+            "source": "CMS",
+            "str": "s",
+            "type": "LAW",
+            "url": "https://cms.law/en/gbr/legal-updates/the-uk-social-media-ban-for-children-scope-implementation-and-outstanding-questions",
+            "verb": "raise legal questions for",
+            "why": "As secondary legislation the ban could face judicial review and free-expression (Article 10) challenges, lawyers note."
+          }
+        ],
+        "sec": "head",
+        "short": "Under-16 ban",
+        "source": "AFP (via Arab News)",
+        "url": "https://www.arabnews.com/world/uk-social-media-ban-for-under-16s-set-for-may-2027-3015596"
+      },
+      {
+        "anchor": "work",
+        "category": "Politics",
+        "ed": "uk",
+        "headline": "Nandy confirms a household levy on bills is back on the table to replace the £180 BBC licence fee",
+        "id": "licence-fee-streaming-backlash",
+        "impact": {
+          "dir": "watch",
+          "horizon": "year",
+          "size": "small",
+          "sure": 2,
+          "tag": "Reform",
+          "text": "Work touching broadcasting rules may change as the BBC Charter is renewed",
+          "when": "2027"
+        },
+        "place": "Westminster",
+        "route": [
+          {
+            "node": "The story: a household levy for the BBC",
+            "source": "ITV News",
+            "str": "s",
+            "type": "LAW",
+            "url": "https://www.itv.com/news/2026-12-08/household-levy-to-fund-bbc-is-being-considered-lisa-nandy-confirms",
+            "verb": "feeds into the rules of",
+            "why": "Nandy says a household levy is still an option; a White Paper on BBC funding from 2028 is due before Christmas."
+          },
+          {
+            "node": "The new BBC Charter from 2028",
+            "source": "GOV.UK",
+            "str": "s",
+            "type": "LAW",
+            "url": "https://www.gov.uk/government/news/government-launches-charter-review-to-future-proof-the-bbc",
+            "verb": "brings new rules into",
+            "why": "The current Charter ends in December 2027; a draft of the new one, covering licence fee reform, goes before Parliament."
+          }
+        ],
+        "sec": "head",
+        "short": "BBC levy",
+        "source": "ITV News",
+        "url": "https://www.itv.com/news/2026-12-08/household-levy-to-fund-bbc-is-being-considered-lisa-nandy-confirms"
+      },
+      {
+        "anchor": "work",
+        "category": "Society",
+        "ed": "uk",
+        "headline": "Fifteen English universities could go bust within a year, putting 44,000 students at risk, says NAO",
+        "id": "universities-closure-risk-nao",
+        "impact": {
+          "dir": "watch",
+          "horizon": "months",
+          "size": "small",
+          "sure": 2,
+          "tag": "Unis",
+          "text": "Legal questions on university failure and student protection may grow",
+          "when": "2027"
+        },
+        "place": "England",
+        "route": [
+          {
+            "node": "The story: 15 universities near exit",
+            "source": "Sky News (via Yahoo News UK)",
+            "str": "s",
+            "type": "LAW",
+            "url": "https://uk.news.yahoo.com/dozens-universities-risk-closure-leaving-020400534.html",
+            "verb": "tests the rules on",
+            "why": "The NAO says 73 providers are at financial risk and 15 could exit within a year; students would not be guaranteed a place."
+          },
+          {
+            "node": "What happens when a university fails",
+            "source": "Times Higher Education",
+            "str": "s",
+            "type": "LAW",
+            "url": "https://www.timeshighereducation.com/node/744087",
+            "verb": "could raise questions for",
+            "weak": true,
+            "why": "Ministers rejected a special insolvency regime in July, admitting some uncertainty over what happens if a university fails."
+          }
+        ],
+        "sec": "head",
+        "short": "University failures",
+        "source": "Sky News (via Yahoo News UK)",
+        "url": "https://uk.news.yahoo.com/dozens-universities-risk-closure-leaving-020400534.html"
+      },
+      {
+        "anchor": "ug-bonds",
+        "category": "Economy",
+        "ed": "ug",
+        "headline": "Cane growers in Buganda and Busoga halt deliveries to mills, demanding UGX 170,000 a tonne",
+        "id": "sugarcane-supply-halt",
+        "impact": {
+          "dir": "watch",
+          "horizon": "months",
+          "size": "small",
+          "sure": 2,
+          "tag": "Inflation",
+          "text": "Rising Ugandan inflation trims the real return on shilling bonds",
+          "when": "next few months"
+        },
+        "place": "Busoga and Buganda cane belt",
+        "route": [
+          {
+            "node": "The story: cane growers halt deliveries",
+            "source": "Uganda Broadcasting Corporation",
+            "str": "s",
+            "type": "SUPPLY",
+            "url": "https://ubc.go.ug/2026/12/05/sugarcane-growers-vow-to-continue-protest-over-low-prices",
+            "verb": "could raise the price of",
+            "why": "Growers in Buganda and Busoga stopped supplying mills from 1 December, demanding more per tonne and blaming diesel costs."
+          },
+          {
+            "node": "Sugar in Ugandan shops",
+            "str": "l",
+            "type": "MONEY",
+            "verb": "adds to",
+            "weak": true,
+            "why": "A long halt can cut mill output and lift sugar prices, a household staple, adding a little to price rises."
+          },
+          {
+            "node": "Uganda's 7.2% inflation",
+            "source": "Daba Finance",
+            "str": "s",
+            "type": "MONEY",
+            "url": "https://dabafinance.com/en/news/uganda-inflation-hits-three-year-high-as-food-and-energy-prices-rise",
+            "verb": "shapes the real return on",
+            "why": "Inflation hit 7.2% in November, core is above the 5% target, and the central bank raised its rate to 12% in October."
+          }
+        ],
+        "sec": "bub",
+        "short": "Cane halt",
+        "source": "Uganda Broadcasting Corporation",
+        "url": "https://ubc.go.ug/2026/12/05/sugarcane-growers-vow-to-continue-protest-over-low-prices"
+      },
+      {
+        "anchor": "my-weekly-shop",
+        "category": "Economy",
+        "ed": "za",
+        "headline": "Malware attack on Transnet's terminal operating system disrupts five container terminals and builds backlogs",
+        "id": "transnet-ports-cyberattack",
+        "impact": {
+          "dir": "watch",
+          "horizon": "weeks",
+          "size": "small",
+          "sure": 1,
+          "tag": "Fruit",
+          "text": "South African fruit in UK shops could be a little patchier into Christmas",
+          "when": "next 2-3 weeks"
+        },
+        "place": "Ports of Durban, Cape Town and Nelson Mandela Bay",
+        "route": [
+          {
+            "node": "The story: malware hits SA container ports",
+            "source": "Business Day",
+            "str": "s",
+            "type": "TECH",
+            "url": "https://www.businessday.co.za/economy/2026-12-07-transnet-restores-operating-system-after-cyberattack-hits-container-terminals/",
+            "verb": "delays shipments of",
+            "why": "Malware in Transnet's terminal system disrupted five container terminals for four days, and backlogs are still being cleared."
+          },
+          {
+            "node": "SA grapes, stone fruit and apples",
+            "source": "FreshPlaza",
+            "str": "s",
+            "type": "SUPPLY",
+            "url": "https://www.freshplaza.com/asia/article/9900085/western-cape-urges-transnet-to-restore-navis-amid-fruit-export-season/",
+            "verb": "could thin supply to",
+            "weak": true,
+            "why": "It struck in the fruit export season; refrigerated boxes were prioritised, but officials warn of delays and higher costs."
+          }
+        ],
+        "sec": "head",
+        "short": "Port cyberattack",
+        "source": "Business Day",
+        "url": "https://www.businessday.co.za/economy/2026-12-07-transnet-restores-operating-system-after-cyberattack-hits-container-terminals/"
+      }
+    ]
+  },
   "generatedAt": "2026-12-10T02:10:42Z",
   "headlines": [
     {
