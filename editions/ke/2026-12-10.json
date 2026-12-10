@@ -1,0 +1,256 @@
+{
+  "bubbling": [
+    {
+      "bigScore": 2,
+      "category": "Society",
+      "country": "Kenya",
+      "date": "2026-11-24",
+      "firstFlagged": "2026-12-08",
+      "headline": "Over 1,300 of 3,300 people making way for Turkana oil were still awaiting compensation as drilling began",
+      "id": "lokichar-oil-compensation",
+      "lang": "Swahili",
+      "lat": 2.38,
+      "lon": 35.65,
+      "momentum": [
+        {
+          "date": "2026-11-24",
+          "text": "Taifa Leo: Gulf Energy says 1,300+ of 3,300 affected residents not yet reached"
+        },
+        {
+          "date": "2026-11-24",
+          "text": "Friends of Lake Turkana says house payouts ignore communal land value"
+        }
+      ],
+      "nation": "Rift Valley",
+      "obscurity": 4,
+      "place": "Lokichar, Turkana",
+      "region": "Africa",
+      "signal": "medium",
+      "source": "Taifa Leo",
+      "summary": "As crude production starts in Turkana's South Lokichar basin, about 3,300 people are due to move for the project, and Gulf Energy said more than 1,300 had not yet been reached for compensation. Payments range from KSh 1.5-2.8 million for some houses to KSh 1,500-5,000 for those without verifiable structures, and herders fear being pushed onto bandit-prone grazing land.",
+      "url": "https://taifaleo.nation.co.ke/habari/habari-za-kaunti/familia-zalilia-fidia-na-hatima-yao-uchimbaji-mafuta-ukianza-turkana/",
+      "watchFor": "A court petition or NLC statement on unpaid households or communal-land compensation in South Lokichar.",
+      "why": "Kenya's first commercial oil is a national story; a dispute over communal land and grazing compensation could become its first big test, drawing in the National Land Commission or the courts."
+    },
+    {
+      "bigScore": 1,
+      "category": "Politics",
+      "country": "Kenya",
+      "date": "2026-12-05",
+      "firstFlagged": "2026-12-08",
+      "headline": "Kilifi strikes more than KSh 1 billion of unverifiable pending bills off its books",
+      "id": "kilifi-fake-pending-bills",
+      "lat": -3.22,
+      "lon": 40.12,
+      "momentum": [
+        {
+          "date": "2026-12-05",
+          "text": "Governor tells assembly audit found KSh 1bn+ in bills that cannot be ascertained"
+        }
+      ],
+      "nation": "Coast",
+      "obscurity": 4,
+      "place": "Malindi, Kilifi",
+      "region": "Africa",
+      "signal": "low",
+      "source": "The Star",
+      "summary": "Governor Gideon Mung'aro told the county assembly in Malindi that an audit found more than KSh 1 billion of the county's estimated KSh 7 billion in pending bills could not be substantiated, and those claims were removed. The county says it will pay only verified suppliers and contractors.",
+      "url": "https://www.the-star.co.ke/counties/coast/2026-12-05-kilifi-county-now-identifies-sh1bn-in-fake-pending-bills",
+      "watchFor": "An Auditor-General or EACC follow-up, named suppliers, or another county announcing a similar purge.",
+      "why": "Pending bills are a national sore point; if Kilifi's purge prompts the Auditor-General, anti-graft investigators or other counties to run similar checks, padded claims could become a national accountability story."
+    },
+    {
+      "bigScore": 2,
+      "category": "Economy",
+      "country": "Kenya",
+      "date": "2026-12-06",
+      "firstFlagged": "2026-12-08",
+      "headline": "Uganda ties every parcel on Nairobi-Kampala buses and trucks to an importer's tax number",
+      "id": "uganda-nairobi-cargo-rules",
+      "lat": -1.28,
+      "lon": 36.83,
+      "momentum": [
+        {
+          "date": "2026-12-06",
+          "text": "URA public notice sets new clearance rules for consolidated cargo from Nairobi"
+        },
+        {
+          "date": "2026-12-06",
+          "text": "Business Radar details three URA clearance routes, one needing a KRA C2 document"
+        }
+      ],
+      "nation": "Nairobi",
+      "obscurity": 3,
+      "place": "Nairobi",
+      "region": "Africa",
+      "signal": "medium",
+      "source": "Kenyans.co.ke",
+      "summary": "A Uganda Revenue Authority notice requires consolidated cargo from Nairobi to be linked to each importer's tax identification number, with traders able to pay taxes in Nairobi where URA officers inspect and seal vehicles. Flagged goods face physical checks by URA, Uganda's standards bureau and its agriculture ministry.",
+      "url": "https://www.kenyans.co.ke/news/130047-uganda-introduces-new-checks-goods-leaving-nairobi-kampala",
+      "watchFor": "Trader protests in Nairobi, border delays, or a Kenyan trade ministry response to the URA rules.",
+      "why": "Kenya overhauled its own consolidated-cargo rules after protests by small traders; extra costs or delays on the Nairobi-Kampala route could revive those protests and become a cross-border trade dispute."
+    },
+    {
+      "bigScore": 2,
+      "category": "Society",
+      "country": "Kenya",
+      "date": "2026-11-28",
+      "firstFlagged": "2026-12-09",
+      "headline": "A Kiambu court order cuts 72 million litres a day of bulk water to six utilities around Ruiru and Juja",
+      "id": "kiambu-bulk-water-court-order",
+      "lat": -1.15,
+      "lon": 36.96,
+      "momentum": [
+        {
+          "date": "2026-11-18",
+          "text": "Kiambu High Court issues conservatory orders on county's Water Act petition"
+        },
+        {
+          "date": "2026-11-28",
+          "text": "AWWDA says it is compelled to comply, cutting supply to six utilities"
+        }
+      ],
+      "nation": "Central",
+      "obscurity": 3,
+      "place": "Ruiru, Kiambu",
+      "region": "Africa",
+      "signal": "medium",
+      "source": "The Standard",
+      "summary": "Conservatory orders won by Kiambu County, which is challenging Water Act provisions that let the Athi Water Works Development Agency sell bulk water directly to licensed providers, have halted about 72 million of the 213.5 million litres the agency produces each day. Ruiru-Juja alone lost 47.5 million litres, with Kiambu, Gatundu, Tatu City, Githunguri and Karuri water companies also cut, and the orders stand until a mention on 26 January 2027.",
+      "url": "https://www.standardmedia.co.ke/central/article/2001563242/kiambu-faces-acute-water-shortage-as-court-order-halts-72-million-litres-daily-supply",
+      "watchFor": "Court filings due 11 and 18 December, a Water ministry or regulator intervention, or protests by Ruiru and Juja residents.",
+      "why": "A county-versus-state fight over who controls bulk water is leaving homes, schools and hospitals dry; the outcome could set a precedent for water governance well beyond Kiambu."
+    }
+  ],
+  "date": "2026-12-10",
+  "generatedAt": "2026-12-10T06:06:48Z",
+  "headlines": [
+    {
+      "category": "Society",
+      "country": "Kenya",
+      "coveredBy": [
+        "Citizen Digital",
+        "Capital FM News",
+        "Nation"
+      ],
+      "date": "2026-12-09",
+      "headline": "Ruto signs six education laws, replacing HELB with a new funding authority and capping loan interest at 4%",
+      "id": "ke-education-laws-tefa",
+      "lat": -1.29,
+      "lon": 36.82,
+      "missed": "Early coverage left open how existing HELB borrowers' loans, and HELB's power to make employers deduct repayments, will pass to the new authority.",
+      "nation": "Kenya-wide",
+      "place": "Nairobi",
+      "region": "Africa",
+      "source": "Citizen Digital",
+      "summary": "President William Ruto signed six education bills at State House on 9 December, abolishing the Higher Education Loans Board and merging it, the Universities Fund and the TVET Funding Board into a new Tertiary Education Funding Authority (TEFA). Student loans will carry no more than 4% interest a year, repayable from within 24 months of graduating, and a new council takes national exams over from KNEC.",
+      "url": "https://citizen.digital/article/end-of-an-era-for-helb-as-ruto-ushers-in-new-education-reforms-n395352"
+    },
+    {
+      "category": "Economy",
+      "country": "Kenya",
+      "coveredBy": [
+        "Citizen Digital",
+        "The Star"
+      ],
+      "date": "2026-12-09",
+      "headline": "Budget watchdog puts public debt at KSh 13.52 trillion after KSh 400 billion was borrowed in three months",
+      "id": "ke-public-debt-13-5-trillion",
+      "lat": -1.29,
+      "lon": 36.82,
+      "missed": "The same report says ten teacher training colleges begun in 2011 and due by June 2027 are only 12% built, among projects it calls white elephants.",
+      "nation": "Kenya-wide",
+      "place": "Nairobi",
+      "region": "Africa",
+      "source": "Citizen Digital",
+      "summary": "The Controller of Budget's review of July to September 2026 puts public debt at KSh 13.52 trillion (72.5% of GDP) on 30 September, up from KSh 13.12 trillion, with 57% owed to domestic lenders. That is far above the 55% statutory ceiling, and debt has grown by about KSh 4.8 trillion since 2022.",
+      "url": "https://citizen.digital/article/kenya-borrows-ksh400b-in-3-months-as-public-debt-hits-ksh135-trillion-n395376"
+    },
+    {
+      "category": "Society",
+      "country": "Kenya",
+      "coveredBy": [
+        "The Standard",
+        "Citizen Digital",
+        "Nation",
+        "Capital FM News"
+      ],
+      "date": "2026-12-09",
+      "headline": "More than 1.2 million Grade 9 learners receive KJSEA results ahead of joining senior school in January",
+      "id": "ke-kjsea-2026-results",
+      "lat": -1.29,
+      "lon": 36.82,
+      "nation": "Kenya-wide",
+      "place": "Nairobi",
+      "region": "Africa",
+      "source": "The Standard",
+      "summary": "Education Cabinet Secretary Julius Ogamba released the 2026 Kenya Junior School Education Assessment results on 9 December for more than 1.2 million learners assessed in subjects including mathematics, English, Kiswahili and integrated science. The cohort joins Grade 10 in January 2027 and will choose between STEM, social sciences, and arts and sports science pathways.",
+      "url": "https://www.standardmedia.co.ke/education/article/2001563955/top-faces-of-2026-kjsea"
+    },
+    {
+      "category": "Politics",
+      "country": "Kenya",
+      "coveredBy": [
+        "Citizen Digital",
+        "Nation",
+        "Capital FM News"
+      ],
+      "date": "2026-12-09",
+      "headline": "Sifuna returns from a 17-day US tour as his movement asks supporters to leave JKIA over security fears",
+      "id": "ke-sifuna-returns-jkia",
+      "lat": -1.32,
+      "lon": 36.93,
+      "nation": "Nairobi",
+      "place": "JKIA, Nairobi",
+      "region": "Africa",
+      "source": "Citizen Digital",
+      "summary": "Linda Mwananchi Movement leader Edwin Sifuna landed at Jomo Kenyatta International Airport just after 10pm on 9 December after a US trip that ran from 21 November to 7 December. The movement had earlier asked supporters camped at the airport to go home for safety reasons, and he greeted some before leaving without addressing the crowd.",
+      "url": "https://citizen.digital/article/linda-mwananchi-boss-sifuna-lands-back-in-kenya-after-17-day-us-tour-n395385"
+    }
+  ],
+  "note": "Ruto signs six education laws and the budget watchdog puts debt at KSh 13.52 trillion. A thin Margin morning: a witchweed-killing microbe in Bungoma and cheap amaranth porridge in Homa Bay. The watchlist holds, with Kiambu's water case back in court this week.",
+  "stories": [
+    {
+      "category": "Science",
+      "country": "Kenya",
+      "date": "2026-12-07",
+      "headline": "Bungoma farmers fight 'witchweed' with a microbial spray called Kichawi Kill and report 71% more maize",
+      "id": "bungoma-kichawi-kill-witchweed",
+      "lat": 0.56,
+      "lead": true,
+      "lon": 34.57,
+      "nation": "Western",
+      "obscurity": 4,
+      "place": "West Sang'alo, Bungoma",
+      "region": "Africa",
+      "source": "Kenya News Agency",
+      "summary": "More than 300 smallholders in West Sang'alo, Kanduyi, have been trained since February to use Kichawi Kill, a biological herbicide whose microorganisms suppress Striga, a parasitic weed that latches onto maize roots and drains their water and nutrients. The African Institute for Capacity Development says participating farmers' maize yields rose 71%, although its evaluation has not been independently verified.",
+      "url": "https://www.kenyanews.go.ke/bio-herbicide-boosts-bungoma-maize-harvests-by-71pc/",
+      "why": "Striga is estimated to cost African farmers more than USD 7 billion a year, so a chemical-free way to beat it matters far beyond western Kenya."
+    },
+    {
+      "category": "People",
+      "country": "Kenya",
+      "date": "2026-12-07",
+      "headline": "A Japanese volunteer helps Homa Bay mothers make amaranth porridge flour for KSh 50 a kilo, not KSh 200",
+      "id": "homa-bay-amaranth-porridge-volunteer",
+      "lat": -0.57,
+      "lon": 34.57,
+      "nation": "Nyanza",
+      "obscurity": 4,
+      "place": "Rodi Kopany, Homa Bay",
+      "region": "Africa",
+      "source": "Capital FM News",
+      "summary": "Honoka Murata, a JICA volunteer working with the charity Development in Gardening, helps families of malnourished children grow amaranth and grind the seeds into porridge flour costing about KSh 50 a kilogram to make, against KSh 150-200 in supermarkets. One child in the programme went from 6.4 kg to 10.2 kg, and Murata has trialled Japanese and Kenyan sweet-potato methods side by side, finding that each sometimes wins.",
+      "url": "https://capitalfm.africa/japanese-volunteer-brings-nutrition-lessons-to-homes-in-homa-bay/",
+      "why": "It shows cheap, home-grown fixes tackling child malnutrition in a place where families once travelled to Kisii to buy carrots and spinach."
+    }
+  ],
+  "track": {
+    "avgLeadDays": null,
+    "flagged": 4,
+    "mainstream": 0,
+    "promoted": [],
+    "since": "2026-12-08"
+  }
+}
