@@ -1,0 +1,394 @@
+{
+  "bubbling": [
+    {
+      "bigScore": 4,
+      "category": "Politics",
+      "country": "United Kingdom",
+      "date": "2026-12-09",
+      "firstFlagged": "2026-12-06",
+      "headline": "Stormont ministers refuse London's demand to raise £600m, as the NIO threatens to take revenue powers itself",
+      "id": "stormont-budget-stalemate",
+      "lat": 54.6,
+      "lon": -5.83,
+      "momentum": [
+        {
+          "date": "2026-12-04",
+          "text": "Finance minister says No 10 accepts a 'strategic intervention' is needed; talks run on"
+        },
+        {
+          "date": "2026-12-07",
+          "text": "Deputy FM says Executive is in the 'last days' of talks; UUP expects new Treasury offer"
+        },
+        {
+          "date": "2026-12-07",
+          "text": "O'Neill calls it a 'very critical week' as revised UK offer is expected imminently"
+        },
+        {
+          "date": "2026-12-08",
+          "text": "NIO's revised offer asks Stormont to raise £600m in extra revenue over 2027-29"
+        },
+        {
+          "date": "2026-12-08",
+          "text": "BBC: ministers refuse the £600m demand; NIO says it may take revenue powers itself"
+        },
+        {
+          "date": "2026-12-09",
+          "text": "Irish Times: deadlock holds; 95% contingency budget runs out in January"
+        }
+      ],
+      "nation": "Northern Ireland",
+      "obscurity": 3,
+      "place": "Stormont, Belfast",
+      "region": "Europe",
+      "signal": "high",
+      "source": "The Irish Times",
+      "summary": "London's revised offer of about £1.5bn over three years comes with conditions, including raising more than £600m over two years through options such as higher tuition fees, rates and public transport fares, and ministers have so far rejected it. Stormont is running on contingency funding capped at 95% of last year's budget, which runs out in January, while nurses take action short of a strike and some schools have told pupils to wear more clothes to save on heating. An earlier NIO paper seen by the BBC said the government may take powers to raise the money itself.",
+      "url": "https://irishtimes.com/ireland/2026/12/09/stalemate-over-stormonts-budget-continues-despite-updated-uk-government-offer",
+      "watchFor": "A second Burnham meeting, any move by the NIO to legislate for revenue-raising, or Nipsa strike dates for January.",
+      "why": "If Westminster uses its own powers to raise revenue in Northern Ireland over the heads of a sitting Executive, it would be a constitutional first that London outlets could not ignore."
+    },
+    {
+      "bigScore": 3,
+      "category": "Economy",
+      "country": "United Kingdom",
+      "date": "2026-12-08",
+      "firstFlagged": "2026-12-06",
+      "headline": "Retired teachers report missing pensions after Tata took over the two-million-member scheme",
+      "id": "teachers-pensions-tcs",
+      "lat": 51.5,
+      "lon": -0.13,
+      "momentum": [
+        {
+          "date": "2026-11-29",
+          "text": "Retired teachers say payments stopped after the 1 November handover to TCS"
+        },
+        {
+          "date": "2026-12-03",
+          "text": "Unions press the Education Secretary to intervene"
+        },
+        {
+          "date": "2026-12-04",
+          "text": "NASUWT demands urgent government action on the pension \"breakdown\""
+        },
+        {
+          "date": "2026-12-07",
+          "text": "DfE calls delays 'not acceptable' and says 99.9% of payments were made"
+        },
+        {
+          "date": "2026-12-08",
+          "text": "Five education unions write to Lucy Powell; about 560 pensions still unpaid"
+        }
+      ],
+      "nation": "UK-wide",
+      "obscurity": 3,
+      "place": "England and Wales",
+      "region": "Europe",
+      "signal": "high",
+      "source": "Tes",
+      "summary": "Tata Consultancy Services took over the Teachers' Pension Scheme from Capita on 1 November under a £233m contract meant to fix years of poor service. About 560 of 700,000 pensions are not being paid, the Department for Education calls the problems not acceptable and says it monitors TCS daily, and five unions have written to Education Secretary Lucy Powell.",
+      "url": "https://www.tes.com/magazine/news/general/unions-demand-urgent-action-teacher-pension-chaos",
+      "watchFor": "Whether Powell guarantees pensions and lump sums for teachers retiring on 1 January, and whether December payments arrive in full.",
+      "why": "If retirements at New Year go unpaid across England and Wales, a contract the Department for Education owns becomes a national political problem."
+    },
+    {
+      "bigScore": 2,
+      "category": "Society",
+      "country": "United Kingdom",
+      "date": "2026-12-08",
+      "firstFlagged": "2026-12-08",
+      "headline": "Prisons chief urges the Justice Secretary to step in at Strangeways, now Britain's most violent jail",
+      "id": "hmp-manchester-norris-letter",
+      "lat": 53.49,
+      "lon": -2.25,
+      "momentum": [
+        {
+          "date": "2026-12-08",
+          "text": "Chief inspector writes to Justice Secretary urging him to intervene"
+        }
+      ],
+      "nation": "England",
+      "obscurity": 3,
+      "place": "HMP Manchester (Strangeways)",
+      "region": "Europe",
+      "signal": "medium",
+      "source": "ITV News Granada",
+      "summary": "Chief Inspector of Prisons Charlie Taylor has written to Justice Secretary Alex Norris after a progress review found HMP Manchester running at about 65% of the officers it needs, with violence up 39% and incidents against staff up about 50% since January's inspection. Serious assault rates for staff and prisoners are the highest of any adult male prison, about 60% of prisoners have no regular purposeful activity, and inspectors found drones, drugs and rats.",
+      "url": "https://www.itv.com/news/granada/2026-12-08/justice-secretary-urged-to-intervene-at-uks-most-violent-prison",
+      "watchFor": "Whether Alex Norris responds publicly or announces new measures, and whether national outlets or MPs take up the review.",
+      "why": "A direct appeal from the chief inspector to a new Justice Secretary, more than two years after an urgent notification, puts pressure on ministers to explain why special measures have not worked."
+    },
+    {
+      "bigScore": 1,
+      "category": "Economy",
+      "country": "United Kingdom",
+      "date": "2026-12-05",
+      "firstFlagged": "2026-12-07",
+      "headline": "Islander plane maker Britten-Norman collapses again, axing 125 jobs on the Isle of Wight",
+      "id": "britten-norman-administration",
+      "lat": 50.68,
+      "lon": -1.07,
+      "momentum": [
+        {
+          "date": "2026-12-01",
+          "text": "PwC appointed; 125 of 150 jobs cut at Bembridge"
+        },
+        {
+          "date": "2026-12-02",
+          "text": "Aviation trade press and Falklands media report the collapse"
+        },
+        {
+          "date": "2026-12-05",
+          "text": "Orkney council and Loganair say inter-island Islander service unaffected for now"
+        }
+      ],
+      "nation": "England",
+      "obscurity": 4,
+      "place": "Bembridge, Isle of Wight",
+      "region": "Europe",
+      "signal": "medium",
+      "source": "AIN",
+      "summary": "PwC was appointed administrator on 1 December and laid off 125 of the 150 staff, keeping 25 for a wind-down while it looks to sell parts of the business. The firm, rescued from administration in 2024 and back building Islanders at Bembridge since 2023, blamed too few orders and rising energy and wage costs; Loganair, which flies two Islanders between the Orkney isles, says that service is unaffected.",
+      "url": "https://www.ainonline.com/aviation-news/aerospace/2026-12-01/britains-britten-norman-appoints-administrators",
+      "watchFor": "Whether PwC finds a buyer for the Islander line, and any statement from Isle of Wight MPs or ministers on aerospace jobs.",
+      "why": "If no buyer emerges, island air services from Orkney to the Falklands could lose the maker behind their aircraft, a jobs and support question that could reach ministers."
+    }
+  ],
+  "date": "2026-12-10",
+  "generatedAt": "2026-12-10T02:31:13Z",
+  "headlines": [
+    {
+      "category": "Economy",
+      "country": "United Kingdom",
+      "coveredBy": [
+        "Channel 4 News",
+        "BBC News",
+        "PA Media"
+      ],
+      "date": "2026-12-09",
+      "headline": "JCB boss summoned by MPs over claims £200m of its diggers reached Russia despite sanctions",
+      "id": "jcb-russia-sanctions",
+      "lat": 52.95,
+      "lon": -1.84,
+      "missed": "The alleged routes ran through Turkey and the UAE, and Byrne has also written to the Office of Trade Sanctions Implementation, the watchdog JCB says it is in regular contact with.",
+      "nation": "England",
+      "place": "Rocester, Staffordshire",
+      "region": "Europe",
+      "source": "Channel 4 News",
+      "summary": "A Channel 4 News investigation based on leaked customs data alleges about £200m of JCB equipment has reached Russia since the 2022 sanctions, and business committee chair Liam Byrne has asked chief executive Graeme Macdonald to appear before MPs. Downing Street says it 'won't hesitate to take action' if there is evidence of wrongdoing; JCB denies breaking any law and says it supplies Ukraine.",
+      "url": "https://channel4.com/news/no-10-serious-questions-for-jcb-as-diggers-reach-russia-despite-sanctions"
+    },
+    {
+      "category": "Politics",
+      "country": "United Kingdom",
+      "coveredBy": [
+        "ITV News",
+        "BBC News",
+        "The Times",
+        "The Independent"
+      ],
+      "date": "2026-12-09",
+      "headline": "MPs reject a Tory bid to rule out a 'Netflix tax' as Nandy keeps a household levy on the table",
+      "id": "licence-fee-streaming-backlash",
+      "lat": 51.5,
+      "lon": -0.13,
+      "missed": "Culture minister Baroness Twycross warned that on current trends the BBC could have to cut the equivalent of its entire news and radio divisions over the next Parliament.",
+      "nation": "UK-wide",
+      "place": "Westminster",
+      "region": "Europe",
+      "source": "ITV News",
+      "summary": "MPs voted down a Conservative motion opposing extending the £180 licence fee to Netflix and Disney+ subscribers, backing instead a Labour amendment that said the BBC faces genuine financial jeopardy. Culture Secretary Lisa Nandy has refused to rule out a streaming charge or a universal household levy, with a BBC White Paper due next week.",
+      "url": "https://www.itv.com/news/2026-12-09/commons-to-vote-on-netflix-tax-as-government-considers-licence-fee-options"
+    },
+    {
+      "category": "Society",
+      "country": "United Kingdom",
+      "coveredBy": [
+        "Sky News",
+        "BBC News"
+      ],
+      "date": "2026-12-09",
+      "headline": "Fifteen English universities could go bust within a year, putting 44,000 students at risk, says NAO",
+      "id": "universities-closure-risk-nao",
+      "lat": 51.5,
+      "lon": -0.13,
+      "missed": "The regulator's own December update shows the driver: international postgraduate recruitment fell almost 19% this year, and 102 providers now forecast a deficit.",
+      "nation": "England",
+      "place": "England",
+      "region": "Europe",
+      "source": "Sky News (via Yahoo News UK)",
+      "summary": "The National Audit Office says English higher-education providers judged at financial risk have risen from 30 to 73 in two years, with 15 facing possible exit within 12 months. Students at a collapsing provider would still owe their loans, and the Department for Education does not guarantee them a place elsewhere.",
+      "url": "https://uk.news.yahoo.com/dozens-universities-risk-closure-leaving-020400534.html"
+    },
+    {
+      "category": "Technology",
+      "country": "United Kingdom",
+      "coveredBy": [
+        "BBC News",
+        "The Guardian"
+      ],
+      "date": "2026-12-09",
+      "headline": "Courts could bar suspected hackers from apps and VPNs under a 40-point national cyber crime plan",
+      "id": "national-cyber-action-plan",
+      "lat": 51.5,
+      "lon": -0.13,
+      "missed": "The plan landed the same day the Labour Party confirmed a cyber incident had forced some of its systems offline, reporting it to the NCSC and the Information Commissioner.",
+      "nation": "UK-wide",
+      "place": "Westminster",
+      "region": "Europe",
+      "source": "BBC News (via RocketNews)",
+      "summary": "Security minister Dan Jarvis's National Cyber Action Plan proposes Cyber Risk Orders letting courts restrict suspects' use of apps such as Telegram and Discord or VPNs, alongside curbs on ransomware payments and a rewrite of the Computer Misuse Act. Jarvis also said Iranian state actors were likely behind a July attack that disrupted industrial devices at a British firm, with cyber attacks costing UK organisations about £15bn a year.",
+      "url": "https://rocketnews.com/2026/12/hacking-suspects-face-online-curbs-in-uk-cyber-crime-action-plan/"
+    },
+    {
+      "category": "Conflict",
+      "country": "United Kingdom",
+      "coveredBy": [
+        "ITV News",
+        "PA Media",
+        "The Independent"
+      ],
+      "date": "2026-12-08",
+      "headline": "Letter bombs sent to Newry and Portadown were viable, as the New IRA is suspected over a Didcot parcel",
+      "id": "didcot-barracks-package",
+      "lat": 54.42,
+      "lon": -6.44,
+      "missed": "The Didcot parcel was addressed to 11 Explosive Ordnance Disposal and Search Regiment, the Army's own bomb-disposal unit, with a warning that more devices might follow.",
+      "nation": "Northern Ireland",
+      "place": "Portadown, Co Armagh",
+      "region": "Europe",
+      "source": "PA Media (via Yahoo News UK)",
+      "summary": "Police said packages delivered on Tuesday to premises in Portadown, near an Army Reserve Centre, and on Belfast Road in Newry were viable devices; nearby homes were evacuated and no one was hurt. The New IRA is suspected over a parcel sent to Vauxhall Barracks in Didcot on Sunday, and two men arrested in Derry are being questioned over earlier devices sent to a police officer and a hotel.",
+      "url": "https://uk.news.yahoo.com/devices-two-northern-ireland-security-232318162.html"
+    }
+  ],
+  "note": "JCB's alleged Russia trade and the licence-fee vote lead the headlines, while the teachers' pension backlog gathers momentum on the watchlist. The Margin goes heavy on Wales, led by otters' near-total return to Welsh rivers.",
+  "stories": [
+    {
+      "category": "Animals",
+      "country": "United Kingdom",
+      "date": "2026-12-07",
+      "headline": "Otters now leave signs at 93% of Welsh river sites, up from one in five in 1977, but not on the Dyfi",
+      "id": "wales-otters-93-percent",
+      "lat": 51.48,
+      "lead": true,
+      "lon": -3.18,
+      "nation": "Wales",
+      "obscurity": 4,
+      "place": "Taff catchment and rivers across Wales",
+      "region": "Europe",
+      "source": "Nation.Cymru",
+      "summary": "The latest Welsh national otter survey, which checked more than 1,000 sites between 2024 and 2026, found signs at 93% of them, against one in five in the first survey of 1977-78. In the Taff catchment, where the first survey found none, signs turned up at 91% of sites, yet the Dyfi and Conwy did not follow the trend and researchers want to know why.",
+      "url": "https://nation.cymru/news/otters-make-a-comeback-across-wales/",
+      "why": "One of Britain's great conservation comebacks still has holes in it, and the gaps are on two of Wales's best-known rivers."
+    },
+    {
+      "category": "Places",
+      "country": "United Kingdom",
+      "date": "2026-12-04",
+      "headline": "'The Mushroom Garden' and 'Heather Terrace Path': Ordnance Survey defends English names on maps of Eryri",
+      "id": "os-mushroom-garden-welsh-names",
+      "lat": 53.07,
+      "lon": -4.08,
+      "nation": "Wales",
+      "obscurity": 4,
+      "place": "Eryri, Gwynedd",
+      "region": "Europe",
+      "source": "Nation.Cymru",
+      "summary": "Cyngor Gwynedd unanimously backed a call for maps to use only Welsh names for Welsh landscape features, citing spots shown as The Mushroom Garden and Heather Terrace Path rather than Coed Cerrig y Frân and Llwybr Gwregys. Ordnance Survey has replied that it cannot drop a name that is still in active use, though it has now added both Welsh names to its database after consulting the national park.",
+      "url": "https://nation.cymru/news/ordnance-survey-defends-use-of-english-place-names-on-maps-of-wales/",
+      "why": "Who gets to name a hillside is decided less by history than by which name walkers, apps and rescue teams happen to use."
+    },
+    {
+      "category": "Mishaps",
+      "country": "United Kingdom",
+      "date": "2026-12-08",
+      "headline": "A diesel generator is propping up power at Royal Mail's Aberystwyth depot, home to its electric vans",
+      "id": "royal-mail-aberystwyth-diesel-generator",
+      "lat": 52.41,
+      "lon": -4.08,
+      "nation": "Wales",
+      "obscurity": 5,
+      "place": "Aberystwyth, Ceredigion",
+      "region": "Europe",
+      "source": "Cambrian News",
+      "summary": "A diesel generator at Royal Mail's Aberystwyth delivery office appeared to be supplying power to facilities used to charge the company's electric vans, the Cambrian News reported. Royal Mail says the extra demand came from swapping the site's old boiler for electric heating, and the generator gives minimal, temporary support until the power supply is upgraded; it has not said how much diesel it burns.",
+      "url": "https://www.cambrian-news.co.uk/news/going-green-diesel-generator-powers-royal-mails-aberystwyth-depot-979193",
+      "why": "A small, slightly comic snapshot of the real bottleneck in going electric: the cable into the building."
+    },
+    {
+      "category": "Animals",
+      "country": "United Kingdom",
+      "date": "2026-12-09",
+      "headline": "A 2cm gecko found in a guest bedroom on Aberystwyth's prom now has his own heated en-suite",
+      "id": "dexter-gecko-aberystwyth-guest-house",
+      "lat": 52.42,
+      "lon": -4.09,
+      "nation": "Wales",
+      "obscurity": 5,
+      "place": "Cardigan Bay Guest House, Aberystwyth",
+      "region": "Europe",
+      "source": "Cambrian News",
+      "summary": "Housekeeping staff at the Cardigan Bay Guest House found a baby Moorish gecko, about 2cm long and perhaps a week old, in a room on 30 October, probably after it stowed away in someone's luggage. Named Dexter by the owner's four children, he now lives in an enclosure kept at 30C, is fed dusted crickets and fruit flies by a reptile-minded staff member, and has his own information leaflet for guests.",
+      "url": "https://www.cambrian-news.co.uk/news/aberystwyth-hotel-adopts-unusual-guest-found-in-room-978887",
+      "why": "A Mediterranean lizard that hitched a ride to a Welsh seafront has become the hotel's most pampered resident."
+    },
+    {
+      "category": "Animals",
+      "country": "Isle of Man",
+      "date": "2026-12-08",
+      "headline": "A record 114 grey seal pups were born on the Calf of Man this autumn, yet more of them died",
+      "id": "calf-of-man-seal-pups-record",
+      "lat": 54.05,
+      "lon": -4.8,
+      "nation": "UK-wide",
+      "obscurity": 5,
+      "place": "Calf of Man",
+      "region": "Europe",
+      "source": "3FM Isle of Man",
+      "summary": "The Manx Wildlife Trust's 10-week autumn survey counted 114 Atlantic grey seal pups on the Calf of Man, the islet off the Isle of Man's southern tip, its highest tally. But officers also recorded a noticeably higher death rate that bad weather and stillbirths alone do not explain, and the charity wants more testing and aerial research to find out why.",
+      "url": "https://www.three.fm/news/isle-of-man-news/record-breaking-season-for-seal-pups/",
+      "why": "A bumper year that is also a puzzling die-off is the kind of signal only long-running local counts can catch."
+    },
+    {
+      "category": "People",
+      "country": "United Kingdom",
+      "date": "2026-12-05",
+      "headline": "A pub pledge gave Wolstanton its first public Christmas tree since 2010, paid for by neighbours",
+      "id": "wolstanton-tree-pub-pledge",
+      "lat": 53.03,
+      "lon": -2.22,
+      "nation": "England",
+      "obscurity": 4,
+      "place": "Morris Square, Wolstanton, Staffordshire",
+      "region": "Europe",
+      "source": "BBC News (Radio Stoke)",
+      "summary": "Wolstanton, near Newcastle-under-Lyme, had gone 16 years without a public Christmas tree until residents Clare Roberts and Ilka Hudson promised over a drink last Christmas to bring one back. Their community project raised enough from neighbours for a 6m tree in Morris Square, dozens turned out for the switch-on and the shops had queues; the organisers say it will now happen every year.",
+      "url": "https://www.yahoo.com/lifestyle/family-relationships/articles/village-celebrates-first-christmas-tree-071130985.html",
+      "why": "Small civic rituals lapse quietly when no one owns them, and come back just as quietly when someone does."
+    },
+    {
+      "category": "Culture",
+      "country": "United Kingdom",
+      "date": "2026-12-08",
+      "headline": "A deaf Welsh sniper glimpsed in a few lines of war history becomes a musical in sign, captions and Welsh",
+      "id": "private-jones-deaf-welsh-sniper",
+      "lat": 51.49,
+      "lon": -0.1,
+      "nation": "England",
+      "obscurity": 4,
+      "place": "Southwark Playhouse Elephant, London",
+      "region": "Europe",
+      "source": "Nation.Cymru",
+      "summary": "Private Jones, which opens at Southwark Playhouse Elephant on 14 December and has been extended to 13 February, follows Gomer Jones, a deaf Welsh soldier who became a highly successful First World War sniper. Writer-director Marshall Pailet found him in only a brief mention while researching trench warfare; the show blends sign language, live captioning, a Foley soundscape and some Welsh, with a cast of Deaf, hard-of-hearing and hearing performers.",
+      "url": "https://nation.cymru/culture/eastenders-star-to-appear-in-first-world-war-play-about-deaf-welsh-soldier",
+      "why": "A soldier the records barely mention becomes a way of experiencing the Western Front largely without sound."
+    }
+  ],
+  "track": {
+    "avgLeadDays": null,
+    "flagged": 4,
+    "mainstream": 0,
+    "promoted": [],
+    "since": "2026-12-06"
+  }
+}
