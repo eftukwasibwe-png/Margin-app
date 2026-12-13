@@ -535,7 +535,7 @@
       }
     ]
   },
-  "generatedAt": "2026-12-13T18:42:40Z",
+  "generatedAt": "2026-12-13T22:11:00Z",
   "headlines": [
     {
       "category": "Politics",
@@ -566,7 +566,7 @@
         "Reuters"
       ],
       "date": "2026-12-13",
-      "headline": "Iran's Guards say five tankers have hit mines in the Strait of Hormuz since Saturday night",
+      "headline": "Iran's Guards say five tankers have hit mines in the Strait of Hormuz; US Central Command denies it",
       "id": "hormuz-tankers-mines",
       "lat": 26.37,
       "lon": 56.38,
@@ -574,7 +574,7 @@
       "place": "Strait of Hormuz, off Musandam",
       "region": "Middle East",
       "source": "Al Jazeera",
-      "summary": "Iran's Revolutionary Guards navy now says five tankers have struck mines since Saturday night, up from three it reported earlier, including two north of Ghannam Island off Oman's Musandam Peninsula, on routes Iran deems unauthorised. The Guards also claimed the US lost another MQ-9 drone overnight, while the Saudi-led coalition in Yemen said it downed a Houthi drone aimed at Riyadh.",
+      "summary": "Iran's Revolutionary Guards navy says five tankers have struck mines since Saturday night, including two north of Ghannam Island off Oman's Musandam Peninsula, on routes Iran deems unauthorised. US Central Command denies the claims, and shipping monitors have repeatedly questioned similar Iranian mine reports since October.",
       "url": "https://www.aljazeera.com/news/liveblog/2026/12/13/iran-war-live-tehran-says-air-defences-rebuilt-israel-kills-9-in-gaza"
     },
     {
@@ -657,6 +657,26 @@
       "url": "https://www.aljazeera.com/news/2026/12/13/israelis-hold-rival-rallies-for-and-against-eisenkots-new-government"
     },
     {
+      "category": "Conflict",
+      "country": "Haiti",
+      "coveredBy": [
+        "Al Jazeera",
+        "AP",
+        "Reuters"
+      ],
+      "date": "2026-12-12",
+      "headline": "Haiti ferries thousands out of Carrefour as Salvadoran troops and police battle the Ti Bois gang",
+      "id": "haiti-carrefour-evacuation",
+      "lat": 18.54,
+      "lon": -72.4,
+      "missed": "Banks in Carrefour have closed, leaving residents without cash, and the UN's OCHA says no aid partner is working there on water, sanitation, food or cash assistance.",
+      "place": "Carrefour, near Port-au-Prince",
+      "region": "Americas",
+      "source": "Al Jazeera",
+      "summary": "Haiti's migration agency is taking residents by boat from Carrefour's Kwawolli port to Port-au-Prince, to be moved on to school shelters in Léogâne, as a multinational force including Salvadoran troops fights gangs in the city of about 500,000. Residents say the Ti Bois gang has beaten people and kept them at home as human shields against drone attacks, and the UN counts about 2,586 people displaced since 30 November.",
+      "url": "https://www.aljazeera.com/news/2026/12/13/haiti-evacuates-thousands-from-city-near-capital-as-forces-battle-gangs"
+    },
+    {
       "category": "Society",
       "country": "United States",
       "coveredBy": [
@@ -674,25 +694,6 @@
       "source": "Al Jazeera",
       "summary": "A 19-year-old carrying several weapons and wearing body armour marked with a swastika opened fire outside the Islamic Dawah Center during Friday prayers, killing David Alston and wounding another person before he was shot dead. The FBI is investigating with Milwaukee police, and Trump called the shooting a terrible thing.",
       "url": "https://www.aljazeera.com/news/2026/12/13/trump-says-milwaukee-mosque-shooting-terrible-thing"
-    },
-    {
-      "category": "Politics",
-      "country": "Nigeria",
-      "coveredBy": [
-        "Al Jazeera",
-        "AFP"
-      ],
-      "date": "2026-12-13",
-      "headline": "Nigeria's opposition says gunmen fired on Atiku Abubakar's convoy in Port Harcourt, killing two supporters",
-      "id": "nigeria-atiku-convoy-attack",
-      "lat": 4.82,
-      "lon": 7.03,
-      "missed": "The campaign also blamed roadblocks keeping supporters from the Adokiye Amiesimaka Stadium on a coalition linked to minister Nyesom Wike, and objected to an emergency sanitation exercise called that morning.",
-      "place": "Port Harcourt, Rivers State",
-      "region": "Africa",
-      "source": "Al Jazeera",
-      "summary": "The African Democratic Congress says lorries blocked the road to its Saturday rally before armed men shot at its presidential candidate's vehicle; Abubakar was unhurt and went on to address the rally. Rivers State police said they found nothing to support the claim, while the ruling APC condemned the attack ahead of the 16 January election.",
-      "url": "https://www.aljazeera.com/news/2026/12/13/nigerian-presidential-candidate-survives-assassination-attempt-party-says"
     }
   ],
   "note": "A day of things hidden in plain sight: Amazon 'breads', Hittite graves under city walls, a Japanese bunker inside a Taipei pillbox. Fiji exports water while 92 of its communities have none, and Australia's mouse-bait permit lapses on Tuesday.",
