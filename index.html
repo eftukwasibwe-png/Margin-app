@@ -562,9 +562,9 @@ body{padding-bottom:calc(72px + env(safe-area-inset-bottom))}
   <p><b>Two ways to read:</b> flick through the postcards at the top (swipe or use the arrows, tap a card to turn it over), or scroll down for each section in full.</p>
   <p><b>Obscurity dots:</b> one means a few outlets picked it up; five means only the local paper had it.</p>
   <p><b>Notifications</b> (installed app; on iPhone, add The Margin to your Home Screen first): tap the bell to switch them on. The Margin then checks for news in the background and sends you the latest story from Headlines, Bubbling under and The Margin when something new arrives. Android decides how often background checks run, usually every few hours for an app you open often. Tap the bell again any time to see the latest notification now.</p>
-  <p><b>Your country:</b> the second tab in the bar at the bottom is your country: the United Kingdom, Uganda, Kenya or South Africa. It has the same three sections and the same rules, applied to that country: Headlines from its big national outlets, Bubbling under from local and trade press, and The Margin from local papers, translated where needed. Filter by region and see every story on the map. Tap <b>Change</b> in the country banner to switch country or add a second one. The UK updates every few hours; Uganda, Kenya and South Africa once a day.</p>
+  <p><b>Your country:</b> the second tab in the bar at the bottom is your country: the United Kingdom or Uganda. It has the same three sections and the same rules, applied to that country: Headlines from its big national outlets, Bubbling under from local and trade press, and The Margin from local papers, translated where needed. Filter by region and see every story on the map. Tap <b>Change</b> in the country banner to switch country or add a second one. The UK updates every few hours; Uganda once a day.</p>
   <p><b>Editions:</b> tap the date button (it says <b>Today</b>) next to a page title to open an earlier edition. Every tab follows the day you pick.</p>
-  <p><b>Degrees:</b> tap <b>Degrees</b> in the bar at the bottom to see what today's news is likely to do to you. You choose your anchors (your phone, your savings, your commute, a trip you're planning), and the editor traces each story, link by link, to one of them, then says what the impact is likely to be: whether it costs you, works in your favour or is worth watching, when, how sure we are (0–5) and how big. Every link is a real cause, like <i>raises the cost of</i>; no route runs past 5 links, and anchors with no sensible link stay quiet. Solid lines are sourced facts; dashed lines are likely, not certain. Tell us if a route makes sense or is a stretch, and future routes get better.</p>
+  <p><b>Degrees:</b> tap <b>Degrees</b> in the bar at the bottom to see what today's news is likely to do to you. You choose your anchors (your phone, your savings, your commute, a trip you're planning), and the editor traces each story, link by link, to one of them, then says what the impact is likely to be: whether it costs you, works in your favour or is worth watching, when, how sure we are (0–5) and how big. Every link is a real cause, like <i>raises the cost of</i>; no route runs past 5 links, and anchors with no sensible link stay quiet. Solid lines are sourced facts; dashed lines are likely, not certain. Tell us if a route makes sense or is a stretch, and future routes get better. Uganda stories join the routes only when you open Degrees from the Uganda page.</p>
   <p>Real, recent, checkable. Every story links to its original source.</p>
 </section>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
@@ -1060,17 +1060,15 @@ function setupNotifications(){
 }
 
 
-/* ---------- Your country page: UK, Uganda, Kenya, South Africa ---------- */
+/* ---------- Your country page: UK and Uganda ---------- */
 const COUNTRIES = {
   gb: {name: 'United Kingdom', short: 'UK', title: 'Britain', kick: 'UK', geo: 'United Kingdom', col: 'uk-editions', dir: 'editions/uk/', all: 'All UK', regions: ['England', 'Scotland', 'Wales', 'Northern Ireland'], abbr: {'Northern Ireland': 'N. Ireland'}, reading: 'What Britain is reading', cadence: 'Every 6 hours', src: ''},
-  ug: {name: 'Uganda', short: 'Uganda', title: 'Uganda', kick: 'UGANDA', geo: 'Uganda', col: 'ug-editions', dir: 'editions/ug/', all: 'All Uganda', regions: ['Central', 'Eastern', 'Northern', 'Western'], abbr: {}, reading: 'What Uganda is reading', cadence: 'Daily', src: 'From local outlets in English, Luganda and Swahili, translated where needed'},
-  ke: {name: 'Kenya', short: 'Kenya', title: 'Kenya', kick: 'KENYA', geo: 'Kenya', col: 'ke-editions', dir: 'editions/ke/', all: 'All Kenya', regions: ['Nairobi', 'Central', 'Coast', 'Eastern', 'North Eastern', 'Nyanza', 'Rift Valley', 'Western'], abbr: {}, reading: 'What Kenya is reading', cadence: 'Daily', src: 'From local outlets in English and Swahili, translated where needed'},
-  za: {name: 'South Africa', short: 'S. Africa', title: 'South Africa', kick: 'SOUTH AFRICA', geo: 'South Africa', col: 'za-editions', dir: 'editions/za/', all: 'All South Africa', regions: ['Eastern Cape', 'Free State', 'Gauteng', 'KwaZulu-Natal', 'Limpopo', 'Mpumalanga', 'North West', 'Northern Cape', 'Western Cape'], abbr: {}, reading: 'What South Africa is reading', cadence: 'Daily', src: 'From local outlets in English, Afrikaans, isiZulu and isiXhosa, translated where needed'}
+  ug: {name: 'Uganda', short: 'Uganda', title: 'Uganda', kick: 'UGANDA', geo: 'Uganda', col: 'ug-editions', dir: 'editions/ug/', all: 'All Uganda', regions: ['Central', 'Eastern', 'Northern', 'Western'], abbr: {}, reading: 'What Uganda is reading', cadence: 'Daily', src: 'From local outlets in English, Luganda and Swahili, translated where needed'}
 };
 const CODES = Object.keys(COUNTRIES);
 function suggestCountry(){
-  try { const tz = Intl.DateTimeFormat().resolvedOptions().timeZone || ''; const m = {'Africa/Kampala': 'ug', 'Africa/Nairobi': 'ke', 'Africa/Johannesburg': 'za', 'Europe/London': 'gb', 'Europe/Belfast': 'gb'}; if (m[tz]) return m[tz]; } catch {}
-  for (const l of (navigator.languages || [navigator.language || ''])){ const r = String(l || '').split('-')[1]; const m = {GB: 'gb', UG: 'ug', KE: 'ke', ZA: 'za'}; if (r && m[r.toUpperCase()]) return m[r.toUpperCase()]; }
+  try { const tz = Intl.DateTimeFormat().resolvedOptions().timeZone || ''; const m = {'Africa/Kampala': 'ug', 'Europe/London': 'gb', 'Europe/Belfast': 'gb'}; if (m[tz]) return m[tz]; } catch {}
+  for (const l of (navigator.languages || [navigator.language || ''])){ const r = String(l || '').split('-')[1]; const m = {GB: 'gb', UG: 'ug'}; if (r && m[r.toUpperCase()]) return m[r.toUpperCase()]; }
   return 'gb';
 }
 let ctyPref = ls.get('margin.country', null);
@@ -1117,6 +1115,7 @@ function syncNav(){
   const lb = $('#ctyLbl'); if (lb && lb.textContent !== COUNTRIES[ctyPref.home].short){ lb.textContent = COUNTRIES[ctyPref.home].short; $('#ctyIco').innerHTML = ctyIcon(ctyPref.home); }
 }
 function setTab(t){
+  if (t === 'deg' && tab !== 'deg'){ degUg = tab === 'uk' && ctyView === 'ug'; ls.set('margin.deg.ug', degUg); }
   tab = t === 'uk' || t === 'deg' ? t : 'world'; ls.set('margin.tab', tab);
   $('#worldView').hidden = tab !== 'world'; $('#ukView').hidden = tab !== 'uk'; $('#degView').hidden = tab !== 'deg';
   if (tab === 'uk') { history.replaceState(null, '', '#uk'); renderUK(); }
@@ -1232,6 +1231,8 @@ const ANC_KINDS = [['own', 'Things you own'], ['money', 'Money'], ['place', 'Pla
 const WEB_APP = 'https://claude.ai/artifact/Qv6YaTXGzx44Ls3pAdGHBK';
 const DEG_ROOM = 3;
 let degSel = null, degHidden = ls.get('margin.deg.hidden', []), degSeq = 0, degEd = null;
+// Uganda routes show only when Degrees was opened from the Uganda page.
+let degUg = ls.get('margin.deg.ug', false) === true;
 if (!Array.isArray(degHidden)) degHidden = [];
 // Personal data: on claude.ai these come from your private store; in the Android app they stay on the phone.
 let degPriv = null, ancDoc = null, saveAnchors = null, fbDoc = ls.get('margin.deg.fb', {}), persistFb = () => ls.set('margin.deg.fb', fbDoc);
@@ -1258,7 +1259,8 @@ function degModel(D){
   // Your saved list (with its details) once the editor has worked routes out for it; until then, the anchors the routes were built on.
   const mine = Number(D.v) >= 2 ? ancItems() : [], anchors = (mine.length ? mine : Array.isArray(D.anchors) ? D.anchors : []).filter(a => a && a.id && a.label);
   const vis = anchors.filter(a => !degHidden.includes(a.id));
-  const stories = (Array.isArray(D.you) ? D.you : []).filter(x => x && x.headline && dgRoute(x).length && vis.some(a => a.id === x.anchor));
+  const edOk = x => x.ed !== 'ke' && x.ed !== 'za' && (x.ed !== 'ug' || degUg);
+  const stories = (Array.isArray(D.you) ? D.you : []).filter(x => x && x.headline && edOk(x) && dgRoute(x).length && vis.some(a => a.id === x.anchor));
   const sectors = vis.map(a => ({id: a.id, label: a.label, details: a.details || '', end: a.end || a.label, quiet: !stories.some(x => x.anchor === a.id)}));
   return {anchors, sectors, stories};
 }
@@ -1383,7 +1385,7 @@ async function renderDeg(){
   if (!sel){ sel = [...M.stories].sort((a, b) => (dgDir(b) === 'cost') - (dgDir(a) === 'cost') || dgRoute(a).length - dgRoute(b).length)[0] || null; degSel = sel ? idOf(sel) : null; }
   const latest = index[0]?.date === e.date, day = fmt(e.date, {weekday: 'long', day: 'numeric', month: 'long'});
   const n = M.stories.length, cnt = k => M.stories.filter(x => dgDir(x) === k).length, any = M.stories.some(x => dgDir(x));
-  const sub = `${esc(day)}${latest ? '' : ' edition'} · ${n} stor${n === 1 ? 'y reaches' : 'ies reach'} your anchors${maxD <= 3 && n ? ', none more than 3 links away' : ''}`;
+  const sub = `${esc(day)}${latest ? '' : ' edition'} · ${n} stor${n === 1 ? 'y reaches' : 'ies reach'} your anchors${maxD <= 3 && n ? ', none more than 3 links away' : ''}${degUg ? ' · with Uganda stories' : ''}`;
   const sum = any ? `<div class="dgSum">${['cost', 'favour', 'watch'].map(k => `<div><b>${DIR[k].g} ${cnt(k)}</b><span>${DIR[k].w}</span></div>`).join('')}</div>` : (n ? `<p style="position:relative;margin-top:8px;font-size:13px;opacity:.85">These routes were worked out before impact estimates were added, so they show the links only.</p>` : '');
   let out = ban(sub, sum);
   if (!n){

@@ -15,12 +15,13 @@ editions/index.json    list of editions, newest first
 editions/YYYY-MM-DD.json  one file per day's edition
 editions/uk/index.json  list of UK editions, newest first
 editions/uk/YYYY-MM-DD.json  one file per day's UK edition (same format, plus "nation" on every item)
-editions/ug/, editions/ke/, editions/za/  Uganda, Kenya and South Africa editions (same format; "nation" holds the region or province), updated once a day
+editions/ug/            Uganda editions (same format; "nation" holds the region), updated once a day
+editions/ke/, editions/za/  old Kenya and South Africa editions (no longer shown or updated)
 vault/anchors.json     your Degrees anchors, encrypted (written by the app, read by the Degrees editor)
 tools/vault.mjs        encrypts and decrypts the anchors vault
 ```
 
-The second tab in the bottom bar is the reader's own country (UK, Uganda, Kenya or South Africa), chosen in the app and stored on the device, with an optional second country. Degrees anchors are kept privately in the claude.ai version; the public edition files hold anchor names and general impacts only.
+The second tab in the bottom bar is the reader's own country (UK or Uganda), chosen in the app and stored on the device, with an optional second country. Degrees shows Uganda routes only when it is opened from the Uganda page. Degrees anchors are kept privately in the claude.ai version; the public edition files hold anchor names and general impacts only.
 
 ### Editing anchors in the Android app
 
