@@ -683,7 +683,7 @@
       }
     ]
   },
-  "generatedAt": "2026-12-10T06:15:30Z",
+  "generatedAt": "2026-12-10T06:42:08Z",
   "headlines": [
     {
       "category": "Politics",
@@ -839,7 +839,7 @@
       "url": "https://sg.news.yahoo.com/afghanistan-launches-strikes-pakistan-225129701.html"
     }
   ],
-  "note": "The Margin opens with a Honolulu plaza Taiwan has owned since 1979 and a Brazilian amphibian named after Maria, an enslaved woman who helped replant Rio's forest. On the watchlist, South Australia's mouse-bait permit expires on 15 December.",
+  "note": "Today's later additions run from a dugong-fertilised seagrass meadow off Bahrain to a Finnish magazine crowning AI slop its Useless Thing of the Year. On the watchlist, Fiji's power rationing begins on Monday and the Marianas seabed sale follows on 16 December.",
   "stories": [
     {
       "category": "Places",
@@ -969,6 +969,70 @@
       "summary": "Talina Rorwana's name was struck from municipal records after her brother died in 2006, and her family house was painted red and run as Nomsa's Tavern; she regained the keys in October 2026 after the brewer pulled its supplies on seeing her deed. Tozi Luthuli won an eviction order in 2025, only for occupiers to break back in within an hour of the sheriff leaving; more than a dozen Pimville families allege fraud at the municipal housing office.",
       "url": "https://groundup.org.za/article/pimville-grandmothers-reclaim-childhood-homes/",
       "why": "Houses handed out under apartheid relocations are still being fought over decades later, and getting a court order can be the easy part."
+    },
+    {
+      "category": "Animals",
+      "country": "Bahrain",
+      "date": "2026-12-09",
+      "headline": "Dugongs rip up the seagrass they graze, yet a Bahrain model says a herd could double a meadow's carbon uptake",
+      "id": "bahrain-dugong-seagrass-carbon",
+      "lat": 25.95,
+      "lon": 50.7,
+      "obscurity": 4,
+      "place": "Seagrass meadows off Bahrain",
+      "region": "Middle East",
+      "source": "Mongabay",
+      "summary": "Modelling seagrass meadows off Bahrain, Yale's Oswald Schmitz and Reem AlMealla of the think tank Nuwat estimate that a typical herd of 700 dugongs could more than double a meadow's carbon uptake and leave about two and a half times more carbon in its sediments. Most of the gain comes from the animals' dung and urine fertilising the meadow, helped by grazing that strips old leaves and spurs fast-growing shoots; the Gulf holds the world's second-largest dugong population, roughly 5,800 to 7,300 animals.",
+      "url": "https://news.mongabay.com/2026/12/dugongs-could-play-a-surprising-role-in-boosting-marine-carbon-storage/",
+      "why": "The damage dugongs do while feeding seems to be outweighed by what they leave behind, a hint that blue-carbon plans built around plants alone may be missing the animals."
+    },
+    {
+      "category": "History",
+      "country": "Portugal",
+      "date": "2026-12-04",
+      "headline": "A Roman bowl from a Portuguese grave spells 'Homobone' in gold leaf, edged with rare Egyptian blue",
+      "id": "alcacer-homobone-glass",
+      "lat": 38.37,
+      "lon": -8.51,
+      "obscurity": 4,
+      "place": "Alcácer do Sal",
+      "region": "Europe",
+      "source": "Câmara Municipal de Alcácer do Sal",
+      "summary": "Digging at the Parvoíce site in Alcácer do Sal, part of the Roman town of Salacia, ERA Arqueologia found a pottery workshop, a probable quay on the River Sado and a cemetery used from the 1st to the 3rd century AD. Among the grave goods is the base of a glass bowl bearing 'Homobone' in gold leaf, read as 'may you live happily, good man', together with Egyptian blue pigment that researchers at NOVA FCT and the University of Granada are studying; the town hall calls it the only known piece of its kind in the Roman world.",
+      "url": "https://cm-alcacerdosal.pt/descoberta-arqueologica-em-alcacer-do-sal-revela-peca-de-vidro-unica-no-mundo-romano/",
+      "why": "A two-word blessing in a provincial grave, finished with a pigment invented in Egypt, shows how far luxury trade reached into the far edge of the empire."
+    },
+    {
+      "category": "Culture",
+      "country": "Finland",
+      "date": "2026-12-09",
+      "headline": "A Finnish nature magazine named AI slop 2026's Useless Thing of the Year, beating leaf-raking",
+      "id": "finland-ai-slop-useless-thing",
+      "lat": 60.17,
+      "lon": 24.94,
+      "obscurity": 4,
+      "place": "Helsinki",
+      "region": "Europe",
+      "source": "Suomen Luonto",
+      "summary": "Suomen Luonto picks a 'Vuoden turhake' every year from readers' nominations; recent winners were water scooters in 2025 and lawns in 2024. From more than 450 suggestions this year, including raking leaves, battery-powered berry pickers, plastic Christmas trees and an AI-equipped water bottle, the editors chose tekoälytauhka, AI-generated filler content, citing the electricity, water and land that data centres consume.",
+      "url": "https://suomenluonto.fi/artikkelit/vuoden-2026-turhake-on-tekoalytauhka/",
+      "why": "When a conservation magazine's joke award goes to AI content, it shows the technology's environmental cost moving from specialist reports into everyday green argument."
+    },
+    {
+      "category": "Animals",
+      "country": "United States",
+      "date": "2026-12-07",
+      "headline": "A Siberian songbird never before recorded in Colorado has spent over a week in a Denver park's leaf litter",
+      "id": "denver-little-bunting",
+      "lat": 39.7,
+      "lon": -104.97,
+      "obscurity": 4,
+      "place": "Washington Park, Denver, Colorado",
+      "region": "Americas",
+      "source": "The Gazette (Colorado Springs)",
+      "summary": "A little bunting, a 13-centimetre sparrow-like bird that breeds from northern Scandinavia across Siberia and normally winters in southern Asia, was spotted on 27 November foraging with dark-eyed juncos in Washington Park by a visiting Audubon worker, who photographed it through his binoculars with his phone. Denver Audubon says the species has never been recorded in Colorado; in the US it is a very rare stray in Alaska with two California records, and birders have travelled from across the country to see it.",
+      "url": "https://gazette.com/2026/12/07/rare-siberian-songbird-spotted-in-denver-park-first-time-in-colorado/",
+      "why": "One theory is that it went astray in Russia, reached Alaska and carried on with an American flock: a single navigational slip may have taken it to the wrong continent's interior."
     }
   ],
   "track": {

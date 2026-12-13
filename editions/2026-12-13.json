@@ -134,6 +134,355 @@
     }
   ],
   "date": "2026-12-13",
+  "degrees": {
+    "anchors": [
+      {
+        "id": "ug-bonds",
+        "kind": "money",
+        "label": "Uganda bonds"
+      },
+      {
+        "id": "commute",
+        "kind": "place",
+        "label": "Commute"
+      },
+      {
+        "id": "work",
+        "kind": "work",
+        "label": "Work"
+      },
+      {
+        "id": "my-weekly-shop",
+        "kind": "money",
+        "label": "My weekly shop"
+      }
+    ],
+    "anchorsAt": "2026-12-08T00:02:41.034Z",
+    "basedOn": {
+      "ug": "2026-12-10T05:35:17Z",
+      "uk": "2026-12-13T14:21:19Z",
+      "world": "2026-12-13T14:11:14Z"
+    },
+    "generatedAt": "2026-12-13T14:28:26Z",
+    "quiet": [
+      "commute"
+    ],
+    "v": 2,
+    "week": {
+      "byAnchor": {
+        "isa": {
+          "cost": 0,
+          "favour": 0,
+          "watch": 1
+        },
+        "mongolia": {
+          "cost": 1,
+          "favour": 0,
+          "watch": 0
+        },
+        "my-weekly-shop": {
+          "cost": 3,
+          "favour": 3,
+          "watch": 3
+        },
+        "phone": {
+          "cost": 0,
+          "favour": 0,
+          "watch": 1
+        },
+        "ug-bonds": {
+          "cost": 0,
+          "favour": 0,
+          "watch": 7
+        },
+        "work": {
+          "cost": 0,
+          "favour": 0,
+          "watch": 16
+        }
+      },
+      "days": 5,
+      "line": "Over five days Work took the most routes, all to watch; Uganda bonds had seven to watch, and the weekly shop three likely costs, three favours and three to watch."
+    },
+    "you": [
+      {
+        "anchor": "my-weekly-shop",
+        "category": "Conflict",
+        "ed": "world",
+        "headline": "Iran's Guards say three tankers hit mines and caught fire in the Strait of Hormuz despite US escorts",
+        "id": "hormuz-tankers-mines",
+        "impact": {
+          "dir": "watch",
+          "horizon": "weeks",
+          "size": "small",
+          "sure": 2,
+          "tag": "Fuel",
+          "text": "Food prices may lose the relief of falling fuel costs if oil climbs again",
+          "when": "next few weeks"
+        },
+        "place": "Strait of Hormuz, off Musandam",
+        "route": [
+          {
+            "node": "The story: tankers hit mines in Hormuz",
+            "source": "Middle East Eye",
+            "str": "s",
+            "type": "SUPPLY",
+            "url": "https://www.middleeasteye.net/live-blog/live-blog-update/oil-prices-surge-after-irgc-says-three-tankers-hit-mines-hormuz",
+            "verb": "pushes up",
+            "why": "When Iran's Guards made the same claim on 1 December, Brent jumped nearly 4% to about $93 a barrel."
+          },
+          {
+            "node": "Brent crude price",
+            "source": "PetrolPrices.co.uk",
+            "str": "s",
+            "type": "MONEY",
+            "url": "https://petrolprices.co.uk/christmas-getaway-fuel-prices-record-fall-slowing-december-2026.php",
+            "verb": "feeds into",
+            "why": "UK diesel averages 183.5p; the AA says a recent rise in wholesale costs means pump price falls will likely level off."
+          },
+          {
+            "node": "UK diesel at the pump",
+            "str": "l",
+            "type": "SUPPLY",
+            "verb": "raises the cost of",
+            "weak": true,
+            "why": "Lorries run on diesel, so dearer fuel can feed slowly into what it costs to get food onto shelves."
+          }
+        ],
+        "sec": "head",
+        "short": "Hormuz mines",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/13/iran-war-live-tehran-says-air-defences-rebuilt-israel-kills-9-in-gaza"
+      },
+      {
+        "anchor": "ug-bonds",
+        "category": "Conflict",
+        "ed": "world",
+        "headline": "Iran's Guards say three tankers hit mines and caught fire in the Strait of Hormuz despite US escorts",
+        "id": "hormuz-tankers-mines",
+        "impact": {
+          "dir": "watch",
+          "horizon": "months",
+          "size": "small",
+          "sure": 2,
+          "tag": "Yields",
+          "text": "Uganda bond yields may stay high while fuel-driven inflation eats into them",
+          "when": "next few auctions"
+        },
+        "place": "Strait of Hormuz, off Musandam",
+        "route": [
+          {
+            "node": "The story: tankers hit mines in Hormuz",
+            "source": "Daily Monitor",
+            "str": "s",
+            "type": "SUPPLY",
+            "url": "https://www.monitor.co.ug/uganda/business/markets/fuel-prices-defy-falling-crude-with-diesel-nearing-shs7-500-5665806",
+            "verb": "keeps up the cost of",
+            "why": "Middle East tension keeps freight and insurance for fuel cargoes dear; Kampala diesel neared Shs7,500 even as crude fell."
+          },
+          {
+            "node": "Uganda's imported fuel",
+            "source": "Daba Finance",
+            "str": "s",
+            "type": "MONEY",
+            "url": "https://dabafinance.com/en/news/uganda-inflation-hits-three-year-high-as-food-and-energy-prices-rise",
+            "verb": "drives",
+            "why": "Fuel and energy inflation hit 16.6% in November, pushing headline inflation to 7.2%, a three-year high."
+          },
+          {
+            "node": "Uganda's 7.2% inflation",
+            "source": "Daba Finance",
+            "str": "s",
+            "type": "MONEY",
+            "url": "https://dabafinance.com/en/news/uganda-inflation-hits-three-year-high-as-food-and-energy-prices-rise",
+            "verb": "keeps pressure on",
+            "why": "Core inflation is above the 5% target, and the Bank of Uganda raised its rate to 12% in October and held it in November."
+          },
+          {
+            "node": "Uganda Treasury bond yields",
+            "str": "l",
+            "type": "MONEY",
+            "verb": "sets the return on",
+            "weak": true,
+            "why": "With inflation above target, auction yields are likely to stay high, though inflation eats into real returns."
+          }
+        ],
+        "sec": "head",
+        "short": "Hormuz mines",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/13/iran-war-live-tehran-says-air-defences-rebuilt-israel-kills-9-in-gaza"
+      },
+      {
+        "anchor": "work",
+        "category": "Politics",
+        "ed": "uk",
+        "headline": "Stormont ministers refuse London's demand to raise £600m, as the NIO threatens to take revenue powers itself",
+        "id": "stormont-budget-stalemate",
+        "impact": {
+          "dir": "watch",
+          "horizon": "months",
+          "size": "small",
+          "sure": 2,
+          "tag": "Devolution",
+          "text": "Public-law work may see devolution questions if London takes NI revenue powers",
+          "when": "2027"
+        },
+        "place": "Stormont, Belfast",
+        "route": [
+          {
+            "node": "The story: Stormont's £600m budget standoff",
+            "source": "The Irish Times",
+            "str": "s",
+            "type": "LAW",
+            "url": "https://irishtimes.com/ireland/2026/12/09/stalemate-over-stormonts-budget-continues-despite-updated-uk-government-offer",
+            "verb": "could bring new law on",
+            "why": "London wants £600m raised, and an NIO paper said it may take powers to raise the money itself."
+          },
+          {
+            "node": "Westminster powers over NI revenue",
+            "str": "l",
+            "type": "LAW",
+            "verb": "raises questions for",
+            "why": "Taking over devolved revenue-raising would likely need legislation and could test devolution conventions."
+          }
+        ],
+        "sec": "bub",
+        "short": "Stormont budget",
+        "source": "The Irish Times",
+        "url": "https://irishtimes.com/ireland/2026/12/09/stalemate-over-stormonts-budget-continues-despite-updated-uk-government-offer"
+      },
+      {
+        "anchor": "work",
+        "category": "Politics",
+        "ed": "uk",
+        "headline": "BBC funding white paper due next week as Burnham denies ordering a rethink after leaked levy ideas",
+        "id": "bbc-funding-white-paper",
+        "impact": {
+          "dir": "watch",
+          "horizon": "year",
+          "size": "small",
+          "sure": 2,
+          "tag": "Reform",
+          "text": "Public-law work could see new BBC funding rules as the white paper lands",
+          "when": "2027"
+        },
+        "place": "Westminster",
+        "route": [
+          {
+            "node": "The story: BBC funding white paper",
+            "source": "PA Media",
+            "str": "s",
+            "type": "LAW",
+            "url": "https://www.expressandstar.com/uk-news/burnham-denies-asking-culture-secretary-to-revisit-bbc-funding-plans-after-leaks-9500657",
+            "verb": "sets out new rules for",
+            "why": "Nandy says the white paper on the BBC's future funding comes next week, after leaked levy and streaming-tax ideas."
+          }
+        ],
+        "sec": "head",
+        "short": "BBC white paper",
+        "source": "PA Media",
+        "url": "https://www.expressandstar.com/uk-news/burnham-denies-asking-culture-secretary-to-revisit-bbc-funding-plans-after-leaks-9500657"
+      },
+      {
+        "anchor": "ug-bonds",
+        "category": "Economy",
+        "ed": "ug",
+        "headline": "Cane growers in Buganda and Busoga halt deliveries to mills, demanding UGX 170,000 a tonne",
+        "id": "sugarcane-supply-halt",
+        "impact": {
+          "dir": "watch",
+          "horizon": "months",
+          "size": "small",
+          "sure": 2,
+          "tag": "Inflation",
+          "text": "Uganda bonds could earn less in real terms while inflation climbs",
+          "when": "next few months"
+        },
+        "place": "Busoga and Buganda cane belt",
+        "route": [
+          {
+            "node": "The story: cane growers halt deliveries",
+            "source": "Uganda Broadcasting Corporation",
+            "str": "s",
+            "type": "SUPPLY",
+            "url": "https://ubc.go.ug/2026/12/05/sugarcane-growers-vow-to-continue-protest-over-low-prices",
+            "verb": "could raise the price of",
+            "why": "Growers in Buganda and Busoga stopped supplying mills from 1 December, demanding more per tonne and blaming diesel costs."
+          },
+          {
+            "node": "Sugar in Ugandan shops",
+            "str": "l",
+            "type": "MONEY",
+            "verb": "adds to",
+            "weak": true,
+            "why": "A long halt can cut mill output and lift sugar prices, a household staple, adding a little to price rises."
+          },
+          {
+            "node": "Uganda's 7.2% inflation",
+            "source": "Daba Finance",
+            "str": "s",
+            "type": "MONEY",
+            "url": "https://dabafinance.com/en/news/uganda-inflation-hits-three-year-high-as-food-and-energy-prices-rise",
+            "verb": "shapes the real return on",
+            "why": "Inflation hit 7.2% in November, core is above the 5% target, and the central bank raised its rate to 12% in October."
+          }
+        ],
+        "sec": "bub",
+        "short": "Cane halt",
+        "source": "Uganda Broadcasting Corporation",
+        "url": "https://ubc.go.ug/2026/12/05/sugarcane-growers-vow-to-continue-protest-over-low-prices"
+      },
+      {
+        "anchor": "ug-bonds",
+        "category": "Economy",
+        "ed": "ug",
+        "headline": "With three weeks to EU deforestation rules, only about 40% of Uganda's coffee farms have been mapped",
+        "id": "eudr-coffee-countdown",
+        "impact": {
+          "dir": "watch",
+          "horizon": "months",
+          "size": "small",
+          "sure": 1,
+          "tag": "UGX rate",
+          "text": "Coffee hold-ups could weigh on the shilling and Uganda bond values in pounds",
+          "when": "from January"
+        },
+        "place": "Uganda-wide",
+        "route": [
+          {
+            "node": "The story: EU coffee rules from 30 Dec",
+            "source": "Nile Post",
+            "str": "s",
+            "type": "LAW",
+            "url": "https://nilepost.co.ug/environment/394070/uganda-faces-21-day-countdown-to-eu-deforestation-rules-as-coffee-traceability-gaps-persist",
+            "verb": "could hold up",
+            "why": "From 30 December EU-bound coffee must trace to a deforestation-free farm; only about 40% of Uganda's farms are mapped."
+          },
+          {
+            "node": "Uganda's coffee exports to Europe",
+            "source": "African Exponent",
+            "str": "s",
+            "type": "MONEY",
+            "url": "https://www.africanexponent.com/eudr-2026-how-the-eu-deforestation-regulation-is-reshaping-african-coffee-exports/",
+            "verb": "brings dollars that prop up",
+            "why": "Uganda exported 8.8m bags valued at $2.4bn in the year to March 2026, mostly to Europe."
+          },
+          {
+            "node": "The Uganda shilling",
+            "str": "l",
+            "type": "MONEY",
+            "verb": "sets the pound value of",
+            "weak": true,
+            "why": "If EU shipments stall, fewer export dollars come in, which could weigh on the shilling."
+          }
+        ],
+        "sec": "bub",
+        "short": "EU coffee rules",
+        "source": "Nile Post",
+        "url": "https://nilepost.co.ug/environment/394070/uganda-faces-21-day-countdown-to-eu-deforestation-rules-as-coffee-traceability-gaps-persist"
+      }
+    ]
+  },
   "generatedAt": "2026-12-13T14:11:14Z",
   "headlines": [
     {
