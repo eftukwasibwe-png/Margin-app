@@ -10,6 +10,7 @@
       "id": "nauru-hiv-tests-fiji",
       "lat": -0.55,
       "lon": 166.92,
+      "missed": "Fiji recorded 2,016 new HIV diagnoses in 2025, twelve times its 2010 figure, and Nauru's rule covers every traveller from Fiji aged 13 and over, not only adults.",
       "momentum": [
         {
           "date": "2026-12-05",
@@ -52,6 +53,7 @@
       "id": "sa-mice-2027-plague-warning",
       "lat": -33.68,
       "lon": 136.92,
+      "missed": "The ZP50 permit only dates from May 2026, and storm damage on the Eyre Peninsula, not just the big harvest, has left extra grain on the ground for mice.",
       "momentum": [
         {
           "date": "2026-12-03",
@@ -78,6 +80,7 @@
       "id": "chile-rare-earth-claims",
       "lat": -36.13,
       "lon": -72.79,
+      "missed": "Penco's mayor says the 153-hectare mine would sit about 3 km from the town square, and its concentrate would go mainly to the United States, not China.",
       "momentum": [
         {
           "date": "2026-12-04",
@@ -108,6 +111,7 @@
       "id": "kyrgyz-som-interventions",
       "lat": 42.87,
       "lon": 74.59,
+      "missed": "All 15 of this year's interventions were dollar sales, and the 1 December one was only $4.55m short of June's record; the bank cites nothing beyond smoothing sharp swings.",
       "momentum": [
         {
           "date": "2026-12-02",
@@ -160,10 +164,10 @@
     "anchorsAt": "2026-12-08T00:02:41.034Z",
     "basedOn": {
       "ug": "2026-12-10T05:35:17Z",
-      "uk": "2026-12-13T14:21:19Z",
-      "world": "2026-12-13T14:11:14Z"
+      "uk": "2026-12-13T20:02:26Z",
+      "world": "2026-12-13T18:42:40Z"
     },
-    "generatedAt": "2026-12-13T14:28:26Z",
+    "generatedAt": "2026-12-13T20:32:47Z",
     "quiet": [
       "commute"
     ],
@@ -198,18 +202,18 @@
         "work": {
           "cost": 0,
           "favour": 0,
-          "watch": 16
+          "watch": 17
         }
       },
       "days": 5,
-      "line": "Over five days Work took the most routes, all to watch; Uganda bonds had seven to watch, and the weekly shop three likely costs, three favours and three to watch."
+      "line": "Work took the most routes over 5 days, all to watch; Uganda bonds followed, and the weekly shop was split between costs, gains and watches."
     },
     "you": [
       {
         "anchor": "my-weekly-shop",
         "category": "Conflict",
         "ed": "world",
-        "headline": "Iran's Guards say three tankers hit mines and caught fire in the Strait of Hormuz despite US escorts",
+        "headline": "Iran's Guards say five tankers have hit mines in the Strait of Hormuz since Saturday night",
         "id": "hormuz-tankers-mines",
         "impact": {
           "dir": "watch",
@@ -217,7 +221,7 @@
           "size": "small",
           "sure": 2,
           "tag": "Fuel",
-          "text": "Food prices may lose the relief of falling fuel costs if oil climbs again",
+          "text": "UK food prices may lose the relief of falling fuel costs if oil climbs again",
           "when": "next few weeks"
         },
         "place": "Strait of Hormuz, off Musandam",
@@ -258,7 +262,7 @@
         "anchor": "ug-bonds",
         "category": "Conflict",
         "ed": "world",
-        "headline": "Iran's Guards say three tankers hit mines and caught fire in the Strait of Hormuz despite US escorts",
+        "headline": "Iran's Guards say five tankers have hit mines in the Strait of Hormuz since Saturday night",
         "id": "hormuz-tankers-mines",
         "impact": {
           "dir": "watch",
@@ -266,7 +270,7 @@
           "size": "small",
           "sure": 2,
           "tag": "Yields",
-          "text": "Uganda bond yields may stay high while fuel-driven inflation eats into them",
+          "text": "Uganda Treasury bond yields may stay high, though inflation eats into them",
           "when": "next few auctions"
         },
         "place": "Strait of Hormuz, off Musandam",
@@ -324,7 +328,7 @@
           "size": "small",
           "sure": 2,
           "tag": "Devolution",
-          "text": "Public-law work may see devolution questions if London takes NI revenue powers",
+          "text": "Devolution law questions may grow if London takes NI revenue powers",
           "when": "2027"
         },
         "place": "Stormont, Belfast",
@@ -355,33 +359,81 @@
         "anchor": "work",
         "category": "Politics",
         "ed": "uk",
-        "headline": "BBC funding white paper due next week as Burnham denies ordering a rethink after leaked levy ideas",
+        "headline": "BBC boss warns of 'massive jeopardy' as Nandy says licence payers won't pay more under a levy",
         "id": "bbc-funding-white-paper",
         "impact": {
           "dir": "watch",
           "horizon": "year",
           "size": "small",
           "sure": 2,
-          "tag": "Reform",
-          "text": "Public-law work could see new BBC funding rules as the white paper lands",
+          "tag": "BBC levy",
+          "text": "A BBC levy could raise devolution and public-law questions next year",
           "when": "2027"
         },
         "place": "Westminster",
         "route": [
           {
             "node": "The story: BBC funding white paper",
-            "source": "PA Media",
+            "source": "ITV News",
             "str": "s",
             "type": "LAW",
-            "url": "https://www.expressandstar.com/uk-news/burnham-denies-asking-culture-secretary-to-revisit-bbc-funding-plans-after-leaks-9500657",
-            "verb": "sets out new rules for",
-            "why": "Nandy says the white paper on the BBC's future funding comes next week, after leaked levy and streaming-tax ideas."
+            "url": "https://www.itv.com/news/2026-12-13/uk-media-industry-facing-massive-jeopardy-bbc-director-general-says",
+            "verb": "could bring a levy needing",
+            "why": "Nandy says the white paper is due this week and licence payers won't pay more under a levy."
+          },
+          {
+            "node": "Devolved consent for a BBC levy",
+            "str": "l",
+            "type": "LAW",
+            "verb": "raises legal questions for",
+            "weak": true,
+            "why": "Council tax is devolved and NI has none, so a levy could need devolved consent, a classic public-law question."
           }
         ],
         "sec": "head",
         "short": "BBC white paper",
-        "source": "PA Media",
-        "url": "https://www.expressandstar.com/uk-news/burnham-denies-asking-culture-secretary-to-revisit-bbc-funding-plans-after-leaks-9500657"
+        "source": "ITV News",
+        "url": "https://www.itv.com/news/2026-12-13/uk-media-industry-facing-massive-jeopardy-bbc-director-general-says"
+      },
+      {
+        "anchor": "work",
+        "category": "Mishaps",
+        "ed": "uk",
+        "headline": "A jury summons reached a Tyrone man two days after his court date, and he was fined £1,000",
+        "id": "aughnacloy-late-jury-summons",
+        "impact": {
+          "dir": "watch",
+          "horizon": "months",
+          "size": "small",
+          "sure": 1,
+          "tag": "Fairness",
+          "text": "Serving legal notices by late post may face more fairness challenges",
+          "when": "2027"
+        },
+        "place": "Aughnacloy, Co Tyrone",
+        "route": [
+          {
+            "node": "The story: summons came after the hearing",
+            "source": "News Letter",
+            "str": "s",
+            "type": "LAW",
+            "url": "https://www.newsletter.co.uk/news/people/co-tyrone-man-describes-battle-against-the-bureaucrats-after-being-threatened-with-jail-over-late-post-9502761",
+            "verb": "tests the fairness of",
+            "why": "A coroner's summons arrived two days late; a £1,000 fine was remitted only after he showed CCTV of collecting his post."
+          },
+          {
+            "node": "Serving legal notices by post",
+            "str": "l",
+            "type": "LAW",
+            "verb": "is a live question in",
+            "weak": true,
+            "why": "Late post that shifts the burden onto recipients can raise procedural-fairness points, a staple of public law."
+          }
+        ],
+        "sec": "margin",
+        "short": "Late summons",
+        "source": "News Letter",
+        "url": "https://www.newsletter.co.uk/news/people/co-tyrone-man-describes-battle-against-the-bureaucrats-after-being-threatened-with-jail-over-late-post-9502761"
       },
       {
         "anchor": "ug-bonds",
@@ -444,7 +496,7 @@
           "size": "small",
           "sure": 1,
           "tag": "UGX rate",
-          "text": "Coffee hold-ups could weigh on the shilling and Uganda bond values in pounds",
+          "text": "Coffee export hold-ups could weigh on the shilling and bond values abroad",
           "when": "from January"
         },
         "place": "Uganda-wide",
@@ -483,7 +535,7 @@
       }
     ]
   },
-  "generatedAt": "2026-12-13T18:15:02Z",
+  "generatedAt": "2026-12-13T18:42:40Z",
   "headlines": [
     {
       "category": "Politics",
@@ -643,7 +695,7 @@
       "url": "https://www.aljazeera.com/news/2026/12/13/nigerian-presidential-candidate-survives-assassination-attempt-party-says"
     }
   ],
-  "note": "A day of things hidden in plain sight: Amazon 'breads' farmers kept unearthing, Hittite graves under city walls, a Bronze Age port beneath the waves. On the watchlist, Fiji has called off power rationing and Australia's mouse-bait permit lapses on Tuesday.",
+  "note": "A day of things hidden in plain sight: Amazon 'breads', Hittite graves under city walls, a Japanese bunker inside a Taipei pillbox. Fiji exports water while 92 of its communities have none, and Australia's mouse-bait permit lapses on Tuesday.",
   "stories": [
     {
       "category": "History",
@@ -654,6 +706,7 @@
       "lat": -3.29,
       "lead": true,
       "lon": -60.62,
+      "missed": "For decades scientists blamed these 'pães-de-índio' on a fungus, while Indigenous and riverside communities knew them all along; some local accounts say the loaves were still edible when dug up.",
       "obscurity": 4,
       "place": "Manacapuru, Amazonas",
       "region": "Americas",
@@ -670,6 +723,7 @@
       "id": "ripoll-human-caganers",
       "lat": 42.2,
       "lon": 2.19,
+      "missed": "Catalan News links it to 2023, when breast cancer patients said Instagram censored posts about their illness; a centuries-old Christmas figure is the latest thing snagged by its nudity rules.",
       "obscurity": 4,
       "place": "Ripoll, Girona",
       "region": "Europe",
@@ -686,6 +740,7 @@
       "id": "brandon-christmas-weed",
       "lat": 49.85,
       "lon": -99.95,
+      "missed": "Police were preparing an arrest warrant for theft under $5,000 over a roadside weed; it was the community, not the police, that asked for no charges once it came back.",
       "obscurity": 4,
       "place": "Brandon, Manitoba",
       "region": "Americas",
@@ -702,6 +757,7 @@
       "id": "serbia-dusan-counterfeit-coins",
       "lat": 44.23,
       "lon": 20.24,
+      "missed": "The fakes copy Dušan's earlier royal issues of 1331-1346, and his law treated forgery as a challenge to the king's authority, not only an economic crime.",
       "obscurity": 5,
       "place": "Dići, near Ljig",
       "region": "Europe",
@@ -718,6 +774,7 @@
       "id": "hattusa-cemetery-under-walls",
       "lat": 40.02,
       "lon": 34.62,
+      "missed": "The 1952 theory, by Kurt Bittel and Rudolf Naumann, held that ordinary Hittites, not just royals, buried their dead in rock clefts; both cemeteries face west, possibly towards the underworld.",
       "obscurity": 4,
       "place": "Boğazköy, Çorum",
       "region": "Middle East",
@@ -734,6 +791,7 @@
       "id": "cornwall-council-39-digit-bill",
       "lat": 50.15,
       "lon": -5.07,
+      "missed": "The chef surrendered the lease in 2019 and now lives in Jersey; the council apparently never established who occupied the premises, and could not yet explain the error.",
       "obscurity": 3,
       "place": "Falmouth, Cornwall",
       "region": "Europe",
@@ -750,6 +808,7 @@
       "id": "luxor-titi-nefer-furniture",
       "lat": 25.74,
       "lon": 32.61,
+      "missed": "The dig was an Egyptian team led by Zahi Hawass, and few pieces of 17th-dynasty furniture survive in any museum, so a set found in place is rare.",
       "obscurity": 3,
       "place": "East Asasif, Luxor",
       "region": "Africa",
@@ -766,6 +825,7 @@
       "id": "tel-nami-submerged-houses",
       "lat": 32.67,
       "lon": 34.92,
+      "missed": "No excavation found these houses: shifting seabed sand exposed them over eight years, so this record of at least 2 m of sea-level rise surfaced by chance.",
       "obscurity": 4,
       "place": "Neve Yam Bay, near Haifa",
       "region": "Middle East",
@@ -773,6 +833,57 @@
       "summary": "Between 2017 and 2025, moving sand uncovered stone walls along 45 metres south of Tel Nami, a Bronze Age trading settlement, lying up to 1.6 m below sea level, plus three stone cist graves. A study in Antiquity estimates local sea level is at least 2 m higher than at the end of the Bronze Age.",
       "url": "https://arkeonews.net/4000-year-old-homes-and-ancient-tombs-discovered-beneath-the-mediterranean/",
       "why": "A busy port that traded copper ingots now sits underwater, a measurable record of how far the Mediterranean has crept inland."
+    },
+    {
+      "category": "Science",
+      "country": "Australia",
+      "date": "2026-12-13",
+      "headline": "New mango farmers found holy basil between their rows smothered a 2-metre weed that kept breaking their mower",
+      "id": "bundaberg-tulsi-weed-control",
+      "lat": -24.87,
+      "lon": 152.35,
+      "missed": "It is unproven: a 2014 Japanese study of tulsi extracts never tested giant rat's-tail grass, and the chemist says the mango trees' own chemistry may be helping.",
+      "obscurity": 4,
+      "place": "Bundaberg region, Queensland",
+      "region": "Oceania",
+      "source": "ABC Rural",
+      "summary": "Fei Yu and Jack Wang, ex-Gold Coast residents with no farming experience, bought an 800-tree mango farm near Bundaberg and grew tulsi from a free nursery plant. Planted along the rows, it smothered giant rat's-tail grass, which can reach 2 metres, and stopped it regrowing. A CQUniversity chemist says it looks like allelopathy, plants releasing chemicals that affect their neighbours.",
+      "url": "https://www.abc.net.au/news/rural/2026-12-13/holy-basil-potential-weed-control-giant-rat-tail-grass-qld/107471016",
+      "why": "A chance observation by beginners hints at weed control by planting rather than spraying or mowing."
+    },
+    {
+      "category": "Places",
+      "country": "Fiji",
+      "date": "2026-12-13",
+      "headline": "Fiji's top export is water, yet drought has left 92 communities and 9,100 people with none at all",
+      "id": "fiji-water-drought-export",
+      "lat": -17.38,
+      "lon": 178.08,
+      "missed": "Neighbouring Tonga, also in a state of disaster, has banned kava drinking in some areas to save water, and Fiji Water has had a seven-year corporate tax exemption since 2023.",
+      "obscurity": 3,
+      "place": "Rakiraki, Viti Levu",
+      "region": "Oceania",
+      "source": "ABC News",
+      "summary": "Fiji declared a national state of disaster in November as an El Niño drought pushed about two-thirds of water sources to critical levels; the Rakiraki area around the Fiji Water factory is among those hit. The country exports about 300 million litres of water a year, mostly Fiji Water, which pays about 13 cents a litre and says stopping bottling would add no water to communities.",
+      "url": "https://www.abc.net.au/news/2026-12-13/pacific-el-nino-drought-fiji-water/107456062",
+      "why": "An El Niño that scientists call 'extraordinary' has set a nation's best-known export against its own dry villages."
+    },
+    {
+      "category": "History",
+      "country": "Taiwan",
+      "date": "2026-12-13",
+      "headline": "A Taipei pillbox judged worthless by heritage reviewers may sit on top of a WWII Japanese bunker",
+      "id": "taipei-songnan-bunker-layers",
+      "lat": 25.06,
+      "lon": 121.56,
+      "missed": "The plot was once floated for Nvidia's Taiwan headquarters, and the bunker's west-facing gun port suggests it sat inside the wartime Taipei Airfield, today's Songshan airport.",
+      "obscurity": 4,
+      "place": "Songshan District, Taipei",
+      "region": "Asia",
+      "source": "Taipei Times",
+      "summary": "At the old Songnan Barracks, a blast-resistant block has a lower section of concrete and red brick built by the Japanese military late in WWII, topped by a machine-gun pillbox added by the Republic of China army in 1950, says Hung Chih-wen of National Taiwan Normal University. A heritage review found no value in it; Hung says it looked only at the pillbox and wants the case reopened after a land tender for the site drew no bidders.",
+      "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/13/2003869379",
+      "why": "Two layers of Taiwan's wartime history can hide in a single lump of concrete, and nearly got written off."
     }
   ],
   "track": {
