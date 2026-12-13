@@ -1,0 +1,434 @@
+{
+  "bubbling": [
+    {
+      "bigScore": 4,
+      "category": "Health",
+      "country": "Nauru",
+      "date": "2026-12-09",
+      "firstFlagged": "2026-12-06",
+      "headline": "Nauru orders HIV tests for everyone arriving from Fiji, citing Fiji's national HIV emergency",
+      "id": "nauru-hiv-tests-fiji",
+      "lat": -0.55,
+      "lon": 166.92,
+      "momentum": [
+        {
+          "date": "2026-12-05",
+          "text": "Nauru gazettes HIV-test rule for arrivals from Fiji; AFP picks it up"
+        },
+        {
+          "date": "2026-12-05",
+          "text": "WHO and UNAIDS jointly warn travel-linked HIV testing is ineffective and stigmatising"
+        },
+        {
+          "date": "2026-12-07",
+          "text": "Fiji's foreign minister raises the HIV-test rule with Nauru at talks in Suva"
+        },
+        {
+          "date": "2026-12-09",
+          "text": "Samoa's health ministry weighed airport HIV tests; Attorney General says law doesn't allow it"
+        },
+        {
+          "date": "2026-12-09",
+          "text": "Fiji Medical Association condemns the order, citing the International Health Regulations"
+        }
+      ],
+      "obscurity": 3,
+      "place": "Yaren",
+      "region": "Oceania",
+      "signal": "high",
+      "source": "PINA",
+      "summary": "Nauru's gazetted rules require arrivals from Fiji to show an HIV test from the past three months or be tested within 48 hours, and Fiji raised the rule with Nauru at talks in Suva on 7 December. Now the Samoa Observer reports that Samoa's Ministry of Health also considered mandatory HIV testing at Faleolo International Airport because of Fiji's epidemic, though an Attorney General's opinion of 23 October found existing law does not allow testing all arriving travellers.",
+      "url": "https://pina.com.fj/2026/12/09/fiji-medical-association-condemn-naoeros-mandatory-hiv-testing-of-fijian-travellers/",
+      "watchFor": "Whether Samoa or another Pacific state changes its law to copy Nauru, or Nauru amends its rule after Fiji's protest and the WHO-UNAIDS criticism.",
+      "why": "A second Pacific government weighing origin-based HIV screening suggests Nauru's rule could spread; if it does, Fiji's epidemic could become a regional travel and diplomatic issue and dent its role as the Pacific's hub."
+    },
+    {
+      "bigScore": 3,
+      "category": "Environment",
+      "country": "Australia",
+      "date": "2026-12-03",
+      "firstFlagged": "2026-12-05",
+      "headline": "South Australian grain growers warn of a 2027 mouse plague as their strongest bait permit nears expiry",
+      "id": "sa-mice-2027-plague-warning",
+      "lat": -33.68,
+      "lon": 136.92,
+      "momentum": [
+        {
+          "date": "2026-12-03",
+          "text": "Growers seek extension of ZP50 bait permit expiring 15 December"
+        }
+      ],
+      "obscurity": 3,
+      "place": "Eyre Peninsula, South Australia",
+      "region": "Oceania",
+      "signal": "medium",
+      "source": "ABC News (ABC Rural)",
+      "summary": "Grain Producers Australia says mice are a concern across nearly all of South Australia's cropping belt, including the Eyre and Yorke peninsulas, and an expected record harvest is leaving extra grain on the ground for them to eat. The emergency permit for ZP50, a 50 g/kg zinc phosphide bait that CSIRO's Steve Henry says cut numbers by 80% or more in over 80% of trials, expires on 15 December; growers have applied for an extension and the regulator has not yet decided.",
+      "url": "https://www.abc.net.au/news/2026-12-03/mice-emergency-bait-permit-ending/107451050",
+      "watchFor": "The regulator's decision on extending the ZP50 bait permit before it expires on 15 December.",
+      "why": "If numbers stay high through to sowing without the stronger bait, a 2027 plague could hit one of Australia's main grain regions; the regulator's decision in the next fortnight is the thing to watch."
+    },
+    {
+      "bigScore": 2,
+      "category": "Environment",
+      "country": "Chile",
+      "date": "2026-12-06",
+      "firstFlagged": "2026-12-07",
+      "headline": "Rare-earth exploration claims now cover 132,600 hectares of south-central Chile as firms plan a 2027 plant",
+      "id": "chile-rare-earth-claims",
+      "lat": -36.13,
+      "lon": -72.79,
+      "momentum": [
+        {
+          "date": "2026-12-04",
+          "text": "Mongabay: 422 active rare-earth claims cover 132,600 ha across four regions"
+        },
+        {
+          "date": "2026-12-06",
+          "text": "Ministers uphold Penco mine permit; mayor pledges support for court appeals"
+        }
+      ],
+      "obscurity": 4,
+      "place": "Cobquecura, Ñuble",
+      "region": "Americas",
+      "signal": "medium",
+      "source": "Duplos",
+      "summary": "Mongabay counts 422 active rare-earth exploration applications across Maule, Ñuble, Biobío and La Araucanía, covering about 132,600 hectares, and NeoRe has applied to exploit 600 hectares near Cobquecura. On 30 November a committee of ministers rejected appeals against Aclara's approved mine at Penco and upheld its environmental permit; Penco's mayor says the council will back groups taking the case to the environmental court in Valdivia.",
+      "url": "https://duplos.cl/actualidad/tierras-raras-penco-aclara-proyecto-minero-alcalde-rodrigo-vera/291159/2026/12/06/",
+      "watchFor": "Appeals to the environmental court in Valdivia against the Penco mine, and the decision on NeoRe's Cobquecura concessions.",
+      "why": "Chile signed a critical-minerals declaration with the US in March, so these clay deposits could become a test case for building non-Chinese rare-earth supply; with local opposition and court fights already under way, it could turn into a national political and environmental battle."
+    },
+    {
+      "bigScore": 2,
+      "category": "Economy",
+      "country": "Kyrgyzstan",
+      "date": "2026-12-10",
+      "firstFlagged": "2026-12-05",
+      "headline": "Kyrgyzstan's central bank has sold $2.7bn propping up the som this year, over three times 2025's total",
+      "id": "kyrgyz-som-interventions",
+      "lat": 42.87,
+      "lon": 74.59,
+      "momentum": [
+        {
+          "date": "2026-12-02",
+          "text": "National Bank sells $218m, one of its largest interventions of the year"
+        },
+        {
+          "date": "2026-12-03",
+          "text": "Data show reserves fell about $200m in October; 2026 sales near $2.5bn"
+        },
+        {
+          "date": "2026-12-10",
+          "text": "Som holds at 87.45 per dollar; 2026 sales total about $2.72bn, with no purchases"
+        }
+      ],
+      "obscurity": 4,
+      "place": "Bishkek",
+      "region": "Asia",
+      "signal": "medium",
+      "source": "24.kg",
+      "summary": "Kyrgyzstan's National Bank has sold about $2.72bn in 15 interventions this year, with no dollar purchases, against $853m sold in all of 2025. The latest, $218m on 1 December, was one of the year's largest, and the official rate has since held at 87.45 som to the dollar.",
+      "url": "https://24.kg/article/rubl-i-evro-podrosli-tenge-zametno-podeshevel-kurs-valyut-na-10-dekabrya",
+      "watchFor": "Further large National Bank dollar sales in December, or a sharp fall in the som.",
+      "why": "Selling on this scale steadily drains reserves; if the pressure behind it persists, it could end in a sharper adjustment of the som, which would ripple through a small, import-dependent economy."
+    }
+  ],
+  "date": "2026-12-13",
+  "generatedAt": "2026-12-13T14:11:14Z",
+  "headlines": [
+    {
+      "category": "Politics",
+      "country": "United States",
+      "coveredBy": [
+        "Al Jazeera",
+        "AFP",
+        "AP",
+        "Reuters"
+      ],
+      "date": "2026-12-13",
+      "headline": "Trump hosts the G20 at his Doral resort in Miami, with Putin joining by video and Ukraine left out",
+      "id": "g20-doral-putin-video",
+      "lat": 25.81,
+      "lon": -80.34,
+      "missed": "Saudi Crown Prince Mohammed bin Salman cancelled his Miami trip amid Houthi attacks, on a weekend when a Houthi drone aimed at Riyadh was shot down.",
+      "place": "Doral, Miami",
+      "region": "Americas",
+      "source": "Al Jazeera",
+      "summary": "The summit runs on 14-15 December at Trump National Doral Miami and covers Ukraine, trade and energy; Putin declined to attend in person, so Sergey Lavrov will lead Russia's delegation. Zelenskyy, who was not invited, said Ukraine's absence showed it was not central to the world agenda, and Trump will close the summit with a dinner with Xi Jinping.",
+      "url": "https://www.aljazeera.com/news/2026/12/13/trumps-g20-to-feature-putin-on-zoom-dinner-with-xi-amid-global-tensions"
+    },
+    {
+      "category": "Conflict",
+      "country": "Oman",
+      "coveredBy": [
+        "Al Jazeera",
+        "Reuters"
+      ],
+      "date": "2026-12-13",
+      "headline": "Iran's Guards say three tankers hit mines and caught fire in the Strait of Hormuz despite US escorts",
+      "id": "hormuz-tankers-mines",
+      "lat": 26.37,
+      "lon": 56.38,
+      "missed": "Inside Iran, schools and offices have been shut because of an energy shortage, a sign of the strain the war is putting on the country at home.",
+      "place": "Strait of Hormuz, off Musandam",
+      "region": "Middle East",
+      "source": "Al Jazeera",
+      "summary": "Iran's Revolutionary Guards navy said one tanker was struck in the eastern part of the strait and two north of Ghannam Island, off Oman's Musandam Peninsula, since Saturday night, on routes Iran deems unauthorised. The Guards also claimed the US lost another MQ-9 drone overnight and warned that ships ignoring their instructions would face action.",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/13/iran-war-live-tehran-says-air-defences-rebuilt-israel-kills-9-in-gaza"
+    },
+    {
+      "category": "Conflict",
+      "country": "Ukraine",
+      "coveredBy": [
+        "Al Jazeera",
+        "Reuters"
+      ],
+      "date": "2026-12-12",
+      "headline": "Russia and Ukraine agree two US-brokered holiday truces, over New Year and Orthodox Christmas",
+      "id": "ukraine-holiday-truces",
+      "lat": 50.45,
+      "lon": 30.52,
+      "missed": "The truces were agreed on the same day Russian drones hit two buses in Zaporizhzhia, killing at least 20 people, the city Putin has vowed to take in full.",
+      "place": "Kyiv",
+      "region": "Europe",
+      "source": "Al Jazeera",
+      "summary": "After separate calls with Donald Trump, Moscow and Kyiv accepted pauses from 31 December to 2 January and from 6 to 8 January, with a third over 24-26 December still under consideration. A swap of 3,404 prisoners is tentatively set for 15-16 December, while envoys have yet to bridge the gaps on a wider deal.",
+      "url": "https://www.aljazeera.com/news/2026/12/12/russia-ukraine-agree-holiday-ceasefire-will-it-hold"
+    },
+    {
+      "category": "Disaster",
+      "country": "Serbia",
+      "coveredBy": [
+        "Al Jazeera",
+        "AFP",
+        "Reuters"
+      ],
+      "date": "2026-12-13",
+      "headline": "Death toll from blasts at a Serbian explosives plant near Belgrade rises to 13, with 1,772 injured",
+      "id": "serbia-baric-explosives-blast",
+      "lat": 44.65,
+      "lon": 20.26,
+      "missed": "Tap water in the affected area was declared unsafe and 12 tankers sent in, and 14 Chinese nationals were among the injured.",
+      "place": "Baric, Obrenovac",
+      "region": "Europe",
+      "source": "Al Jazeera",
+      "summary": "Rescuers recovered two more bodies on Sunday at the Prva Iskra-Namenska Proizvodnja plant in Baric, where Saturday's explosions forced thousands from their homes, and the government declared three days of national mourning. Organised crime prosecutors are investigating, and the defence minister says sabotage has not been ruled out.",
+      "url": "https://www.aljazeera.com/news/2026/12/13/serbia-mourns-as-factory-explosions-death-toll-rises-to-13"
+    },
+    {
+      "category": "Society",
+      "country": "United States",
+      "coveredBy": [
+        "Al Jazeera",
+        "AP"
+      ],
+      "date": "2026-12-13",
+      "headline": "Gunman kills one person at a Milwaukee Islamic centre in what police call a targeted attack on Muslims",
+      "id": "milwaukee-islamic-centre-shooting",
+      "lat": 43.04,
+      "lon": -87.91,
+      "place": "Milwaukee, Wisconsin",
+      "region": "Americas",
+      "source": "Al Jazeera",
+      "summary": "A 19-year-old carrying several weapons and wearing body armour marked with a swastika opened fire outside the Islamic Dawah Center on Friday, killing one person and wounding another before a security guard shot him dead. Trump called the shooting a terrible thing, and a Muslim politician said the gunman appeared radicalised by online anti-Muslim hate.",
+      "url": "https://www.aljazeera.com/news/2026/12/13/trump-says-milwaukee-mosque-shooting-terrible-thing"
+    },
+    {
+      "category": "Politics",
+      "country": "Israel",
+      "coveredBy": [
+        "Al Jazeera",
+        "AFP",
+        "AP"
+      ],
+      "date": "2026-12-13",
+      "headline": "Rival rallies fill Tel Aviv as Eisenkot's minority government replaces Netanyahu's",
+      "id": "israel-eisenkot-sworn-in",
+      "lat": 32.08,
+      "lon": 34.78,
+      "missed": "The new national security minister, Yair Golan, said chants of 'Death to Arabs' at the pro-Netanyahu protest were a red line.",
+      "place": "Tel Aviv",
+      "region": "Middle East",
+      "source": "Al Jazeera",
+      "summary": "Gadi Eisenkot's left-to-right coalition won a 58-50 Knesset vote last week and relies on outside support from Arab-led parties, leaving Netanyahu to lead the opposition. On Saturday hundreds of Netanyahu supporters, joined by Itamar Ben-Gvir, blocked a highway while a larger crowd at Hostages Square celebrated, and police arrested 24 people.",
+      "url": "https://www.aljazeera.com/news/2026/12/13/israelis-hold-rival-rallies-for-and-against-eisenkots-new-government"
+    },
+    {
+      "category": "Politics",
+      "country": "Nigeria",
+      "coveredBy": [
+        "Al Jazeera",
+        "AFP"
+      ],
+      "date": "2026-12-13",
+      "headline": "Nigeria's opposition says gunmen fired on Atiku Abubakar's convoy in Port Harcourt, killing two supporters",
+      "id": "nigeria-atiku-convoy-attack",
+      "lat": 4.82,
+      "lon": 7.03,
+      "place": "Port Harcourt, Rivers State",
+      "region": "Africa",
+      "source": "Al Jazeera",
+      "summary": "The African Democratic Congress says lorries blocked the road to its Saturday rally before armed men shot at its presidential candidate's vehicle; Abubakar was unhurt and went on to address the rally. Rivers State police said they found nothing to support the claim, while the ruling APC condemned the attack ahead of the 16 January election.",
+      "url": "https://www.aljazeera.com/news/2026/12/13/nigerian-presidential-candidate-survives-assassination-attempt-party-says"
+    },
+    {
+      "category": "Technology",
+      "country": "Nigeria",
+      "coveredBy": [
+        "Al Jazeera",
+        "AP",
+        "BBC"
+      ],
+      "date": "2026-12-12",
+      "headline": "A researcher says he got into passport and visa systems in six countries, exposing millions of records",
+      "id": "passport-systems-exposure",
+      "lat": 9.08,
+      "lon": 7.4,
+      "missed": "Fiji's exposure ran to roughly 24,000-26,000 visa and permit files, and Sri Lanka's system showed signs that someone else had been in first.",
+      "place": "Abuja",
+      "region": "Africa",
+      "source": "Al Jazeera",
+      "summary": "US researcher Zveare told Black Hat Europe he accessed systems in Nigeria, Zambia, Fiji, Ethiopia, Sri Lanka and Ghana, with passports of Prince Harry, Meghan, Narendra Modi and Sam Altman among those posted in redacted form. Britain and Sri Lanka are investigating, and Nigeria blames the lapse on contractors running its systems.",
+      "url": "https://www.aljazeera.com/news/2026/12/12/harry-meghan-altman-what-we-know-about-the-global-passport-data-exposure"
+    }
+  ],
+  "note": "A day of things hidden in plain sight: Amazon 'breads' farmers kept unearthing, Hittite graves under city walls, a Bronze Age port beneath the waves. On the watchlist, Fiji has called off power rationing and Australia's mouse-bait permit lapses on Tuesday.",
+  "stories": [
+    {
+      "category": "History",
+      "country": "Brazil",
+      "date": "2026-12-12",
+      "headline": "Amazon villagers kept unearthing giant buried 'breads'. One weighs over 80 kg",
+      "id": "amazon-buried-breads",
+      "lat": -3.29,
+      "lead": true,
+      "lon": -60.62,
+      "obscurity": 4,
+      "place": "Manacapuru, Amazonas",
+      "region": "Americas",
+      "source": "Arkeonews",
+      "summary": "A study in Science documents 44 loaf-like masses buried about 20 cm deep across the Brazilian Amazon, 31 of them first turned up by local residents. Starch analysis shows they were made of cassava, mairá potato, maize, pepper and palm; the oldest dates to 1215-1435, and some may have been made into the 20th century. The biggest, found in April and not yet in the paper, took four people to lift.",
+      "url": "https://arkeonews.net/ancient-amazonian-bread-weighing-over-80-kilograms-reveals-a-lost-food-preservation-technology/",
+      "why": "It reveals a forgotten Indigenous way of storing food underground, hidden in plain sight because farmers kept finding the loaves and nobody knew what they were."
+    },
+    {
+      "category": "Culture",
+      "country": "Spain",
+      "date": "2026-12-10",
+      "headline": "Instagram banned a Catalan town's caganer poster, so 100 people squatted in the square dressed as caganers",
+      "id": "ripoll-human-caganers",
+      "lat": 42.2,
+      "lon": 2.19,
+      "obscurity": 4,
+      "place": "Ripoll, Girona",
+      "region": "Europe",
+      "source": "Catalan News",
+      "summary": "Instagram blocked the Ripoll Christmas Fair poster, which showed the traditional squatting caganer figure helping a Christmas log produce gifts, as 'sexual violence and nudity'. The town replied with Catalonia's first 'caganerada': about 100 people lowered their trousers in Monastery Square, bottoms covered by tights, in front of roughly a thousand onlookers.",
+      "url": "https://www.catalannews.com/life-style/item/hundreds-gather-for-catalonias-first-real-life-caganeradain-ripoll",
+      "why": "An algorithm ran into one of Europe's oddest folk traditions, and the town answered with the tradition itself."
+    },
+    {
+      "category": "People",
+      "country": "Canada",
+      "date": "2026-12-10",
+      "headline": "A decorated roadside weed drew such crowds in Brandon that police moved it to a bus stop",
+      "id": "brandon-christmas-weed",
+      "lat": 49.85,
+      "lon": -99.95,
+      "obscurity": 4,
+      "place": "Brandon, Manitoba",
+      "region": "Americas",
+      "source": "The Northern Current",
+      "summary": "A weed in the median of Richmond Avenue was dressed as a Christmas tree and became a local landmark, but police said drivers stopping to look made it a traffic hazard. When it vanished on 9 December, police studied video of two 'suspects' and prepared theft charges, then dropped the idea after it was recovered, because the community did not want anyone charged. It now stands on a sidewalk by a bus stop, still open for decorating.",
+      "url": "https://thenortherncurrent.com/brandon-s-richmond-christmas-tree-weed-recovered-moved-to-safer-spot-52bb6206",
+      "why": "A theft investigation over a weed shows how fiercely a town can adopt the smallest thing it decides to love."
+    },
+    {
+      "category": "History",
+      "country": "Serbia",
+      "date": "2026-12-11",
+      "headline": "A 14th-century Serbian grave held eight fake silver coins from a king who burned counterfeiters",
+      "id": "serbia-dusan-counterfeit-coins",
+      "lat": 44.23,
+      "lon": 20.24,
+      "obscurity": 5,
+      "place": "Dići, near Ljig",
+      "region": "Europe",
+      "source": "Arkeonews",
+      "summary": "Rescue digs by a church at Dići uncovered 11 burials, and only one had grave goods: ten coins of King Stefan Dušan, eight of them silver-plated copper fakes. Dušan's 1354 law code made unlicensed minting punishable by burning. The necropolis holds more than 280 graves, partly built over a Bronze Age burial mound.",
+      "url": "https://arkeonews.net/700-year-old-grave-yields-counterfeit-coins-of-a-ruler-who-punished-illegal-minting-with-death/",
+      "why": "Someone went to the grave with a purse of forgeries under a king who made forging a capital crime, which says much about how far the law reached."
+    },
+    {
+      "category": "History",
+      "country": "Turkey",
+      "date": "2026-12-13",
+      "headline": "The Hittites built their capital's walls straight over an older cemetery of 30 cremation graves",
+      "id": "hattusa-cemetery-under-walls",
+      "lat": 40.02,
+      "lon": 34.62,
+      "obscurity": 4,
+      "place": "Boğazköy, Çorum",
+      "region": "Middle East",
+      "source": "Arkeonews",
+      "summary": "Excavations by the Upper West Gate at Hattusa found 29 cremation burials in 2024-25 and one more this year, dated mainly to 1750-1600 BC. The 16th-century BC wall cut through them. The finds, in the German Archaeological Institute's latest report, back a theory first proposed in 1952 about where the Hittites buried their dead.",
+      "url": "https://arkeonews.net/cemetery-unearthed-beneath-hattusas-3600-year-old-walls-revives-a-75-year-old-theory-about-hittite-burials/",
+      "why": "A 75-year-old hunch about one of the ancient world's great capitals is finally being tested, and the builders evidently felt free to wall over their ancestors."
+    },
+    {
+      "category": "Mishaps",
+      "country": "United Kingdom",
+      "date": "2026-12-08",
+      "headline": "Cornwall Council sent a chef a 39-digit bill, and a minus sign means it may owe him the money",
+      "id": "cornwall-council-39-digit-bill",
+      "lat": 50.15,
+      "lon": -5.07,
+      "obscurity": 3,
+      "place": "Falmouth, Cornwall",
+      "region": "Europe",
+      "source": "The Cornish Times",
+      "summary": "Nik Boyle, who ran a pop-up restaurant in Falmouth for three months in 2019, received an enforcement notice for an unpaid business-district levy demanding about £925 undecillion. A minus sign in front of the figure suggests the balance is in his favour; the council blamed a system error.",
+      "url": "https://www.cornish-times.co.uk/news/chef-money-cornwall-council-bill-levy-falmouth-owes-978905",
+      "why": "A sum larger than all the money that has ever existed went out on an official letter, and nobody caught it before the post did."
+    },
+    {
+      "category": "History",
+      "country": "Egypt",
+      "date": "2026-12-12",
+      "headline": "A 3,500-year-old Luxor tomb held the very furniture Egyptian tomb paintings show: chair, table and straw mat",
+      "id": "luxor-titi-nefer-furniture",
+      "lat": 25.74,
+      "lon": 32.61,
+      "obscurity": 3,
+      "place": "East Asasif, Luxor",
+      "region": "Africa",
+      "source": "Arkeonews",
+      "summary": "Egypt's antiquities ministry announced the tomb of Titi Nefer, a 17th-dynasty local governor, near Hatshepsut's temple. Inside were a wooden chair, an offering table with a straw mat still lying on it, and a wooden bathing stool, all heading to the Egyptian Museum in Tahrir Square.",
+      "url": "https://arkeonews.net/3500-year-old-egyptian-tomb-reveals-the-real-furniture-depicted-in-ancient-funerary-art/",
+      "why": "Objects known for millennia mainly as painted symbols turn out to have been real household things, down to a mat of straw."
+    },
+    {
+      "category": "Science",
+      "country": "Israel",
+      "date": "2026-12-11",
+      "headline": "Shifting sands off Israel's Carmel coast exposed 4,000-year-old houses and graves now under the sea",
+      "id": "tel-nami-submerged-houses",
+      "lat": 32.67,
+      "lon": 34.92,
+      "obscurity": 4,
+      "place": "Neve Yam Bay, near Haifa",
+      "region": "Middle East",
+      "source": "Arkeonews",
+      "summary": "Between 2017 and 2025, moving sand uncovered stone walls along 45 metres south of Tel Nami, a Bronze Age trading settlement, lying up to 1.6 m below sea level, plus three stone cist graves. A study in Antiquity estimates local sea level is at least 2 m higher than at the end of the Bronze Age.",
+      "url": "https://arkeonews.net/4000-year-old-homes-and-ancient-tombs-discovered-beneath-the-mediterranean/",
+      "why": "A busy port that traded copper ingots now sits underwater, a measurable record of how far the Mediterranean has crept inland."
+    }
+  ],
+  "track": {
+    "avgLeadDays": null,
+    "flagged": 7,
+    "mainstream": 0,
+    "promoted": [],
+    "since": "2026-12-06"
+  }
+}
