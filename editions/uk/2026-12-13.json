@@ -10,11 +10,8 @@
       "id": "stormont-budget-stalemate",
       "lat": 54.6,
       "lon": -5.83,
+      "missed": "O'Dowd told MLAs the £250m demanded for 2027/28 alone would mean a 20% rise in Stormont charges, and the offer also asks ministers to look at shrinking the NI Civil Service.",
       "momentum": [
-        {
-          "date": "2026-12-04",
-          "text": "Finance minister says No 10 accepts a 'strategic intervention' is needed; talks run on"
-        },
         {
           "date": "2026-12-07",
           "text": "Deputy FM says Executive is in the 'last days' of talks; UUP expects new Treasury offer"
@@ -34,6 +31,10 @@
         {
           "date": "2026-12-09",
           "text": "Irish Times: deadlock holds; 95% contingency budget runs out in January"
+        },
+        {
+          "date": "2026-12-09",
+          "text": "O'Dowd calls NIO conditions 'insulting'; says £250m equals a 20% rise in charges"
         }
       ],
       "nation": "Northern Ireland",
@@ -57,6 +58,7 @@
       "id": "teachers-pensions-tcs",
       "lat": 51.5,
       "lon": -0.13,
+      "missed": "Ill-health pensioners are among those cut off, including a stroke survivor locked out of her account by a typo in her email address, and the handover had already slipped by a year.",
       "momentum": [
         {
           "date": "2026-11-29",
@@ -77,6 +79,10 @@
         {
           "date": "2026-12-08",
           "text": "Five education unions write to Lucy Powell; about 560 pensions still unpaid"
+        },
+        {
+          "date": "2026-12-10",
+          "text": "Schools Week: retirees, including ill-health pensioners, describe weeks without income"
         }
       ],
       "nation": "UK-wide",
@@ -100,7 +106,12 @@
       "id": "hmp-manchester-norris-letter",
       "lat": 53.49,
       "lon": -2.25,
+      "missed": "HMPPS's published reply, dated 2 December, promises anti-drone netting, window replacement and more staff hours, but sets no figures for staffing or time out of cell.",
       "momentum": [
+        {
+          "date": "2026-12-02",
+          "text": "HMPPS replies to inspectors: drone netting and new windows, but no staffing targets"
+        },
         {
           "date": "2026-12-08",
           "text": "Chief inspector writes to Justice Secretary urging him to intervene"
@@ -127,6 +138,7 @@
       "id": "britten-norman-administration",
       "lat": 50.68,
       "lon": -1.07,
+      "missed": "PwC's notice shows the collapse also shut a Southampton site on day one, leaving about 25 staff at Bembridge and Lee-on-Solent to wind the business down.",
       "momentum": [
         {
           "date": "2026-12-01",
@@ -162,6 +174,7 @@
       "id": "leeds-equal-pay-efs",
       "lat": 53.8,
       "lon": -1.55,
+      "missed": "The GMB frames the claims as mostly female roles such as teaching assistants against mostly male bin crews, whose task-and-finish system let them clock off once rounds were done.",
       "momentum": [
         {
           "date": "2026-12-11",
@@ -185,8 +198,94 @@
     }
   ],
   "date": "2026-12-13",
-  "generatedAt": "2026-12-13T14:21:19Z",
+  "generatedAt": "2026-12-13T20:02:26Z",
   "headlines": [
+    {
+      "category": "Politics",
+      "country": "United Kingdom",
+      "coveredBy": [
+        "PA Media",
+        "The Guardian",
+        "Financial Times",
+        "The Telegraph",
+        "Channel 4 News",
+        "ITV News"
+      ],
+      "date": "2026-12-12",
+      "headline": "Burnham's 10-year plan promises every English community a youth club, library and green space by 2036",
+      "id": "burnham-ten-year-plan",
+      "lat": 51.5,
+      "lon": -0.13,
+      "missed": "The plan lands in the same pre-Christmas week as the Casey interim report on adult social care and the BBC white paper, crowding three big decisions into Parliament's final days.",
+      "nation": "England",
+      "place": "Westminster",
+      "region": "Europe",
+      "source": "PA Media",
+      "summary": "The most deprived areas are promised all three by 2030, with funding to be set at the 2027 Spending Review, and the full plan is expected on 17 December, the last Commons sitting day before Christmas. Channel 4 News examined what it contains in its Sunday bulletin.",
+      "url": "https://www.expressandstar.com/uk-news/deprived-towns-to-get-youth-clubs-and-libraries-under-burnhams-10-year-plan-9502592"
+    },
+    {
+      "category": "Society",
+      "country": "United Kingdom",
+      "coveredBy": [
+        "The Independent",
+        "The Times",
+        "Channel 4 News"
+      ],
+      "date": "2026-12-13",
+      "headline": "Police examine Andrew's Gaddafi links and an attempt to arrange an Epstein meeting in Libya",
+      "id": "andrew-gaddafi-police-probe",
+      "lat": 51.45,
+      "lon": -0.62,
+      "missed": "Officers are also examining a Buckingham Palace lunch Andrew hosted for the son-in-law of Tunisia's ousted president, and the High Court has ruled the warrants used to search two of his homes unlawful.",
+      "nation": "England",
+      "place": "Windsor, Berkshire",
+      "region": "Europe",
+      "source": "The Independent",
+      "summary": "Thames Valley Police are reportedly looking at Andrew Mountbatten-Windsor's dealings with Colonel Gaddafi, including US justice department emails in which he told Epstein 'Libya fixed', as part of the misconduct in public office inquiry that followed his arrest in February. He denies wrongdoing, and the Sunday Times says former ministers and royal aides have been interviewed as witnesses.",
+      "url": "https://www.aol.co.uk/articles/police-investigate-links-between-andrew-143645000.html"
+    },
+    {
+      "category": "Politics",
+      "country": "United Kingdom",
+      "coveredBy": [
+        "ITV News",
+        "The Times",
+        "PA Media"
+      ],
+      "date": "2026-12-13",
+      "headline": "BBC boss warns of 'massive jeopardy' as Nandy says licence payers won't pay more under a levy",
+      "id": "bbc-funding-white-paper",
+      "lat": 51.5,
+      "lon": -0.13,
+      "missed": "Council tax is devolved and Northern Ireland has none, so a levy would need devolved consent; Tax Policy Associates finds students and the poorest households could pay nothing.",
+      "nation": "UK-wide",
+      "place": "Westminster",
+      "region": "Europe",
+      "source": "ITV News",
+      "summary": "Director-general Matt Brittin called a council tax add-on 'not a great mechanic' but said about 80% of current payers could pay less under a universal charge. Writing in the Sunday Times, Lisa Nandy said there would be no extra charge for those already paying, with the white paper due this week.",
+      "url": "https://www.itv.com/news/2026-12-13/uk-media-industry-facing-massive-jeopardy-bbc-director-general-says"
+    },
+    {
+      "category": "Technology",
+      "country": "United Kingdom",
+      "coveredBy": [
+        "ITV News",
+        "The Independent"
+      ],
+      "date": "2026-12-13",
+      "headline": "Burnham heads to Trump's G20 in Miami seeking global AI 'guardrails' before the UK takes the chair",
+      "id": "burnham-g20-ai-safety",
+      "lat": 51.5,
+      "lon": -0.13,
+      "missed": "Burnham plans to host the 2027 G20 leaders' summit in Manchester, and a Chatham House expert urged him to aim for one concrete outcome, such as AI safeguards for finance.",
+      "nation": "UK-wide",
+      "place": "Westminster (G20 summit, Miami)",
+      "region": "Europe",
+      "source": "ITV News",
+      "summary": "The Prime Minister wants leaders to begin talks on shared AI safety rules at the summit, where the wars in Iran and Ukraine are also on the agenda. Leaders will join Trump for dinner at his Mar-a-Lago club, and Britain takes over the G20 presidency next year.",
+      "url": "https://www.itv.com/news/2026-12-13/burnham-seeking-to-broker-ai-safety-agreement-at-g20-summit"
+    },
     {
       "category": "Politics",
       "country": "United Kingdom",
@@ -199,6 +298,7 @@
       "id": "burnham-man-city-dossier",
       "lat": 51.5,
       "lon": -0.13,
+      "missed": "Burnham posted the files on his own website rather than gov.uk, and the GMCA trawl searched for Sir Howard Bernstein, the former Manchester council chief who became a City adviser.",
       "nation": "UK-wide",
       "place": "Downing Street, London",
       "region": "Europe",
@@ -228,46 +328,6 @@
       "url": "https://itv.com/news/2026-12-11/government-investigating-after-passports-of-royals-and-prime-ministers-leaked"
     },
     {
-      "category": "Politics",
-      "country": "United Kingdom",
-      "coveredBy": [
-        "PA Media",
-        "The Guardian",
-        "Financial Times",
-        "The Telegraph"
-      ],
-      "date": "2026-12-12",
-      "headline": "Burnham's 10-year plan promises every English community a youth club, library and green space by 2036",
-      "id": "burnham-ten-year-plan",
-      "lat": 51.5,
-      "lon": -0.13,
-      "nation": "England",
-      "place": "Westminster",
-      "region": "Europe",
-      "source": "PA Media",
-      "summary": "The most deprived areas are promised all three by 2030, with funding to be set at the 2027 Spending Review, as Burnham prepares to launch the full plan next week. He first flies to the G20 summit in Miami, where he will push for global AI safety rules before Britain takes over the G20 presidency.",
-      "url": "https://www.expressandstar.com/uk-news/deprived-towns-to-get-youth-clubs-and-libraries-under-burnhams-10-year-plan-9502592"
-    },
-    {
-      "category": "Politics",
-      "country": "United Kingdom",
-      "coveredBy": [
-        "PA Media",
-        "The Times"
-      ],
-      "date": "2026-12-11",
-      "headline": "BBC funding white paper due next week as Burnham denies ordering a rethink after leaked levy ideas",
-      "id": "bbc-funding-white-paper",
-      "lat": 51.5,
-      "lon": -0.13,
-      "nation": "UK-wide",
-      "place": "Westminster",
-      "region": "Europe",
-      "source": "PA Media",
-      "summary": "Leaked options including a 'Netflix tax' on streaming and a household levy on top of council tax drew a backlash, and Burnham called the leaks frustrating but said the government's position had not changed. Culture Secretary Lisa Nandy says the white paper on the BBC's future funding will be published next week.",
-      "url": "https://www.expressandstar.com/uk-news/burnham-denies-asking-culture-secretary-to-revisit-bbc-funding-plans-after-leaks-9500657"
-    },
-    {
       "category": "Technology",
       "country": "United Kingdom",
       "coveredBy": [
@@ -279,6 +339,7 @@
       "id": "ukaea-cyber-incident",
       "lat": 51.66,
       "lon": -1.23,
+      "missed": "UKAEA has still not said when the breach began, which Microsoft services were hit, or whether any data was taken.",
       "nation": "England",
       "place": "Culham, Oxfordshire",
       "region": "Europe",
@@ -287,7 +348,7 @@
       "url": "https://www.expressandstar.com/uk-news/cybersecurity-incident-that-hit-uks-nuclear-agency-contained-9502474"
     }
   ],
-  "note": "Burnham's Man City dossier and next week's 10-year plan lead, with a passport leak close behind. Leeds' equal pay bill joins the watchlist. The Margin starts in Tyrone, with a jury summons that arrived two days late.",
+  "note": "Burnham's 10-year plan leads a crowded pre-Christmas week, with police scrutiny of Andrew's Gaddafi links new tonight. Belfast's Black Santa turns 50, and every item now says what the headlines missed.",
   "stories": [
     {
       "category": "Mishaps",
@@ -298,6 +359,7 @@
       "lat": 54.41,
       "lead": true,
       "lon": -6.97,
+      "missed": "Only the News Letter has reported the case; a search found no national coverage of the Clogher Valley post delays behind it.",
       "nation": "Northern Ireland",
       "obscurity": 4,
       "place": "Aughnacloy, Co Tyrone",
@@ -315,6 +377,7 @@
       "id": "crymlyn-bog-spiders",
       "lat": 51.64,
       "lon": -3.89,
+      "missed": "Buglife once feared Rosser's sac-spider had died out in Britain after searches from 2002 to 2006 found none; it had been known from just two Cambridgeshire fens.",
       "nation": "Wales",
       "obscurity": 5,
       "place": "Crymlyn Bog, near Swansea",
@@ -332,6 +395,7 @@
       "id": "eryri-horseshoe-bat-roosts",
       "lat": 52.78,
       "lon": -4.08,
+      "missed": "Only Nation.Cymru has reported the project; a search found no national coverage.",
       "nation": "Wales",
       "obscurity": 4,
       "place": "Ardudwy, Gwynedd",
@@ -349,6 +413,7 @@
       "id": "rest-and-be-thankful-boulder",
       "lat": 56.23,
       "lon": -4.86,
+      "missed": "Only Scottish outlets such as The Scotsman and STV covered the blast; a search found no UK-wide coverage.",
       "nation": "Scotland",
       "obscurity": 3,
       "place": "Rest and Be Thankful, Argyll",
@@ -366,6 +431,7 @@
       "id": "aberaeron-airman-moloy",
       "lat": 52.24,
       "lon": -4.26,
+      "missed": "He was a National Provincial Bank clerk at the Cardigan branch, and NatWest Group still lists him among its war dead.",
       "nation": "Wales",
       "obscurity": 4,
       "place": "Aberaeron, Ceredigion",
@@ -383,6 +449,7 @@
       "id": "whitby-no-poll-cards",
       "lat": 54.48,
       "lon": -0.63,
+      "missed": "Only the Scarborough News has reported the decision; a search found no national coverage.",
       "nation": "England",
       "obscurity": 4,
       "place": "Stakesby ward, Whitby",
@@ -400,6 +467,7 @@
       "id": "charles-wilson-railway-notebooks",
       "lat": 53.97,
       "lon": -1.98,
+      "missed": "Only the Yorkshire Post has reported the donation; a search found no national coverage.",
       "nation": "England",
       "obscurity": 4,
       "place": "Embsay, North Yorkshire",
@@ -408,6 +476,42 @@
       "summary": "Notebooks kept by Midland Railway engineer Charles Wilson in 1879 and 1882 have been donated to the Embsay & Bolton Abbey Steam Railway, along with mostly unpublished photos of the line's construction in 1885–88. One entry records a gill 90 feet deep that took two hours to cross; another describes a companion whose dialect kept the party laughing, and the railway is now tracing Wilson's family in case more notebooks survive.",
       "url": "https://www.yorkshirepost.co.uk/heritage-and-retro/heritage/notebooks-reveal-fascinating-insight-into-life-of-yorkshire-railway-engineer-9500610",
       "why": "Victorian railway building usually survives as engineering drawings; this is the rare version with lunch, jokes and a two-hour scramble."
+    },
+    {
+      "category": "People",
+      "country": "United Kingdom",
+      "date": "2026-12-13",
+      "headline": "Belfast's 'Black Santa' marks 50 years of a cathedral dean sitting on the steps in a black cloak",
+      "id": "belfast-black-santa-50",
+      "lat": 54.6,
+      "lon": -5.93,
+      "missed": "For the 50th year, Forde has asked the rectors of all 200 parishes in his diocese to hold their own mini sit-outs, turning one dean's vigil into a diocese-wide one.",
+      "nation": "Northern Ireland",
+      "obscurity": 3,
+      "place": "St Anne's Cathedral, Belfast",
+      "region": "Europe",
+      "source": "The Irish News",
+      "summary": "Dean Sammy Crooks first sat outside St Anne's three days before Christmas 1976, a year when almost 300 people died in the Troubles, and raised £700; the press named him after his clerical cloak. Dean Stephen Forde, the fifth Black Santa, sits out from 14 December to Christmas Eve, aiming for £300,000 for the NI Children's Hospice, in black socks knitted each year by a woman in Newtownards.",
+      "url": "https://irishnews.com/news/northern-ireland/born-in-the-darkest-days-of-the-troubles-belfasts-black-santa-marks-50-years-helping-the-needy-OU244X56UVD3FC42VIJI47ETW4",
+      "why": "A one-man vigil begun at the worst of the Troubles has become one of Belfast's most dependable Christmas rituals."
+    },
+    {
+      "category": "People",
+      "country": "United Kingdom",
+      "date": "2026-12-11",
+      "headline": "Shetland councillors were handed 1,145 pages, 'five inches thick', for a single meeting",
+      "id": "shetland-1145-page-agenda",
+      "lat": 60.15,
+      "lon": -1.15,
+      "missed": "Only Shetland News has reported the 1,145-page pack; a search found no national coverage.",
+      "nation": "Scotland",
+      "obscurity": 5,
+      "place": "Lerwick, Shetland",
+      "region": "Europe",
+      "source": "Shetland News",
+      "summary": "Councillor Allison Duncan objected that the full council pack ran to 1,145 pages across 20 items, including an audit report of more than 250 pages, and should have been split over two sessions. Another member said it was almost impossible to read it all beforehand; the public part of the meeting ran for more than four hours.",
+      "url": "https://www.shetnews.co.uk/2026/12/11/common-sense-window-councillor-questions/",
+      "why": "It puts a number, and a thickness, on how much reading local democracy quietly expects of part-time councillors."
     }
   ],
   "track": {
