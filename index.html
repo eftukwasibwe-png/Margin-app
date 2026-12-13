@@ -91,6 +91,7 @@ h2,h3{font-family:Newsreader,Georgia,serif;margin:0;line-height:1.08;text-wrap:b
 .letter h3{font-size:21px;margin-bottom:10px}
 .letter .sum{font-size:17px;line-height:28px;margin:0 0 14px;background:repeating-linear-gradient(to bottom,transparent 0 27px,var(--rule) 27px 28px)}
 .why{margin:0;font:italic 500 18px/1.4 Newsreader,Georgia,serif;color:var(--ink);border-left:3px solid var(--c);padding-left:12px}
+.why.miss{border-left-color:var(--red)!important}
 .why small{display:block;font:700 12px "Public Sans",sans-serif;font-style:normal;color:var(--soft);margin-bottom:2px}
 .addr{border-top:1.5px dashed var(--line);margin-top:14px;padding-top:12px;display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:8px;align-items:center}
 .from{font-size:13px;color:var(--soft);line-height:1.3}
@@ -557,6 +558,7 @@ body{padding-bottom:calc(72px + env(safe-area-inset-bottom))}
   <h3 id="abT">About The Margin</h3>
   <p>Small news from far away. Every few hours a Claude agent searches local papers and regional outlets in many languages for quirky, genuinely interesting stories that were reported but barely travelled, and adds the best to today's edition.</p>
   <p><b>Three sections.</b> <b>Headlines</b>: the big stories everyone is covering, briefly, with the angle most outlets missed. <b>Bubbling under</b>: reliable local or specialist reports that have not reached the big international outlets yet but have a clear path to becoming much bigger. <b>The Margin</b>: small, strange and true stories from local papers.</p>
+  <p><b>What the headlines missed:</b> every story, in every section, carries a short note in red on what the big outlets skipped: an overlooked detail, a local consequence or a link to another story.</p>
   <p><b>Colours:</b> red for Headlines (breaking now), amber for Bubbling under (heating up), navy for The Margin.</p>
   <p><b>The 0–5 bar</b> on a bubbling story is our estimate of how likely it is to become big international news; <b>signal</b> shows how much is building behind it right now. When one breaks through to the big outlets it moves up to Headlines with a <b>Called it</b> badge. Follow a bubbling story and the app tells you when that happens.</p>
   <p><b>Two ways to read:</b> flick through the postcards at the top (swipe or use the arrows, tap a card to turn it over), or scroll down for each section in full.</p>
@@ -699,6 +701,7 @@ function postmark(place, country, date, cls){
 }
 
 /* ---------- postcards ---------- */
+function missedHTML(s){ return s.missed ? `<p class="why miss"><small>What the headlines missed</small>${esc(s.missed)}</p>` : ''; }
 function watchHTML(s){ return s.watchFor ? `<div class="watch">${icon.eye}<span><b>Watch for:</b> ${esc(s.watchFor)}</span></div>` : ''; }
 function momHTML(s){
   const m = (Array.isArray(s.momentum) ? s.momentum : []).filter(x => x && x.text);
@@ -718,12 +721,12 @@ function cardHTML(x, i, cls){
   } else if (kind === 'bub'){
     tag = '<span class="tag bb">Bubbling under</span>';
     extra = scoreHTML(s, true) || sigHTML(s, true);
-    back = `${s.why ? `<p class="why"><small>Why it could get big</small>${esc(s.why)}</p>` : ''}`;
+    back = `${s.why ? `<p class="why"><small>Why it could get big</small>${esc(s.why)}</p>` : ''}${missedHTML(s)}`;
   } else {
     const lead = isMarginLead(x);
     tag = `<span class="tag ${lead ? 'lead' : ''}">${lead ? 'Lead dispatch' : esc(s.category || 'Dispatch')}</span>`;
     right = `${dots(s.obscurity)} ${right}`;
-    back = `${s.why ? `<p class="why"><small>Why it's here</small>${esc(s.why)}</p>` : ''}`;
+    back = `${s.why ? `<p class="why"><small>Why it's here</small>${esc(s.why)}</p>` : ''}${missedHTML(s)}`;
   }
   const after = kind === 'bub' ? `<div style="height:12px"></div>${momHTML(s)}${watchHTML(s)}` : '';
   const acts = kind === 'bub' ? `${folBtn(s)}<button class="btn" type="button" data-share="${i}" aria-label="Share story">${icon.share}</button>` : `${saveBtn(k)}<button class="btn" type="button" data-share="${i}" aria-label="Share story">${icon.share}</button>`;
@@ -781,7 +784,7 @@ function storyHTML(x, i){
       <div class="m"><span>${lead ? '<span class="kick">Lead dispatch · </span>' : ''}${esc(s.place)}${s.country ? ' · ' + esc(s.country) : ''}${s.date ? ' · ' + esc(fmt(s.date, {day:'numeric', month:'short'})) : ''}</span>${dots(s.obscurity)}</div>
       <h3>${esc(s.headline)}</h3>
       <p class="sum">${esc(s.summary)}</p>
-      ${s.why ? `<p class="why"><small>Why it's here</small>${esc(s.why)}</p>` : ''}
+      ${s.why ? `<p class="why"><small>Why it's here</small>${esc(s.why)}</p>` : ''}${missedHTML(s)}
       <div class="acts">${fromLine(s)}<button class="btn" type="button" data-card="${i}" aria-label="View as postcard">${icon.card}<span>Postcard</span></button>${saveBtn(k)}<button class="btn" type="button" data-share="${i}" aria-label="Share story">${icon.share}</button></div>
     </div>`;
   return `<article class="story ${lead ? 'isLead' : ''}" id="st-${i}" style="--c:${c}">${lead ? `<div class="leadin">${inner}</div>` : inner}</article>`;
@@ -808,7 +811,7 @@ function bubItem(s, j){
     <h3>${esc(s.headline)}</h3>
     ${momHTML(s)}
     <p class="sum">${esc(s.summary)}</p>
-    ${s.why ? `<p class="why"><small>Why it could get big</small>${esc(s.why)}</p>` : ''}
+    ${s.why ? `<p class="why"><small>Why it could get big</small>${esc(s.why)}</p>` : ''}${missedHTML(s)}
     ${watchHTML(s)}
     <div class="acts">${fromLine(s)}${folBtn(s)}<button class="btn" type="button" data-open="bub:${j}" aria-label="View as postcard">${icon.card}</button><button class="btn" type="button" data-xshare="bub:${j}" aria-label="Share story">${icon.share}</button></div>
   </article>`;
@@ -821,7 +824,7 @@ function marginItem(s, j, lead){
       </div>${map ? `<span class="mthumb">${map}</span>` : ''}</div>
       <h3>${esc(s.headline)}</h3>
       <p class="sum">${esc(s.summary)}</p>
-      ${s.why ? `<p class="why"><small>Why it's here</small>${esc(s.why)}</p>` : ''}
+      ${s.why ? `<p class="why"><small>Why it's here</small>${esc(s.why)}</p>` : ''}${missedHTML(s)}
       <div class="acts">${fromLine(s)}<button class="btn" type="button" data-open="margin:${j}" aria-label="View as postcard">${icon.card}<span>Postcard</span></button>${saveBtn(k)}<button class="btn" type="button" data-xshare="margin:${j}" aria-label="Share story">${icon.share}</button></div>
     </div>`;
   return `<article class="story ${lead ? 'isLead' : ''}" style="--c:${c}">${lead ? `<div class="leadin">${inner}</div>` : inner}</article>`;
@@ -1177,7 +1180,7 @@ async function renderUK(){
       <h3>${esc(s.headline)}</h3>
       ${n != null ? `<div class="ukbar" role="img" aria-label="Chance it goes national: ${n} out of 5"><span class="seg" aria-hidden="true">${[1,2,3,4,5].map(j => `<i class="${j <= n ? 'on' : ''}"></i>`).join('')}</span><b>${n}/5</b><span>to go national</span></div>` : ''}
       <p class="sum">${esc(s.summary)}</p>
-      ${s.why ? `<p class="why" style="--c:var(--amber)"><small>Why it could get big</small>${esc(s.why)}</p>` : ''}
+      ${s.why ? `<p class="why" style="--c:var(--amber)"><small>Why it could get big</small>${esc(s.why)}</p>` : ''}${missedHTML(s)}
       ${s.lang ? `<div class="ukm" style="margin-bottom:8px">Translated from ${esc(s.lang)}</div>` : ''}
       ${watchHTML(s)}${ukActs(x, idx(x), 'bub')}</article>`; }).join('') || none('watchlist stories')}</div></section>`;
   else if (C.cadence === 'Daily') out += `<section class="sect"><div class="sec secB"><h2>Bubbling under</h2><span>Watchlist</span></div><p class="intro">Nothing met the bar today. Stories land here only when a reliable outlet has them and there's a clear path to the front pages.</p></section>`;
@@ -1185,7 +1188,7 @@ async function renderUK(){
     <div class="ukMar">${m.map(s => { const x = ctyItems.find(y => y.s === s); return `<article class="ukCard" style="--c:${catColour(s.category)}">
       <div><div class="ukm"><b style="color:${catColour(s.category)}">${esc(s.category || 'Dispatch')}</b> · ${ctyWhere(s)}${s.date ? ' · ' + esc(fmt(s.date, {day: 'numeric', month: 'short'})) : ''}</div>
       <h3>${esc(s.headline)}</h3></div>${ctyMini(s)}
-      <div class="body">${s.lang ? `<div class="ukm" style="margin-bottom:6px">Translated from ${esc(s.lang)}</div>` : ''}<p class="sum">${esc(s.summary)}</p>${s.why ? `<p class="why"><small>Why it's here</small>${esc(s.why)}</p>` : ''}</div>
+      <div class="body">${s.lang ? `<div class="ukm" style="margin-bottom:6px">Translated from ${esc(s.lang)}</div>` : ''}<p class="sum">${esc(s.summary)}</p>${s.why ? `<p class="why"><small>Why it's here</small>${esc(s.why)}</p>` : ''}${missedHTML(s)}</div>
       ${ukActs(x, idx(x), 'margin')}</article>`; }).join('') || none('Margin stories')}</div></section>`;
   if (e.note) out += `<p class="note">${esc(e.note)}</p>`;
   v.innerHTML = out;
