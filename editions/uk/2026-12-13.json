@@ -1,0 +1,420 @@
+{
+  "bubbling": [
+    {
+      "bigScore": 4,
+      "category": "Politics",
+      "country": "United Kingdom",
+      "date": "2026-12-09",
+      "firstFlagged": "2026-12-06",
+      "headline": "Stormont ministers refuse London's demand to raise £600m, as the NIO threatens to take revenue powers itself",
+      "id": "stormont-budget-stalemate",
+      "lat": 54.6,
+      "lon": -5.83,
+      "momentum": [
+        {
+          "date": "2026-12-04",
+          "text": "Finance minister says No 10 accepts a 'strategic intervention' is needed; talks run on"
+        },
+        {
+          "date": "2026-12-07",
+          "text": "Deputy FM says Executive is in the 'last days' of talks; UUP expects new Treasury offer"
+        },
+        {
+          "date": "2026-12-07",
+          "text": "O'Neill calls it a 'very critical week' as revised UK offer is expected imminently"
+        },
+        {
+          "date": "2026-12-08",
+          "text": "NIO's revised offer asks Stormont to raise £600m in extra revenue over 2027-29"
+        },
+        {
+          "date": "2026-12-08",
+          "text": "BBC: ministers refuse the £600m demand; NIO says it may take revenue powers itself"
+        },
+        {
+          "date": "2026-12-09",
+          "text": "Irish Times: deadlock holds; 95% contingency budget runs out in January"
+        }
+      ],
+      "nation": "Northern Ireland",
+      "obscurity": 3,
+      "place": "Stormont, Belfast",
+      "region": "Europe",
+      "signal": "high",
+      "source": "The Irish Times",
+      "summary": "London's revised offer of about £1.5bn over three years comes with conditions, including raising more than £600m over two years through options such as higher tuition fees, rates and public transport fares, and ministers have so far rejected it. Stormont is running on contingency funding capped at 95% of last year's budget, which runs out in January, while nurses take action short of a strike and some schools have told pupils to wear more clothes to save on heating. An earlier NIO paper seen by the BBC said the government may take powers to raise the money itself.",
+      "url": "https://irishtimes.com/ireland/2026/12/09/stalemate-over-stormonts-budget-continues-despite-updated-uk-government-offer",
+      "watchFor": "A second Burnham meeting, any move by the NIO to legislate for revenue-raising, or Nipsa strike dates for January.",
+      "why": "If Westminster uses its own powers to raise revenue in Northern Ireland over the heads of a sitting Executive, it would be a constitutional first that London outlets could not ignore."
+    },
+    {
+      "bigScore": 3,
+      "category": "Economy",
+      "country": "United Kingdom",
+      "date": "2026-12-08",
+      "firstFlagged": "2026-12-06",
+      "headline": "Retired teachers report missing pensions after Tata took over the two-million-member scheme",
+      "id": "teachers-pensions-tcs",
+      "lat": 51.5,
+      "lon": -0.13,
+      "momentum": [
+        {
+          "date": "2026-11-29",
+          "text": "Retired teachers say payments stopped after the 1 November handover to TCS"
+        },
+        {
+          "date": "2026-12-03",
+          "text": "Unions press the Education Secretary to intervene"
+        },
+        {
+          "date": "2026-12-04",
+          "text": "NASUWT demands urgent government action on the pension \"breakdown\""
+        },
+        {
+          "date": "2026-12-07",
+          "text": "DfE calls delays 'not acceptable' and says 99.9% of payments were made"
+        },
+        {
+          "date": "2026-12-08",
+          "text": "Five education unions write to Lucy Powell; about 560 pensions still unpaid"
+        }
+      ],
+      "nation": "UK-wide",
+      "obscurity": 3,
+      "place": "England and Wales",
+      "region": "Europe",
+      "signal": "high",
+      "source": "Tes",
+      "summary": "Tata Consultancy Services took over the Teachers' Pension Scheme from Capita on 1 November under a £233m contract meant to fix years of poor service. About 560 of 700,000 pensions are not being paid, the Department for Education calls the problems not acceptable and says it monitors TCS daily, and five unions have written to Education Secretary Lucy Powell.",
+      "url": "https://www.tes.com/magazine/news/general/unions-demand-urgent-action-teacher-pension-chaos",
+      "watchFor": "Whether Powell guarantees pensions and lump sums for teachers retiring on 1 January, and whether December payments arrive in full.",
+      "why": "If retirements at New Year go unpaid across England and Wales, a contract the Department for Education owns becomes a national political problem."
+    },
+    {
+      "bigScore": 2,
+      "category": "Society",
+      "country": "United Kingdom",
+      "date": "2026-12-08",
+      "firstFlagged": "2026-12-08",
+      "headline": "Prisons chief urges the Justice Secretary to step in at Strangeways, now Britain's most violent jail",
+      "id": "hmp-manchester-norris-letter",
+      "lat": 53.49,
+      "lon": -2.25,
+      "momentum": [
+        {
+          "date": "2026-12-08",
+          "text": "Chief inspector writes to Justice Secretary urging him to intervene"
+        }
+      ],
+      "nation": "England",
+      "obscurity": 3,
+      "place": "HMP Manchester (Strangeways)",
+      "region": "Europe",
+      "signal": "medium",
+      "source": "ITV News Granada",
+      "summary": "Chief Inspector of Prisons Charlie Taylor has written to Justice Secretary Alex Norris after a progress review found HMP Manchester running at about 65% of the officers it needs, with violence up 39% and incidents against staff up about 50% since January's inspection. Serious assault rates for staff and prisoners are the highest of any adult male prison, about 60% of prisoners have no regular purposeful activity, and inspectors found drones, drugs and rats.",
+      "url": "https://www.itv.com/news/granada/2026-12-08/justice-secretary-urged-to-intervene-at-uks-most-violent-prison",
+      "watchFor": "Whether Alex Norris responds publicly or announces new measures, and whether national outlets or MPs take up the review.",
+      "why": "A direct appeal from the chief inspector to a new Justice Secretary, more than two years after an urgent notification, puts pressure on ministers to explain why special measures have not worked."
+    },
+    {
+      "bigScore": 1,
+      "category": "Economy",
+      "country": "United Kingdom",
+      "date": "2026-12-05",
+      "firstFlagged": "2026-12-07",
+      "headline": "Islander plane maker Britten-Norman collapses again, axing 125 jobs on the Isle of Wight",
+      "id": "britten-norman-administration",
+      "lat": 50.68,
+      "lon": -1.07,
+      "momentum": [
+        {
+          "date": "2026-12-01",
+          "text": "PwC appointed; 125 of 150 jobs cut at Bembridge"
+        },
+        {
+          "date": "2026-12-02",
+          "text": "Aviation trade press and Falklands media report the collapse"
+        },
+        {
+          "date": "2026-12-05",
+          "text": "Orkney council and Loganair say inter-island Islander service unaffected for now"
+        }
+      ],
+      "nation": "England",
+      "obscurity": 4,
+      "place": "Bembridge, Isle of Wight",
+      "region": "Europe",
+      "signal": "medium",
+      "source": "AIN",
+      "summary": "PwC was appointed administrator on 1 December and laid off 125 of the 150 staff, keeping 25 for a wind-down while it looks to sell parts of the business. The firm, rescued from administration in 2024 and back building Islanders at Bembridge since 2023, blamed too few orders and rising energy and wage costs; Loganair, which flies two Islanders between the Orkney isles, says that service is unaffected.",
+      "url": "https://www.ainonline.com/aviation-news/aerospace/2026-12-01/britains-britten-norman-appoints-administrators",
+      "watchFor": "Whether PwC finds a buyer for the Islander line, and any statement from Isle of Wight MPs or ministers on aerospace jobs.",
+      "why": "If no buyer emerges, island air services from Orkney to the Falklands could lose the maker behind their aircraft, a jobs and support question that could reach ministers."
+    },
+    {
+      "bigScore": 2,
+      "category": "Economy",
+      "country": "United Kingdom",
+      "date": "2026-12-11",
+      "firstFlagged": "2026-12-13",
+      "headline": "Leeds council to ask ministers for emergency borrowing to settle about 6,000 equal pay claims",
+      "id": "leeds-equal-pay-efs",
+      "lat": 53.8,
+      "lon": -1.55,
+      "momentum": [
+        {
+          "date": "2026-12-11",
+          "text": "Council report says reserves fall short; it will seek exceptional financial support"
+        },
+        {
+          "date": "2026-12-11",
+          "text": "Trade press LGC and The MJ pick up the bid; GMB puts claims in the hundreds of millions"
+        }
+      ],
+      "nation": "England",
+      "obscurity": 3,
+      "place": "Leeds",
+      "region": "Europe",
+      "signal": "medium",
+      "source": "Yorkshire Evening Post",
+      "summary": "Leeds City Council says its reserves cannot cover the claims, linked to 'task and finish' working for bin crews, and plans to apply to the housing ministry for exceptional financial support, in effect permission to borrow. It will not put a figure on the bill, but the GMB says it could reach hundreds of millions of pounds; the council also proposes a 4.99% council tax rise to close a £23.6m gap.",
+      "url": "https://www.yorkshireeveningpost.co.uk/news/politics/council/council-seeks-emergency-funding-to-cover-thousands-of-equal-pay-claims-9499824",
+      "watchFor": "The executive board's budget meeting at Leeds Civic Hall on Wednesday, the size of the support requested, and any settlement with the GMB, Unison and Unite.",
+      "why": "If ministers must let a major city council borrow to meet claims the GMB values in the hundreds of millions, equal pay could become a national council-finance story."
+    }
+  ],
+  "date": "2026-12-13",
+  "generatedAt": "2026-12-13T14:21:19Z",
+  "headlines": [
+    {
+      "category": "Politics",
+      "country": "United Kingdom",
+      "coveredBy": [
+        "PA Media",
+        "The Times"
+      ],
+      "date": "2026-12-11",
+      "headline": "Burnham publishes 54 Manchester City contacts from his mayoral years after claiming one key meeting",
+      "id": "burnham-man-city-dossier",
+      "lat": 51.5,
+      "lon": -0.13,
+      "nation": "UK-wide",
+      "place": "Downing Street, London",
+      "region": "Europe",
+      "source": "PA Media",
+      "summary": "A dossier compiled by the Greater Manchester Combined Authority at the Prime Minister's request lists 54 events, including matches, meals and business meetings, where Burnham may have met City figures, on top of four owners' meetings already public. Kemi Badenoch said the file had sat on his desk for almost a month and asked whether anyone in government had been lobbied over the club's Premier League charges.",
+      "url": "https://www.expressandstar.com/uk-news/andy-burnham-publishes-record-of-manchester-city-meetings-9501685"
+    },
+    {
+      "category": "Technology",
+      "country": "United Kingdom",
+      "coveredBy": [
+        "ITV News",
+        "PA Media",
+        "BBC News"
+      ],
+      "date": "2026-12-11",
+      "headline": "Passport images of Harry, Meghan, Blair and Johnson leak via six countries' immigration systems",
+      "id": "passport-leak-royals-pms",
+      "lat": 51.5,
+      "lon": -0.13,
+      "missed": "The same week, a breach at payment firm Apexx exposed details of 500,000 Ryanair and 75,000 Jet2 passengers, with card data taken for 23 Jet2 customers.",
+      "nation": "UK-wide",
+      "place": "London",
+      "region": "Europe",
+      "source": "ITV News",
+      "summary": "Self-described security researcher Eaton Zveare says he spent a year accessing immigration data in Nigeria, Ethiopia, Fiji, Sri Lanka, Ghana and Zambia, and shared apparently redacted passports of public figures at a London conference. The government is investigating and says British travellers need not replace their passports, while Burnham says the leak has implications for national security.",
+      "url": "https://itv.com/news/2026-12-11/government-investigating-after-passports-of-royals-and-prime-ministers-leaked"
+    },
+    {
+      "category": "Politics",
+      "country": "United Kingdom",
+      "coveredBy": [
+        "PA Media",
+        "The Guardian",
+        "Financial Times",
+        "The Telegraph"
+      ],
+      "date": "2026-12-12",
+      "headline": "Burnham's 10-year plan promises every English community a youth club, library and green space by 2036",
+      "id": "burnham-ten-year-plan",
+      "lat": 51.5,
+      "lon": -0.13,
+      "nation": "England",
+      "place": "Westminster",
+      "region": "Europe",
+      "source": "PA Media",
+      "summary": "The most deprived areas are promised all three by 2030, with funding to be set at the 2027 Spending Review, as Burnham prepares to launch the full plan next week. He first flies to the G20 summit in Miami, where he will push for global AI safety rules before Britain takes over the G20 presidency.",
+      "url": "https://www.expressandstar.com/uk-news/deprived-towns-to-get-youth-clubs-and-libraries-under-burnhams-10-year-plan-9502592"
+    },
+    {
+      "category": "Politics",
+      "country": "United Kingdom",
+      "coveredBy": [
+        "PA Media",
+        "The Times"
+      ],
+      "date": "2026-12-11",
+      "headline": "BBC funding white paper due next week as Burnham denies ordering a rethink after leaked levy ideas",
+      "id": "bbc-funding-white-paper",
+      "lat": 51.5,
+      "lon": -0.13,
+      "nation": "UK-wide",
+      "place": "Westminster",
+      "region": "Europe",
+      "source": "PA Media",
+      "summary": "Leaked options including a 'Netflix tax' on streaming and a household levy on top of council tax drew a backlash, and Burnham called the leaks frustrating but said the government's position had not changed. Culture Secretary Lisa Nandy says the white paper on the BBC's future funding will be published next week.",
+      "url": "https://www.expressandstar.com/uk-news/burnham-denies-asking-culture-secretary-to-revisit-bbc-funding-plans-after-leaks-9500657"
+    },
+    {
+      "category": "Technology",
+      "country": "United Kingdom",
+      "coveredBy": [
+        "PA Media",
+        "ITV News"
+      ],
+      "date": "2026-12-12",
+      "headline": "Cyber attack forces Britain's fusion research agency to suspend some operations",
+      "id": "ukaea-cyber-incident",
+      "lat": 51.66,
+      "lon": -1.23,
+      "nation": "England",
+      "place": "Culham, Oxfordshire",
+      "region": "Europe",
+      "source": "PA Media",
+      "summary": "The UK Atomic Energy Authority shut some Microsoft services and warned staff they might not be able to work after an incident found earlier in the week; it now says the breach is contained and all sites are safe. The National Cyber Security Centre is investigating.",
+      "url": "https://www.expressandstar.com/uk-news/cybersecurity-incident-that-hit-uks-nuclear-agency-contained-9502474"
+    }
+  ],
+  "note": "Burnham's Man City dossier and next week's 10-year plan lead, with a passport leak close behind. Leeds' equal pay bill joins the watchlist. The Margin starts in Tyrone, with a jury summons that arrived two days late.",
+  "stories": [
+    {
+      "category": "Mishaps",
+      "country": "United Kingdom",
+      "date": "2026-12-13",
+      "headline": "A jury summons reached a Tyrone man two days after his court date, and he was fined £1,000",
+      "id": "aughnacloy-late-jury-summons",
+      "lat": 54.41,
+      "lead": true,
+      "lon": -6.97,
+      "nation": "Northern Ireland",
+      "obscurity": 4,
+      "place": "Aughnacloy, Co Tyrone",
+      "region": "Europe",
+      "source": "News Letter",
+      "summary": "Simon Givans's summons to a coroner's inquest in Omagh arrived on 12 November for a hearing on 10 November, and he was told to pay £1,000 by 2 December or face up to 28 days in prison. The coroner remitted the fine after reviewing his evidence, which included CCTV of him collecting his post; Royal Mail blamed 'resourcing challenges' at its Armagh office, and Clogher Valley residents report letters arriving as rarely as once a month.",
+      "url": "https://www.newsletter.co.uk/news/people/co-tyrone-man-describes-battle-against-the-bureaucrats-after-being-threatened-with-jail-over-late-post-9502761",
+      "why": "When post arrives late enough, a delivery problem becomes a legal one, and the burden of proof landed on the recipient."
+    },
+    {
+      "category": "Animals",
+      "country": "United Kingdom",
+      "date": "2026-12-12",
+      "headline": "Two spiders never before recorded in Wales turn up in a fen kept open by grazing ponies",
+      "id": "crymlyn-bog-spiders",
+      "lat": 51.64,
+      "lon": -3.89,
+      "nation": "Wales",
+      "obscurity": 5,
+      "place": "Crymlyn Bog, near Swansea",
+      "region": "Europe",
+      "source": "Nation.Cymru",
+      "summary": "A survey of Crymlyn Bog, Wales's largest lowland fen, found the rare and threatened Rosser's sac-spider and the fen-dwelling money spider Entelecara omissa. The only other UK site with recent records of both is Chippenham Fen in Cambridgeshire, and Natural Resources Wales says continued pony grazing is key to keeping the sac-spider there.",
+      "url": "https://nation.cymru/news/rare-wetland-spider-recorded-in-wales-for-first-time",
+      "why": "A fen on the edge of Swansea turns out to share its rarest residents with just one other site in the UK."
+    },
+    {
+      "category": "Animals",
+      "country": "United Kingdom",
+      "date": "2026-12-10",
+      "headline": "More than 400 lesser horseshoe bats are getting a new roof and a temporary hut in Eryri",
+      "id": "eryri-horseshoe-bat-roosts",
+      "lat": 52.78,
+      "lon": -4.08,
+      "nation": "Wales",
+      "obscurity": 4,
+      "place": "Ardudwy, Gwynedd",
+      "region": "Europe",
+      "source": "Nation.Cymru",
+      "summary": "A £257,000 project is restoring two old buildings in Ardudwy that serve as maternity roosts: a stone building holding more than 220 bats and the listed Old Cottage holding more than 180. A temporary hut has been built so the colony has somewhere to roost while scaffolding is up, with work due to finish by the end of March 2027.",
+      "url": "https://nation.cymru/news/historic-buildings-to-be-restored-for-hundreds-of-rare-bats",
+      "why": "It is a rare building project where the most important occupants are the ones that only come out at night."
+    },
+    {
+      "category": "Places",
+      "country": "United Kingdom",
+      "date": "2026-12-09",
+      "headline": "Engineers blew up a 300-tonne boulder perched above the A83 at the Rest and Be Thankful",
+      "id": "rest-and-be-thankful-boulder",
+      "lat": 56.23,
+      "lon": -4.86,
+      "nation": "Scotland",
+      "obscurity": 3,
+      "place": "Rest and Be Thankful, Argyll",
+      "region": "Europe",
+      "source": "The Scotsman",
+      "summary": "The 6m by 5m by 4m rock, which weighed about as much as a jet, became unstable after landslips washed away the ground beneath it, closing the A83 and the parallel Old Military Road with diversions of up to 60 miles. BEAR Scotland's controlled blast was delayed for days by poor visibility, and a planned rock shelter almost a mile long over the road is still years away.",
+      "url": "https://www.scotsman.com/news/transport/watch-as-300-tonne-boulder-blown-up-at-rest-and-be-thankful-pass-on-a83-in-argyll-9495462",
+      "why": "Scotland's most landslide-prone pass shows how one loose rock can cut off a whole peninsula."
+    },
+    {
+      "category": "History",
+      "country": "United Kingdom",
+      "date": "2026-12-13",
+      "headline": "A Burgundy village keeping pieces of a 1944 Hurricane is searching for an Aberaeron pilot's family",
+      "id": "aberaeron-airman-moloy",
+      "lat": 52.24,
+      "lon": -4.26,
+      "nation": "Wales",
+      "obscurity": 4,
+      "place": "Aberaeron, Ceredigion",
+      "region": "Europe",
+      "source": "Cambrian News",
+      "summary": "David Horace Jones, a former bank clerk from Aberaeron, was captured in North Africa, interned in Algeria and later flew for an RAF mail-carrying flight before his Hurricane hit trees near Moloy on 12 November 1944. Residents of Moloy, who hold fragments of the aircraft at the town hall and an archive, are planning a commemoration and are trying again to reach his relatives.",
+      "url": "https://www.cambrian-news.co.uk/news/french-village-seeks-relatives-of-aberaeron-airman-killed-in-second-world-war-978992",
+      "why": "Eighty years on, a French village is still keeping the memory of a Welsh airman whose own family it cannot find."
+    },
+    {
+      "category": "People",
+      "country": "United Kingdom",
+      "date": "2026-12-11",
+      "headline": "Whitby voters will get no poll cards for Thursday's town council by-election, to save £2,000",
+      "id": "whitby-no-poll-cards",
+      "lat": 54.48,
+      "lon": -0.63,
+      "nation": "England",
+      "obscurity": 4,
+      "place": "Stakesby ward, Whitby",
+      "region": "Europe",
+      "source": "Scarborough News",
+      "summary": "Whitby Town Council chose not to pay the estimated £2,000 for poll cards in the Stakesby by-election on 17 December, as they are not legally required for parish and town contests. The council budgeted £5,000 for elections this year, after a turbulent run of governance disputes and resignations.",
+      "url": "https://www.thescarboroughnews.co.uk/news/politics/why-whitby-by-election-voters-wont-get-key-election-reminder-9501561",
+      "why": "It is a small reminder that the familiar card on the doormat is optional, and that local democracy is priced line by line."
+    },
+    {
+      "category": "History",
+      "country": "United Kingdom",
+      "date": "2026-12-11",
+      "headline": "An 1882 surveyor's notebook for the Skipton–Ilkley line reads 'like the outline for a novel'",
+      "id": "charles-wilson-railway-notebooks",
+      "lat": 53.97,
+      "lon": -1.98,
+      "nation": "England",
+      "obscurity": 4,
+      "place": "Embsay, North Yorkshire",
+      "region": "Europe",
+      "source": "Yorkshire Post",
+      "summary": "Notebooks kept by Midland Railway engineer Charles Wilson in 1879 and 1882 have been donated to the Embsay & Bolton Abbey Steam Railway, along with mostly unpublished photos of the line's construction in 1885–88. One entry records a gill 90 feet deep that took two hours to cross; another describes a companion whose dialect kept the party laughing, and the railway is now tracing Wilson's family in case more notebooks survive.",
+      "url": "https://www.yorkshirepost.co.uk/heritage-and-retro/heritage/notebooks-reveal-fascinating-insight-into-life-of-yorkshire-railway-engineer-9500610",
+      "why": "Victorian railway building usually survives as engineering drawings; this is the rare version with lunch, jokes and a two-hour scramble."
+    }
+  ],
+  "track": {
+    "avgLeadDays": null,
+    "flagged": 5,
+    "mainstream": 0,
+    "promoted": [],
+    "since": "2026-12-06"
+  }
+}
