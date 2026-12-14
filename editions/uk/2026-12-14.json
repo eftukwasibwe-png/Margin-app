@@ -230,8 +230,28 @@
     }
   ],
   "date": "2026-12-14",
-  "generatedAt": "2026-12-14T02:24:54Z",
+  "generatedAt": "2026-12-14T08:14:00Z",
   "headlines": [
+    {
+      "category": "Conflict",
+      "country": "United Kingdom",
+      "coveredBy": [
+        "PA Media",
+        "ITV News"
+      ],
+      "date": "2026-12-14",
+      "headline": "Russia's FSB hacked a small UK power generator in June, Burnham reveals, as Britain sanctions Centre 16",
+      "id": "fsb-centre16-uk-generator",
+      "lat": 51.5,
+      "lon": -0.13,
+      "missed": "The UK publicly named the same unit, then dubbed Energetic Bear, in 2022 for targeting British energy companies; June's breach is the first it is known to have landed here.",
+      "nation": "UK-wide",
+      "place": "Westminster",
+      "region": "Europe",
+      "source": "PA Media",
+      "summary": "Burnham told reporters on his way to the G20 in Miami that the June attack was almost certainly the work of FSB Centre 16, the unit's first on British soil, identified with help from Polish intelligence. Downing Street says the target was a relatively small generator, the grid ran normally and energy supply was never threatened.",
+      "url": "https://uk.news.yahoo.com/uk-sanctions-russian-spies-over-070036210.html"
+    },
     {
       "category": "Politics",
       "country": "United Kingdom",
@@ -339,7 +359,7 @@
       "url": "https://www.expressandstar.com/uk-news/cybersecurity-incident-that-hit-uks-nuclear-agency-contained-9502474"
     }
   ],
-  "note": "Burnham's plan and the BBC's funding decision both land on Thursday, and the BBC still hasn't seen its white paper. In the margins: Kent's licensed tigers, a train that didn't notice a car, and a skull on the Talyllyn.",
+  "note": "Burnham revealed the FSB's first hack on British soil on his way to Miami; Thursday's ten-year plan and BBC funding decision are still to come. In the margins: a Calder Valley village where the front door is the riskiest way out.",
   "stories": [
     {
       "category": "Animals",
@@ -431,6 +451,24 @@
       "summary": "Historic Environment Scotland proposes Category B listing for five blocks around Braid Square, built in 1973-76 as a modern take on Glasgow tenements with curving brick walls and shared courtyards, after a private individual suggested them in 2022. The North Woodside baths and wash house still sits at the centre of the square, and the consultation runs until 8 March.",
       "url": "https://www.historicenvironment.scot/about-us/news/1970s-housing-blocks-in-glasgow-s-woodside-could-become-historic-protected-places/",
       "why": "Council housing of the 1970s, long treated as a mistake to be cleared, is starting to be judged as heritage in its own right."
+    },
+    {
+      "category": "Places",
+      "country": "United Kingdom",
+      "date": "2026-12-12",
+      "headline": "With 20cm of pavement between door and lorry route, some Cornholme residents no longer use their front doors",
+      "id": "cornholme-front-doors-a646",
+      "lat": 53.73,
+      "lon": -2.14,
+      "missed": "£1.2m for two crossings was meant to pay for building work from January 2026, but the designs are still unfinished and detailed plans are not due until spring 2027.",
+      "nation": "England",
+      "obscurity": 4,
+      "place": "Cornholme, Calderdale, West Yorkshire",
+      "region": "Europe",
+      "source": "The Yorkshire Post",
+      "summary": "On the A646 Burnley Road through this Calder Valley village, some front doors open onto a strip of pavement about 20cm wide beside a busy heavy-goods route, so residents wait for gaps in traffic or send delivery drivers round to another street. There is no crossing for nearly 10 miles between Todmorden and Burnley, and two of the three crashes at 'Billboard Corner' since 2021 were serious.",
+      "url": "https://www.yorkshirepost.co.uk/news/people/cornholme-the-forgotten-yorkshire-village-where-you-cant-use-your-front-door-9499559",
+      "why": "Mill-valley villages squeezed against old through-roads can leave homes with a front door nobody dares open."
     }
   ],
   "track": {
