@@ -551,7 +551,7 @@
       }
     ]
   },
-  "generatedAt": "2026-12-14T10:10:04Z",
+  "generatedAt": "2026-12-14T14:16:14Z",
   "headlines": [
     {
       "category": "Disaster",
@@ -563,16 +563,37 @@
         "BBC"
       ],
       "date": "2026-12-14",
-      "headline": "Magnitude 5.8 earthquake in China's Gansu province kills at least 61 and injures 121",
+      "headline": "Magnitude 5.8 earthquake in China's Gansu province kills at least 61 and injures 116",
       "id": "gansu-huining-earthquake",
       "lat": 35.69,
       "lon": 105.05,
-      "missed": "The US Geological Survey put the quake at magnitude 5.4, well below China's figure, yet whole village buildings collapsed into piles of stone, with snow partly covering the rubble as survivors faced freezing cold.",
+      "missed": "With overnight lows near −15°C forecast for Tuesday, Huining police have banned unauthorised drones and barred crowds from filming or livestreaming in the quake zone.",
       "place": "Huining County, Gansu",
       "region": "Asia",
       "source": "AP",
-      "summary": "The shallow quake struck Huining County at 5:13 local time on Monday at a depth of 10 km, collapsing houses and blocking rural roads with landslides; 59 people died in Gansu and two in Xiji County, Ningxia. More than 900 rescuers with 202 vehicles and 26 dogs were sent to search for dozens trapped, and Xi Jinping, in Miami for the G20, ordered an all-out rescue.",
+      "summary": "The shallow quake struck Huining County at 5:13 on Monday at a depth of 10 km, killing 59 people in Gansu and two in Ningxia's Xiji County and collapsing or damaging about 6,380 houses. More than 900 rescuers were sent and 99 trapped people had been pulled out, as Xi Jinping, in Miami for the G20, ordered an all-out rescue.",
       "url": "https://www.yahoo.com/news/world/articles/strong-earthquake-hits-chinas-gansu-013203017.html"
+    },
+    {
+      "category": "Conflict",
+      "country": "Kuwait",
+      "coveredBy": [
+        "Al Jazeera",
+        "AFP",
+        "AP",
+        "Reuters"
+      ],
+      "date": "2026-12-14",
+      "headline": "Iran claims a drone strike on a US-used Kuwaiti airbase as a projectile sets a Hormuz tanker alight",
+      "id": "hormuz-tankers-mines",
+      "lat": 29.35,
+      "lon": 47.52,
+      "missed": "About 182 ships are waiting at anchor east of the strait, where transits run near 32 a day against roughly 138 before the war, and Iran plans curbs on ships calling at Israeli ports.",
+      "place": "Ali Al Salem Air Base",
+      "region": "Middle East",
+      "source": "Al Jazeera",
+      "summary": "Iran's Revolutionary Guards say they hit a centre guiding US drones at Kuwait's Ali Al Salem airbase early on Monday, after a reported US strike on a telecoms tower on Iran's Hengam Island; Kuwait called it a dangerous escalation as its air defences intercepted drones. UKMTO said an unidentified projectile set a tanker on fire about 20 km north-east of Limah, Oman, without casualties, while Iran claims five tankers have hit mines, which US Central Command denies.",
+      "url": "https://www.aljazeera.com/news/2026/12/14/iran-claims-drone-attack-on-kuwaiti-airbase"
     },
     {
       "category": "Politics",
@@ -593,28 +614,8 @@
       "place": "Doral, Miami",
       "region": "Americas",
       "source": "Al Jazeera",
-      "summary": "The two-day summit at Trump National Doral Miami opens on 14 December with a Vietnam trade signing and talks with Turkey and Central Asian leaders; Putin is due to join by video, Zelensky was not invited and Saudi Crown Prince Mohammed bin Salman stayed away after Houthi attacks. Trump hosts Xi Jinping for dinner on Tuesday, saying he expects to extend their truce on 20% tariffs, while the White House expects no major announcements.",
+      "summary": "The two-day summit opened on 14 December at Trump National Doral Miami with Xi Jinping, Lula, Javier Milei and Claudia Sheinbaum attending, while Putin was due to speak by video and several European leaders vowed to challenge him; Zelensky was not invited and Saudi Crown Prince Mohammed bin Salman stayed away. Trump hosts Xi for dinner on Tuesday, saying he expects to extend their truce on 20% tariffs, and the White House expects no major announcements.",
       "url": "https://www.aljazeera.com/news/2026/12/13/trumps-g20-to-feature-putin-on-zoom-dinner-with-xi-amid-global-tensions"
-    },
-    {
-      "category": "Conflict",
-      "country": "Oman",
-      "coveredBy": [
-        "Al Jazeera",
-        "Reuters",
-        "BBC"
-      ],
-      "date": "2026-12-14",
-      "headline": "Iran says five tankers hit Hormuz mines as the US denies it; a projectile then sets a tanker alight",
-      "id": "hormuz-tankers-mines",
-      "lat": 26.37,
-      "lon": 56.38,
-      "missed": "About 182 ships are waiting at anchor east of the strait, where transits run near 32 a day against roughly 138 before the war, and Iran plans curbs on ships calling at Israeli ports.",
-      "place": "Strait of Hormuz, off Musandam",
-      "region": "Middle East",
-      "source": "Al Jazeera",
-      "summary": "Iran's Revolutionary Guards navy says five tankers have struck mines since Saturday night on routes Iran deems unauthorised, while US Central Command says no ship has hit a mine in the recognised lanes. Early on Monday, UKMTO reported an unknown projectile hit a tanker leaving the strait 11 nautical miles north-east of Limah, Oman, starting a fire but causing no casualties, and Brent rose about 1% to $85.68.",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/13/iran-war-live-tehran-says-air-defences-rebuilt-israel-kills-9-in-gaza"
     },
     {
       "category": "Politics",
@@ -626,35 +627,16 @@
         "Reuters"
       ],
       "date": "2026-12-14",
-      "headline": "Trump to host Israel's new prime minister Eisenkot at Mar-a-Lago as rival rallies divide Tel Aviv",
+      "headline": "Israel's new cabinet orders a state inquiry into 7 October as Trump prepares to host Eisenkot",
       "id": "israel-eisenkot-sworn-in",
-      "lat": 32.08,
-      "lon": 34.78,
-      "missed": "The new national security minister, Yair Golan, said chants of 'Death to Arabs' at the pro-Netanyahu protest were a red line.",
-      "place": "Tel Aviv",
+      "lat": 31.78,
+      "lon": 35.22,
+      "missed": "Kibbutz Nir Oz, which lost a quarter of its residents to murder or kidnapping on 7 October, called accountability essential to its recovery; the vote came 1,164 days after the attack.",
+      "place": "Jerusalem",
       "region": "Middle East",
       "source": "Al Jazeera",
-      "summary": "Gadi Eisenkot's minority government won a 58-50 Knesset vote with 11 abstentions and relies on outside support from Arab-led parties, and on Saturday hundreds of Netanyahu supporters blocked a highway while a larger crowd celebrated in Tel Aviv. Trump is expected to host Eisenkot in Florida in the week of 20 December to discuss the war with Iran and Gaza.",
+      "summary": "Gadi Eisenkot's cabinet voted unanimously on Monday for a five-member state commission covering August 2014 to January 2026, with preliminary findings due within a year and a final report within two. Netanyahu's allies attacked it, Bezalel Smotrich vowing to dismantle it if his bloc returns to power, while Trump is due to host Eisenkot at Mar-a-Lago to discuss Iran and Gaza.",
       "url": "https://www.aljazeera.com/news/2026/12/14/trump-to-host-israeli-prime-minister-gadi-eisenkot-at-mar-a-lago-next-week"
-    },
-    {
-      "category": "Conflict",
-      "country": "Ukraine",
-      "coveredBy": [
-        "Al Jazeera",
-        "Reuters"
-      ],
-      "date": "2026-12-12",
-      "headline": "Russia and Ukraine agree two US-brokered holiday truces, over New Year and Orthodox Christmas",
-      "id": "ukraine-holiday-truces",
-      "lat": 50.45,
-      "lon": 30.52,
-      "missed": "The truces were agreed on the same day Russian drones hit two buses in Zaporizhzhia, killing at least 20 people, the city Putin has vowed to take in full.",
-      "place": "Kyiv",
-      "region": "Europe",
-      "source": "Al Jazeera",
-      "summary": "After separate calls with Donald Trump, Moscow and Kyiv accepted pauses from 31 December to 2 January and from 6 to 8 January, with a third over 24-26 December still under consideration. A swap of 3,404 prisoners is tentatively set for 15-16 December, while envoys have yet to bridge the gaps on a wider deal.",
-      "url": "https://www.aljazeera.com/news/2026/12/12/russia-ukraine-agree-holiday-ceasefire-will-it-hold"
     },
     {
       "category": "Disaster",
@@ -679,24 +661,23 @@
       "url": "https://www.aljazeera.com/news/2026/12/13/serbia-mourns-as-factory-explosions-death-toll-rises-to-13"
     },
     {
-      "category": "Politics",
-      "country": "Belgium",
+      "category": "Conflict",
+      "country": "Ukraine",
       "coveredBy": [
         "Al Jazeera",
-        "AFP",
         "Reuters"
       ],
       "date": "2026-12-12",
-      "headline": "Belgium's government falls as the king accepts De Wever's resignation over a failed 2027 budget",
-      "id": "belgium-de-wever-resigns",
-      "lat": 50.85,
-      "lon": 4.35,
-      "missed": "Municipalities had already been told to prepare for a possible early election, now seen as likely in early 2027, with polls suggesting Vlaams Belang could overtake De Wever's N-VA in Flanders.",
-      "place": "Brussels",
+      "headline": "Russia and Ukraine agree two US-brokered holiday truces, over New Year and Orthodox Christmas",
+      "id": "ukraine-holiday-truces",
+      "lat": 50.45,
+      "lon": 30.52,
+      "missed": "The truces were agreed on the same day Russian drones hit two buses in Zaporizhzhia, killing at least 20 people, the city Putin has vowed to take in full.",
+      "place": "Kyiv",
       "region": "Europe",
       "source": "Al Jazeera",
-      "summary": "King Philippe accepted Bart De Wever's resignation on 12 December after his five-party coalition failed to agree a 2027 budget, with Belgium needing €10bn in savings by 2029 and a deficit above 5% of GDP. The outgoing government will handle only day-to-day business, after the king had refused De Wever's first resignation offer on 2 November.",
-      "url": "https://www.aljazeera.com/news/2026/12/12/belgian-prime-minister-to-resubmit-resignation-to-king"
+      "summary": "After separate calls with Donald Trump, Moscow and Kyiv accepted pauses from 31 December to 2 January and from 6 to 8 January, with a third over 24-26 December still under consideration. A swap of 3,404 prisoners is tentatively set for 15-16 December, while envoys have yet to bridge the gaps on a wider deal.",
+      "url": "https://www.aljazeera.com/news/2026/12/12/russia-ukraine-agree-holiday-ceasefire-will-it-hold"
     },
     {
       "category": "Conflict",
@@ -717,9 +698,29 @@
       "source": "Al Jazeera",
       "summary": "Haiti's migration agency is taking residents by boat from Carrefour's Kwawolli port to Port-au-Prince, to be moved on to school shelters in Léogâne, as a multinational force including Salvadoran troops fights gangs in the city of about 500,000. Residents say the Ti Bois gang has beaten people and kept them at home as human shields against drone attacks, and the UN counts about 2,586 people displaced since 30 November.",
       "url": "https://www.aljazeera.com/news/2026/12/13/haiti-evacuates-thousands-from-city-near-capital-as-forces-battle-gangs"
+    },
+    {
+      "category": "Politics",
+      "country": "Belgium",
+      "coveredBy": [
+        "Al Jazeera",
+        "AFP",
+        "Reuters"
+      ],
+      "date": "2026-12-12",
+      "headline": "Belgium's government falls as the king accepts De Wever's resignation over a failed 2027 budget",
+      "id": "belgium-de-wever-resigns",
+      "lat": 50.85,
+      "lon": 4.35,
+      "missed": "Municipalities had already been told to prepare for a possible early election, now seen as likely in early 2027, with polls suggesting Vlaams Belang could overtake De Wever's N-VA in Flanders.",
+      "place": "Brussels",
+      "region": "Europe",
+      "source": "Al Jazeera",
+      "summary": "King Philippe accepted Bart De Wever's resignation on 12 December after his five-party coalition failed to agree a 2027 budget, with Belgium needing €10bn in savings by 2029 and a deficit above 5% of GDP. The outgoing government will handle only day-to-day business, after the king had refused De Wever's first resignation offer on 2 November.",
+      "url": "https://www.aljazeera.com/news/2026/12/12/belgian-prime-minister-to-resubmit-resignation-to-king"
     }
   ],
-  "note": "Unlikely survivors: a gliding Asian snake loose in Yaoundé, patas monkeys back in the Serengeti, a Bressay bothy defending its bare-shelter status. On the watchlist, Australia's mouse-bait permit lapses tomorrow with no decision yet.",
+  "note": "Rubbish and unfinished business: Brazil's tiniest octopus is nesting in bottles, and a Macedonian church seems to have opened without its mosaic. On the watchlist, Australia's emergency mouse-bait permit lapses tomorrow with no extension reported.",
   "stories": [
     {
       "category": "History",
@@ -908,6 +909,40 @@
       "summary": "Former councillor and crofter Jonathan Wills was billed more than £1,750 in council tax after the assessor ruled his restored croft building at Gorie on Bressay is a dwelling. Wills says it is a bothy, reachable only by four-wheel drive and used by himself, volunteers and passing walkers; a written ruling is due within seven to 14 days.",
       "url": "https://www.shetnews.co.uk/2026/12/11/when-is-a-bothy-a-dwelling-and-a-dwelling-a-bothy/",
       "why": "It forces a tribunal to say, in law, what makes a shelter a bothy."
+    },
+    {
+      "category": "Animals",
+      "country": "Brazil",
+      "date": "2026-12-10",
+      "headline": "Brazil's smallest octopus, named after Cthulhu, now lives and lays eggs in bottles and cans in Rio's bay",
+      "id": "guanabara-pygmy-octopus-bottles",
+      "lat": -22.8,
+      "lon": -43.15,
+      "missed": "Brazil classes the species as data deficient, so there is no population estimate, and females lay only about 30 eggs at a time where other octopuses lay thousands.",
+      "obscurity": 3,
+      "place": "Guanabara Bay, Rio de Janeiro",
+      "region": "Americas",
+      "source": "O Tempo",
+      "summary": "Paroctopus cthulu, a pygmy octopus no longer than 3.5 cm that science only described in 2021, is swapping seashells for plastic bottles and aluminium cans on the floor of Guanabara Bay. Marine biologist Ricardo Gomes of the Instituto Mar Urbano has filmed it there for seven years and in 2019 recorded a female spawning inside a sunken can. He has nicknamed it 'the little octopus of the apocalypse'.",
+      "url": "https://www.otempo.com.br/brasil/2026/12/10/menor-polvo-do-brasil-e-encontrado-vivendo-e-se-reproduzindo-em-lixo-na-baia-de-guanabara",
+      "why": "A species barely known to science is already arranging its home life around human rubbish, evolution and pollution meeting in real time."
+    },
+    {
+      "category": "History",
+      "country": "North Macedonia",
+      "date": "2026-12-13",
+      "headline": "A 1,500-year-old church in a Macedonian gorge was readied for a mosaic floor that apparently never came",
+      "id": "pcinja-church-missing-mosaic",
+      "lat": 42.05,
+      "lon": 21.78,
+      "missed": "The rest of the church was floored with cheap terracotta tiles on levelled clay, so the empty mortar bed marks the one spot where its builders had planned something grander.",
+      "obscurity": 5,
+      "place": "Gradište, near Pčinja, Kumanovo region",
+      "region": "Europe",
+      "source": "Arkeonews",
+      "summary": "Excavating a 1,500-year-old church at the Gradište site in the Bislim Gorge, the National Museum of Kumanovo found a thin layer of smoothed white mortar under the central nave's rubble, the bedding normally laid for a mosaic. No mosaic was ever set into it, and why the plan was dropped is unknown.",
+      "url": "https://arkeonews.net/a-1500-year-old-church-among-rugged-cliffs-may-have-opened-for-worship-without-its-intended-mosaic/",
+      "why": "Archaeology usually recovers what was finished; this is a rare glimpse of a plan abandoned mid-job, in a church that may have opened for worship on bare mortar."
     }
   ],
   "track": {
