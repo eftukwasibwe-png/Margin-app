@@ -551,7 +551,7 @@
       }
     ]
   },
-  "generatedAt": "2026-12-14T06:41:00Z",
+  "generatedAt": "2026-12-14T10:10:04Z",
   "headlines": [
     {
       "category": "Disaster",
@@ -559,7 +559,8 @@
       "coveredBy": [
         "AP",
         "Reuters",
-        "Al Jazeera"
+        "Al Jazeera",
+        "BBC"
       ],
       "date": "2026-12-14",
       "headline": "Magnitude 5.8 earthquake in China's Gansu province kills at least 61 and injures 121",
@@ -580,7 +581,8 @@
         "Al Jazeera",
         "AFP",
         "AP",
-        "Reuters"
+        "Reuters",
+        "BBC"
       ],
       "date": "2026-12-14",
       "headline": "Trump opens the G20 at his Doral resort with Putin on video and a dinner with Xi set for the close",
@@ -591,7 +593,7 @@
       "place": "Doral, Miami",
       "region": "Americas",
       "source": "Al Jazeera",
-      "summary": "The two-day summit at Trump National Doral Miami runs on 14-15 December with Ukraine, the Iran war and trade on the agenda; Putin joins by video while Sergey Lavrov leads Russia's delegation, and Saudi Crown Prince Mohammed bin Salman stayed away after Houthi attacks. Trump will host Xi Jinping for dinner at the end of the summit, with their trade truce nearing its end and the White House expecting no announcements.",
+      "summary": "The two-day summit at Trump National Doral Miami opens on 14 December with a Vietnam trade signing and talks with Turkey and Central Asian leaders; Putin is due to join by video, Zelensky was not invited and Saudi Crown Prince Mohammed bin Salman stayed away after Houthi attacks. Trump hosts Xi Jinping for dinner on Tuesday, saying he expects to extend their truce on 20% tariffs, while the White House expects no major announcements.",
       "url": "https://www.aljazeera.com/news/2026/12/13/trumps-g20-to-feature-putin-on-zoom-dinner-with-xi-amid-global-tensions"
     },
     {
@@ -599,18 +601,19 @@
       "country": "Oman",
       "coveredBy": [
         "Al Jazeera",
-        "Reuters"
+        "Reuters",
+        "BBC"
       ],
       "date": "2026-12-14",
       "headline": "Iran says five tankers hit Hormuz mines as the US denies it; a projectile then sets a tanker alight",
       "id": "hormuz-tankers-mines",
       "lat": 26.37,
       "lon": 56.38,
-      "missed": "Inside Iran, schools and offices have been shut because of an energy shortage, a sign of the strain the war is putting on the country at home.",
+      "missed": "About 182 ships are waiting at anchor east of the strait, where transits run near 32 a day against roughly 138 before the war, and Iran plans curbs on ships calling at Israeli ports.",
       "place": "Strait of Hormuz, off Musandam",
       "region": "Middle East",
       "source": "Al Jazeera",
-      "summary": "Iran's Revolutionary Guards navy says five tankers have struck mines since Saturday night on routes Iran deems unauthorised, while US Central Command says no ship has hit a mine in the recognised lanes, which US forces cleared earlier this year. Early on Monday, the UK's maritime agency UKMTO reported an unknown projectile hit a tanker leaving the strait 11 nautical miles north-east of Limah, Oman, causing a fire but no casualties.",
+      "summary": "Iran's Revolutionary Guards navy says five tankers have struck mines since Saturday night on routes Iran deems unauthorised, while US Central Command says no ship has hit a mine in the recognised lanes. Early on Monday, UKMTO reported an unknown projectile hit a tanker leaving the strait 11 nautical miles north-east of Limah, Oman, starting a fire but causing no casualties, and Brent rose about 1% to $85.68.",
       "url": "https://www.aljazeera.com/news/liveblog/2026/12/13/iran-war-live-tehran-says-air-defences-rebuilt-israel-kills-9-in-gaza"
     },
     {
@@ -659,7 +662,9 @@
       "coveredBy": [
         "Al Jazeera",
         "AFP",
-        "Reuters"
+        "Reuters",
+        "AP",
+        "BBC"
       ],
       "date": "2026-12-14",
       "headline": "Serbia tightens security at defence sites as the toll from blasts at a Belgrade-area explosives plant hits 14",
@@ -670,7 +675,7 @@
       "place": "Baric, Obrenovac",
       "region": "Europe",
       "source": "Al Jazeera",
-      "summary": "Saturday's explosions at the Prva Iskra-Namenska Proizvodnja plant in Baric have now killed 14 people and injured 1,772, forced thousands from their homes and led to three days of national mourning. Organised crime prosecutors are investigating, sabotage has not been ruled out, and security has been stepped up at defence facilities.",
+      "summary": "Saturday's explosions at the Prva Iskra-Namenska Proizvodnja plant in Baric have now killed 14 people and injured 1,772, forced about 6,000 residents from their homes and led to three days of national mourning. Organised crime prosecutors are investigating, sabotage has not been ruled out, and acting President Aleksandar Cupic has ordered tighter security at military facilities.",
       "url": "https://www.aljazeera.com/news/2026/12/13/serbia-mourns-as-factory-explosions-death-toll-rises-to-13"
     },
     {
