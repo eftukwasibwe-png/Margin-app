@@ -1,0 +1,490 @@
+{
+  "bubbling": [
+    {
+      "bigScore": 3,
+      "category": "Health",
+      "country": "Nauru",
+      "date": "2026-12-09",
+      "firstFlagged": "2026-12-06",
+      "headline": "Nauru orders HIV tests for everyone arriving from Fiji, citing Fiji's national HIV emergency",
+      "id": "nauru-hiv-tests-fiji",
+      "lat": -0.55,
+      "lon": 166.92,
+      "missed": "Fiji recorded 2,016 new HIV diagnoses in 2025, twelve times its 2010 figure, and Nauru's rule covers every traveller from Fiji aged 13 and over, not only adults.",
+      "momentum": [
+        {
+          "date": "2026-12-05",
+          "text": "Nauru gazettes HIV-test rule for arrivals from Fiji; AFP picks it up"
+        },
+        {
+          "date": "2026-12-05",
+          "text": "WHO and UNAIDS jointly warn travel-linked HIV testing is ineffective and stigmatising"
+        },
+        {
+          "date": "2026-12-07",
+          "text": "Fiji's foreign minister raises the HIV-test rule with Nauru at talks in Suva"
+        },
+        {
+          "date": "2026-12-09",
+          "text": "Samoa's health ministry weighed airport HIV tests; Attorney General says law doesn't allow it"
+        },
+        {
+          "date": "2026-12-09",
+          "text": "Fiji Medical Association condemns the order, citing the International Health Regulations"
+        },
+        {
+          "date": "2026-12-09",
+          "text": "Fiji PM Rabuka calls Nauru's order a sovereign matter, despite doctors' calls to act"
+        }
+      ],
+      "obscurity": 3,
+      "place": "Yaren",
+      "region": "Oceania",
+      "signal": "high",
+      "source": "PINA",
+      "summary": "Nauru's public health order, in force since 1 December, requires every arrival from Fiji aged 13 and over to show a recent HIV test or be tested on arrival. Samoa's health ministry also weighed airport HIV tests, though its Attorney General found the law does not allow it, while Fiji's Prime Minister Sitiveni Rabuka calls Nauru's rule a sovereign matter even as Fiji's doctors urge him to demand its withdrawal.",
+      "url": "https://pina.com.fj/2026/12/09/fiji-medical-association-condemn-naoeros-mandatory-hiv-testing-of-fijian-travellers/",
+      "watchFor": "Whether Samoa or another Pacific state changes its law to copy Nauru, or Nauru amends its rule after Fiji's protest and the WHO-UNAIDS criticism.",
+      "why": "A second Pacific government weighing origin-based HIV screening suggests Nauru's rule could spread; if it does, Fiji's epidemic could become a regional travel and diplomatic issue and dent its role as the Pacific's hub."
+    },
+    {
+      "bigScore": 3,
+      "category": "Environment",
+      "country": "Australia",
+      "date": "2026-12-03",
+      "firstFlagged": "2026-12-05",
+      "headline": "South Australian grain growers warn of a 2027 mouse plague as their strongest bait permit nears expiry",
+      "id": "sa-mice-2027-plague-warning",
+      "lat": -33.68,
+      "lon": 136.92,
+      "missed": "The ZP50 permit only dates from May 2026, and storm damage on the Eyre Peninsula, not just the big harvest, has left extra grain on the ground for mice.",
+      "momentum": [
+        {
+          "date": "2026-12-03",
+          "text": "Growers seek extension of ZP50 bait permit expiring 15 December"
+        }
+      ],
+      "obscurity": 3,
+      "place": "Eyre Peninsula, South Australia",
+      "region": "Oceania",
+      "signal": "medium",
+      "source": "ABC News (ABC Rural)",
+      "summary": "Grain Producers Australia says mice are a concern across nearly all of South Australia's cropping belt, including the Eyre and Yorke peninsulas, and an expected record harvest is leaving extra grain on the ground for them to eat. The emergency permit for ZP50, a 50 g/kg zinc phosphide bait that CSIRO's Steve Henry says cut numbers by 80% or more in over 80% of trials, expires on 15 December; growers have applied for an extension and the regulator has not yet decided.",
+      "url": "https://www.abc.net.au/news/2026-12-03/mice-emergency-bait-permit-ending/107451050",
+      "watchFor": "The regulator's decision on extending the ZP50 bait permit before it expires on 15 December.",
+      "why": "If numbers stay high through to sowing without the stronger bait, a 2027 plague could hit one of Australia's main grain regions; the regulator's decision in the next fortnight is the thing to watch."
+    },
+    {
+      "bigScore": 2,
+      "category": "Environment",
+      "country": "Papua New Guinea",
+      "date": "2026-12-11",
+      "firstFlagged": "2026-12-14",
+      "headline": "Port Moresby's main water dam may not hit bottom until late 2027, Water PNG warns",
+      "id": "png-port-moresby-dam-water",
+      "lat": -9.44,
+      "lon": 147.18,
+      "missed": "Young wants water releases for the Rouna hydropower stations cut within weeks, which means Port Moresby may have to choose between cheaper electricity now and drinking water in 2027.",
+      "momentum": [
+        {
+          "date": "2026-06-29",
+          "text": "PNG Power starts Port Moresby load-shedding as El Niño lowers Sirinumu Dam"
+        },
+        {
+          "date": "2026-12-11",
+          "text": "Water PNG chief says Sirinumu Dam may bottom out around end of November 2027"
+        },
+        {
+          "date": "2026-12-12",
+          "text": "RNZ Pacific reports the capital's water crisis could last to the next dry season"
+        }
+      ],
+      "obscurity": 4,
+      "place": "Port Moresby",
+      "region": "Oceania",
+      "signal": "medium",
+      "source": "The National",
+      "summary": "Water PNG chief executive James Young says Sirinumu Dam, which supplies the capital's drinking water, is still falling despite recent rain, and projects its lowest point around the end of November 2027. He warns the greatest danger comes in the 2027 dry season after El Niño ends, and that extreme rationing could follow if the dam reaches critical levels.",
+      "url": "https://www.thenational.com.pg/worst-yet-to-come/",
+      "watchFor": "Whether Water PNG or the government orders cuts to hydro releases from Sirinumu Dam or announces formal rationing for Port Moresby.",
+      "why": "If the dam runs critically low, Papua New Guinea's capital could face extreme rationing, disease from poor sanitation and business closures, a slow-building emergency with clear political fallout."
+    },
+    {
+      "bigScore": 2,
+      "category": "Environment",
+      "country": "Chile",
+      "date": "2026-12-06",
+      "firstFlagged": "2026-12-07",
+      "headline": "Rare-earth exploration claims now cover 132,600 hectares of south-central Chile as firms plan a 2027 plant",
+      "id": "chile-rare-earth-claims",
+      "lat": -36.13,
+      "lon": -72.79,
+      "missed": "Penco's mayor says the 153-hectare mine would sit about 3 km from the town square, and its concentrate would go mainly to the United States, not China.",
+      "momentum": [
+        {
+          "date": "2026-12-04",
+          "text": "Mongabay: 422 active rare-earth claims cover 132,600 ha across four regions"
+        },
+        {
+          "date": "2026-12-06",
+          "text": "Ministers uphold Penco mine permit; mayor pledges support for court appeals"
+        }
+      ],
+      "obscurity": 4,
+      "place": "Cobquecura, Ñuble",
+      "region": "Americas",
+      "signal": "medium",
+      "source": "Duplos",
+      "summary": "Mongabay counts 422 active rare-earth exploration applications across Maule, Ñuble, Biobío and La Araucanía, covering about 132,600 hectares, and NeoRe has applied to exploit 600 hectares near Cobquecura. On 30 November a committee of ministers rejected appeals against Aclara's approved mine at Penco and upheld its environmental permit; Penco's mayor says the council will back groups taking the case to the environmental court in Valdivia.",
+      "url": "https://duplos.cl/actualidad/tierras-raras-penco-aclara-proyecto-minero-alcalde-rodrigo-vera/291159/2026/12/06/",
+      "watchFor": "Appeals to the environmental court in Valdivia against the Penco mine, and the decision on NeoRe's Cobquecura concessions.",
+      "why": "Chile signed a critical-minerals declaration with the US in March, so these clay deposits could become a test case for building non-Chinese rare-earth supply; with local opposition and court fights already under way, it could turn into a national political and environmental battle."
+    },
+    {
+      "bigScore": 2,
+      "category": "Economy",
+      "country": "Kyrgyzstan",
+      "date": "2026-12-10",
+      "firstFlagged": "2026-12-05",
+      "headline": "Kyrgyzstan's central bank has sold $2.7bn propping up the som this year, over three times 2025's total",
+      "id": "kyrgyz-som-interventions",
+      "lat": 42.87,
+      "lon": 74.59,
+      "missed": "All 15 of this year's interventions were dollar sales, and the 1 December one was only $4.55m short of June's record; the bank cites nothing beyond smoothing sharp swings.",
+      "momentum": [
+        {
+          "date": "2026-12-02",
+          "text": "National Bank sells $218m, one of its largest interventions of the year"
+        },
+        {
+          "date": "2026-12-03",
+          "text": "Data show reserves fell about $200m in October; 2026 sales near $2.5bn"
+        },
+        {
+          "date": "2026-12-10",
+          "text": "Som holds at 87.45 per dollar; 2026 sales total about $2.72bn, with no purchases"
+        }
+      ],
+      "obscurity": 4,
+      "place": "Bishkek",
+      "region": "Asia",
+      "signal": "medium",
+      "source": "24.kg",
+      "summary": "Kyrgyzstan's National Bank has sold about $2.72bn in 15 interventions this year, with no dollar purchases, against $853m sold in all of 2025. The latest, $218m on 1 December, was one of the year's largest, and the official rate has since held at 87.45 som to the dollar.",
+      "url": "https://24.kg/article/rubl-i-evro-podrosli-tenge-zametno-podeshevel-kurs-valyut-na-10-dekabrya",
+      "watchFor": "Further large National Bank dollar sales in December, or a sharp fall in the som.",
+      "why": "Selling on this scale steadily drains reserves; if the pressure behind it persists, it could end in a sharper adjustment of the som, which would ripple through a small, import-dependent economy."
+    }
+  ],
+  "date": "2026-12-14",
+  "generatedAt": "2026-12-14T02:15:21Z",
+  "headlines": [
+    {
+      "category": "Politics",
+      "country": "United States",
+      "coveredBy": [
+        "Al Jazeera",
+        "AFP",
+        "AP",
+        "Reuters"
+      ],
+      "date": "2026-12-14",
+      "headline": "Trump opens the G20 at his Doral resort as Xi arrives in Miami and Putin joins by video",
+      "id": "g20-doral-putin-video",
+      "lat": 25.81,
+      "lon": -80.34,
+      "missed": "Saudi Crown Prince Mohammed bin Salman cancelled his Miami trip amid Houthi attacks, on a weekend when a Houthi drone aimed at Riyadh was shot down.",
+      "place": "Doral, Miami",
+      "region": "Americas",
+      "source": "Al Jazeera",
+      "summary": "The two-day summit at Trump National Doral Miami runs on 14-15 December with Ukraine, trade and energy on the agenda; Putin will join by video while Sergey Lavrov leads Russia's delegation, and Ukraine was not invited. Xi Jinping landed in Miami on 13 December ahead of a dinner with Trump, who would not say whether China had agreed to extend their trade truce.",
+      "url": "https://www.aljazeera.com/news/2026/12/13/trumps-g20-to-feature-putin-on-zoom-dinner-with-xi-amid-global-tensions"
+    },
+    {
+      "category": "Conflict",
+      "country": "Oman",
+      "coveredBy": [
+        "Al Jazeera",
+        "Reuters"
+      ],
+      "date": "2026-12-14",
+      "headline": "Iran's Guards say five tankers have hit mines in the Strait of Hormuz; US Central Command calls it false",
+      "id": "hormuz-tankers-mines",
+      "lat": 26.37,
+      "lon": 56.38,
+      "missed": "Inside Iran, schools and offices have been shut because of an energy shortage, a sign of the strain the war is putting on the country at home.",
+      "place": "Strait of Hormuz, off Musandam",
+      "region": "Middle East",
+      "source": "Al Jazeera",
+      "summary": "Iran's Revolutionary Guards navy says five tankers have struck mines since Saturday night, including two north of Ghannam Island off Oman's Musandam Peninsula, on routes Iran deems unauthorised. US Central Command says no ship has hit a mine in the recognised traffic lanes, which it says US forces cleared earlier this year and remain clear.",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/13/iran-war-live-tehran-says-air-defences-rebuilt-israel-kills-9-in-gaza"
+    },
+    {
+      "category": "Conflict",
+      "country": "Ukraine",
+      "coveredBy": [
+        "Al Jazeera",
+        "Reuters"
+      ],
+      "date": "2026-12-12",
+      "headline": "Russia and Ukraine agree two US-brokered holiday truces, over New Year and Orthodox Christmas",
+      "id": "ukraine-holiday-truces",
+      "lat": 50.45,
+      "lon": 30.52,
+      "missed": "The truces were agreed on the same day Russian drones hit two buses in Zaporizhzhia, killing at least 20 people, the city Putin has vowed to take in full.",
+      "place": "Kyiv",
+      "region": "Europe",
+      "source": "Al Jazeera",
+      "summary": "After separate calls with Donald Trump, Moscow and Kyiv accepted pauses from 31 December to 2 January and from 6 to 8 January, with a third over 24-26 December still under consideration. A swap of 3,404 prisoners is tentatively set for 15-16 December, while envoys have yet to bridge the gaps on a wider deal.",
+      "url": "https://www.aljazeera.com/news/2026/12/12/russia-ukraine-agree-holiday-ceasefire-will-it-hold"
+    },
+    {
+      "category": "Disaster",
+      "country": "Serbia",
+      "coveredBy": [
+        "Al Jazeera",
+        "AFP",
+        "Reuters"
+      ],
+      "date": "2026-12-13",
+      "headline": "Death toll from blasts at a Serbian explosives plant near Belgrade rises to 13, with 1,772 injured",
+      "id": "serbia-baric-explosives-blast",
+      "lat": 44.65,
+      "lon": 20.26,
+      "missed": "Tap water in the affected area was declared unsafe and 12 tankers sent in, and 14 Chinese nationals were among the injured.",
+      "place": "Baric, Obrenovac",
+      "region": "Europe",
+      "source": "Al Jazeera",
+      "summary": "Rescuers recovered two more bodies on Sunday at the Prva Iskra-Namenska Proizvodnja plant in Baric, where Saturday's explosions forced thousands from their homes, and the government declared three days of national mourning. Organised crime prosecutors are investigating, and the defence minister says sabotage has not been ruled out.",
+      "url": "https://www.aljazeera.com/news/2026/12/13/serbia-mourns-as-factory-explosions-death-toll-rises-to-13"
+    },
+    {
+      "category": "Society",
+      "country": "United States",
+      "coveredBy": [
+        "Al Jazeera",
+        "AP",
+        "NYT"
+      ],
+      "date": "2026-12-12",
+      "headline": "Gunman wearing swastika-marked armour kills a worshipper at a Milwaukee mosque during Friday prayers",
+      "id": "milwaukee-mosque-shooting",
+      "lat": 43.09,
+      "lon": -87.95,
+      "missed": "Mosques were already on alert: CAIR ran emergency security training for mosques and Islamic schools the night before, after bomb threats against them in several states that week.",
+      "place": "Milwaukee, Wisconsin",
+      "region": "Americas",
+      "source": "Al Jazeera",
+      "summary": "A 19-year-old named as Kaiden Fitterer opened fire outside the Islamic Dawah Center on 11 December, killing David Alston and wounding another man before he was shot by an armed person and died in hospital. Police call it a targeted attack on Muslims, and a document obtained by AP describes months of planning, white nationalist grievances and a plan to livestream it.",
+      "url": "https://www.aljazeera.com/news/2026/12/12/milwaukee-mosque-shooting-what-to-know-about-gunman"
+    },
+    {
+      "category": "Politics",
+      "country": "Israel",
+      "coveredBy": [
+        "Al Jazeera",
+        "AFP",
+        "AP",
+        "Reuters"
+      ],
+      "date": "2026-12-14",
+      "headline": "Trump to host Israel's new prime minister Eisenkot at Mar-a-Lago as rival rallies divide Tel Aviv",
+      "id": "israel-eisenkot-sworn-in",
+      "lat": 32.08,
+      "lon": 34.78,
+      "missed": "The new national security minister, Yair Golan, said chants of 'Death to Arabs' at the pro-Netanyahu protest were a red line.",
+      "place": "Tel Aviv",
+      "region": "Middle East",
+      "source": "Al Jazeera",
+      "summary": "Gadi Eisenkot's minority government won a 58-50 Knesset vote with 11 abstentions and relies on outside support from Arab-led parties, and on Saturday hundreds of Netanyahu supporters blocked a highway while a larger crowd celebrated in Tel Aviv. Trump is expected to host Eisenkot in Florida in the week of 20 December to discuss the war with Iran and Gaza.",
+      "url": "https://www.aljazeera.com/news/2026/12/14/trump-to-host-israeli-prime-minister-gadi-eisenkot-at-mar-a-lago-next-week"
+    },
+    {
+      "category": "Politics",
+      "country": "Belgium",
+      "coveredBy": [
+        "Al Jazeera",
+        "AFP",
+        "Reuters"
+      ],
+      "date": "2026-12-12",
+      "headline": "Belgium's government falls as the king accepts De Wever's resignation over a failed 2027 budget",
+      "id": "belgium-de-wever-resigns",
+      "lat": 50.85,
+      "lon": 4.35,
+      "missed": "Municipalities had already been told to prepare for a possible early election, now seen as likely in early 2027, with polls suggesting Vlaams Belang could overtake De Wever's N-VA in Flanders.",
+      "place": "Brussels",
+      "region": "Europe",
+      "source": "Al Jazeera",
+      "summary": "King Philippe accepted Bart De Wever's resignation on 12 December after his five-party coalition failed to agree a 2027 budget, with Belgium needing €10bn in savings by 2029 and a deficit above 5% of GDP. The outgoing government will handle only day-to-day business, after the king had refused De Wever's first resignation offer on 2 November.",
+      "url": "https://www.aljazeera.com/news/2026/12/12/belgian-prime-minister-to-resubmit-resignation-to-king"
+    },
+    {
+      "category": "Conflict",
+      "country": "Haiti",
+      "coveredBy": [
+        "Al Jazeera",
+        "AP",
+        "Reuters"
+      ],
+      "date": "2026-12-12",
+      "headline": "Haiti ferries thousands out of Carrefour as Salvadoran troops and police battle the Ti Bois gang",
+      "id": "haiti-carrefour-evacuation",
+      "lat": 18.54,
+      "lon": -72.4,
+      "missed": "Banks in Carrefour have closed, leaving residents without cash, and the UN's OCHA says no aid partner is working there on water, sanitation, food or cash assistance.",
+      "place": "Carrefour, near Port-au-Prince",
+      "region": "Americas",
+      "source": "Al Jazeera",
+      "summary": "Haiti's migration agency is taking residents by boat from Carrefour's Kwawolli port to Port-au-Prince, to be moved on to school shelters in Léogâne, as a multinational force including Salvadoran troops fights gangs in the city of about 500,000. Residents say the Ti Bois gang has beaten people and kept them at home as human shields against drone attacks, and the UN counts about 2,586 people displaced since 30 November.",
+      "url": "https://www.aljazeera.com/news/2026/12/13/haiti-evacuates-thousands-from-city-near-capital-as-forces-battle-gangs"
+    }
+  ],
+  "note": "Old dates, small scraps: a bishop's claim that Jesus lived 49 years, a Tigris-clay tax note in Jerusalem, an elephant butchered 2.6 million years ago. Port Moresby's shrinking dam joins the watchlist; Australia's mouse-bait permit expires tomorrow.",
+  "stories": [
+    {
+      "category": "History",
+      "country": "Slovenia",
+      "date": "2026-12-12",
+      "headline": "An early Christian fragment says Jesus lived to 49, died under Nero, and was born on 25 December",
+      "id": "victorinus-jesus-49-nero",
+      "lat": 46.42,
+      "lead": true,
+      "lon": 15.87,
+      "missed": "The same fragment gives 25 December as Jesus's birthday, earlier than the 274 CE festival usually linked to Emperor Aurelian, which makes it a footnote to every Christmas-origin story.",
+      "obscurity": 3,
+      "place": "Ptuj",
+      "region": "Europe",
+      "source": "Arkeonews",
+      "summary": "A chronology attributed to Victorinus, Bishop of Pettau (today's Ptuj in Slovenia), dates Jesus's birth to 25 December 9 CE, his baptism to 46 CE and his death to 23 March 58 CE, under Nero. A new study in Vigiliae Christianae examines the text, which survives in a 9th-century manuscript in Milan and a 15th-century copy in Padua; Victorinus says he took the dates from parchments of Alexander, Bishop of Jerusalem.",
+      "url": "https://arkeonews.net/an-early-christian-text-claims-jesus-lived-for-49-years-and-died-under-nero/",
+      "why": "The 49 years look like theology, seven stages of seven years, rather than memory, and the study's author does not treat the dates as historically reliable."
+    },
+    {
+      "category": "Science",
+      "country": "Ethiopia",
+      "date": "2026-12-10",
+      "headline": "Early humans made stone tools beside a 10-tonne elephant 2.6 million years ago, then butchered it",
+      "id": "afar-elephant-butchery-26m",
+      "lat": 11.33,
+      "lon": 40.75,
+      "missed": "The carcass was contested: hyena droppings, carnivore tooth marks and signs of crocodiles at the site suggest early humans were competing with big predators for the meat.",
+      "obscurity": 3,
+      "place": "Ledi-Geraru, Afar",
+      "region": "Africa",
+      "source": "HeritageDaily",
+      "summary": "At Ali Toyta 2 in Ethiopia's Afar region, the Ledi-Geraru Research Project found much of one adult elephant among 513 flaked stone artefacts, two hammerstones and 788 bone and tooth fragments in a 65 m² patch. Four parallel cut marks on a rib, and 17 sets of flakes that fit back together, show the tools were made on the spot, according to a study in Nature.",
+      "url": "https://www.heritagedaily.com/2026/12/2-6-million-year-old-site-reveals-earliest-known-elephant-butchery/160319",
+      "why": "It is the earliest known link between Oldowan toolmaking and butchering an animal this big, pushing back evidence that our ancestors went after giant prey."
+    },
+    {
+      "category": "Animals",
+      "country": "Australia",
+      "date": "2026-12-13",
+      "headline": "Hundreds of cameras found no potoroos in the burnt Grampians, but rock-wallabies fed by drone are breeding",
+      "id": "grampians-potoroo-lost-wallabies-saved",
+      "lat": -37.14,
+      "lon": 142.52,
+      "missed": "The trapping numbers tell the wider story: Dr John White's team caught 13 native animals this year against 1,500 in 2012, and Parks Victoria may bring in potoroos from French Island.",
+      "obscurity": 4,
+      "place": "Grampians-Gariwerd National Park, Victoria",
+      "region": "Oceania",
+      "source": "ABC News",
+      "summary": "Parks Victoria says the southern long-nosed potoroo has probably been lost from Grampians-Gariwerd National Park after the 2024-25 fires burned about 135,000 hectares, nearly 80% of the park. Southern brush-tailed rock-wallabies, which had food dropped to their escarpment refuge by helicopter and drone, now number an estimated 12 to 21, up from about eight before the fires, and are breeding again.",
+      "url": "https://www.abc.net.au/news/2026-12-13/gariwerd-potoroos-extinct-after-fires-but-rock-wallabies-saved/107333634",
+      "why": "The surviving wallabies descend from a recovery population built after the species was wiped out locally in the 1990s, so one rescue has now saved them twice."
+    },
+    {
+      "category": "Mishaps",
+      "country": "Russia",
+      "date": "2026-12-11",
+      "headline": "Four Russian ships are stuck in East Siberian Sea ice at 73.5°N after their escort icebreaker left",
+      "id": "nsr-ships-stuck-east-siberian-sea",
+      "lat": 73.5,
+      "lon": 160,
+      "missed": "It follows a record August-to-November shipping season on the route; the eastern Northern Sea Route is now almost empty apart from this convoy and one LNG carrier.",
+      "obscurity": 4,
+      "place": "East Siberian Sea",
+      "region": "Asia",
+      "source": "The Barents Observer",
+      "summary": "Mys Dezhnev, Georgy Sedov, Arctica-2 and Taymyr left the Arctic port of Pevek for Arkhangelsk in late November but are held in compact first-year ice with ridges, several hundred kilometres from any rescue facility. Rosatomflot says the crews are fine, and the icebreaker Sibir left Pevek on 10 December to lead the convoy west.",
+      "url": "https://www.thebarentsobserver.com/news/stuck-in-russias-remotest-arctic-waters/463674",
+      "why": "It shows how fast the Northern Sea Route's window shuts: one ship was due in Arkhangelsk on 4 December, and the others are not expected until late in the month."
+    },
+    {
+      "category": "History",
+      "country": "Israel",
+      "date": "2026-12-12",
+      "headline": "A 2.5 cm scrap of Assyrian clay found in Jerusalem mentions a payment deadline and a 'chariot officer'",
+      "id": "jerusalem-assyrian-chariot-officer",
+      "lat": 31.78,
+      "lon": 35.24,
+      "missed": "Clay analysis matches the Tigris Basin rather than local Judahite clays, suggesting the tablet was made in Mesopotamia and carried to Jerusalem, not written there.",
+      "obscurity": 3,
+      "place": "Ophel, Jerusalem",
+      "region": "Middle East",
+      "source": "HeritageDaily",
+      "summary": "Moriah Cohen spotted the cuneiform fragment while sifting soil from Israel Antiquities Authority digs on the western edge of the Ophel. Dated to the 8th-7th centuries BC, it seems to come from an official Assyrian document tied to a royal seal, setting a deadline linked to the first day of the month of Av; the IAA calls it the first Assyrian inscription of its kind from First Temple-period Jerusalem.",
+      "url": "https://www.heritagedaily.com/2026/12/rare-neo-assyrian-cuneiform-inscription-found-in-jerusalem/160351",
+      "why": "Researchers suggest it may concern overdue tribute from Judah to Assyria, the tension behind the biblical Hezekiah story, though the text names no king."
+    },
+    {
+      "category": "History",
+      "country": "Peru",
+      "date": "2026-12-12",
+      "headline": "Peru cut a 2,000-year-old carving of a trophy head and serpent out of a ravine and moved it to a museum",
+      "id": "ica-cansas-petroglyph-moved",
+      "lat": -14.03,
+      "lon": -75.7,
+      "missed": "Flood defences, not a research dig, found it: the carving surfaced during archaeological monitoring of a state infrastructure project, and may date from the shift between the Paracas and Nasca cultures.",
+      "obscurity": 4,
+      "place": "La Tinguiña, Ica",
+      "region": "Americas",
+      "source": "HeritageDaily",
+      "summary": "Archaeologists monitoring a project to reduce mudslide risk in the Cansas ravine at La Tinguiña, Ica, spotted the carving in March 2025. Because the rock sat where the ravine's natural dynamics threatened it, specialists cut around the main figure under Ministry of Culture supervision; the 5.5-metre stone, dated to about 200 BC-AD 200, was handed to Ica's regional museum on 12 December.",
+      "url": "https://www.heritagedaily.com/2026/12/2000-year-old-petroglyph-depicting-human-figure-trophy-head-and-serpent-found-in-peru/160348",
+      "why": "Saving rock art sometimes means taking it away from the landscape it was carved for, here a desert ravine linked to water and fertility rites."
+    },
+    {
+      "category": "People",
+      "country": "Taiwan",
+      "date": "2026-12-13",
+      "headline": "A Taoyuan pawnbroker has held a taekwondo champion's Asian Games gold for a decade. Now he wants to return it",
+      "id": "taoyuan-pawned-asian-games-gold",
+      "lat": 24.99,
+      "lon": 121.3,
+      "missed": "The grandmother Zhuo wants to hand it to reportedly died two years ago, and Wei is appealing a two-year fraud sentence, with a ruling expected later this month.",
+      "obscurity": 4,
+      "place": "Taoyuan",
+      "region": "Asia",
+      "source": "Taipei Times",
+      "summary": "Wei Chen-yang won taekwondo gold at the 2010 Guangzhou Asian Games aged 18, then pawned the medal at a Taoyuan shop about ten years ago for a loan he never fully repaid. Pawnbroker Zhuo Zong-han says he will give it back after reading that Wei's grandmother in Caotun, Nantou, was saddened it was missing from the family collection.",
+      "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/13/2003869382",
+      "why": "A sporting triumph ended up as loan collateral, and it is the pawnbroker, not the athlete, who is trying to bring it home."
+    },
+    {
+      "category": "Mishaps",
+      "country": "Netherlands",
+      "date": "2026-12-12",
+      "headline": "A Brabant sign explaining who goes first uses a map, two routes and four road signs. Locals still can't tell",
+      "id": "gemert-right-of-way-sign",
+      "lat": 51.56,
+      "lon": 5.69,
+      "missed": "The catch is the third arm, the Doonheide: it is built like a driveway, so its drivers must give way to everyone, even traffic from the minor Scheiweg.",
+      "obscurity": 5,
+      "place": "Gemert-Bakel",
+      "region": "Europe",
+      "source": "Omroep Brabant",
+      "summary": "At the junction of the Scheiweg and Lodderdijk in Gemert-Bakel, a sign shows a bird's-eye map with red and green lines tracing two cars, plus a stop sign, two priority-road signs and a give-way sign, under the words 'afwikkeling voorrang'. A photo has circulated on LinkedIn, and residents told Omroep Brabant they had no idea what to make of it.",
+      "url": "https://www.omroepbrabant.nl/nieuws/6038583",
+      "why": "When a junction needs an instruction manual, the problem is usually the junction, not the drivers."
+    }
+  ],
+  "track": {
+    "avgLeadDays": null,
+    "flagged": 8,
+    "mainstream": 0,
+    "promoted": [],
+    "since": "2026-12-06"
+  }
+}
