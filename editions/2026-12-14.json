@@ -203,10 +203,10 @@
     "anchorsAt": "2026-12-08T00:02:41.034Z",
     "basedOn": {
       "ug": "2026-12-14T05:34:49Z",
-      "uk": "2026-12-14T14:20:00Z",
-      "world": "2026-12-14T14:16:14Z"
+      "uk": "2026-12-14T20:20:00Z",
+      "world": "2026-12-14T18:41:28Z"
     },
-    "generatedAt": "2026-12-14T14:37:37Z",
+    "generatedAt": "2026-12-14T20:27:23Z",
     "quiet": [
       "commute"
     ],
@@ -214,7 +214,7 @@
     "week": {
       "byAnchor": {
         "my-weekly-shop": {
-          "cost": 3,
+          "cost": 4,
           "favour": 3,
           "watch": 4
         },
@@ -281,6 +281,48 @@
         "short": "Hormuz mines",
         "source": "Al Jazeera",
         "url": "https://www.aljazeera.com/news/2026/12/14/iran-claims-drone-attack-on-kuwaiti-airbase"
+      },
+      {
+        "anchor": "my-weekly-shop",
+        "category": "Economy",
+        "ed": "uk",
+        "headline": "Shetland fishermen press the fisheries minister for fuel aid as subsidised EU boats fish the same waters",
+        "id": "fishing-fleet-fuel-aid",
+        "impact": {
+          "dir": "cost",
+          "horizon": "months",
+          "size": "small",
+          "sure": 2,
+          "tag": "Fish",
+          "text": "Cod and haddock may stay pricier in UK shops for a few months",
+          "when": "next few months"
+        },
+        "place": "Lerwick, Shetland",
+        "route": [
+          {
+            "node": "The story: Shetland boats seek fuel aid",
+            "source": "The Shetland Times",
+            "str": "s",
+            "type": "SUPPLY",
+            "url": "https://www.shetlandtimes.co.uk/news/foreign-rivals-gain-upper-hand-on-fuel-aid-as-shetland-fishe-452303/",
+            "verb": "shows soaring costs for",
+            "why": "Shetland fishermen say fuel prices have more than doubled since January, up to 40% of a trip's cost for some boats."
+          },
+          {
+            "node": "UK fishing boats' fuel bills",
+            "source": "Caithness Business",
+            "str": "s",
+            "type": "MONEY",
+            "url": "https://caithness-business.co.uk/article/31244",
+            "verb": "can raise fish prices in",
+            "weak": true,
+            "why": "Dearer fuel means fewer trips and smaller landings, and shops often pass the cost on; cod and haddock have got dearer."
+          }
+        ],
+        "sec": "bub",
+        "short": "Fishing fuel",
+        "source": "The Shetland Times",
+        "url": "https://www.shetlandtimes.co.uk/news/foreign-rivals-gain-upper-hand-on-fuel-aid-as-shetland-fishe-452303/"
       },
       {
         "anchor": "ug-bonds",
@@ -551,7 +593,7 @@
       }
     ]
   },
-  "generatedAt": "2026-12-14T18:10:21Z",
+  "generatedAt": "2026-12-14T18:41:28Z",
   "headlines": [
     {
       "category": "Disaster",
@@ -720,7 +762,7 @@
       "url": "https://www.aljazeera.com/news/2026/12/12/belgian-prime-minister-to-resubmit-resignation-to-king"
     }
   ],
-  "note": "Rubbish and unfinished business: Brazil's tiniest octopus is nesting in bottles, and a Macedonian church seems to have opened without its mosaic. On the watchlist, Australia's emergency mouse-bait permit lapses tomorrow with no extension reported.",
+  "note": "Survivors and stowaways: a 52-year-old pudding finally eaten, a southern puffball that may have outlasted the ice age in Nova Scotia, and Japan's phantom fish found in four more rivers. Australia's emergency mouse-bait permit lapses tomorrow, still with no extension announced.",
   "stories": [
     {
       "category": "History",
@@ -943,6 +985,57 @@
       "summary": "Excavating a 1,500-year-old church at the Gradište site in the Bislim Gorge, the National Museum of Kumanovo found a thin layer of smoothed white mortar under the central nave's rubble, the bedding normally laid for a mosaic. No mosaic was ever set into it, and why the plan was dropped is unknown.",
       "url": "https://arkeonews.net/a-1500-year-old-church-among-rugged-cliffs-may-have-opened-for-worship-without-its-intended-mosaic/",
       "why": "Archaeology usually recovers what was finished; this is a rare glimpse of a plan abandoned mid-job, in a church that may have opened for worship on bare mortar."
+    },
+    {
+      "category": "People",
+      "country": "United Kingdom",
+      "date": "2026-12-11",
+      "headline": "Five generations ate a Christmas pudding made by their gran in 1974, and a blind tasting judged it 'tangy'",
+      "id": "worcestershire-52-year-old-pudding",
+      "lat": 52.31,
+      "lon": -2.08,
+      "missed": "The pudding had already been inherited twice: kept for Daphne's son-in-law James Wallington, it was left in his will to his son Graham when James died in 2023.",
+      "obscurity": 3,
+      "place": "Stoke Prior, Worcestershire",
+      "region": "Europe",
+      "source": "Express & Star",
+      "summary": "Daphne Townsend made several Christmas puddings each year at her Wiltshire home, and the last of her 1974 batch was finally eaten 52 years later at her granddaughter Tina Dutson's home in Stoke Prior. Her grandson Graham revived the dried-out pudding with Guinness and brandy, relatives travelled from North Wales, Somerset, Gloucestershire and Oxfordshire, and in a blind tasting it lost to a pudding Graham made five years ago.",
+      "url": "https://www.expressandstar.com/news/west-midlands-family-enjoy-last-christmas-pudding-made-by-gran-9500068",
+      "why": "Sugar, fruit and alcohol make a Christmas pudding one of the few foods that can plausibly outlive its maker by half a century, turning a recipe into an heirloom."
+    },
+    {
+      "category": "Science",
+      "country": "Canada",
+      "date": "2026-12-13",
+      "headline": "A red-lipped puffball known from the southeastern US has turned up in a Nova Scotia park, possibly a first for Canada",
+      "id": "kejimkujik-hot-lips-mushroom",
+      "lat": 44.38,
+      "lon": -65.22,
+      "missed": "The identification is not yet final: the report says DNA analysis is still needed to confirm the species, even though the colonies look large and long established.",
+      "obscurity": 3,
+      "place": "Kejimkujik National Park, Nova Scotia",
+      "region": "Americas",
+      "source": "CBC News (via Yahoo News Canada)",
+      "summary": "Visitors first spotted the odd fungus in 2022 on the beach of Kejimkujik Lake, and local mycologist Keith Egger identified it from photos as Calostoma cinnabarinum, the 'hot lips' or 'stalked puffball in aspic', never before recorded in Canada. Parks Canada staff have confirmed it at the two first sites and this year found a third with large, well-established populations.",
+      "url": "https://ca.news.yahoo.com/bizarre-hot-lips-mushroom-found-100000951.html",
+      "why": "Its usual range is the southeastern United States with no known records in between, so it may be an ice-age relic that crossed when sea levels were lower rather than a newcomer."
+    },
+    {
+      "category": "Animals",
+      "country": "Japan",
+      "date": "2026-12-11",
+      "headline": "Water samples from 29 rivers track Japan's 'phantom fish' found only in the Ariake Sea into four new rivers",
+      "id": "ariake-etsu-edna-rivers",
+      "lat": 33.1,
+      "lon": 130.3,
+      "missed": "In the sea the fish was detected only in the inner bay off Fukuoka and Saga, in 25 of 360 samples, and never off Kumamoto near the bay's mouth.",
+      "obscurity": 5,
+      "place": "Ariake Sea, Saga and Fukuoka",
+      "region": "Asia",
+      "source": "University of Tokyo Graduate School of Agricultural and Life Sciences",
+      "summary": "The etsu, an endangered anchovy relative that in Japan lives only in the Ariake Sea, climbs rivers in early summer to spawn, but catches have fallen sharply. University of Tokyo-led researchers took 510 water samples over a year from 29 rivers and 45 sea sites, found its DNA in six rivers in both summers, four of them not previously known, and caught a juvenile in the Hatta-e River.",
+      "url": "https://www.a.u-tokyo.ac.jp/topics/topics_20261211-1.html",
+      "why": "Its DNA turned up all year in the Motoaki River behind the Isahaya Bay dyke, hinting at a fish population living in fresh water walled off from the sea."
     }
   ],
   "track": {
