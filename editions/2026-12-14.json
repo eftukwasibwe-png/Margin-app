@@ -593,7 +593,7 @@
       }
     ]
   },
-  "generatedAt": "2026-12-14T18:41:28Z",
+  "generatedAt": "2026-12-14T22:15:30Z",
   "headlines": [
     {
       "category": "Disaster",
@@ -634,7 +634,7 @@
       "place": "Ali Al Salem Air Base",
       "region": "Middle East",
       "source": "Al Jazeera",
-      "summary": "Iran's Revolutionary Guards say they hit a centre guiding US drones at Kuwait's Ali Al Salem airbase early on Monday, after a reported US strike on a telecoms tower on Iran's Hengam Island; Kuwait called it a dangerous escalation as its air defences intercepted drones. UKMTO said an unidentified projectile set a tanker on fire about 20 km north-east of Limah, Oman, without casualties, while Iran claims five tankers have hit mines, which US Central Command denies.",
+      "summary": "Iran's Revolutionary Guards say they hit a centre guiding US drones at Kuwait's Ali Al Salem airbase early on Monday, which Kuwait and the Gulf Cooperation Council condemned as a dangerous escalation. A projectile set an outbound tanker alight off Limah, Oman, Iran's Fars agency reported a sixth tanker hit by a mine by Monday evening, and Trump said the US may 'go offensive and just finish it all off'.",
       "url": "https://www.aljazeera.com/news/2026/12/14/iran-claims-drone-attack-on-kuwaiti-airbase"
     },
     {
@@ -648,7 +648,7 @@
         "BBC"
       ],
       "date": "2026-12-14",
-      "headline": "Trump opens the G20 at his Doral resort with Putin on video and a dinner with Xi set for the close",
+      "headline": "Putin tells the G20 by video that his war is not an invasion, and European leaders rebuke him at Doral",
       "id": "g20-doral-putin-video",
       "lat": 25.81,
       "lon": -80.34,
@@ -656,8 +656,8 @@
       "place": "Doral, Miami",
       "region": "Americas",
       "source": "Al Jazeera",
-      "summary": "The two-day summit opened on 14 December at Trump National Doral Miami with Xi Jinping, Lula, Javier Milei and Claudia Sheinbaum attending, and Putin due to address an economic session by video; the EU's von der Leyen and Costa and Britain's Andy Burnham said they would stay in the room and condemn the war. Zelensky was not invited, Saudi Crown Prince Mohammed bin Salman stayed away, and Trump hosts Xi for dinner on Tuesday, hoping to extend their tariff truce.",
-      "url": "https://www.aljazeera.com/news/2026/12/13/trumps-g20-to-feature-putin-on-zoom-dinner-with-xi-amid-global-tensions"
+      "summary": "Speaking by video link for only a few minutes on the summit's first day at Trump's Doral resort, Putin called the war an effort to protect Russian speakers, again questioned the legitimacy of Kyiv's leadership and named Europe as a possible party to talks. Andy Burnham, Friedrich Merz, Ursula von der Leyen and Giorgia Meloni pushed back, while climate and development aid were left off an agenda dominated by trade disputes with China.",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/14/live-trump-hosts-world-leaders-near-miami-for-g20-summit"
     },
     {
       "category": "Politics",
@@ -709,8 +709,8 @@
         "Al Jazeera",
         "Reuters"
       ],
-      "date": "2026-12-12",
-      "headline": "Russia and Ukraine agree two US-brokered holiday truces, over New Year and Orthodox Christmas",
+      "date": "2026-12-14",
+      "headline": "Putin confirms a third holiday truce, over Western Christmas, besides New Year and Orthodox Christmas",
       "id": "ukraine-holiday-truces",
       "lat": 50.45,
       "lon": 30.52,
@@ -718,7 +718,7 @@
       "place": "Kyiv",
       "region": "Europe",
       "source": "Al Jazeera",
-      "summary": "After separate calls with Donald Trump, Moscow and Kyiv accepted pauses from 31 December to 2 January and from 6 to 8 January, with a third over 24-26 December still under consideration. A swap of 3,404 prisoners is tentatively set for 15-16 December, while envoys have yet to bridge the gaps on a wider deal.",
+      "summary": "After separate calls with Donald Trump, Moscow and Kyiv accepted pauses from 31 December to 2 January and from 6 to 8 January, and Putin told the G20 on 14 December that a third, over Western Christmas, is also on; Ukraine welcomed it but wants fighting not to resume afterwards. A swap of 3,404 prisoners is tentatively set for 15-16 December, while envoys have yet to bridge the gaps on a wider deal.",
       "url": "https://www.aljazeera.com/news/2026/12/12/russia-ukraine-agree-holiday-ceasefire-will-it-hold"
     },
     {
