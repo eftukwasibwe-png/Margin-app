@@ -551,7 +551,7 @@
       }
     ]
   },
-  "generatedAt": "2026-12-14T14:16:14Z",
+  "generatedAt": "2026-12-14T18:10:21Z",
   "headlines": [
     {
       "category": "Disaster",
@@ -563,7 +563,7 @@
         "BBC"
       ],
       "date": "2026-12-14",
-      "headline": "Magnitude 5.8 earthquake in China's Gansu province kills at least 61 and injures 116",
+      "headline": "Magnitude 5.8 earthquake in China's Gansu province kills at least 62 and injures more than 120",
       "id": "gansu-huining-earthquake",
       "lat": 35.69,
       "lon": 105.05,
@@ -571,7 +571,7 @@
       "place": "Huining County, Gansu",
       "region": "Asia",
       "source": "AP",
-      "summary": "The shallow quake struck Huining County at 5:13 on Monday at a depth of 10 km, killing 59 people in Gansu and two in Ningxia's Xiji County and collapsing or damaging about 6,380 houses. More than 900 rescuers were sent and 99 trapped people had been pulled out, as Xi Jinping, in Miami for the G20, ordered an all-out rescue.",
+      "summary": "The shallow quake struck Huining County at 5:13 on Monday at a depth of 10 km, killing 60 people in Gansu and two in Ningxia's Xiji County, with 124 injured in Gansu, 12 of them seriously. China raised its national earthquake and disaster-relief responses to Level II, and more than 1,000 rescuers were mobilised as Xi Jinping, in Miami for the G20, ordered an all-out rescue.",
       "url": "https://www.yahoo.com/news/world/articles/strong-earthquake-hits-chinas-gansu-013203017.html"
     },
     {
@@ -614,7 +614,7 @@
       "place": "Doral, Miami",
       "region": "Americas",
       "source": "Al Jazeera",
-      "summary": "The two-day summit opened on 14 December at Trump National Doral Miami with Xi Jinping, Lula, Javier Milei and Claudia Sheinbaum attending, while Putin was due to speak by video and several European leaders vowed to challenge him; Zelensky was not invited and Saudi Crown Prince Mohammed bin Salman stayed away. Trump hosts Xi for dinner on Tuesday, saying he expects to extend their truce on 20% tariffs, and the White House expects no major announcements.",
+      "summary": "The two-day summit opened on 14 December at Trump National Doral Miami with Xi Jinping, Lula, Javier Milei and Claudia Sheinbaum attending, and Putin due to address an economic session by video; the EU's von der Leyen and Costa and Britain's Andy Burnham said they would stay in the room and condemn the war. Zelensky was not invited, Saudi Crown Prince Mohammed bin Salman stayed away, and Trump hosts Xi for dinner on Tuesday, hoping to extend their tariff truce.",
       "url": "https://www.aljazeera.com/news/2026/12/13/trumps-g20-to-feature-putin-on-zoom-dinner-with-xi-amid-global-tensions"
     },
     {
