@@ -215,6 +215,10 @@
         {
           "date": "2026-12-10",
           "text": "Shetland fishermen put fuel aid to fisheries minister Stephen Morgan in Lerwick"
+        },
+        {
+          "date": "2026-12-14",
+          "text": "Carmichael tells MPs Shetland and Orkney boats are spending less time at sea over diesel"
         }
       ],
       "nation": "Scotland",
@@ -230,7 +234,7 @@
     }
   ],
   "date": "2026-12-14",
-  "generatedAt": "2026-12-14T14:20:00Z",
+  "generatedAt": "2026-12-14T20:20:00Z",
   "headlines": [
     {
       "category": "Conflict",
@@ -244,17 +248,17 @@
         "ITV News"
       ],
       "date": "2026-12-14",
-      "headline": "Burnham vows to stay in the room and confront Putin as Trump's G20 opens at his Doral resort",
+      "headline": "Burnham tells the G20 that Putin alone could end the killing, and Putin answers by video after him",
       "id": "burnham-g20-ai-safety",
       "lat": 51.5,
       "lon": -0.13,
-      "missed": "Security minister Dan Jarvis says the FSB unit behind June's UK generator hack also attacked Poland, tying Burnham's summit stand-off to Britain's first confirmed Russian strike on its energy system.",
+      "missed": "Putin was billed to speak second, straight after Trump, but dialled in only after Burnham and Japan's prime minister, letting him rebut the British leader directly.",
       "nation": "UK-wide",
-      "place": "Westminster (G20 summit, Miami)",
+      "place": "Westminster (G20 summit, Doral, Miami)",
       "region": "Europe",
-      "source": "The Independent",
-      "summary": "Burnham says that if Putin joins the Miami summit by video he will stay and call out Russia's invasion of Ukraine, citing casualties in the hundreds of thousands, while Moscow sends foreign minister Sergei Lavrov in person. He also wants talks on shared AI safety rules before Britain takes the G20 chair, with next year's summit in Manchester.",
-      "url": "https://uk.news.yahoo.com/burnham-call-putin-attends-talks-201005833.html"
+      "source": "Reuters (via The Korea Times)",
+      "summary": "At Trump's Doral summit Burnham condemned Russia's invasion, said nobody is winning the war and named Putin as the one person who could stop it now, while welcoming a 24-26 December ceasefire Trump said Moscow had confirmed. Putin, absent in person with Lavrov sent instead, spoke by video and denied there was an invasion.",
+      "url": "https://www.koreatimes.co.kr/world/20261215/tensions-over-ukraine-war-dominate-opening-of-trumps-g20-summit"
     },
     {
       "category": "Conflict",
@@ -364,7 +368,7 @@
       "url": "https://www.expressandstar.com/uk-news/cybersecurity-incident-that-hit-uks-nuclear-agency-contained-9502474"
     }
   ],
-  "note": "Burnham walks into Trump's Doral G20 vowing to stay in the room if Putin appears by video, as the Kremlin dismisses his hacking claims. In the margins: the island vet of Lewis and Harris, whale-tail scar and all, hands over.",
+  "note": "Burnham faces down Putin's video address at Trump's Doral G20 as Moscow agrees a three-day Christmas ceasefire. In the margins: Fair Isle's new ferry will be winched out of the sea every night.",
   "stories": [
     {
       "category": "Animals",
@@ -492,6 +496,24 @@
       "summary": "Hector Low first came to Lewis in 1980 as a Yorkshire vet student on placement, took over the practice in 1989 and has now handed the Old Mill Veterinary Practice, housed in a former Harris Tweed mill in Stornoway, to a locum who has covered lambing there for a decade. Along the way he was struck in the face by a pilot whale's tail while refloating a stranding at Dalbeg and spat at by a herd of trekking llamas in Harris. When he arrived, the whole island had just three cattle crushes.",
       "url": "https://www.stornowaygazette.co.uk/news/people/hector-steps-down-after-an-eventful-long-career-9502721",
       "why": "One vet's career shows how a crofting island leans on a single practice for everything from lambing to llamas."
+    },
+    {
+      "category": "Places",
+      "country": "United Kingdom",
+      "date": "2026-12-14",
+      "headline": "Fair Isle's new ferry will be winched out of the sea every night on a purpose-built cradle",
+      "id": "fair-isle-ferry-winched-nightly",
+      "lat": 59.53,
+      "lon": -1.63,
+      "missed": "Most of the money is a £26.8m UK Levelling Up Fund grant, with £18.6m from Shetland Islands Council, and the harbour work was shortlisted for a national geotechnical engineering award.",
+      "nation": "Scotland",
+      "obscurity": 5,
+      "place": "Fair Isle, Shetland",
+      "region": "Europe",
+      "source": "The Orcadian",
+      "summary": "Orkney firm Leask Marine is finishing its share of a £45.4m project for a replacement Fair Isle ferry, dredging the terminals at Fair Isle and Grutness and building a new slipway, winch house and a specially designed cradle for a vessel of about 350 tonnes. Because the island's harbour is so exposed, the ferry is hauled out of the water each night, and divers worked five metres down to lay the slipway's rails.",
+      "url": "https://orcadian.co.uk/leask-marine-paves-way-for-new-fair-isle-ferry/",
+      "why": "Where the harbour is too exposed to leave a boat afloat overnight, simply parking the ferry takes a cradle, a winch and a dive team."
     }
   ],
   "track": {
