@@ -202,11 +202,11 @@
     ],
     "anchorsAt": "2026-12-08T00:02:41.034Z",
     "basedOn": {
-      "ug": "2026-12-10T05:35:17Z",
-      "uk": "2026-12-14T02:24:54Z",
-      "world": "2026-12-14T02:15:21Z"
+      "ug": "2026-12-14T05:34:49Z",
+      "uk": "2026-12-14T08:14:00Z",
+      "world": "2026-12-14T06:41:00Z"
     },
-    "generatedAt": "2026-12-14T02:33:58Z",
+    "generatedAt": "2026-12-14T08:33:04Z",
     "quiet": [
       "commute"
     ],
@@ -237,7 +237,7 @@
         "anchor": "my-weekly-shop",
         "category": "Conflict",
         "ed": "world",
-        "headline": "Iran's Guards say five tankers have hit mines in the Strait of Hormuz; US Central Command calls it false",
+        "headline": "Iran says five tankers hit Hormuz mines as the US denies it; a projectile then sets a tanker alight",
         "id": "hormuz-tankers-mines",
         "impact": {
           "dir": "watch",
@@ -245,7 +245,7 @@
           "size": "small",
           "sure": 2,
           "tag": "Fuel",
-          "text": "Grocery prices may lose the relief of cheaper fuel if oil climbs again",
+          "text": "Food prices may lose the relief of cheaper fuel if oil climbs again",
           "when": "next few weeks"
         },
         "place": "Strait of Hormuz, off Musandam",
@@ -257,7 +257,7 @@
             "type": "SUPPLY",
             "url": "https://investinglive.com/stock-market-update/nikkei-jumps-2-on-tankan-and-chip-rebound-as-oil-shrugs-off-rival-hormuz-mine-claims/",
             "verb": "nudges up",
-            "why": "Brent rose about 1% to near $85 on the claim; traders want proof before adding more risk premium."
+            "why": "Brent rose about 1% to near $85 on Monday on the rival mine claims; the oil market's reaction stayed muted."
           },
           {
             "node": "Brent crude price",
@@ -266,7 +266,7 @@
             "type": "MONEY",
             "url": "https://petrolprices.co.uk/christmas-getaway-fuel-prices-record-fall-slowing-december-2026.php",
             "verb": "decides further cuts to",
-            "why": "Further pump price cuts depend on oil, and the AA sees wholesale costs rising again, so prices may level off."
+            "why": "UK diesel is near 183p a litre, and the AA says rising wholesale costs point to pump prices levelling off soon."
           },
           {
             "node": "UK diesel at the pump",
@@ -286,7 +286,7 @@
         "anchor": "ug-bonds",
         "category": "Conflict",
         "ed": "world",
-        "headline": "Iran's Guards say five tankers have hit mines in the Strait of Hormuz; US Central Command calls it false",
+        "headline": "Iran says five tankers hit Hormuz mines as the US denies it; a projectile then sets a tanker alight",
         "id": "hormuz-tankers-mines",
         "impact": {
           "dir": "watch",
@@ -306,7 +306,7 @@
             "type": "SUPPLY",
             "url": "https://investinglive.com/stock-market-update/nikkei-jumps-2-on-tankan-and-chip-rebound-as-oil-shrugs-off-rival-hormuz-mine-claims/",
             "verb": "nudges up",
-            "why": "Brent rose about 1% to near $85 on the claim; traders want proof before adding more risk premium."
+            "why": "Brent rose about 1% to near $85 on Monday on the rival mine claims; the oil market's reaction stayed muted."
           },
           {
             "node": "Brent crude price",
@@ -323,7 +323,7 @@
             "type": "MONEY",
             "url": "https://www.monitor.co.ug/uganda/news/national/high-food-prices-and-transport-charges-push-up-uganda-s-inflation-to-7-2-per-cent-5690896",
             "verb": "cuts the real return on",
-            "why": "Food and transport costs pushed Uganda's annual inflation to 7.2% in November, up from 5.8%."
+            "why": "High food prices and transport costs pushed Uganda's annual inflation to 7.2% in the year to November, up from 5.8%."
           }
         ],
         "sec": "head",
@@ -343,7 +343,7 @@
           "size": "small",
           "sure": 2,
           "tag": "Devolution",
-          "text": "Devolution and revenue-power questions may reach public lawyers in 2027",
+          "text": "Devolution and revenue-power questions may need new law in 2027",
           "when": "early 2027"
         },
         "place": "Stormont, Belfast",
@@ -379,11 +379,11 @@
         "id": "bbc-funding-white-paper",
         "impact": {
           "dir": "watch",
-          "horizon": "months",
+          "horizon": "year",
           "size": "small",
           "sure": 2,
           "tag": "New law",
-          "text": "A new BBC charge may need legislation that public lawyers work on",
+          "text": "A new BBC household charge would likely need new legislation in 2027",
           "when": "2027"
         },
         "place": "Westminster",
@@ -395,7 +395,7 @@
             "type": "LAW",
             "url": "https://www.itv.com/news/2026-12-13/bbc-is-yet-to-be-told-its-funding-future",
             "verb": "could bring a levy needing",
-            "why": "The PM is choosing between a roughly £150 household charge via council tax and a licence for streaming, due Thursday."
+            "why": "The PM is choosing between a roughly £150 household charge via council tax and a streaming licence; the paper is due Thursday."
           },
           {
             "node": "New law for a BBC household charge",
@@ -413,43 +413,43 @@
       },
       {
         "anchor": "work",
-        "category": "People",
+        "category": "Conflict",
         "ed": "uk",
-        "headline": "A builder faced up to £100,000 for defying a demolition order on his Mournes hilltop home, and was fined £500",
-        "id": "drumaroad-hilltop-bungalow-fine",
+        "headline": "Russia's FSB hacked a small UK power generator in June, Burnham reveals, as Britain sanctions Centre 16",
+        "id": "fsb-centre16-uk-generator",
         "impact": {
           "dir": "watch",
           "horizon": "months",
           "size": "small",
           "sure": 1,
-          "tag": "Planning",
-          "text": "A light fine may feed debate on whether planning penalties deter",
+          "tag": "Sanctions",
+          "text": "New cyber sanctions can lead to legal reviews and court work",
           "when": "months"
         },
-        "place": "Drumaroad, near Ballynahinch, Co Down",
+        "place": "Westminster",
         "route": [
           {
-            "node": "The story: £500 fine for ignoring demolition",
-            "source": "The Irish News",
+            "node": "The story: UK sanctions FSB's Centre 16",
+            "source": "PA Media",
             "str": "s",
             "type": "LAW",
-            "url": "https://www.irishnews.com/news/northern-ireland/pensioner-who-was-ordered-to-demolish-home-built-without-planning-approval-escapes-with-500-fine-5CQGDURKJFBAJC4TUNQV5YULUQ/",
-            "verb": "tests the bite of",
-            "why": "After a High Court quashing and a lost appeal, a builder facing up to £100,000 for ignoring an enforcement notice was fined £500."
+            "url": "https://uk.news.yahoo.com/uk-sanctions-russian-spies-over-070036210.html",
+            "verb": "adds to",
+            "why": "Britain sanctioned the FSB unit it blames for hacking a small UK power generator in June, its first attack on UK soil."
           },
           {
-            "node": "Planning enforcement notices",
+            "node": "UK cyber sanctions designations",
             "str": "l",
             "type": "LAW",
-            "verb": "is a live question in",
+            "verb": "can bring legal reviews to",
             "weak": true,
-            "why": "Small fines for defying enforcement notices can feed debate on whether planning penalties really deter."
+            "why": "Sanctions designations can be reviewed and challenged in court, so each one can bring legal work with it."
           }
         ],
-        "sec": "margin",
-        "short": "Hilltop bungalow",
-        "source": "The Irish News",
-        "url": "https://www.irishnews.com/news/northern-ireland/pensioner-who-was-ordered-to-demolish-home-built-without-planning-approval-escapes-with-500-fine-5CQGDURKJFBAJC4TUNQV5YULUQ/"
+        "sec": "head",
+        "short": "FSB sanctions",
+        "source": "PA Media",
+        "url": "https://uk.news.yahoo.com/uk-sanctions-russian-spies-over-070036210.html"
       },
       {
         "anchor": "ug-bonds",
@@ -492,7 +492,7 @@
             "type": "MONEY",
             "url": "https://www.monitor.co.ug/uganda/news/national/high-food-prices-and-transport-charges-push-up-uganda-s-inflation-to-7-2-per-cent-5690896",
             "verb": "cuts the real return on",
-            "why": "Food and transport costs pushed Uganda's annual inflation to 7.2% in November, up from 5.8%."
+            "why": "High food prices and transport costs pushed Uganda's annual inflation to 7.2% in the year to November, up from 5.8%."
           }
         ],
         "sec": "bub",
@@ -528,12 +528,12 @@
           },
           {
             "node": "Uganda's coffee sales to Europe",
-            "source": "Nile Post",
+            "source": "Uganda coffee export report, Feb 2026",
             "str": "s",
             "type": "MONEY",
-            "url": "https://nilepost.co.ug/agricultural exports-uganda coffee exports/336301/africas-rising-demand-cushions-uganda-as-european-coffee-share-slips",
+            "url": "https://ugandacoffee.go.ug/sites/default/files/2026-03/05-February%202026%20Report%20pptx.pdf",
             "verb": "bring dollars that support",
-            "why": "Europe took 58% of Uganda's coffee exports in February 2026, with Italy the largest buyer."
+            "why": "Europe took 58% of Uganda's coffee exports in February 2026, with Italy the largest buyer at about 29%."
           },
           {
             "node": "The Uganda shilling",
@@ -551,7 +551,7 @@
       }
     ]
   },
-  "generatedAt": "2026-12-14T06:15:25Z",
+  "generatedAt": "2026-12-14T06:41:00Z",
   "headlines": [
     {
       "category": "Disaster",
@@ -714,7 +714,7 @@
       "url": "https://www.aljazeera.com/news/2026/12/13/haiti-evacuates-thousands-from-city-near-capital-as-forces-battle-gangs"
     }
   ],
-  "note": "Old dates, small scraps: a bishop's claim that Jesus lived 49 years, a Tigris-clay tax note in Jerusalem, an elephant butchered 2.6 million years ago. Port Moresby's shrinking dam joins the watchlist; Australia's mouse-bait permit expires tomorrow.",
+  "note": "Unlikely survivors: a gliding Asian snake loose in Yaoundé, patas monkeys back in the Serengeti, a Bressay bothy defending its bare-shelter status. On the watchlist, Australia's mouse-bait permit lapses tomorrow with no decision yet.",
   "stories": [
     {
       "category": "History",
@@ -852,6 +852,57 @@
       "summary": "At the junction of the Scheiweg and Lodderdijk in Gemert-Bakel, a sign shows a bird's-eye map with red and green lines tracing two cars, plus a stop sign, two priority-road signs and a give-way sign, under the words 'afwikkeling voorrang'. A photo has circulated on LinkedIn, and residents told Omroep Brabant they had no idea what to make of it.",
       "url": "https://www.omroepbrabant.nl/nieuws/6038583",
       "why": "When a junction needs an instruction manual, the problem is usually the junction, not the drivers."
+    },
+    {
+      "category": "Animals",
+      "country": "Cameroon",
+      "date": "2026-12-10",
+      "headline": "A snake that glides between trees, native to India and Southeast Asia, turned up in a Yaoundé garden",
+      "id": "yaounde-asian-flying-snake",
+      "lat": 3.9,
+      "lon": 11.49,
+      "missed": "There have been no sightings since July and no sign of breeding; the researchers can only guess at escape from captivity or a ride in imported cargo.",
+      "obscurity": 5,
+      "place": "Mont Fébé, Yaoundé",
+      "region": "Africa",
+      "source": "Mongabay",
+      "summary": "An ornate flying snake about a metre long was chased up a tree by dogs in a private garden in Yaoundé's Mont Fébé district in July, then vanished into the vegetation. A photo posted to iNaturalist was confirmed by herpetologist Indraneil Das, and a new paper in African Herpetology Notes calls it the species' first documented record in Africa.",
+      "url": "https://news.mongabay.com/short-article/2026/12/an-asian-flying-snake-turns-up-in-cameroon-puzzling-scientists/",
+      "why": "A reptile that flattens its body to glide from branch to branch has somehow crossed an ocean, and nobody can say how."
+    },
+    {
+      "category": "Animals",
+      "country": "Tanzania",
+      "date": "2026-12-11",
+      "headline": "Groups of up to 40 southern patas monkeys reappear in the western Serengeti after almost two years unseen",
+      "id": "serengeti-patas-monkeys-return",
+      "lat": -2.05,
+      "lon": 34.25,
+      "missed": "The IUCN thinks only about 100 mature animals may remain, and the species' range has shrunk by about 85% since the early 20th century.",
+      "obscurity": 5,
+      "place": "Western Serengeti",
+      "region": "Africa",
+      "source": "Mongabay",
+      "summary": "After a lone male in June 2023, no southern patas monkey was seen in the western Serengeti for nearly two years. Grumeti Fund researchers have since logged 19 sightings up to the end of November 2026, from single animals to groups of up to 40, including six females carrying babies.",
+      "url": "https://news.mongabay.com/short-article/2026/12/feared-nearly-extinct-rare-patas-monkeys-spotted-again-in-western-serengeti/",
+      "why": "Africa's fastest primate, on the list of the world's 25 most threatened, is still breeding in what may be its last stronghold."
+    },
+    {
+      "category": "Places",
+      "country": "United Kingdom",
+      "date": "2026-12-11",
+      "headline": "A Shetland crofter told a tax tribunal his building with a bathroom and wind power is a bothy, not a home",
+      "id": "bressay-bothy-council-tax",
+      "lat": 60.14,
+      "lon": -1.1,
+      "missed": "The assessor's case rests on comforts: he says a bothy must be a basic shelter with no facilities, while this one has a sitting room, bedroom, bathroom, private water and wind-generated electricity.",
+      "obscurity": 5,
+      "place": "Gorie, Bressay",
+      "region": "Europe",
+      "source": "Shetland News",
+      "summary": "Former councillor and crofter Jonathan Wills was billed more than £1,750 in council tax after the assessor ruled his restored croft building at Gorie on Bressay is a dwelling. Wills says it is a bothy, reachable only by four-wheel drive and used by himself, volunteers and passing walkers; a written ruling is due within seven to 14 days.",
+      "url": "https://www.shetnews.co.uk/2026/12/11/when-is-a-bothy-a-dwelling-and-a-dwelling-a-bothy/",
+      "why": "It forces a tribunal to say, in law, what makes a shelter a bothy."
     }
   ],
   "track": {
