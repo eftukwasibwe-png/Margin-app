@@ -230,14 +230,39 @@
     }
   ],
   "date": "2026-12-14",
-  "generatedAt": "2026-12-14T08:14:00Z",
+  "generatedAt": "2026-12-14T14:20:00Z",
   "headlines": [
     {
       "category": "Conflict",
       "country": "United Kingdom",
       "coveredBy": [
-        "PA Media",
+        "The Independent",
+        "The Guardian",
+        "The Times",
+        "The Telegraph",
+        "Reuters UK",
         "ITV News"
+      ],
+      "date": "2026-12-14",
+      "headline": "Burnham vows to stay in the room and confront Putin as Trump's G20 opens at his Doral resort",
+      "id": "burnham-g20-ai-safety",
+      "lat": 51.5,
+      "lon": -0.13,
+      "missed": "Security minister Dan Jarvis says the FSB unit behind June's UK generator hack also attacked Poland, tying Burnham's summit stand-off to Britain's first confirmed Russian strike on its energy system.",
+      "nation": "UK-wide",
+      "place": "Westminster (G20 summit, Miami)",
+      "region": "Europe",
+      "source": "The Independent",
+      "summary": "Burnham says that if Putin joins the Miami summit by video he will stay and call out Russia's invasion of Ukraine, citing casualties in the hundreds of thousands, while Moscow sends foreign minister Sergei Lavrov in person. He also wants talks on shared AI safety rules before Britain takes the G20 chair, with next year's summit in Manchester.",
+      "url": "https://uk.news.yahoo.com/burnham-call-putin-attends-talks-201005833.html"
+    },
+    {
+      "category": "Conflict",
+      "country": "United Kingdom",
+      "coveredBy": [
+        "PA Media",
+        "ITV News",
+        "Sky News"
       ],
       "date": "2026-12-14",
       "headline": "Russia's FSB hacked a small UK power generator in June, Burnham reveals, as Britain sanctions Centre 16",
@@ -249,7 +274,7 @@
       "place": "Westminster",
       "region": "Europe",
       "source": "PA Media",
-      "summary": "Burnham told reporters on his way to the G20 in Miami that the June attack was almost certainly the work of FSB Centre 16, the unit's first on British soil, identified with help from Polish intelligence. Downing Street says the target was a relatively small generator, the grid ran normally and energy supply was never threatened.",
+      "summary": "Burnham told reporters on his way to the G20 in Miami that the June attack was almost certainly the work of FSB Centre 16, the unit's first on British soil, identified with help from Polish intelligence. Downing Street says a relatively small generator was hit and supply was never threatened; the Kremlin told Sky News the claims were 'completely groundless'.",
       "url": "https://uk.news.yahoo.com/uk-sanctions-russian-spies-over-070036210.html"
     },
     {
@@ -322,26 +347,6 @@
       "category": "Technology",
       "country": "United Kingdom",
       "coveredBy": [
-        "ITV News",
-        "The Independent"
-      ],
-      "date": "2026-12-13",
-      "headline": "Burnham heads to Trump's G20 in Miami seeking global AI 'guardrails' before the UK takes the chair",
-      "id": "burnham-g20-ai-safety",
-      "lat": 51.5,
-      "lon": -0.13,
-      "missed": "Burnham plans to host the 2027 G20 leaders' summit in Manchester, and a Chatham House expert urged him to aim for one concrete outcome, such as AI safeguards for finance.",
-      "nation": "UK-wide",
-      "place": "Westminster (G20 summit, Miami)",
-      "region": "Europe",
-      "source": "ITV News",
-      "summary": "The Prime Minister wants leaders to begin talks on shared AI safety rules at the summit, where the wars in Iran and Ukraine are also on the agenda. Leaders will join Trump for dinner at his Mar-a-Lago club, and Britain takes over the G20 presidency next year.",
-      "url": "https://www.itv.com/news/2026-12-13/burnham-seeking-to-broker-ai-safety-agreement-at-g20-summit"
-    },
-    {
-      "category": "Technology",
-      "country": "United Kingdom",
-      "coveredBy": [
         "PA Media",
         "ITV News"
       ],
@@ -359,7 +364,7 @@
       "url": "https://www.expressandstar.com/uk-news/cybersecurity-incident-that-hit-uks-nuclear-agency-contained-9502474"
     }
   ],
-  "note": "Burnham revealed the FSB's first hack on British soil on his way to Miami; Thursday's ten-year plan and BBC funding decision are still to come. In the margins: a Calder Valley village where the front door is the riskiest way out.",
+  "note": "Burnham walks into Trump's Doral G20 vowing to stay in the room if Putin appears by video, as the Kremlin dismisses his hacking claims. In the margins: the island vet of Lewis and Harris, whale-tail scar and all, hands over.",
   "stories": [
     {
       "category": "Animals",
@@ -469,6 +474,24 @@
       "summary": "On the A646 Burnley Road through this Calder Valley village, some front doors open onto a strip of pavement about 20cm wide beside a busy heavy-goods route, so residents wait for gaps in traffic or send delivery drivers round to another street. There is no crossing for nearly 10 miles between Todmorden and Burnley, and two of the three crashes at 'Billboard Corner' since 2021 were serious.",
       "url": "https://www.yorkshirepost.co.uk/news/people/cornholme-the-forgotten-yorkshire-village-where-you-cant-use-your-front-door-9499559",
       "why": "Mill-valley villages squeezed against old through-roads can leave homes with a front door nobody dares open."
+    },
+    {
+      "category": "People",
+      "country": "United Kingdom",
+      "date": "2026-12-13",
+      "headline": "An island vet once put in hospital by a pilot whale's tail hands over Lewis and Harris's only practice",
+      "id": "lewis-harris-island-vet-retires",
+      "lat": 58.21,
+      "lon": -6.39,
+      "missed": "The practice also provides the qualified vet that Stornoway's abattoir requires on site, so the handover keeps the island's own meat processing running, not just its pets and crofts.",
+      "nation": "Scotland",
+      "obscurity": 5,
+      "place": "Stornoway, Isle of Lewis",
+      "region": "Europe",
+      "source": "Stornoway Gazette",
+      "summary": "Hector Low first came to Lewis in 1980 as a Yorkshire vet student on placement, took over the practice in 1989 and has now handed the Old Mill Veterinary Practice, housed in a former Harris Tweed mill in Stornoway, to a locum who has covered lambing there for a decade. Along the way he was struck in the face by a pilot whale's tail while refloating a stranding at Dalbeg and spat at by a herd of trekking llamas in Harris. When he arrived, the whole island had just three cattle crushes.",
+      "url": "https://www.stornowaygazette.co.uk/news/people/hector-steps-down-after-an-eventful-long-career-9502721",
+      "why": "One vet's career shows how a crofting island leans on a single practice for everything from lambing to llamas."
     }
   ],
   "track": {
