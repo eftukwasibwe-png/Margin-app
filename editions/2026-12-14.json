@@ -203,10 +203,10 @@
     "anchorsAt": "2026-12-08T00:02:41.034Z",
     "basedOn": {
       "ug": "2026-12-14T05:34:49Z",
-      "uk": "2026-12-14T08:14:00Z",
-      "world": "2026-12-14T06:41:00Z"
+      "uk": "2026-12-14T14:20:00Z",
+      "world": "2026-12-14T14:16:14Z"
     },
-    "generatedAt": "2026-12-14T08:33:04Z",
+    "generatedAt": "2026-12-14T14:37:37Z",
     "quiet": [
       "commute"
     ],
@@ -230,14 +230,14 @@
         }
       },
       "days": 5,
-      "line": "Work took the most routes this week, all to watch; the weekly shop was split between costs, favours and things to watch."
+      "line": "Work took the most routes over the last 5 days, all to watch; Uganda bonds had 7 to watch and the weekly shop a mix of costs and favours."
     },
     "you": [
       {
         "anchor": "my-weekly-shop",
         "category": "Conflict",
         "ed": "world",
-        "headline": "Iran says five tankers hit Hormuz mines as the US denies it; a projectile then sets a tanker alight",
+        "headline": "Iran claims a drone strike on a US-used Kuwaiti airbase as a projectile sets a Hormuz tanker alight",
         "id": "hormuz-tankers-mines",
         "impact": {
           "dir": "watch",
@@ -248,16 +248,16 @@
           "text": "Food prices may lose the relief of cheaper fuel if oil climbs again",
           "when": "next few weeks"
         },
-        "place": "Strait of Hormuz, off Musandam",
+        "place": "Ali Al Salem Air Base",
         "route": [
           {
-            "node": "The story: Iran's Hormuz mine claims",
-            "source": "investingLive",
+            "node": "The story: Gulf strikes and Hormuz mines",
+            "source": "CMB News",
             "str": "s",
             "type": "SUPPLY",
-            "url": "https://investinglive.com/stock-market-update/nikkei-jumps-2-on-tankan-and-chip-rebound-as-oil-shrugs-off-rival-hormuz-mine-claims/",
-            "verb": "nudges up",
-            "why": "Brent rose about 1% to near $85 on Monday on the rival mine claims; the oil market's reaction stayed muted."
+            "url": "https://commodity-board.com/crude-oil-prices-rebound-on-reported-mine-strikes-near-hormuz",
+            "verb": "keeps a risk premium on",
+            "why": "Iran says up to five tankers hit mines near Hormuz since Sunday; Brent sat in the mid-$80s on Monday, a risk-premium move."
           },
           {
             "node": "Brent crude price",
@@ -266,7 +266,7 @@
             "type": "MONEY",
             "url": "https://petrolprices.co.uk/christmas-getaway-fuel-prices-record-fall-slowing-december-2026.php",
             "verb": "decides further cuts to",
-            "why": "UK diesel is near 183p a litre, and the AA says rising wholesale costs point to pump prices levelling off soon."
+            "why": "UK diesel averages about 183p a litre, and the AA says rising wholesale costs point to pump prices levelling off soon."
           },
           {
             "node": "UK diesel at the pump",
@@ -280,13 +280,13 @@
         "sec": "head",
         "short": "Hormuz mines",
         "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/liveblog/2026/12/13/iran-war-live-tehran-says-air-defences-rebuilt-israel-kills-9-in-gaza"
+        "url": "https://www.aljazeera.com/news/2026/12/14/iran-claims-drone-attack-on-kuwaiti-airbase"
       },
       {
         "anchor": "ug-bonds",
         "category": "Conflict",
         "ed": "world",
-        "headline": "Iran says five tankers hit Hormuz mines as the US denies it; a projectile then sets a tanker alight",
+        "headline": "Iran claims a drone strike on a US-used Kuwaiti airbase as a projectile sets a Hormuz tanker alight",
         "id": "hormuz-tankers-mines",
         "impact": {
           "dir": "watch",
@@ -294,19 +294,19 @@
           "size": "small",
           "sure": 2,
           "tag": "Real yield",
-          "text": "Real returns on Uganda bonds may stay squeezed while inflation runs high",
+          "text": "Real returns on Ugandan shilling bonds may stay squeezed while inflation runs high",
           "when": "next few months"
         },
-        "place": "Strait of Hormuz, off Musandam",
+        "place": "Ali Al Salem Air Base",
         "route": [
           {
-            "node": "The story: Iran's Hormuz mine claims",
-            "source": "investingLive",
+            "node": "The story: Gulf strikes and Hormuz mines",
+            "source": "CMB News",
             "str": "s",
             "type": "SUPPLY",
-            "url": "https://investinglive.com/stock-market-update/nikkei-jumps-2-on-tankan-and-chip-rebound-as-oil-shrugs-off-rival-hormuz-mine-claims/",
-            "verb": "nudges up",
-            "why": "Brent rose about 1% to near $85 on Monday on the rival mine claims; the oil market's reaction stayed muted."
+            "url": "https://commodity-board.com/crude-oil-prices-rebound-on-reported-mine-strikes-near-hormuz",
+            "verb": "keeps a risk premium on",
+            "why": "Iran says up to five tankers hit mines near Hormuz since Sunday; Brent sat in the mid-$80s on Monday, a risk-premium move."
           },
           {
             "node": "Brent crude price",
@@ -329,7 +329,7 @@
         "sec": "head",
         "short": "Hormuz mines",
         "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/liveblog/2026/12/13/iran-war-live-tehran-says-air-defences-rebuilt-israel-kills-9-in-gaza"
+        "url": "https://www.aljazeera.com/news/2026/12/14/iran-claims-drone-attack-on-kuwaiti-airbase"
       },
       {
         "anchor": "work",
@@ -343,7 +343,7 @@
           "size": "small",
           "sure": 2,
           "tag": "Devolution",
-          "text": "Devolution and revenue-power questions may need new law in 2027",
+          "text": "Public-law work may meet devolution questions if London takes NI revenue powers",
           "when": "early 2027"
         },
         "place": "Stormont, Belfast",
@@ -355,7 +355,7 @@
             "type": "LAW",
             "url": "https://irishtimes.com/ireland/2026/12/09/stalemate-over-stormonts-budget-continues-despite-updated-uk-government-offer",
             "verb": "could bring new law on",
-            "why": "Ministers rejected London's terms, and the NIO has threatened to take revenue-raising powers itself."
+            "why": "Ministers rejected London's terms, and an NIO paper said the government may take powers to raise the money itself."
           },
           {
             "node": "Westminster powers over NI revenue",
@@ -383,7 +383,7 @@
           "size": "small",
           "sure": 2,
           "tag": "New law",
-          "text": "A new BBC household charge would likely need new legislation in 2027",
+          "text": "A BBC household levy would need new law, likely raising public-law questions in 2027",
           "when": "2027"
         },
         "place": "Westminster",
@@ -403,7 +403,7 @@
             "type": "LAW",
             "verb": "raises legal questions for",
             "weak": true,
-            "why": "Collecting a BBC charge through council tax, which is run locally and differs across the UK, could raise legal questions."
+            "why": "Council tax is devolved and Northern Ireland has none, so collecting a BBC charge through it could raise legal questions."
           }
         ],
         "sec": "head",
@@ -423,7 +423,7 @@
           "size": "small",
           "sure": 1,
           "tag": "Sanctions",
-          "text": "New cyber sanctions can lead to legal reviews and court work",
+          "text": "More UK sanctions designations can mean more decisions open to legal challenge",
           "when": "months"
         },
         "place": "Westminster",
@@ -463,7 +463,7 @@
           "size": "small",
           "sure": 1,
           "tag": "Inflation",
-          "text": "Uganda bonds could earn less in real terms if food prices keep rising",
+          "text": "Ugandan shilling bonds could earn less in real terms if food prices keep rising",
           "when": "next few months"
         },
         "place": "Busoga and Buganda cane belt",
@@ -475,7 +475,7 @@
             "type": "SUPPLY",
             "url": "https://ubc.go.ug/2026/12/05/sugarcane-growers-vow-to-continue-protest-over-low-prices",
             "verb": "could raise the price of",
-            "why": "Growers suspended cane deliveries for two weeks from 1 December, demanding UGX 170,000 a tonne."
+            "why": "Growers halted cane deliveries from 1 December, demanding UGX 170,000 a tonne, and vow to go on until millers respond."
           },
           {
             "node": "Sugar in Ugandan shops",
@@ -512,7 +512,7 @@
           "size": "small",
           "sure": 1,
           "tag": "Shilling",
-          "text": "Coffee hold-ups could weaken the shilling and the pound value of Uganda bonds",
+          "text": "Coffee hold-ups could move the shilling and so the pound value of Ugandan bonds",
           "when": "1-3 months"
         },
         "place": "Uganda-wide",
