@@ -551,8 +551,28 @@
       }
     ]
   },
-  "generatedAt": "2026-12-14T02:15:21Z",
+  "generatedAt": "2026-12-14T06:15:25Z",
   "headlines": [
+    {
+      "category": "Disaster",
+      "country": "China",
+      "coveredBy": [
+        "AP",
+        "Reuters",
+        "Al Jazeera"
+      ],
+      "date": "2026-12-14",
+      "headline": "Magnitude 5.8 earthquake in China's Gansu province kills at least 61 and injures 121",
+      "id": "gansu-huining-earthquake",
+      "lat": 35.69,
+      "lon": 105.05,
+      "missed": "The US Geological Survey put the quake at magnitude 5.4, well below China's figure, yet whole village buildings collapsed into piles of stone, with snow partly covering the rubble as survivors faced freezing cold.",
+      "place": "Huining County, Gansu",
+      "region": "Asia",
+      "source": "AP",
+      "summary": "The shallow quake struck Huining County at 5:13 local time on Monday at a depth of 10 km, collapsing houses and blocking rural roads with landslides; 59 people died in Gansu and two in Xiji County, Ningxia. More than 900 rescuers with 202 vehicles and 26 dogs were sent to search for dozens trapped, and Xi Jinping, in Miami for the G20, ordered an all-out rescue.",
+      "url": "https://www.yahoo.com/news/world/articles/strong-earthquake-hits-chinas-gansu-013203017.html"
+    },
     {
       "category": "Politics",
       "country": "United States",
@@ -563,15 +583,15 @@
         "Reuters"
       ],
       "date": "2026-12-14",
-      "headline": "Trump opens the G20 at his Doral resort as Xi arrives in Miami and Putin joins by video",
+      "headline": "Trump opens the G20 at his Doral resort with Putin on video and a dinner with Xi set for the close",
       "id": "g20-doral-putin-video",
       "lat": 25.81,
       "lon": -80.34,
-      "missed": "Saudi Crown Prince Mohammed bin Salman cancelled his Miami trip amid Houthi attacks, on a weekend when a Houthi drone aimed at Riyadh was shot down.",
+      "missed": "About 113 km of Florida's Turnpike is closing in stages on Monday for motorcades, as checkpoints and military aircraft disrupt South Florida for the summit.",
       "place": "Doral, Miami",
       "region": "Americas",
       "source": "Al Jazeera",
-      "summary": "The two-day summit at Trump National Doral Miami runs on 14-15 December with Ukraine, trade and energy on the agenda; Putin will join by video while Sergey Lavrov leads Russia's delegation, and Ukraine was not invited. Xi Jinping landed in Miami on 13 December ahead of a dinner with Trump, who would not say whether China had agreed to extend their trade truce.",
+      "summary": "The two-day summit at Trump National Doral Miami runs on 14-15 December with Ukraine, the Iran war and trade on the agenda; Putin joins by video while Sergey Lavrov leads Russia's delegation, and Saudi Crown Prince Mohammed bin Salman stayed away after Houthi attacks. Trump will host Xi Jinping for dinner at the end of the summit, with their trade truce nearing its end and the White House expecting no announcements.",
       "url": "https://www.aljazeera.com/news/2026/12/13/trumps-g20-to-feature-putin-on-zoom-dinner-with-xi-amid-global-tensions"
     },
     {
@@ -582,7 +602,7 @@
         "Reuters"
       ],
       "date": "2026-12-14",
-      "headline": "Iran's Guards say five tankers have hit mines in the Strait of Hormuz; US Central Command calls it false",
+      "headline": "Iran says five tankers hit Hormuz mines as the US denies it; a projectile then sets a tanker alight",
       "id": "hormuz-tankers-mines",
       "lat": 26.37,
       "lon": 56.38,
@@ -590,8 +610,29 @@
       "place": "Strait of Hormuz, off Musandam",
       "region": "Middle East",
       "source": "Al Jazeera",
-      "summary": "Iran's Revolutionary Guards navy says five tankers have struck mines since Saturday night, including two north of Ghannam Island off Oman's Musandam Peninsula, on routes Iran deems unauthorised. US Central Command says no ship has hit a mine in the recognised traffic lanes, which it says US forces cleared earlier this year and remain clear.",
+      "summary": "Iran's Revolutionary Guards navy says five tankers have struck mines since Saturday night on routes Iran deems unauthorised, while US Central Command says no ship has hit a mine in the recognised lanes, which US forces cleared earlier this year. Early on Monday, the UK's maritime agency UKMTO reported an unknown projectile hit a tanker leaving the strait 11 nautical miles north-east of Limah, Oman, causing a fire but no casualties.",
       "url": "https://www.aljazeera.com/news/liveblog/2026/12/13/iran-war-live-tehran-says-air-defences-rebuilt-israel-kills-9-in-gaza"
+    },
+    {
+      "category": "Politics",
+      "country": "Israel",
+      "coveredBy": [
+        "Al Jazeera",
+        "AFP",
+        "AP",
+        "Reuters"
+      ],
+      "date": "2026-12-14",
+      "headline": "Trump to host Israel's new prime minister Eisenkot at Mar-a-Lago as rival rallies divide Tel Aviv",
+      "id": "israel-eisenkot-sworn-in",
+      "lat": 32.08,
+      "lon": 34.78,
+      "missed": "The new national security minister, Yair Golan, said chants of 'Death to Arabs' at the pro-Netanyahu protest were a red line.",
+      "place": "Tel Aviv",
+      "region": "Middle East",
+      "source": "Al Jazeera",
+      "summary": "Gadi Eisenkot's minority government won a 58-50 Knesset vote with 11 abstentions and relies on outside support from Arab-led parties, and on Saturday hundreds of Netanyahu supporters blocked a highway while a larger crowd celebrated in Tel Aviv. Trump is expected to host Eisenkot in Florida in the week of 20 December to discuss the war with Iran and Gaza.",
+      "url": "https://www.aljazeera.com/news/2026/12/14/trump-to-host-israeli-prime-minister-gadi-eisenkot-at-mar-a-lago-next-week"
     },
     {
       "category": "Conflict",
@@ -620,8 +661,8 @@
         "AFP",
         "Reuters"
       ],
-      "date": "2026-12-13",
-      "headline": "Death toll from blasts at a Serbian explosives plant near Belgrade rises to 13, with 1,772 injured",
+      "date": "2026-12-14",
+      "headline": "Serbia tightens security at defence sites as the toll from blasts at a Belgrade-area explosives plant hits 14",
       "id": "serbia-baric-explosives-blast",
       "lat": 44.65,
       "lon": 20.26,
@@ -629,49 +670,8 @@
       "place": "Baric, Obrenovac",
       "region": "Europe",
       "source": "Al Jazeera",
-      "summary": "Rescuers recovered two more bodies on Sunday at the Prva Iskra-Namenska Proizvodnja plant in Baric, where Saturday's explosions forced thousands from their homes, and the government declared three days of national mourning. Organised crime prosecutors are investigating, and the defence minister says sabotage has not been ruled out.",
+      "summary": "Saturday's explosions at the Prva Iskra-Namenska Proizvodnja plant in Baric have now killed 14 people and injured 1,772, forced thousands from their homes and led to three days of national mourning. Organised crime prosecutors are investigating, sabotage has not been ruled out, and security has been stepped up at defence facilities.",
       "url": "https://www.aljazeera.com/news/2026/12/13/serbia-mourns-as-factory-explosions-death-toll-rises-to-13"
-    },
-    {
-      "category": "Society",
-      "country": "United States",
-      "coveredBy": [
-        "Al Jazeera",
-        "AP",
-        "NYT"
-      ],
-      "date": "2026-12-12",
-      "headline": "Gunman wearing swastika-marked armour kills a worshipper at a Milwaukee mosque during Friday prayers",
-      "id": "milwaukee-mosque-shooting",
-      "lat": 43.09,
-      "lon": -87.95,
-      "missed": "Mosques were already on alert: CAIR ran emergency security training for mosques and Islamic schools the night before, after bomb threats against them in several states that week.",
-      "place": "Milwaukee, Wisconsin",
-      "region": "Americas",
-      "source": "Al Jazeera",
-      "summary": "A 19-year-old named as Kaiden Fitterer opened fire outside the Islamic Dawah Center on 11 December, killing David Alston and wounding another man before he was shot by an armed person and died in hospital. Police call it a targeted attack on Muslims, and a document obtained by AP describes months of planning, white nationalist grievances and a plan to livestream it.",
-      "url": "https://www.aljazeera.com/news/2026/12/12/milwaukee-mosque-shooting-what-to-know-about-gunman"
-    },
-    {
-      "category": "Politics",
-      "country": "Israel",
-      "coveredBy": [
-        "Al Jazeera",
-        "AFP",
-        "AP",
-        "Reuters"
-      ],
-      "date": "2026-12-14",
-      "headline": "Trump to host Israel's new prime minister Eisenkot at Mar-a-Lago as rival rallies divide Tel Aviv",
-      "id": "israel-eisenkot-sworn-in",
-      "lat": 32.08,
-      "lon": 34.78,
-      "missed": "The new national security minister, Yair Golan, said chants of 'Death to Arabs' at the pro-Netanyahu protest were a red line.",
-      "place": "Tel Aviv",
-      "region": "Middle East",
-      "source": "Al Jazeera",
-      "summary": "Gadi Eisenkot's minority government won a 58-50 Knesset vote with 11 abstentions and relies on outside support from Arab-led parties, and on Saturday hundreds of Netanyahu supporters blocked a highway while a larger crowd celebrated in Tel Aviv. Trump is expected to host Eisenkot in Florida in the week of 20 December to discuss the war with Iran and Gaza.",
-      "url": "https://www.aljazeera.com/news/2026/12/14/trump-to-host-israeli-prime-minister-gadi-eisenkot-at-mar-a-lago-next-week"
     },
     {
       "category": "Politics",
