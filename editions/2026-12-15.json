@@ -117,9 +117,9 @@
       "bigScore": 2,
       "category": "Environment",
       "country": "Chile",
-      "date": "2026-12-06",
+      "date": "2026-12-14",
       "firstFlagged": "2026-12-07",
-      "headline": "Rare-earth exploration claims now cover 132,600 hectares of south-central Chile as firms plan a 2027 plant",
+      "headline": "Rare-earth exploration claims now cover 132,600 hectares of south-central Chile as firms plan 2027 builds",
       "id": "chile-rare-earth-claims",
       "lat": -36.13,
       "lon": -72.79,
@@ -132,15 +132,19 @@
         {
           "date": "2026-12-06",
           "text": "Ministers uphold Penco mine permit; mayor pledges support for court appeals"
+        },
+        {
+          "date": "2026-12-14",
+          "text": "Aclara now targets end-2027 construction at Penco; NeoRe plans 10-15 modules from 2027"
         }
       ],
       "obscurity": 4,
       "place": "Cobquecura, Ñuble",
       "region": "Americas",
       "signal": "medium",
-      "source": "Duplos",
-      "summary": "Mongabay counts 422 active rare-earth exploration applications across Maule, Ñuble, Biobío and La Araucanía, covering about 132,600 hectares, and NeoRe has applied to exploit 600 hectares near Cobquecura. On 30 November a committee of ministers rejected appeals against Aclara's approved mine at Penco and upheld its environmental permit; Penco's mayor says the council will back groups taking the case to the environmental court in Valdivia.",
-      "url": "https://duplos.cl/actualidad/tierras-raras-penco-aclara-proyecto-minero-alcalde-rodrigo-vera/291159/2026/12/06/",
+      "source": "Bio Bio Noticias",
+      "summary": "Mongabay counts 422 active rare-earth exploration applications across Maule, Ñuble, Biobío and La Araucanía, covering about 132,600 hectares, and on 30 November ministers upheld the permit for Aclara's mine at Penco. Aclara now says construction will start at the end of 2027, while NeoRe plans 10 to 15 extraction modules in Biobío from January 2027, with concession applications from Penco to Cobquecura.",
+      "url": "https://biobionoticias.cl/2026/12/14/cchc-concepcion-articula-trabajo-publico-y-privado-para-impulsar-la-nueva-industria-minera-de-tierras-raras/36411",
       "watchFor": "Appeals to the environmental court in Valdivia against the Penco mine, and the decision on NeoRe's Cobquecura concessions.",
       "why": "Chile signed a critical-minerals declaration with the US in March, so these clay deposits could become a test case for building non-Chinese rare-earth supply; with local opposition and court fights already under way, it could turn into a national political and environmental battle."
     },
@@ -148,13 +152,13 @@
       "bigScore": 2,
       "category": "Economy",
       "country": "Kyrgyzstan",
-      "date": "2026-12-10",
+      "date": "2026-12-15",
       "firstFlagged": "2026-12-05",
-      "headline": "Kyrgyzstan's central bank has sold $2.7bn propping up the som this year, over three times 2025's total",
+      "headline": "Kyrgyzstan's central bank has sold $2.85bn propping up the som this year, over three times 2025's total",
       "id": "kyrgyz-som-interventions",
       "lat": 42.87,
       "lon": 74.59,
-      "missed": "All 15 of this year's interventions were dollar sales, and the 1 December one was only $4.55m short of June's record; the bank cites nothing beyond smoothing sharp swings.",
+      "missed": "All 16 of this year's interventions were dollar sales, $353m of them in December's first fortnight, yet the bank gives no reason beyond smoothing sharp swings.",
       "momentum": [
         {
           "date": "2026-12-02",
@@ -167,15 +171,19 @@
         {
           "date": "2026-12-10",
           "text": "Som holds at 87.45 per dollar; 2026 sales total about $2.72bn, with no purchases"
+        },
+        {
+          "date": "2026-12-15",
+          "text": "16th intervention: $135m sold; 2026 total $2.85bn, 3.35 times 2025's"
         }
       ],
       "obscurity": 4,
       "place": "Bishkek",
       "region": "Asia",
       "signal": "medium",
-      "source": "24.kg",
-      "summary": "Kyrgyzstan's National Bank has sold about $2.72bn in 15 interventions this year, with no dollar purchases, against $853m sold in all of 2025. The latest, $218m on 1 December, was one of the year's largest, and the official rate has since held at 87.45 som to the dollar.",
-      "url": "https://24.kg/article/rubl-i-evro-podrosli-tenge-zametno-podeshevel-kurs-valyut-na-10-dekabrya",
+      "source": "Economist.kg",
+      "summary": "Kyrgyzstan's National Bank sold another $135m on 15 December, its 16th intervention of the year, taking 2026 dollar sales to about $2.85bn with no purchases. That is 3.35 times the $853m it sold in all of 2025, and $353m has gone in the first half of December alone.",
+      "url": "https://economist.kg/dengi/2026/12/15/natsbank-prodal-eshche-135-mln-obem-interventsii-s-nachala-goda-dostig-2-85-mlrd/",
       "watchFor": "Further large National Bank dollar sales in December, or a sharp fall in the som.",
       "why": "Selling on this scale steadily drains reserves; if the pressure behind it persists, it could end in a sharper adjustment of the som, which would ripple through a small, import-dependent economy."
     }
@@ -207,10 +215,10 @@
     "anchorsAt": "2026-12-08T00:02:41.034Z",
     "basedOn": {
       "ug": "2026-12-15T05:42:39Z",
-      "uk": "2026-12-15T14:01:07Z",
-      "world": "2026-12-15T14:16:00Z"
+      "uk": "2026-12-15T20:20:00Z",
+      "world": "2026-12-15T18:40:33Z"
     },
-    "generatedAt": "2026-12-15T14:33:24Z",
+    "generatedAt": "2026-12-15T20:31:43Z",
     "quiet": [
       "commute"
     ],
@@ -478,12 +486,12 @@
           },
           {
             "node": "Bank of England rate call, 17 Dec",
-            "source": "Pollar",
+            "source": "Global Banking & Finance Review (Reuters)",
             "str": "s",
             "type": "MONEY",
-            "url": "https://pollar.news/en/event/uk-jobs-data-real-pay-stalls",
+            "url": "https://www.globalbankingandfinance.com/boe-hold-rates-4-00-december-17-narrow-majority-economists/",
             "verb": "can move",
-            "why": "Markets put about 80% odds on a rise from 4% to 4.25% on Thursday; slowing pay complicates that outlook."
+            "why": "A Reuters poll found 30 of 56 economists expect a hold at 4% and 26 a rise, with markets pricing a near 90% chance of a move."
           },
           {
             "node": "The pound-to-shilling rate",
@@ -719,7 +727,7 @@
       }
     ]
   },
-  "generatedAt": "2026-12-15T18:10:11Z",
+  "generatedAt": "2026-12-15T18:40:33Z",
   "headlines": [
     {
       "category": "Politics",
@@ -868,7 +876,7 @@
       "url": "https://www.yahoo.com/news/weather-news/articles/ecuador-peru-declare-90-day-140457212.html"
     }
   ],
-  "note": "People going to odd lengths: 30 whales finally logged off Barbados, 271 laps of one Paris staircase, and Copenhagen paddling for a Sicilian saint. The watchlist held steady; nothing broke through.",
+  "note": "Two quiet reassessments: Ireland's oldest books may be written on deer, not calf, and a student's walk found an American crayfish breeding near Kyoto. Kyrgyzstan's som defence passed $2.85bn; nothing on the watchlist broke through.",
   "stories": [
     {
       "category": "History",
@@ -1108,6 +1116,40 @@
       "summary": "On 13 December, kayaks strung with lights paddled out from Kayak Bar on Børskaj for the 20th floating Lucia procession through Copenhagen's canals. It started in 2006 with 12 kayaks; last year it drew hundreds of boats and thousands of onlookers, and police warned of crowds and congestion this time.",
       "url": "https://cphpost.dk/2026-12-14/news/round-up/copenhagens-floating-lucia-procession-celebrates-20-years-with-hundreds-of-decorated-kayaks/",
       "why": "A Sicilian martyr's feast day, celebrated by sea kayak in a Nordic winter, shows how quickly an odd tradition can become a city fixture."
+    },
+    {
+      "category": "Animals",
+      "country": "Japan",
+      "date": "2026-12-11",
+      "headline": "A dead crayfish on a student's weekend walk revealed an American invader breeding in a Kyoto stream",
+      "id": "kyoto-signal-crayfish-walk",
+      "lat": 35.2,
+      "lon": 135.82,
+      "missed": "Until now the Kinki region's only records came from one river system in north-western Shiga, so a second Lake Biwa tributary suggests the invader is spreading across the basin.",
+      "obscurity": 5,
+      "place": "Ashibidani River, north-east Kyoto City",
+      "region": "Asia",
+      "source": "Kyoto University",
+      "summary": "A Kyoto University agriculture student found a dead signal crayfish on a walk, and he and a Lake Biwa Museum curator then caught several live ones, juveniles included, in the Ashibidani River. It is the first record in Kyoto Prefecture of the North American species, which grows to 15 cm and is a designated invasive in Japan.",
+      "url": "https://www.kyoto-u.ac.jp/ja/research-news/2026-12-11",
+      "why": "A chance find by a student on a stroll turned into the earliest warning that a bank-burrowing predator has a breeding foothold in another of Lake Biwa's feeder rivers."
+    },
+    {
+      "category": "History",
+      "country": "Ireland",
+      "date": "2026-12-10",
+      "headline": "Ireland's two oldest books may be written on deer skin, not the calfskin scholars long assumed",
+      "id": "irish-gospels-deer-skin",
+      "lat": 53.34,
+      "lon": -6.25,
+      "missed": "Researchers already have permission to DNA-test both manuscripts, so for now the claim rests on microscopy alone and could be confirmed or overturned soon.",
+      "obscurity": 4,
+      "place": "Dublin",
+      "region": "Europe",
+      "source": "HeritageDaily",
+      "summary": "Microscope studies of the Cathach of St Columba, a psalter from before AD 650, and the early 7th-century Codex Usserianus Primus at Trinity College Dublin suggest their pages are deer hide. Surviving hair in the Cathach matches a deer, overturning a calfskin label based largely on eyeballing.",
+      "url": "https://www.heritagedaily.com/2026/12/study-suggests-oldest-irish-manuscripts-were-written-on-deer-skin/160325",
+      "why": "Continental monasteries of the time kept deer hide for book covers, so Irish scribes writing scripture on it hints at a distinct island bookmaking tradition."
     }
   ],
   "track": {
