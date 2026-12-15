@@ -638,7 +638,7 @@
       }
     ]
   },
-  "generatedAt": "2026-12-15T10:10:56Z",
+  "generatedAt": "2026-12-15T14:16:00Z",
   "headlines": [
     {
       "category": "Politics",
@@ -652,15 +652,15 @@
         "Bloomberg"
       ],
       "date": "2026-12-15",
-      "headline": "G20 turns to AI on its final day in Doral, as Trump and Xi meet with their trade truce due to expire",
+      "headline": "G20 risks its first summit without a joint declaration as China and Brazil resist US trade wording",
       "id": "g20-doral-india-trade-deal",
       "lat": 25.81,
       "lon": -80.34,
-      "missed": "No farm terms have been published although nearly half of India's 1.4 billion people depend on farming, and US Section 301 overcapacity investigations against India are still running.",
+      "missed": "Brazil's objections go beyond trade: it says the draft's energy section never mentions climate change or decarbonisation, and it wants 'superintelligence' replaced with 'artificial intelligence'.",
       "place": "Doral, Miami",
       "region": "Americas",
       "source": "AFP (Kuwait Times)",
-      "summary": "About 35 leaders meet for the second and final day at Trump's golf resort on Tuesday to weigh the risks of AI, with Trump backing a light touch while Finland's Alexander Stubb urged great care; Trump then hosts Xi Jinping for a private dinner as their trade truce nears its 10 January expiry. On Monday the US and India signed a deal under which India is to buy $500bn of US goods over five years, and European leaders rebuked Putin over Ukraine.",
+      "summary": "Leaders were due to say on Tuesday afternoon in Doral whether they had agreed a text, after China and Brazil, reportedly backed by Russia, Indonesia and the African Union, rejected US wording that would loosen the WTO's most-favoured-nation rule; failure would make this the first G20 since 2008 without a joint declaration. The final day turns to the risks of AI before Trump hosts Xi Jinping for dinner, with their trade truce due to expire on 10 January.",
       "url": "https://kuwaittimes.com/article/55578/world/g20-leaders-to-tackle-ai-on-final-day-ahead-of-trump-xi-dinner/"
     },
     {
@@ -673,7 +673,7 @@
         "AP"
       ],
       "date": "2026-12-15",
-      "headline": "A Qatari LNG carrier is hit in the Strait of Hormuz as Iran says two more tankers struck mines",
+      "headline": "Iran claims eight tankers hit mines in Hormuz in a day as a Qatari LNG carrier is struck",
       "id": "hormuz-tankers-mines",
       "lat": 26.2,
       "lon": 56.04,
@@ -681,7 +681,7 @@
       "place": "Strait of Hormuz, off Khasab",
       "region": "Middle East",
       "source": "Reuters (Cyprus Mail)",
-      "summary": "Qatar's Nakilat says its LNG carrier Al Kharsaah was struck by an unidentified object while crossing the strait on Monday, and UKMTO reported an engine-room fire about 11 nautical miles west of Khasab, with all crew safe. Iran's Revolutionary Guards navy says two tankers caught fire overnight after hitting mines, a day after Iran claimed a drone strike on Kuwait's US-used Ali Al Salem airbase.",
+      "summary": "Qatar's Nakilat says its LNG carrier Al Kharsaah was hit by an unidentified object while crossing the strait on Monday, with no crew hurt, the third incident involving a Qatari gas carrier in recent weeks. Iran's armed forces claim eight tankers struck naval mines over the past day and reject US assurances that the waterway is safe, while security chief Mohsen Rezaei threatened any location used for attacks on Iran.",
       "url": "https://cyprus-mail.com/2026/12/15/lng-tanker-hit-in-strait-of-hormuz-iran-says-two-tankers-struck-naval-mines"
     },
     {
@@ -693,15 +693,15 @@
         "Reuters"
       ],
       "date": "2026-12-15",
-      "headline": "Russia and Ukraine begin the war's biggest prisoner swap, 1,702 each, alongside three holiday truces",
+      "headline": "Russia and Ukraine begin the war's biggest prisoner swap, 1,702 each, on the Belarus border",
       "id": "ukraine-holiday-truces",
       "lat": 51.5,
       "lon": 30.6,
       "missed": "The truces were agreed on the same day Russian drones hit two buses in Zaporizhzhia, killing at least 20 people, the city Putin has vowed to take in full.",
-      "place": "Ukraine-Belarus border",
+      "place": "Gomel region, Belarus-Ukraine border",
       "region": "Europe",
       "source": "CNN",
-      "summary": "Buses carrying Russian prisoners reached the Ukraine-Belarus border on Tuesday for a two-day exchange of 3,404 people that Trump announced after a call with Putin, and which Zelensky calls the largest of the war. Both sides have also accepted pauses over New Year and Orthodox Christmas, with a third over Western Christmas, though the swap is the only concrete result yet of last month's US-Russia-Ukraine talks in the UAE.",
+      "summary": "The US-brokered exchange of 3,404 prisoners of war began on Tuesday in Belarus's Gomel region, after Trump announced it following a call with Putin and told the G20 it would let people get home for Christmas. Both sides have also accepted pauses over New Year and Orthodox Christmas, with a third over Western Christmas, though the swap is the only concrete result yet of last month's US-Russia-Ukraine talks in the UAE.",
       "url": "https://localnews8.com/news/national-world/cnn-world/2026/12/15/russia-and-ukraine-to-conduct-the-biggest-prisoner-swap-of-the-war/"
     },
     {
@@ -714,7 +714,7 @@
         "BBC"
       ],
       "date": "2026-12-14",
-      "headline": "Magnitude 5.8 earthquake in China's Gansu province kills at least 62 and injures more than 120",
+      "headline": "Magnitude 5.8 earthquake in China's Gansu province kills at least 62 as snow hampers rescuers",
       "id": "gansu-huining-earthquake",
       "lat": 35.69,
       "lon": 105.05,
@@ -722,8 +722,28 @@
       "place": "Huining County, Gansu",
       "region": "Asia",
       "source": "AP",
-      "summary": "The shallow quake struck Huining County at 5:13 on Monday at a depth of 10 km, killing 60 people in Gansu and two in Ningxia's Xiji County, with 124 injured in Gansu, 12 of them seriously. China raised its national earthquake and disaster-relief responses to Level II and sent more than 1,000 rescuers, while Xinhua reports over 6,300 houses damaged or destroyed in the province.",
+      "summary": "The shallow quake struck Huining County early on Monday, killing 60 people in Gansu and two in Ningxia's Xiji County; 142 people have been treated in Gansu, 12 of them in critical condition, and landslides have blocked rural roads. China raised its national earthquake and disaster-relief responses to Level II, sending more than 900 rescuers under Vice Premier Liu Guozhong, while Xinhua reports over 6,300 houses damaged or destroyed.",
       "url": "https://www.yahoo.com/news/world/articles/strong-earthquake-hits-chinas-gansu-013203017.html"
+    },
+    {
+      "category": "Disaster",
+      "country": "India",
+      "coveredBy": [
+        "Al Jazeera",
+        "AFP",
+        "Reuters"
+      ],
+      "date": "2026-12-15",
+      "headline": "About 50 miners trapped after a methane blast at a state-run coal mine in India's West Bengal",
+      "id": "asansol-chinakuri-mine-blast",
+      "lat": 23.7,
+      "lon": 86.87,
+      "missed": "The same Chinakuri colliery was the site of a 1958 explosion that killed 176 miners, and mining deaths in India have nearly doubled since 2022.",
+      "place": "Chinakuri No. 3 Colliery, near Asansol",
+      "region": "Asia",
+      "source": "Al Jazeera",
+      "summary": "An explosion late on Sunday at Eastern Coalfields' Chinakuri No. 3 colliery in the Raniganj coalfield left at least 50 miners cut off with no contact 36 hours later; five workers have been brought out, two of whom died, and a preliminary inquiry blames a build-up of methane. Rescuers limited to two-hour shifts by debris, toxic gas and extreme heat have advanced about 1,190 metres, while the trapped men are thought to be some 3,000 metres from the entrance.",
+      "url": "https://www.aljazeera.com/news/2026/12/15/at-least-50-miners-trapped-in-an-indian-coal-mine-36-hours-after-blast"
     },
     {
       "category": "Politics",
@@ -766,7 +786,7 @@
       "url": "https://www.yahoo.com/news/weather-news/articles/ecuador-peru-declare-90-day-140457212.html"
     }
   ],
-  "note": "A possible church on a Red Sea island, a Roman octopus fresco rescued from storage, and Benin outranking the rich world on living with nature. Off the watchlist: South Australia's mouse-bait warning, quiet for 12 days.",
+  "note": "People going to odd lengths: 30 whales finally logged off Barbados, 271 laps of one Paris staircase, and Copenhagen paddling for a Sicilian saint. The watchlist held steady; nothing broke through.",
   "stories": [
     {
       "category": "History",
@@ -955,6 +975,57 @@
       "summary": "A 26-by-48 cm fresco from the heated bath room of Villa San Marco at Stabiae, found in 1954, sat in storage after the site's antiquarium closed in 1997 and has now been restored using a 1954 photographic negative. A study in the Pompeii park's e-journal tentatively reads it as Pliny's 'Petra Herculis', the island sanctuary of Hercules, with a giant octopus stretching towards what may be fishponds.",
       "url": "https://arkeonews.net/forgotten-2000-year-old-roman-fresco-depicts-the-sacred-island-of-hercules-and-a-giant-octopus/",
       "why": "Pliny the Elder told of a giant octopus that raided fish stores at Carteia; this may be a Roman painter's take on the same fishermen's fear."
+    },
+    {
+      "category": "Animals",
+      "country": "Barbados",
+      "date": "2026-12-11",
+      "headline": "Thirty melon-headed whales seen off Barbados are the first of their kind ever recorded in the island's waters",
+      "id": "barbados-melon-headed-whales",
+      "lat": 13.1,
+      "lon": -59.62,
+      "missed": "The sightings come from surveys feeding Barbados's marine spatial plan, so the whales' presence could shape how the island zones its deep offshore waters.",
+      "obscurity": 5,
+      "place": "Offshore Barbados",
+      "region": "Americas",
+      "source": "Barbados Today",
+      "summary": "Surveys for Barbados's government-led marine spatial plan, run with the Caribbean Cetacean Society, logged a group of 30 melon-headed whales in water hundreds of metres deep, the species' first documented record there. The team also re-sighted seven bottlenose dolphins, hinting some may be resident, and recorded calls with a hydrophone towed 100 metres behind the boat.",
+      "url": "https://barbadostoday.bb/2026/12/11/melon-headed-whales-spotted-for-first-time/",
+      "why": "Even a busy Caribbean holiday island still has large mammals nobody had written down, just beyond the edge of its reefs."
+    },
+    {
+      "category": "People",
+      "country": "France",
+      "date": "2026-12-12",
+      "headline": "An ultra race of 271 laps of one Montmartre staircase went all-women, and the winner cut 2h15 off the record",
+      "id": "montmartre-271-stair-laps",
+      "lat": 48.89,
+      "lon": 2.34,
+      "missed": "Organisers hand-picked all 20 runners this year because in the previous four editions between 90% and 100% of starters had been men.",
+      "obscurity": 4,
+      "place": "Montmartre, Paris",
+      "region": "Europe",
+      "source": "u-Trail",
+      "summary": "The Ultra-Trail de Montmartre sends runners up and down the rue Foyatier steps beside the funicular 271 times: about 80 km with 11,650 m of climbing. On 12 December Gaëlle Terrisse finished in 22 h 32, beating the women's record of 24 h 47 set in 2024, and the runner-up also went under it.",
+      "url": "https://www2.u-trail.com/resultat-utmm-2026-gaelle-terrisse-pulverise-le-record-feminin-de-2-h-15-et-termine-en-pleurs-au-bout-delle-meme/",
+      "why": "That climb is well over the height of Everest, earned entirely on a single Paris staircase built for tourists."
+    },
+    {
+      "category": "Culture",
+      "country": "Denmark",
+      "date": "2026-12-14",
+      "headline": "Copenhagen's Lucia procession by kayak began with 12 boats in 2006; now hundreds light up the canals",
+      "id": "copenhagen-kayak-lucia-20",
+      "lat": 55.67,
+      "lon": 12.58,
+      "missed": "Lucia is not an old Danish custom: Denmark dropped it after the 1536 Reformation and imported it from Sweden in 1944, under German occupation.",
+      "obscurity": 4,
+      "place": "Copenhagen",
+      "region": "Europe",
+      "source": "The Copenhagen Post",
+      "summary": "On 13 December, kayaks strung with lights paddled out from Kayak Bar on Børskaj for the 20th floating Lucia procession through Copenhagen's canals. It started in 2006 with 12 kayaks; last year it drew hundreds of boats and thousands of onlookers, and police warned of crowds and congestion this time.",
+      "url": "https://cphpost.dk/2026-12-14/news/round-up/copenhagens-floating-lucia-procession-celebrates-20-years-with-hundreds-of-decorated-kayaks/",
+      "why": "A Sicilian martyr's feast day, celebrated by sea kayak in a Nordic winter, shows how quickly an odd tradition can become a city fixture."
     }
   ],
   "track": {
