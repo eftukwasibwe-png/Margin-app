@@ -727,7 +727,7 @@
       }
     ]
   },
-  "generatedAt": "2026-12-15T18:40:33Z",
+  "generatedAt": "2026-12-15T22:20:00Z",
   "headlines": [
     {
       "category": "Politics",
@@ -741,15 +741,15 @@
         "Bloomberg"
       ],
       "date": "2026-12-15",
-      "headline": "G20 heads for its first summit without a joint declaration as Trump prepares to host Xi for dinner",
+      "headline": "Brazil refuses to sign the G20's Doral Declaration, the first summit text to leave out climate change",
       "id": "g20-doral-india-trade-deal",
       "lat": 25.81,
       "lon": -80.34,
-      "missed": "Brazil's objections go beyond trade: it says the draft's energy section never mentions climate change or decarbonisation, and it wants 'superintelligence' replaced with 'artificial intelligence'.",
+      "missed": "Beyond the omissions, the text welcomed more than $2.5bn in aid for the Ebola outbreak and urged safe passage through the Strait of Hormuz without naming the Iran war.",
       "place": "Doral, Miami",
       "region": "Americas",
       "source": "AP (ClickOnDetroit)",
-      "summary": "Leaders spent Tuesday's final day in Doral on energy production and AI, where Finland's Alexander Stubb warned of an AI catastrophe within six months, but no consensus emerged on a joint text after China and Brazil resisted US wording loosening the WTO's most-favoured-nation rule, making this likely the first G20 since 2008 without one. Trump hosts Xi Jinping for a social dinner on Tuesday night, their fourth meeting this year, though US officials have played down hopes of a breakthrough before their trade truce expires on 10 January.",
+      "summary": "The Miami summit closed on Tuesday with a US-issued declaration backed by 19 members and 17 guest countries but not Brazil, so it stands in place of a unanimous joint G20 statement. It is the first G20 text never to mention climate change and makes no explicit reference to the war in Ukraine, instead asserting each country's sovereign right to choose its energy mix, as Trump prepared to host Xi Jinping for dinner ahead of their trade truce expiring on 10 January.",
       "url": "https://www.clickondetroit.com/news/politics/2026/12/15/the-latest-trump-to-press-for-more-energy-production-and-meet-with-xi-on-day-2-of-g20-summit/"
     },
     {
@@ -824,15 +824,15 @@
         "Reuters"
       ],
       "date": "2026-12-15",
-      "headline": "About 50 miners trapped after a methane blast at a state-run coal mine in India's West Bengal",
+      "headline": "Six dead and about 57 miners still trapped after a methane blast at a coal mine in India's West Bengal",
       "id": "asansol-chinakuri-mine-blast",
       "lat": 23.7,
       "lon": 86.87,
-      "missed": "The same Chinakuri colliery was the site of a 1958 explosion that killed 176 miners, and mining deaths in India have nearly doubled since 2022.",
+      "missed": "Most of the trapped men are not local: 29 come from neighbouring Jharkhand and others from five more states, including Madhya Pradesh and Chhattisgarh, against 13 from West Bengal itself.",
       "place": "Chinakuri No. 3 Colliery, near Asansol",
       "region": "Asia",
       "source": "Al Jazeera",
-      "summary": "An explosion late on Sunday at Eastern Coalfields' Chinakuri No. 3 colliery in the Raniganj coalfield left at least 50 miners cut off with no contact 36 hours later; five workers have been brought out, two of whom died, and a preliminary inquiry blames a build-up of methane. Rescuers limited to two-hour shifts by debris, toxic gas and extreme heat have advanced about 1,190 metres, while the trapped men are thought to be some 3,000 metres from the entrance.",
+      "summary": "West Bengal's chief minister Suvendu Adhikari said on Tuesday evening that rescuers had found four bodies deep in Eastern Coalfields' Chinakuri No. 3 colliery, after two workers died earlier, and that two people, one of them a director, had been arrested over Sunday night's explosion. Workers accuse the private operator of sharply increasing blasting and ignoring gas warnings, while five rescuers have collapsed in the toxic air and an Army team and an Australian expert are being brought in.",
       "url": "https://www.aljazeera.com/news/2026/12/15/at-least-50-miners-trapped-in-an-indian-coal-mine-36-hours-after-blast"
     },
     {
