@@ -638,30 +638,71 @@
       }
     ]
   },
-  "generatedAt": "2026-12-15T06:40:57Z",
+  "generatedAt": "2026-12-15T10:10:56Z",
   "headlines": [
     {
-      "category": "Economy",
+      "category": "Politics",
       "country": "United States",
       "coveredBy": [
-        "Al Jazeera",
         "AFP",
+        "Al Jazeera",
         "AP",
         "Reuters",
         "BBC",
         "Bloomberg"
       ],
-      "date": "2026-12-14",
-      "headline": "US and India sign a $500bn trade deal at the Doral G20, as Western leaders rebuke Putin over Ukraine",
+      "date": "2026-12-15",
+      "headline": "G20 turns to AI on its final day in Doral, as Trump and Xi meet with their trade truce due to expire",
       "id": "g20-doral-india-trade-deal",
       "lat": 25.81,
       "lon": -80.34,
       "missed": "No farm terms have been published although nearly half of India's 1.4 billion people depend on farming, and US Section 301 overcapacity investigations against India are still running.",
       "place": "Doral, Miami",
       "region": "Americas",
-      "source": "Al Jazeera",
-      "summary": "On the summit's sidelines on Monday, US Trade Representative Jamieson Greer and India's Piyush Goyal signed a deal under which India is to buy $500bn of US goods over five years, including energy, aircraft and GPUs, though the final text and India's legal steps are still pending. The same day Merz, von der Leyen, Meloni and Andy Burnham rebuked Putin after he defended the war by video, and the White House said Trump would also sign a trade deal with Vietnam.",
-      "url": "https://www.aljazeera.com/economy/2026/12/14/us-and-india-announce-trade-deal-at-g20-summit"
+      "source": "AFP (Kuwait Times)",
+      "summary": "About 35 leaders meet for the second and final day at Trump's golf resort on Tuesday to weigh the risks of AI, with Trump backing a light touch while Finland's Alexander Stubb urged great care; Trump then hosts Xi Jinping for a private dinner as their trade truce nears its 10 January expiry. On Monday the US and India signed a deal under which India is to buy $500bn of US goods over five years, and European leaders rebuked Putin over Ukraine.",
+      "url": "https://kuwaittimes.com/article/55578/world/g20-leaders-to-tackle-ai-on-final-day-ahead-of-trump-xi-dinner/"
+    },
+    {
+      "category": "Conflict",
+      "country": "Oman",
+      "coveredBy": [
+        "Reuters",
+        "Al Jazeera",
+        "AFP",
+        "AP"
+      ],
+      "date": "2026-12-15",
+      "headline": "A Qatari LNG carrier is hit in the Strait of Hormuz as Iran says two more tankers struck mines",
+      "id": "hormuz-tankers-mines",
+      "lat": 26.2,
+      "lon": 56.04,
+      "missed": "About 182 ships are waiting at anchor east of the strait, where transits run near 32 a day against roughly 138 before the war, and Iran plans curbs on ships calling at Israeli ports.",
+      "place": "Strait of Hormuz, off Khasab",
+      "region": "Middle East",
+      "source": "Reuters (Cyprus Mail)",
+      "summary": "Qatar's Nakilat says its LNG carrier Al Kharsaah was struck by an unidentified object while crossing the strait on Monday, and UKMTO reported an engine-room fire about 11 nautical miles west of Khasab, with all crew safe. Iran's Revolutionary Guards navy says two tankers caught fire overnight after hitting mines, a day after Iran claimed a drone strike on Kuwait's US-used Ali Al Salem airbase.",
+      "url": "https://cyprus-mail.com/2026/12/15/lng-tanker-hit-in-strait-of-hormuz-iran-says-two-tankers-struck-naval-mines"
+    },
+    {
+      "category": "Conflict",
+      "country": "Ukraine",
+      "coveredBy": [
+        "CNN",
+        "Al Jazeera",
+        "Reuters"
+      ],
+      "date": "2026-12-15",
+      "headline": "Russia and Ukraine begin the war's biggest prisoner swap, 1,702 each, alongside three holiday truces",
+      "id": "ukraine-holiday-truces",
+      "lat": 51.5,
+      "lon": 30.6,
+      "missed": "The truces were agreed on the same day Russian drones hit two buses in Zaporizhzhia, killing at least 20 people, the city Putin has vowed to take in full.",
+      "place": "Ukraine-Belarus border",
+      "region": "Europe",
+      "source": "CNN",
+      "summary": "Buses carrying Russian prisoners reached the Ukraine-Belarus border on Tuesday for a two-day exchange of 3,404 people that Trump announced after a call with Putin, and which Zelensky calls the largest of the war. Both sides have also accepted pauses over New Year and Orthodox Christmas, with a third over Western Christmas, though the swap is the only concrete result yet of last month's US-Russia-Ukraine talks in the UAE.",
+      "url": "https://localnews8.com/news/national-world/cnn-world/2026/12/15/russia-and-ukraine-to-conduct-the-biggest-prisoner-swap-of-the-war/"
     },
     {
       "category": "Disaster",
@@ -685,46 +726,6 @@
       "url": "https://www.yahoo.com/news/world/articles/strong-earthquake-hits-chinas-gansu-013203017.html"
     },
     {
-      "category": "Conflict",
-      "country": "Kuwait",
-      "coveredBy": [
-        "Al Jazeera",
-        "AFP",
-        "AP",
-        "Reuters"
-      ],
-      "date": "2026-12-14",
-      "headline": "Iran claims a drone strike on a US-used Kuwaiti airbase as a projectile sets a Hormuz tanker alight",
-      "id": "hormuz-tankers-mines",
-      "lat": 29.35,
-      "lon": 47.52,
-      "missed": "About 182 ships are waiting at anchor east of the strait, where transits run near 32 a day against roughly 138 before the war, and Iran plans curbs on ships calling at Israeli ports.",
-      "place": "Ali Al Salem Air Base",
-      "region": "Middle East",
-      "source": "Al Jazeera",
-      "summary": "Iran's Revolutionary Guards say missiles and drones destroyed a US drone guidance centre at Kuwait's Ali Al Salem airbase on Monday, calling it retaliation for an attempted strike on Hengam Island; Kuwait and the Gulf Cooperation Council condemned the attack. A projectile set an outbound tanker alight off Oman, Iran's navy says three more tankers hit mines east of the strait, a claim US Central Command has disputed before, and Trump says the US 'may go offensive'.",
-      "url": "https://www.aljazeera.com/news/2026/12/14/why-has-iran-struck-kuwaits-airbase-again"
-    },
-    {
-      "category": "Conflict",
-      "country": "Ukraine",
-      "coveredBy": [
-        "Al Jazeera",
-        "Reuters"
-      ],
-      "date": "2026-12-14",
-      "headline": "Putin confirms a third holiday truce, over Western Christmas, besides New Year and Orthodox Christmas",
-      "id": "ukraine-holiday-truces",
-      "lat": 50.45,
-      "lon": 30.52,
-      "missed": "The truces were agreed on the same day Russian drones hit two buses in Zaporizhzhia, killing at least 20 people, the city Putin has vowed to take in full.",
-      "place": "Kyiv",
-      "region": "Europe",
-      "source": "Al Jazeera",
-      "summary": "After separate calls with Donald Trump, Moscow and Kyiv accepted pauses from 31 December to 2 January and from 6 to 8 January, and Putin told the G20 on 14 December that a third, over Western Christmas, is also on; Ukraine welcomed it but wants fighting not to resume afterwards. A swap of 3,404 prisoners is tentatively set for 15-16 December, while envoys have yet to bridge the gaps on a wider deal.",
-      "url": "https://www.aljazeera.com/news/2026/12/12/russia-ukraine-agree-holiday-ceasefire-will-it-hold"
-    },
-    {
       "category": "Politics",
       "country": "Israel",
       "coveredBy": [
@@ -746,26 +747,23 @@
       "url": "https://www.aljazeera.com/news/2026/12/14/trump-to-host-israeli-prime-minister-gadi-eisenkot-at-mar-a-lago-next-week"
     },
     {
-      "category": "Disaster",
-      "country": "Serbia",
+      "category": "Health",
+      "country": "Peru",
       "coveredBy": [
-        "Al Jazeera",
-        "AFP",
         "Reuters",
-        "AP",
-        "BBC"
+        "AFP"
       ],
       "date": "2026-12-14",
-      "headline": "Serbia tightens security at defence sites as the toll from blasts at a Belgrade-area explosives plant hits 14",
-      "id": "serbia-baric-explosives-blast",
-      "lat": 44.65,
-      "lon": 20.26,
-      "missed": "Tap water in the affected area was declared unsafe and 12 tankers sent in, and 14 Chinese nationals were among the injured.",
-      "place": "Baric, Obrenovac",
-      "region": "Europe",
-      "source": "Al Jazeera",
-      "summary": "Saturday's explosions at the Prva Iskra-Namenska Proizvodnja plant in Baric have now killed 14 people and injured 1,772, forced about 6,000 residents from their homes and led to three days of national mourning. Organised crime prosecutors are investigating, sabotage has not been ruled out, and acting President Aleksandar Cupic has ordered tighter security at military facilities.",
-      "url": "https://www.aljazeera.com/news/2026/12/13/serbia-mourns-as-factory-explosions-death-toll-rises-to-13"
+      "headline": "Peru declares a 90-day nationwide dengue emergency as El Niño heat pushes cases towards 160,000",
+      "id": "peru-dengue-emergency",
+      "lat": -12.05,
+      "lon": -77.04,
+      "missed": "Piura's main referral hospital, José Cayetano Heredia, has no paediatric intensive care unit, and by 30 November dengue had killed 39 Peruvian children under 11 this year.",
+      "place": "Lima",
+      "region": "Americas",
+      "source": "Reuters (Yahoo News)",
+      "summary": "Peru's government declared the emergency on Sunday and allocated more than 300 million soles after the health ministry counted 159,624 confirmed and suspected cases and 252 deaths this year to 11 December. Officials blame El Niño, with temperatures 5-6°C above normal in recent weeks, and Ecuador has declared its own 90-day emergency over the phenomenon's extreme weather.",
+      "url": "https://www.yahoo.com/news/weather-news/articles/ecuador-peru-declare-90-day-140457212.html"
     }
   ],
   "note": "A possible church on a Red Sea island, a Roman octopus fresco rescued from storage, and Benin outranking the rich world on living with nature. Off the watchlist: South Australia's mouse-bait warning, quiet for 12 days.",
