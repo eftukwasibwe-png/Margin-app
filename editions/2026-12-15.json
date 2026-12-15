@@ -719,30 +719,30 @@
       }
     ]
   },
-  "generatedAt": "2026-12-15T14:16:00Z",
+  "generatedAt": "2026-12-15T18:10:11Z",
   "headlines": [
     {
       "category": "Politics",
       "country": "United States",
       "coveredBy": [
+        "AP",
         "AFP",
         "Al Jazeera",
-        "AP",
         "Reuters",
         "BBC",
         "Bloomberg"
       ],
       "date": "2026-12-15",
-      "headline": "G20 risks its first summit without a joint declaration as China and Brazil resist US trade wording",
+      "headline": "G20 heads for its first summit without a joint declaration as Trump prepares to host Xi for dinner",
       "id": "g20-doral-india-trade-deal",
       "lat": 25.81,
       "lon": -80.34,
       "missed": "Brazil's objections go beyond trade: it says the draft's energy section never mentions climate change or decarbonisation, and it wants 'superintelligence' replaced with 'artificial intelligence'.",
       "place": "Doral, Miami",
       "region": "Americas",
-      "source": "AFP (Kuwait Times)",
-      "summary": "Leaders were due to say on Tuesday afternoon in Doral whether they had agreed a text, after China and Brazil, reportedly backed by Russia, Indonesia and the African Union, rejected US wording that would loosen the WTO's most-favoured-nation rule; failure would make this the first G20 since 2008 without a joint declaration. The final day turns to the risks of AI before Trump hosts Xi Jinping for dinner, with their trade truce due to expire on 10 January.",
-      "url": "https://kuwaittimes.com/article/55578/world/g20-leaders-to-tackle-ai-on-final-day-ahead-of-trump-xi-dinner/"
+      "source": "AP (ClickOnDetroit)",
+      "summary": "Leaders spent Tuesday's final day in Doral on energy production and AI, where Finland's Alexander Stubb warned of an AI catastrophe within six months, but no consensus emerged on a joint text after China and Brazil resisted US wording loosening the WTO's most-favoured-nation rule, making this likely the first G20 since 2008 without one. Trump hosts Xi Jinping for a social dinner on Tuesday night, their fourth meeting this year, though US officials have played down hopes of a breakthrough before their trade truce expires on 10 January.",
+      "url": "https://www.clickondetroit.com/news/politics/2026/12/15/the-latest-trump-to-press-for-more-energy-production-and-meet-with-xi-on-day-2-of-g20-summit/"
     },
     {
       "category": "Conflict",
@@ -770,19 +770,20 @@
       "country": "Ukraine",
       "coveredBy": [
         "CNN",
+        "AP",
         "Al Jazeera",
         "Reuters"
       ],
       "date": "2026-12-15",
-      "headline": "Russia and Ukraine begin the war's biggest prisoner swap, 1,702 each, on the Belarus border",
+      "headline": "About 500 prisoners a side go home on day one of the war's biggest swap, 1,702 each, on the Belarus border",
       "id": "ukraine-holiday-truces",
       "lat": 51.5,
       "lon": 30.6,
-      "missed": "The truces were agreed on the same day Russian drones hit two buses in Zaporizhzhia, killing at least 20 people, the city Putin has vowed to take in full.",
+      "missed": "Belarus hosted October's 270-for-270 swap at the same Novaya Huta crossing; this one is more than six times bigger, and over 18,000 prisoners have come home since 2022.",
       "place": "Gomel region, Belarus-Ukraine border",
       "region": "Europe",
       "source": "CNN",
-      "summary": "The US-brokered exchange of 3,404 prisoners of war began on Tuesday in Belarus's Gomel region, after Trump announced it following a call with Putin and told the G20 it would let people get home for Christmas. Both sides have also accepted pauses over New Year and Orthodox Christmas, with a third over Western Christmas, though the swap is the only concrete result yet of last month's US-Russia-Ukraine talks in the UAE.",
+      "summary": "Around 500 prisoners of war from each side were exchanged on Tuesday, the first day of a two-day US-brokered swap of 3,404 people in Belarus's Gomel region, with prisoners flown to Gomel and bused to the Novaya Huta crossing for handover with the Red Cross. Trump announced the deal after a call with Putin, alongside three short holiday ceasefires, though the swap is the only concrete result yet of last month's US-Russia-Ukraine talks in the UAE.",
       "url": "https://localnews8.com/news/national-world/cnn-world/2026/12/15/russia-and-ukraine-to-conduct-the-biggest-prisoner-swap-of-the-war/"
     },
     {
