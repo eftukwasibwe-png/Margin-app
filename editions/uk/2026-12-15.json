@@ -1,0 +1,500 @@
+{
+  "bubbling": [
+    {
+      "bigScore": 4,
+      "category": "Politics",
+      "country": "United Kingdom",
+      "date": "2026-12-09",
+      "firstFlagged": "2026-12-06",
+      "headline": "Stormont ministers refuse London's demand to raise £600m, as the NIO threatens to take revenue powers itself",
+      "id": "stormont-budget-stalemate",
+      "lat": 54.6,
+      "lon": -5.83,
+      "missed": "O'Dowd told MLAs the £250m demanded for 2027/28 alone would mean a 20% rise in Stormont charges, and the offer also asks ministers to look at shrinking the NI Civil Service.",
+      "momentum": [
+        {
+          "date": "2026-12-07",
+          "text": "Deputy FM says Executive is in the 'last days' of talks; UUP expects new Treasury offer"
+        },
+        {
+          "date": "2026-12-07",
+          "text": "O'Neill calls it a 'very critical week' as revised UK offer is expected imminently"
+        },
+        {
+          "date": "2026-12-08",
+          "text": "NIO's revised offer asks Stormont to raise £600m in extra revenue over 2027-29"
+        },
+        {
+          "date": "2026-12-08",
+          "text": "BBC: ministers refuse the £600m demand; NIO says it may take revenue powers itself"
+        },
+        {
+          "date": "2026-12-09",
+          "text": "Irish Times: deadlock holds; 95% contingency budget runs out in January"
+        },
+        {
+          "date": "2026-12-09",
+          "text": "O'Dowd calls NIO conditions 'insulting'; says £250m equals a 20% rise in charges"
+        }
+      ],
+      "nation": "Northern Ireland",
+      "obscurity": 3,
+      "place": "Stormont, Belfast",
+      "region": "Europe",
+      "signal": "high",
+      "source": "The Irish Times",
+      "summary": "London's revised offer of about £1.5bn over three years comes with conditions, including raising more than £600m over two years through options such as higher tuition fees, rates and public transport fares, and ministers have so far rejected it. Stormont is running on contingency funding capped at 95% of last year's budget, which runs out in January, while nurses take action short of a strike and some schools have told pupils to wear more clothes to save on heating. An earlier NIO paper seen by the BBC said the government may take powers to raise the money itself.",
+      "url": "https://irishtimes.com/ireland/2026/12/09/stalemate-over-stormonts-budget-continues-despite-updated-uk-government-offer",
+      "watchFor": "A second Burnham meeting, any move by the NIO to legislate for revenue-raising, or Nipsa strike dates for January.",
+      "why": "If Westminster uses its own powers to raise revenue in Northern Ireland over the heads of a sitting Executive, it would be a constitutional first that London outlets could not ignore."
+    },
+    {
+      "bigScore": 3,
+      "category": "Economy",
+      "country": "United Kingdom",
+      "date": "2026-12-08",
+      "firstFlagged": "2026-12-06",
+      "headline": "Retired teachers report missing pensions after Tata took over the two-million-member scheme",
+      "id": "teachers-pensions-tcs",
+      "lat": 51.5,
+      "lon": -0.13,
+      "missed": "Ill-health pensioners are among those cut off, including a stroke survivor locked out of her account by a typo in her email address, and the handover had already slipped by a year.",
+      "momentum": [
+        {
+          "date": "2026-11-29",
+          "text": "Retired teachers say payments stopped after the 1 November handover to TCS"
+        },
+        {
+          "date": "2026-12-03",
+          "text": "Unions press the Education Secretary to intervene"
+        },
+        {
+          "date": "2026-12-04",
+          "text": "NASUWT demands urgent government action on the pension \"breakdown\""
+        },
+        {
+          "date": "2026-12-07",
+          "text": "DfE calls delays 'not acceptable' and says 99.9% of payments were made"
+        },
+        {
+          "date": "2026-12-08",
+          "text": "Five education unions write to Lucy Powell; about 560 pensions still unpaid"
+        },
+        {
+          "date": "2026-12-10",
+          "text": "Schools Week: retirees, including ill-health pensioners, describe weeks without income"
+        }
+      ],
+      "nation": "UK-wide",
+      "obscurity": 3,
+      "place": "England and Wales",
+      "region": "Europe",
+      "signal": "high",
+      "source": "Tes",
+      "summary": "Tata Consultancy Services took over the Teachers' Pension Scheme from Capita on 1 November under a £233m contract meant to fix years of poor service. About 560 of 700,000 pensions are not being paid, the Department for Education calls the problems not acceptable and says it monitors TCS daily, and five unions have written to Education Secretary Lucy Powell.",
+      "url": "https://www.tes.com/magazine/news/general/unions-demand-urgent-action-teacher-pension-chaos",
+      "watchFor": "Whether Powell guarantees pensions and lump sums for teachers retiring on 1 January, and whether December payments arrive in full.",
+      "why": "If retirements at New Year go unpaid across England and Wales, a contract the Department for Education owns becomes a national political problem."
+    },
+    {
+      "bigScore": 2,
+      "category": "Society",
+      "country": "United Kingdom",
+      "date": "2026-12-08",
+      "firstFlagged": "2026-12-08",
+      "headline": "Prisons chief urges the Justice Secretary to step in at Strangeways, now Britain's most violent jail",
+      "id": "hmp-manchester-norris-letter",
+      "lat": 53.49,
+      "lon": -2.25,
+      "missed": "HMPPS's published reply, dated 2 December, promises anti-drone netting, window replacement and more staff hours, but sets no figures for staffing or time out of cell.",
+      "momentum": [
+        {
+          "date": "2026-12-02",
+          "text": "HMPPS replies to inspectors: drone netting and new windows, but no staffing targets"
+        },
+        {
+          "date": "2026-12-08",
+          "text": "Chief inspector writes to Justice Secretary urging him to intervene"
+        }
+      ],
+      "nation": "England",
+      "obscurity": 3,
+      "place": "HMP Manchester (Strangeways)",
+      "region": "Europe",
+      "signal": "medium",
+      "source": "ITV News Granada",
+      "summary": "Chief Inspector of Prisons Charlie Taylor has written to Justice Secretary Alex Norris after a progress review found HMP Manchester running at about 65% of the officers it needs, with violence up 39% and incidents against staff up about 50% since January's inspection. Serious assault rates for staff and prisoners are the highest of any adult male prison, about 60% of prisoners have no regular purposeful activity, and inspectors found drones, drugs and rats.",
+      "url": "https://www.itv.com/news/granada/2026-12-08/justice-secretary-urged-to-intervene-at-uks-most-violent-prison",
+      "watchFor": "Whether Alex Norris responds publicly or announces new measures, and whether national outlets or MPs take up the review.",
+      "why": "A direct appeal from the chief inspector to a new Justice Secretary, more than two years after an urgent notification, puts pressure on ministers to explain why special measures have not worked."
+    },
+    {
+      "bigScore": 1,
+      "category": "Economy",
+      "country": "United Kingdom",
+      "date": "2026-12-05",
+      "firstFlagged": "2026-12-07",
+      "headline": "Islander plane maker Britten-Norman collapses again, axing 125 jobs on the Isle of Wight",
+      "id": "britten-norman-administration",
+      "lat": 50.68,
+      "lon": -1.07,
+      "missed": "PwC's notice shows the collapse also shut a Southampton site on day one, leaving about 25 staff at Bembridge and Lee-on-Solent to wind the business down.",
+      "momentum": [
+        {
+          "date": "2026-12-01",
+          "text": "PwC appointed; 125 of 150 jobs cut at Bembridge"
+        },
+        {
+          "date": "2026-12-02",
+          "text": "Aviation trade press and Falklands media report the collapse"
+        },
+        {
+          "date": "2026-12-05",
+          "text": "Orkney council and Loganair say inter-island Islander service unaffected for now"
+        }
+      ],
+      "nation": "England",
+      "obscurity": 4,
+      "place": "Bembridge, Isle of Wight",
+      "region": "Europe",
+      "signal": "medium",
+      "source": "AIN",
+      "summary": "PwC was appointed administrator on 1 December and laid off 125 of the 150 staff, keeping 25 for a wind-down while it looks to sell parts of the business. The firm, rescued from administration in 2024 and back building Islanders at Bembridge since 2023, blamed too few orders and rising energy and wage costs; Loganair, which flies two Islanders between the Orkney isles, says that service is unaffected.",
+      "url": "https://www.ainonline.com/aviation-news/aerospace/2026-12-01/britains-britten-norman-appoints-administrators",
+      "watchFor": "Whether PwC finds a buyer for the Islander line, and any statement from Isle of Wight MPs or ministers on aerospace jobs.",
+      "why": "If no buyer emerges, island air services from Orkney to the Falklands could lose the maker behind their aircraft, a jobs and support question that could reach ministers."
+    },
+    {
+      "bigScore": 2,
+      "category": "Economy",
+      "country": "United Kingdom",
+      "date": "2026-12-11",
+      "firstFlagged": "2026-12-13",
+      "headline": "Leeds council to ask ministers for emergency borrowing to settle about 6,000 equal pay claims",
+      "id": "leeds-equal-pay-efs",
+      "lat": 53.8,
+      "lon": -1.55,
+      "missed": "The GMB frames the claims as mostly female roles such as teaching assistants against mostly male bin crews, whose task-and-finish system let them clock off once rounds were done.",
+      "momentum": [
+        {
+          "date": "2026-12-11",
+          "text": "Council report says reserves fall short; it will seek exceptional financial support"
+        },
+        {
+          "date": "2026-12-11",
+          "text": "Trade press LGC and The MJ pick up the bid; GMB puts claims in the hundreds of millions"
+        }
+      ],
+      "nation": "England",
+      "obscurity": 3,
+      "place": "Leeds",
+      "region": "Europe",
+      "signal": "medium",
+      "source": "Yorkshire Evening Post",
+      "summary": "Leeds City Council says its reserves cannot cover the claims, linked to 'task and finish' working for bin crews, and plans to apply to the housing ministry for exceptional financial support, in effect permission to borrow. It will not put a figure on the bill, but the GMB says it could reach hundreds of millions of pounds; the council also proposes a 4.99% council tax rise to close a £23.6m gap.",
+      "url": "https://www.yorkshireeveningpost.co.uk/news/politics/council/council-seeks-emergency-funding-to-cover-thousands-of-equal-pay-claims-9499824",
+      "watchFor": "The executive board's budget meeting at Leeds Civic Hall on Wednesday, the size of the support requested, and any settlement with the GMB, Unison and Unite.",
+      "why": "If ministers must let a major city council borrow to meet claims the GMB values in the hundreds of millions, equal pay could become a national council-finance story."
+    },
+    {
+      "bigScore": 2,
+      "category": "Economy",
+      "country": "United Kingdom",
+      "date": "2026-12-10",
+      "firstFlagged": "2026-12-14",
+      "headline": "Shetland fishermen press the fisheries minister for fuel aid as subsidised EU boats fish the same waters",
+      "id": "fishing-fleet-fuel-aid",
+      "lat": 60.15,
+      "lon": -1.15,
+      "missed": "EU rules let member states compensate fleets for exceptional energy costs until the end of 2026, and those subsidised boats can fish UK waters under the access agreement.",
+      "momentum": [
+        {
+          "date": "2026-09-24",
+          "text": "Cornish Fish Producers warn red diesel above £1 a litre threatens fleet viability"
+        },
+        {
+          "date": "2026-12-10",
+          "text": "Shetland fishermen put fuel aid to fisheries minister Stephen Morgan in Lerwick"
+        },
+        {
+          "date": "2026-12-14",
+          "text": "Carmichael tells MPs Shetland and Orkney boats are spending less time at sea over diesel"
+        }
+      ],
+      "nation": "Scotland",
+      "obscurity": 4,
+      "place": "Lerwick, Shetland",
+      "region": "Europe",
+      "signal": "medium",
+      "source": "The Shetland Times",
+      "summary": "The Shetland Fishermen's Association used a visit to Lerwick by UK fisheries minister Stephen Morgan to ask for emergency fuel support comparable to what some EU fleets receive, saying prices have more than doubled since January. The National Federation of Fishermen's Organisations says fuel now makes up as much as 40% of the cost of a trip for some vessels, and Cornish producers raised the same alarm in September.",
+      "url": "https://www.shetlandtimes.co.uk/news/foreign-rivals-gain-upper-hand-on-fuel-aid-as-shetland-fishe-452303/",
+      "watchFor": "Any UK fuel support package or ministerial statement after the Lerwick visit, and whether English fleets and MPs join the call.",
+      "why": "If fleets from Cornwall to Shetland keep losing ground to subsidised EU rivals in UK waters, fuel aid could become a national fairness row over the UK-EU fishing access deal."
+    }
+  ],
+  "date": "2026-12-15",
+  "generatedAt": "2026-12-15T02:13:16Z",
+  "headlines": [
+    {
+      "category": "Politics",
+      "country": "United Kingdom",
+      "coveredBy": [
+        "ITV News",
+        "PA Media"
+      ],
+      "date": "2026-12-14",
+      "headline": "Johnson accuses Burnham of a Russia 'U-turn' after the PM tells the G20 Britain doesn't seek its defeat",
+      "id": "burnham-g20-strategic-defeat-row",
+      "lat": 51.5,
+      "lon": -0.13,
+      "missed": "Lost in the row: Burnham told the summit that ending the Ukraine and Middle East wars was the biggest single step to lower living costs, days before an expected Bank of England rate rise.",
+      "nation": "UK-wide",
+      "place": "Westminster (G20 summit, Doral, Miami)",
+      "region": "Europe",
+      "source": "ITV News",
+      "summary": "Burnham urged Putin to end the war, saying nobody is winning and Russia suffered 120,000 casualties in two months, but added that Britain did not seek escalation or Russia's strategic defeat. Boris Johnson called that a catastrophic reversal of cross-party policy; Burnham says it is long-standing British policy and he took a firm line.",
+      "url": "https://www.itv.com/news/2026-12-14/andy-burnham-urges-putin-to-immediately-end-ukraine-war-in-summit-confrontation"
+    },
+    {
+      "category": "Technology",
+      "country": "United Kingdom",
+      "coveredBy": [
+        "ITV News",
+        "PA Media"
+      ],
+      "date": "2026-12-14",
+      "headline": "New Look pulls online sales and AJ Bell loses customer data as a wave of hacks hits UK firms",
+      "id": "uk-cyber-attack-wave",
+      "lat": 51.5,
+      "lon": -0.13,
+      "missed": "Several breaches came through suppliers rather than the brands themselves: Ryanair's and Jet2's via the payments platform Apexx, and Next's via a third party, a weak point no single firm can patch.",
+      "nation": "UK-wide",
+      "place": "UK-wide",
+      "region": "Europe",
+      "source": "ITV News",
+      "summary": "New Look paused its website and app at the Christmas peak while investigating a cyber incident, hours after AJ Bell said some customer data had been accessed. They follow breaches affecting 500,000 Ryanair and 75,000 Jet2 passengers, Hargreaves Lansdown and Wizz Air in the past week.",
+      "url": "https://www.itv.com/news/2026-12-14/cyber-attacks-which-companies-have-hackers-recently-targeted"
+    },
+    {
+      "category": "Society",
+      "country": "United Kingdom",
+      "coveredBy": [
+        "PA Media",
+        "The Independent"
+      ],
+      "date": "2026-12-14",
+      "headline": "Grooming gangs inquiry opens with its chair warning that similar abuse is 'still happening now'",
+      "id": "grooming-gangs-inquiry-opens",
+      "lat": 51.5,
+      "lon": -0.13,
+      "missed": "The inquiry's own counsel said there is no reliable national data on perpetrators or victims; only three police areas, Greater Manchester, South and West Yorkshire, hold usable figures.",
+      "nation": "UK-wide",
+      "place": "Central London",
+      "region": "Europe",
+      "source": "PA Media",
+      "summary": "Baroness Anne Longfield opened the statutory inquiry, which will examine how gangs operated across England and Wales and how police, councils, schools and health services responded, including whether ethnicity or culture influenced offending. Victims were often aged 11 to 14, and the government is putting £100m into victim support and policing.",
+      "url": "https://www.expressandstar.com/uk-news/abuse-of-children-still-happening-now-says-grooming-gangs-inquiry-chairwoman-9504523"
+    },
+    {
+      "category": "Conflict",
+      "country": "United Kingdom",
+      "coveredBy": [
+        "PA Media",
+        "ITV News",
+        "Sky News"
+      ],
+      "date": "2026-12-14",
+      "headline": "Russia's FSB hacked a small UK power generator in June, Burnham reveals, as Britain sanctions Centre 16",
+      "id": "fsb-centre16-uk-generator",
+      "lat": 51.5,
+      "lon": -0.13,
+      "missed": "The UK publicly named the same unit, then dubbed Energetic Bear, in 2022 for targeting British energy companies; June's breach is the first it is known to have landed here.",
+      "nation": "UK-wide",
+      "place": "Westminster",
+      "region": "Europe",
+      "source": "PA Media",
+      "summary": "Burnham told reporters on his way to the G20 in Miami that the June attack was almost certainly the work of FSB Centre 16, the unit's first on British soil, identified with help from Polish intelligence. Downing Street says a relatively small generator was hit and supply was never threatened; the Kremlin told Sky News the claims were 'completely groundless'.",
+      "url": "https://uk.news.yahoo.com/uk-sanctions-russian-spies-over-070036210.html"
+    },
+    {
+      "category": "Politics",
+      "country": "United Kingdom",
+      "coveredBy": [
+        "ITV News",
+        "The Times",
+        "PA Media"
+      ],
+      "date": "2026-12-13",
+      "headline": "BBC still hasn't seen its funding white paper as Burnham weighs a £150 household charge or streaming licence",
+      "id": "bbc-funding-white-paper",
+      "lat": 51.5,
+      "lon": -0.13,
+      "missed": "Council tax is devolved and Northern Ireland has none, so a levy would need devolved consent; Tax Policy Associates finds students and the poorest households could pay nothing.",
+      "nation": "UK-wide",
+      "place": "Westminster",
+      "region": "Europe",
+      "source": "ITV News",
+      "summary": "ITV's Robert Peston reports the white paper, due on Thursday alongside the ten-year plan, has not been shown to the BBC because the Prime Minister has yet to choose between a roughly £150-a-year charge collected through council tax and making the licence compulsory for streaming subscribers. Director-general Matt Brittin has called a council tax add-on 'not a great mechanic', while Lisa Nandy says current payers will not pay more.",
+      "url": "https://www.itv.com/news/2026-12-13/bbc-is-yet-to-be-told-its-funding-future"
+    },
+    {
+      "category": "Society",
+      "country": "United Kingdom",
+      "coveredBy": [
+        "The Independent",
+        "The Times",
+        "Channel 4 News"
+      ],
+      "date": "2026-12-13",
+      "headline": "Police examine Andrew's Gaddafi links and an attempt to arrange an Epstein meeting in Libya",
+      "id": "andrew-gaddafi-police-probe",
+      "lat": 51.45,
+      "lon": -0.62,
+      "missed": "Officers are also examining a Buckingham Palace lunch Andrew hosted for the son-in-law of Tunisia's ousted president, and the High Court has ruled the warrants used to search two of his homes unlawful.",
+      "nation": "England",
+      "place": "Windsor, Berkshire",
+      "region": "Europe",
+      "source": "The Independent",
+      "summary": "Thames Valley Police are reportedly looking at Andrew Mountbatten-Windsor's dealings with Colonel Gaddafi, including US justice department emails in which he told Epstein 'Libya fixed', as part of the misconduct in public office inquiry that followed his arrest in February. He denies wrongdoing, and the Sunday Times says former ministers and royal aides have been interviewed as witnesses.",
+      "url": "https://www.aol.co.uk/articles/police-investigate-links-between-andrew-143645000.html"
+    }
+  ],
+  "note": "Burnham's G20 words on Russia start a row at home as a wave of hacks hits British firms. In the margins: two orca pods off Pen Llŷn, and a Shetland tribunal asks when a bothy stops being a bothy.",
+  "stories": [
+    {
+      "category": "Animals",
+      "country": "United Kingdom",
+      "date": "2026-12-14",
+      "headline": "Two orca pods in one week off Pen Llŷn, after eight years with no confirmed killer whale in Welsh waters",
+      "id": "pen-llyn-orcas",
+      "lat": 52.89,
+      "lead": true,
+      "lon": -4.42,
+      "missed": "Sea Watch's Peter Evans thinks neither group belongs to Britain's tiny resident pod: both may be young Iberian orcas that followed tuna north from the Strait of Gibraltar.",
+      "nation": "Wales",
+      "obscurity": 4,
+      "place": "Cardigan Bay, off Pwllheli, Gwynedd",
+      "region": "Europe",
+      "source": "BBC Wales (via Yahoo News)",
+      "summary": "A lobster fisherman filmed two orcas about 16 nautical miles south of Bardsey on 4 December, and a week later Arthur Jones filmed five or six closer to shore. The last definite sighting in Welsh waters was in 2018, when John Coe and Aquarius, both thought to be over 50, passed Pembrokeshire; there have been only 61 definite or probable reports since 1965.",
+      "url": "https://www.yahoo.com/news/world/articles/killer-whales-spotted-off-welsh-202253348.html",
+      "why": "Sea Watch Foundation calls the double sighting \"incredibly rare and unprecedented\" for these waters."
+    },
+    {
+      "category": "Places",
+      "country": "United Kingdom",
+      "date": "2026-12-11",
+      "headline": "Is it a bothy or a home? A tribunal must decide for a wind-powered Bressay croft billed £1,750 in council tax",
+      "id": "bressay-bothy-tribunal",
+      "lat": 60.14,
+      "lon": -1.1,
+      "missed": "Wills calls it a test case: the Scottish Government's definition requires a bothy to lack basic amenities and sit at least 100 metres from a public road, a line many rural huts straddle.",
+      "nation": "Scotland",
+      "obscurity": 5,
+      "place": "Gorie, Bressay, Shetland",
+      "region": "Europe",
+      "source": "Shetland News",
+      "summary": "Crofter and former councillor Jonathan Wills was billed more than £1,750 after the valuation board ruled his four-wheel-drive-only building a dwelling, though he says volunteers and walkers use it as a bothy. The assessor argues a bothy must be no more than a basic shelter, while Wills points out it has only a wind generator for power; the Local Taxation Chamber's written decision is due within a fortnight.",
+      "url": "https://www.shetnews.co.uk/2026/12/11/when-is-a-bothy-a-dwelling-and-a-dwelling-a-bothy/",
+      "why": "A ruling on what counts as 'basic' could decide how remote huts across Scotland are taxed."
+    },
+    {
+      "category": "People",
+      "country": "United Kingdom",
+      "date": "2026-12-08",
+      "headline": "A 1954 love letter from 'Rosaleen' in Buncrana to 'John' turned up on the floor of a Derry Boots",
+      "id": "derry-1954-love-letter",
+      "lat": 55,
+      "lon": -7.32,
+      "missed": "Only the News Letter has reported the appeal; a search found no national coverage, and the centre is relying on social media messages to trace the couple's family.",
+      "nation": "Northern Ireland",
+      "obscurity": 5,
+      "place": "Foyleside Shopping Centre, Derry",
+      "region": "Europe",
+      "source": "News Letter",
+      "summary": "A Boots worker in Foyleside found the 72-year-old handwritten letter, sent by a woman named Rosaleen from Buncrana in Co Donegal to a man named John, on the shop floor. It carries no address, so the centre has locked it in its safe and is appealing for anyone connected to get in touch.",
+      "url": "https://www.newsletter.co.uk/business/help-us-get-this-little-piece-of-history-back-home-northern-ireland-shopping-centre-appeals-to-trace-owner-of-72-year-old-handwritten-love-letter-9493571",
+      "why": "Someone carried a 72-year-old cross-border love letter into a chemist and walked out without it."
+    },
+    {
+      "category": "Places",
+      "country": "United Kingdom",
+      "date": "2026-12-13",
+      "headline": "Port Talbot, once Wales' second-busiest freight port, handled just 250,000 tonnes and is now its smallest",
+      "id": "port-talbot-smallest-port",
+      "lat": 51.58,
+      "lon": -3.78,
+      "missed": "Welsh Secretary Stephen Kinnock has told MPs Tata's electric arc furnace will miss its end-2027 target with no new date, so the port's hopes rest on a still-unbuilt floating wind hub.",
+      "nation": "Wales",
+      "obscurity": 4,
+      "place": "Port Talbot",
+      "region": "Europe",
+      "source": "Nation.Cymru",
+      "summary": "Welsh Government figures for 2025, the first full year after Tata's last blast furnace shut, put Port Talbot last of Wales' seven major ports. Welsh freight overall rose 7.4% to 49.4 million tonnes, with Milford Haven up 16.4% to 38.3 million tonnes, making it the UK's second-largest freight port.",
+      "url": "https://nation.cymru/news/port-talbot-falls-from-wales-second-biggest-freight-port-to-smallest-major-port",
+      "why": "A single statistic shows what losing blast furnaces did to the harbour built to feed them."
+    },
+    {
+      "category": "Animals",
+      "country": "United Kingdom",
+      "date": "2026-12-14",
+      "headline": "An endangered bog butterfly turned up at 10 of 11 sites on the RAF's Spadeadam bombing range",
+      "id": "spadeadam-large-heath",
+      "lat": 55.05,
+      "lon": -2.55,
+      "missed": "The Large Heath's caterpillars eat only peatland plants such as cottongrass, so its comeback depends on bog restoration; volunteers start next by clearing scrub from the sites.",
+      "nation": "England",
+      "obscurity": 4,
+      "place": "RAF Spadeadam, Cumbria",
+      "region": "Europe",
+      "source": "Inside Ecology (Butterfly Conservation)",
+      "summary": "Butterfly Conservation's first surveys at Spadeadam since the 1990s found the Large Heath at all but one site, and in Northumberland it reappeared at 20 sites unrecorded for 18 years plus three new ones near Hadrian's Wall. The project logged 569 records of target species across more than 80 sites in northern England.",
+      "url": "https://insideecology.com/2026/12/14/its-incredible-rare-butterflies-and-moths-found-at-hundreds-of-sites-across-north-of-england/",
+      "why": "A military bombing range has turned out to be one of the best refuges for a vanishing peatland insect."
+    },
+    {
+      "category": "Places",
+      "country": "United Kingdom",
+      "date": "2026-12-11",
+      "headline": "Renaming a Bangor seafront garden after the late Queen may need Westminster's nod, 3 years after the vote",
+      "id": "bangor-marine-gardens-queen",
+      "lat": 54.66,
+      "lon": -5.67,
+      "missed": "The gardens sit inside a £60m city-centre overhaul that already includes three Colin Davidson sculptures costing £1.25m; officials paused the statue to avoid adding 'further complexity'.",
+      "nation": "Northern Ireland",
+      "obscurity": 5,
+      "place": "Marine Gardens, Bangor, Co Down",
+      "region": "Europe",
+      "source": "News Letter",
+      "summary": "Ards and North Down councillors agreed in January 2024 to call it Queen Elizabeth II Marine Gardens, but a public consultation has only now opened, and even with public backing the change is understood to need Westminster sign-off. A separate statue of the Queen for the seafront has been put on hold.",
+      "url": "https://www.newsletter.co.uk/news/politics/council/bid-to-rename-bangor-beauty-spot-after-queen-elizabeth-ii-three-years-after-council-voted-to-do-it-9500290",
+      "why": "Naming a seaside garden after a monarch turns out to need a consultation, three years and possibly Westminster."
+    },
+    {
+      "category": "Culture",
+      "country": "United Kingdom",
+      "date": "2026-12-14",
+      "headline": "St Just turned three books, 1,360 pages and 6,800 loops into a 195-metre paper chain",
+      "id": "st-just-paper-chain",
+      "lat": 50.12,
+      "lon": -5.68,
+      "missed": "Only the community site CornishStuff has reported it; a search found no national coverage of the record, part of Cornwall Libraries' festive programme.",
+      "nation": "England",
+      "obscurity": 5,
+      "place": "St Just in Penwith, Cornwall",
+      "region": "Europe",
+      "source": "CornishStuff",
+      "summary": "Children and adults at a St Just Library event glued about 6,800 loops cut from three books, using at least 10 glue sticks, for the town's first paper-chain record, witnessed by the mayor and a councillor. Children gathered up the rain-soaked chain straight afterwards.",
+      "url": "https://cornishstuff.com/st-just/st-just-makes-a-195m-paper-chain-from-three-books/",
+      "why": "A far-west Cornish town measured its Christmas spirit in pages rather than pounds."
+    }
+  ],
+  "track": {
+    "avgLeadDays": null,
+    "flagged": 6,
+    "mainstream": 0,
+    "promoted": [],
+    "since": "2026-12-06"
+  }
+}
