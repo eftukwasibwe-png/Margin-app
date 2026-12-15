@@ -234,7 +234,7 @@
     }
   ],
   "date": "2026-12-15",
-  "generatedAt": "2026-12-15T07:59:48Z",
+  "generatedAt": "2026-12-15T14:01:07Z",
   "headlines": [
     {
       "category": "Politics",
@@ -243,8 +243,8 @@
         "ITV News",
         "PA Media"
       ],
-      "date": "2026-12-14",
-      "headline": "No 10 says Russia policy is unchanged after Johnson attacks Burnham's G20 'strategic defeat' remark",
+      "date": "2026-12-15",
+      "headline": "Burnham says he took a 'firm line' on Russia as Johnson attacks his G20 'strategic defeat' remark",
       "id": "burnham-g20-strategic-defeat-row",
       "lat": 51.5,
       "lon": -0.13,
@@ -253,8 +253,27 @@
       "place": "Westminster (G20 summit, Doral, Miami)",
       "region": "Europe",
       "source": "PA Media",
-      "summary": "Burnham urged Putin at the G20 in Miami to end the war but said Britain does not seek Russia's strategic defeat; Boris Johnson called it a catastrophic U-turn, and No 10 insists there is no change in policy. Air Chief Marshal Sir Rich Knighton separately said the UK has no desire to inflict strategic defeat on Russia, as Burnham prepares to take the G20 presidency from Trump.",
-      "url": "https://www.expressandstar.com/uk-news/no-10-insists-no-change-in-ukraine-position-after-boris-johnson-criticism-9506006"
+      "summary": "Burnham told the G20 in Miami that Britain does not seek Russia's strategic defeat; Boris Johnson called it a catastrophic U-turn, and Burnham says he took a firm line and was restating long-standing policy. He takes over the G20 presidency from Trump today, aiming to broker an AI safety agreement.",
+      "url": "https://www.irishnews.com/news/uk/burnham-says-he-took-firm-line-against-russia-amid-row-over-g20-comments-B6545WFNPVLXTOUGJHPO5ZH3ME/"
+    },
+    {
+      "category": "Economy",
+      "country": "United Kingdom",
+      "coveredBy": [
+        "PA Media"
+      ],
+      "date": "2026-12-15",
+      "headline": "Unemployment rises to 4.7% and real pay stalls for the first time in more than three years",
+      "id": "uk-jobless-real-pay-stall",
+      "lat": 51.5,
+      "lon": -0.13,
+      "missed": "The ONS says an HMRC processing change has shifted jobs into small firms on its business register, pulling measured pay growth down by about 0.2 points since early 2026.",
+      "nation": "UK-wide",
+      "place": "Westminster",
+      "region": "Europe",
+      "source": "PA Media",
+      "summary": "Unemployment rose to 4.7% in the three months to October, against forecasts that it would hold, while regular pay growth slowed to 3.4%, leaving wages flat after inflation for the first time in over three years. Vacancies fell to about 704,000, some 27,000 fewer than a year earlier.",
+      "url": "https://www.irishnews.com/news/uk/wage-growth-fails-to-outstrip-inflation-for-first-time-in-more-than-three-years-RAD2XBX2EFIE7NBP2X55P5PI4U/"
     },
     {
       "category": "Technology",
@@ -360,7 +379,7 @@
       "url": "https://www.aol.co.uk/articles/police-investigate-links-between-andrew-143645000.html"
     }
   ],
-  "note": "Burnham's G20 line on Russia still dominates as No 10 insists nothing has changed. In the margins: a Taiwanese 'inside-out' lichen in Highland pinewoods, and a Powys survey with not one reply in Welsh.",
+  "note": "Unemployment ticks up to 4.7% and real pay stalls as Burnham defends his G20 line on Russia. In the margins: a 4,000-year-old Orkney burial wrapped in a shaggy rush fabric.",
   "stories": [
     {
       "category": "Animals",
@@ -524,6 +543,24 @@
       "summary": "Powys County Council's youth engagement survey ran bilingually from June to September and drew 409 responses, 13 of them from the Machynlleth area, yet none came in Welsh. At a scrutiny meeting on 10 December, Plaid Cymru councillor Bryn Davies argued the Welsh Not still exists in spirit, because people feel shy or embarrassed to use the language.",
       "url": "https://nation.cymru/news/councillor-claims-historic-welsh-not-punishment-still-exists-today",
       "why": "A blank column in a council survey shows that a fully bilingual form does not make a bilingual conversation."
+    },
+    {
+      "category": "History",
+      "country": "United Kingdom",
+      "date": "2026-12-11",
+      "headline": "The body in a 4,000-year-old Stromness grave was wrapped in a shaggy fabric twined from soft rush",
+      "id": "stromness-rush-fabric",
+      "lat": 58.96,
+      "lon": -3.3,
+      "missed": "The fabric had been misidentified in the 1950s as common club rush, and because the skeleton was never kept, nobody knows whether a man or a woman was wrapped in it.",
+      "nation": "Scotland",
+      "obscurity": 5,
+      "place": "Firth's Park, Stromness, Orkney",
+      "region": "Europe",
+      "source": "The Orkney News",
+      "summary": "Workmen digging house foundations at Firth's Park in Stromness in 1911 found a stone cist holding a body swathed in plant fabric. A new study in the Proceedings of the Society of Antiquaries of Scotland shows it was open-twined from processed strips of soft rush, with a pile surface, and dates to the Late Neolithic or Early Bronze Age.",
+      "url": "https://theorkneynews.scot/2026/12/11/revisiting-a-rare-fabric-find-from-a-4000-year-old-orkney-cist-burial/",
+      "why": "It is a rare look at what prehistoric Orcadians made from the plants around them, and the authors think it may have been softer and warmer than a plain weave."
     }
   ],
   "track": {
