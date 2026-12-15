@@ -665,8 +665,31 @@
       }
     ]
   },
-  "generatedAt": "2026-12-15T02:15:20Z",
+  "generatedAt": "2026-12-15T06:11:33Z",
   "headlines": [
+    {
+      "category": "Economy",
+      "country": "United States",
+      "coveredBy": [
+        "Al Jazeera",
+        "AFP",
+        "AP",
+        "Reuters",
+        "BBC",
+        "Bloomberg"
+      ],
+      "date": "2026-12-14",
+      "headline": "US and India sign a $500bn trade deal at the Doral G20, as Western leaders rebuke Putin over Ukraine",
+      "id": "g20-doral-india-trade-deal",
+      "lat": 25.81,
+      "lon": -80.34,
+      "missed": "No farm terms have been published although nearly half of India's 1.4 billion people depend on farming, and US Section 301 overcapacity investigations against India are still running.",
+      "place": "Doral, Miami",
+      "region": "Americas",
+      "source": "Al Jazeera",
+      "summary": "On the summit's sidelines on Monday, US Trade Representative Jamieson Greer and India's Piyush Goyal signed a deal under which India is to buy $500bn of US goods over five years, including energy, aircraft and GPUs, though the final text and India's legal steps are still pending. The same day Merz, von der Leyen, Meloni and Andy Burnham rebuked Putin after he defended the war by video, and the White House said Trump would also sign a trade deal with Vietnam.",
+      "url": "https://www.aljazeera.com/economy/2026/12/14/us-and-india-announce-trade-deal-at-g20-summit"
+    },
     {
       "category": "Disaster",
       "country": "China",
@@ -685,7 +708,7 @@
       "place": "Huining County, Gansu",
       "region": "Asia",
       "source": "AP",
-      "summary": "The shallow quake struck Huining County at 5:13 on Monday at a depth of 10 km, killing 60 people in Gansu and two in Ningxia's Xiji County, with 124 injured in Gansu, 12 of them seriously. China raised its national earthquake and disaster-relief responses to Level II, and more than 1,000 rescuers were mobilised as Xi Jinping, in Miami for the G20, ordered an all-out rescue.",
+      "summary": "The shallow quake struck Huining County at 5:13 on Monday at a depth of 10 km, killing 60 people in Gansu and two in Ningxia's Xiji County, with 124 injured in Gansu, 12 of them seriously. China raised its national earthquake and disaster-relief responses to Level II and sent more than 1,000 rescuers, while Xinhua reports over 6,300 houses damaged or destroyed in the province.",
       "url": "https://www.yahoo.com/news/world/articles/strong-earthquake-hits-chinas-gansu-013203017.html"
     },
     {
@@ -710,27 +733,23 @@
       "url": "https://www.aljazeera.com/news/2026/12/14/why-has-iran-struck-kuwaits-airbase-again"
     },
     {
-      "category": "Politics",
-      "country": "United States",
+      "category": "Conflict",
+      "country": "Ukraine",
       "coveredBy": [
         "Al Jazeera",
-        "AFP",
-        "AP",
-        "Reuters",
-        "BBC",
-        "Bloomberg"
+        "Reuters"
       ],
       "date": "2026-12-14",
-      "headline": "Trump floats sending US crude to China for refining as Putin defends his war by video at the Doral G20",
-      "id": "g20-doral-putin-video",
-      "lat": 25.81,
-      "lon": -80.34,
-      "missed": "About 113 km of Florida's Turnpike is closing in stages on Monday for motorcades, as checkpoints and military aircraft disrupt South Florida for the summit.",
-      "place": "Doral, Miami",
-      "region": "Americas",
+      "headline": "Putin confirms a third holiday truce, over Western Christmas, besides New Year and Orthodox Christmas",
+      "id": "ukraine-holiday-truces",
+      "lat": 50.45,
+      "lon": 30.52,
+      "missed": "The truces were agreed on the same day Russian drones hit two buses in Zaporizhzhia, killing at least 20 people, the city Putin has vowed to take in full.",
+      "place": "Kyiv",
+      "region": "Europe",
       "source": "Al Jazeera",
-      "summary": "Speaking by video for a few minutes on the summit's first day at Trump's Doral resort, Putin cast the war as protecting Russian speakers and questioned Kyiv's legitimacy, drawing rebukes from Merz, von der Leyen, Meloni and Andy Burnham, while Sergei Lavrov skipped the family photo. Trump said he hopes to strike a deal with Xi Jinping to ship American crude to China's refineries, giving no volumes or terms, as Xi called for unfettered trade.",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/14/live-trump-hosts-world-leaders-near-miami-for-g20-summit"
+      "summary": "After separate calls with Donald Trump, Moscow and Kyiv accepted pauses from 31 December to 2 January and from 6 to 8 January, and Putin told the G20 on 14 December that a third, over Western Christmas, is also on; Ukraine welcomed it but wants fighting not to resume afterwards. A swap of 3,404 prisoners is tentatively set for 15-16 December, while envoys have yet to bridge the gaps on a wider deal.",
+      "url": "https://www.aljazeera.com/news/2026/12/12/russia-ukraine-agree-holiday-ceasefire-will-it-hold"
     },
     {
       "category": "Politics",
@@ -774,25 +793,6 @@
       "source": "Al Jazeera",
       "summary": "Saturday's explosions at the Prva Iskra-Namenska Proizvodnja plant in Baric have now killed 14 people and injured 1,772, forced about 6,000 residents from their homes and led to three days of national mourning. Organised crime prosecutors are investigating, sabotage has not been ruled out, and acting President Aleksandar Cupic has ordered tighter security at military facilities.",
       "url": "https://www.aljazeera.com/news/2026/12/13/serbia-mourns-as-factory-explosions-death-toll-rises-to-13"
-    },
-    {
-      "category": "Conflict",
-      "country": "Ukraine",
-      "coveredBy": [
-        "Al Jazeera",
-        "Reuters"
-      ],
-      "date": "2026-12-14",
-      "headline": "Putin confirms a third holiday truce, over Western Christmas, besides New Year and Orthodox Christmas",
-      "id": "ukraine-holiday-truces",
-      "lat": 50.45,
-      "lon": 30.52,
-      "missed": "The truces were agreed on the same day Russian drones hit two buses in Zaporizhzhia, killing at least 20 people, the city Putin has vowed to take in full.",
-      "place": "Kyiv",
-      "region": "Europe",
-      "source": "Al Jazeera",
-      "summary": "After separate calls with Donald Trump, Moscow and Kyiv accepted pauses from 31 December to 2 January and from 6 to 8 January, and Putin told the G20 on 14 December that a third, over Western Christmas, is also on; Ukraine welcomed it but wants fighting not to resume afterwards. A swap of 3,404 prisoners is tentatively set for 15-16 December, while envoys have yet to bridge the gaps on a wider deal.",
-      "url": "https://www.aljazeera.com/news/2026/12/12/russia-ukraine-agree-holiday-ceasefire-will-it-hold"
     }
   ],
   "note": "Lost and found: a Hittite archive of a fever that killed a baby princess, a frog unseen since 1985, a crab missing since 1880. New on the watchlist: the Northwest Territories versus Alberta over oil sands water.",
