@@ -4,7 +4,7 @@
       "bigScore": 3,
       "category": "Health",
       "country": "Nauru",
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "firstFlagged": "2026-12-06",
       "headline": "Nauru orders HIV tests for everyone arriving from Fiji, citing Fiji's national HIV emergency",
       "id": "nauru-hiv-tests-fiji",
@@ -15,10 +15,6 @@
         {
           "date": "2026-12-05",
           "text": "Nauru gazettes HIV-test rule for arrivals from Fiji; AFP picks it up"
-        },
-        {
-          "date": "2026-12-05",
-          "text": "WHO and UNAIDS jointly warn travel-linked HIV testing is ineffective and stigmatising"
         },
         {
           "date": "2026-12-09",
@@ -35,6 +31,10 @@
         {
           "date": "2026-12-14",
           "text": "PACNEWS: Pacific HIV infections up 65% since 2010; French Polynesia at highest since 1987"
+        },
+        {
+          "date": "2026-12-15",
+          "text": "Pacific health expert questions the rule; results must be emailed to a Gmail address"
         }
       ],
       "obscurity": 3,
@@ -43,7 +43,7 @@
       "signal": "high",
       "source": "PACNEWS (Islands Business)",
       "summary": "Nauru's public health order, in force since 1 December, requires every arrival from Fiji aged 13 and over to show a recent HIV test or be tested on arrival. Samoa's health ministry also weighed airport HIV tests before its Attorney General found the law does not allow them, and regional reporting now puts new Pacific HIV infections up 65% since 2010, with French Polynesia at its highest annual total since 1987.",
-      "url": "https://islandsbusiness.com/pacnews/pacnews-two-14-december-2026/",
+      "url": "https://islandsbusiness.com/pacnews/pacnews-two-15-december-2026/",
       "watchFor": "Whether Samoa or another Pacific state changes its law to copy Nauru, or Nauru amends its rule after Fiji's protest and the WHO-UNAIDS criticism.",
       "why": "A second Pacific government weighing origin-based HIV screening suggests Nauru's rule could spread; if it does, Fiji's epidemic could become a regional travel and diplomatic issue and dent its role as the Pacific's hub."
     },
@@ -112,33 +112,6 @@
       "url": "https://www.thenational.com.pg/worst-yet-to-come/",
       "watchFor": "Whether Water PNG or the government orders cuts to hydro releases from Sirinumu Dam or announces formal rationing for Port Moresby.",
       "why": "If the dam runs critically low, Papua New Guinea's capital could face extreme rationing, disease from poor sanitation and business closures, a slow-building emergency with clear political fallout."
-    },
-    {
-      "bigScore": 2,
-      "category": "Environment",
-      "country": "Australia",
-      "date": "2026-12-03",
-      "firstFlagged": "2026-12-05",
-      "headline": "South Australian grain growers warn of a 2027 mouse plague as their strongest bait permit nears expiry",
-      "id": "sa-mice-2027-plague-warning",
-      "lat": -33.68,
-      "lon": 136.92,
-      "missed": "The ZP50 permit only dates from May 2026, and storm damage on the Eyre Peninsula, not just the big harvest, has left extra grain on the ground for mice.",
-      "momentum": [
-        {
-          "date": "2026-12-03",
-          "text": "Growers seek extension of ZP50 bait permit expiring 15 December"
-        }
-      ],
-      "obscurity": 3,
-      "place": "Eyre Peninsula, South Australia",
-      "region": "Oceania",
-      "signal": "medium",
-      "source": "ABC News (ABC Rural)",
-      "summary": "Grain Producers Australia says mice are a concern across nearly all of South Australia's cropping belt, including the Eyre and Yorke peninsulas, and an expected record harvest is leaving extra grain on the ground for them to eat. The emergency permit for ZP50, a 50 g/kg zinc phosphide bait that CSIRO's Steve Henry says cut numbers by 80% or more in over 80% of trials, expires on 15 December; growers have applied for an extension and the regulator has not yet decided.",
-      "url": "https://www.abc.net.au/news/2026-12-03/mice-emergency-bait-permit-ending/107451050",
-      "watchFor": "Whether the APVMA extends the ZP50 bait permit, which expires on 15 December with no decision yet reported.",
-      "why": "If numbers stay high through to sowing without the stronger bait, a 2027 plague could hit one of Australia's main grain regions; the regulator's decision in the next fortnight is the thing to watch."
     },
     {
       "bigScore": 2,
@@ -233,11 +206,11 @@
     ],
     "anchorsAt": "2026-12-08T00:02:41.034Z",
     "basedOn": {
-      "ug": "2026-12-14T05:34:49Z",
-      "uk": "2026-12-15T02:13:16Z",
-      "world": "2026-12-15T02:15:20Z"
+      "ug": "2026-12-15T05:42:39Z",
+      "uk": "2026-12-15T07:59:48Z",
+      "world": "2026-12-15T06:40:57Z"
     },
-    "generatedAt": "2026-12-15T02:33:04Z",
+    "generatedAt": "2026-12-15T08:27:26Z",
     "quiet": [
       "commute"
     ],
@@ -283,12 +256,12 @@
         "route": [
           {
             "node": "The story: Gulf strikes and Hormuz mines",
-            "source": "Khaleej Times",
+            "source": "Nation Thailand",
             "str": "s",
             "type": "SUPPLY",
-            "url": "https://www.khaleejtimes.com/business/oil-slips-in-choppy-session-on-mixed-supply-outlook",
+            "url": "https://www.nationthailand.com/news/world/40074501",
             "verb": "keeps a risk premium on",
-            "why": "Tanker attacks near Hormuz keep Brent jumpy; it traded near $91 a barrel in early December after another strike."
+            "why": "Tanker attack fears kept Brent near $90 a barrel on 10 December, outweighing expectations of a global oil surplus."
           },
           {
             "node": "Brent crude price",
@@ -415,12 +388,12 @@
         "route": [
           {
             "node": "The story: Gulf strikes and Hormuz mines",
-            "source": "Khaleej Times",
+            "source": "Nation Thailand",
             "str": "s",
             "type": "SUPPLY",
-            "url": "https://www.khaleejtimes.com/business/oil-slips-in-choppy-session-on-mixed-supply-outlook",
+            "url": "https://www.nationthailand.com/news/world/40074501",
             "verb": "keeps a risk premium on",
-            "why": "Tanker attacks near Hormuz keep Brent jumpy; it traded near $91 a barrel in early December after another strike."
+            "why": "Tanker attack fears kept Brent near $90 a barrel on 10 December, outweighing expectations of a global oil surplus."
           },
           {
             "node": "Brent crude price",
@@ -665,7 +638,7 @@
       }
     ]
   },
-  "generatedAt": "2026-12-15T06:11:33Z",
+  "generatedAt": "2026-12-15T06:40:57Z",
   "headlines": [
     {
       "category": "Economy",
@@ -795,7 +768,7 @@
       "url": "https://www.aljazeera.com/news/2026/12/13/serbia-mourns-as-factory-explosions-death-toll-rises-to-13"
     }
   ],
-  "note": "Lost and found: a Hittite archive of a fever that killed a baby princess, a frog unseen since 1985, a crab missing since 1880. New on the watchlist: the Northwest Territories versus Alberta over oil sands water.",
+  "note": "A possible church on a Red Sea island, a Roman octopus fresco rescued from storage, and Benin outranking the rich world on living with nature. Off the watchlist: South Australia's mouse-bait warning, quiet for 12 days.",
   "stories": [
     {
       "category": "History",
@@ -933,6 +906,57 @@
       "summary": "University of Almería archaeologists led by Carmen Ana Pardo have uncovered a floor mosaic in a Roman bathhouse at Ciavieja, ancient Murgi, showing harvesters, grape bunches, vine leaves, a basket and a wine-mixing krater. About 2.7 square metres are exposed so far, mostly black and white with touches of red, blue and green, still in its original position.",
       "url": "https://arkeonews.net/new-roman-mosaic-emerges-at-the-site-of-spains-famous-bacchus-mosaic-after-42-years/",
       "why": "The site that gave Spain its Bacchus mosaic in 1984 is still producing wine imagery, now from the bathhouse floor where the town washed."
+    },
+    {
+      "category": "History",
+      "country": "Saudi Arabia",
+      "date": "2026-12-14",
+      "headline": "A pillared hall beside 324 Christian graves on Saudi Arabia's Farasan Islands may be an early church",
+      "id": "farasan-red-sea-church",
+      "lat": 16.7,
+      "lon": 42.12,
+      "missed": "The same islands hold the southernmost known Roman military camp, where a Latin inscription of AD 144 names a legion more than 1,000 km south of Hegra.",
+      "obscurity": 4,
+      "place": "Wadi Shami, Farasan Islands",
+      "region": "Middle East",
+      "source": "Arkeonews",
+      "summary": "A Saudi-French mission has excavated a 15-by-8-metre hall at Wadi Shami on the Farasan Islands whose Aksumite and Byzantine-style features suggest a Christian place of worship, beside a cemetery of 324 Christian graves. The Heritage Commission dates the site to the 5th-6th centuries AD, but a radiocarbon sample from the building came back as AD 665-788.",
+      "url": "https://arkeonews.net/ancient-temple-discovered-on-saudi-arabian-islands-once-guarded-by-roman-soldiers/",
+      "why": "If that radiocarbon date holds, Christians were still worshipping on a Red Sea island well into the Islamic era, a chapter of Arabian history rarely seen in the ground."
+    },
+    {
+      "category": "Science",
+      "country": "Benin",
+      "date": "2026-12-12",
+      "headline": "Benin ranks second in the world on a new UN index of living well with nature; the US comes 124th",
+      "id": "benin-nature-index-second",
+      "lat": 6.5,
+      "lon": 2.6,
+      "missed": "Its own architects call it a first version: it barely covers oceans, and Benin protects less than 1% of its waters despite its strong record on land.",
+      "obscurity": 4,
+      "place": "Porto-Novo (nationwide)",
+      "region": "Africa",
+      "source": "Mongabay",
+      "summary": "UNDP's new Nature Relationship Index, launched with the 2026 Human Development Report, scores 152 countries and territories on conditions that let both people and nature thrive. Finland tops it and Benin comes second, helped by protecting more than a third of its land and a low-emission economy; the United States, 18th for human development, sits 124th.",
+      "url": "https://news.mongabay.com/2026/12/benin-outperforms-nearly-all-industrialized-nations-on-new-nature-index/",
+      "why": "It turns the usual development league table upside down, hinting that rich countries' comfort rests on habits the planet cannot sustain."
+    },
+    {
+      "category": "History",
+      "country": "Italy",
+      "date": "2026-12-14",
+      "headline": "A fresco stored away for nearly 30 years shows a giant octopus reaching for Roman fishponds",
+      "id": "stabiae-octopus-hercules-fresco",
+      "lat": 40.7,
+      "lon": 14.48,
+      "missed": "The painting's lost details could only be recovered from a 1954 negative, a reminder of how much Vesuvian art still sits unseen in storage beyond Pompeii.",
+      "obscurity": 4,
+      "place": "Castellammare di Stabia",
+      "region": "Europe",
+      "source": "Arkeonews",
+      "summary": "A 26-by-48 cm fresco from the heated bath room of Villa San Marco at Stabiae, found in 1954, sat in storage after the site's antiquarium closed in 1997 and has now been restored using a 1954 photographic negative. A study in the Pompeii park's e-journal tentatively reads it as Pliny's 'Petra Herculis', the island sanctuary of Hercules, with a giant octopus stretching towards what may be fishponds.",
+      "url": "https://arkeonews.net/forgotten-2000-year-old-roman-fresco-depicts-the-sacred-island-of-hercules-and-a-giant-octopus/",
+      "why": "Pliny the Elder told of a giant octopus that raided fish stores at Carteia; this may be a Roman painter's take on the same fishermen's fear."
     }
   ],
   "track": {
