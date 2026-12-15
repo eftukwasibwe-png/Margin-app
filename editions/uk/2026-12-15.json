@@ -234,8 +234,30 @@
     }
   ],
   "date": "2026-12-15",
-  "generatedAt": "2026-12-15T14:01:07Z",
+  "generatedAt": "2026-12-15T20:20:00Z",
   "headlines": [
+    {
+      "category": "Politics",
+      "country": "United Kingdom",
+      "coveredBy": [
+        "The Times",
+        "PA Media",
+        "BBC News",
+        "The Independent"
+      ],
+      "date": "2026-12-15",
+      "headline": "Leaked envoy memo calls Trump 'more angry bird than lame duck' as No 10 opens a leak inquiry",
+      "id": "turner-memo-leak",
+      "lat": 51.5,
+      "lon": -0.13,
+      "missed": "The memo also warned that Burnham's flagship G20 AI-safety plan could be read in Washington as a call for international controls, the agenda he inherits from Trump today.",
+      "nation": "UK-wide",
+      "place": "Westminster",
+      "region": "Europe",
+      "source": "PA Media",
+      "summary": "A memo from ambassador Sir Christian Turner, obtained by The Times, told Burnham before the G20 that Trump's friendship with Putin is blocking a Ukraine peace and that the White House will likely double down. Downing Street has launched a leak inquiry, says the PM has full confidence in Turner, and rejected Trump's claim that it 'takes two to tango'.",
+      "url": "https://www.irishnews.com/news/uk/trumps-friendship-with-putin-preventing-ukraine-peace-ambassador-to-us-warns-RPAHPAKGE5JT3BANMZHW4BPEOE/"
+    },
     {
       "category": "Politics",
       "country": "United Kingdom",
@@ -344,7 +366,7 @@
         "The Times",
         "PA Media"
       ],
-      "date": "2026-12-13",
+      "date": "2026-12-15",
       "headline": "BBC still hasn't seen its funding white paper as Burnham weighs a £150 household charge or streaming licence",
       "id": "bbc-funding-white-paper",
       "lat": 51.5,
@@ -354,7 +376,7 @@
       "place": "Westminster",
       "region": "Europe",
       "source": "ITV News",
-      "summary": "ITV's Robert Peston reports the white paper, due on Thursday alongside the ten-year plan, has not been shown to the BBC because the Prime Minister has yet to choose between a roughly £150-a-year charge collected through council tax and making the licence compulsory for streaming subscribers. Director-general Matt Brittin has called a council tax add-on 'not a great mechanic', while Lisa Nandy says current payers will not pay more.",
+      "summary": "ITV's Robert Peston reports the white paper, due on Thursday alongside the ten-year plan, has not been shown to the BBC because the Prime Minister has yet to choose between a roughly £150-a-year charge collected through council tax and making the licence compulsory for streaming subscribers. Director-general Matt Brittin now says ministers are 'heading' towards a household levy, while Lisa Nandy says current payers will not pay more.",
       "url": "https://www.itv.com/news/2026-12-13/bbc-is-yet-to-be-told-its-funding-future"
     },
     {
@@ -379,7 +401,7 @@
       "url": "https://www.aol.co.uk/articles/police-investigate-links-between-andrew-143645000.html"
     }
   ],
-  "note": "Unemployment ticks up to 4.7% and real pay stalls as Burnham defends his G20 line on Russia. In the margins: a 4,000-year-old Orkney burial wrapped in a shaggy rush fabric.",
+  "note": "A leaked memo calling Trump 'more angry bird than lame duck' greets Burnham as he takes the G20 chair. In the margins: a 1974 Christmas pudding, inherited by will, finally eaten by five generations.",
   "stories": [
     {
       "category": "Animals",
@@ -561,6 +583,24 @@
       "summary": "Workmen digging house foundations at Firth's Park in Stromness in 1911 found a stone cist holding a body swathed in plant fabric. A new study in the Proceedings of the Society of Antiquaries of Scotland shows it was open-twined from processed strips of soft rush, with a pile surface, and dates to the Late Neolithic or Early Bronze Age.",
       "url": "https://theorkneynews.scot/2026/12/11/revisiting-a-rare-fabric-find-from-a-4000-year-old-orkney-cist-burial/",
       "why": "It is a rare look at what prehistoric Orcadians made from the plants around them, and the authors think it may have been softer and warmer than a plain weave."
+    },
+    {
+      "category": "People",
+      "country": "United Kingdom",
+      "date": "2026-12-11",
+      "headline": "A Christmas pudding made in 1974 and left to a grandson in a will was finally eaten by five generations",
+      "id": "stoke-prior-1974-pudding",
+      "lat": 52.31,
+      "lon": -2.08,
+      "missed": "In a blind tasting the 1974 pudding, judged 'tangy', lost to one Graham made five years ago, though a teenage relative still went back for a second bowl.",
+      "nation": "England",
+      "obscurity": 3,
+      "place": "Stoke Prior, Worcestershire",
+      "region": "Europe",
+      "source": "Express & Star",
+      "summary": "Daphne Townsend made the pudding at her Wiltshire home in 1974; it passed to her son-in-law James Wallington and, on his death in 2023, by will to his son Graham. Five generations gathered at a granddaughter's home in Stoke Prior, where Graham revived the dried-out pudding with Guinness and brandy before it was served.",
+      "url": "https://www.expressandstar.com/news/west-midlands-family-enjoy-last-christmas-pudding-made-by-gran-9500068",
+      "why": "A family heirloom that doubles as dessert turns an inheritance into something you eat with custard."
     }
   ],
   "track": {
