@@ -1,0 +1,488 @@
+{
+  "bubbling": [
+    {
+      "bigScore": 3,
+      "category": "Health",
+      "country": "Nauru",
+      "date": "2026-12-14",
+      "firstFlagged": "2026-12-06",
+      "headline": "Nauru orders HIV tests for everyone arriving from Fiji, citing Fiji's national HIV emergency",
+      "id": "nauru-hiv-tests-fiji",
+      "lat": -0.55,
+      "lon": 166.92,
+      "missed": "Fiji recorded 2,016 new HIV diagnoses in 2025, twelve times its 2010 figure, and Nauru's rule covers every traveller from Fiji aged 13 and over, not only adults.",
+      "momentum": [
+        {
+          "date": "2026-12-05",
+          "text": "Nauru gazettes HIV-test rule for arrivals from Fiji; AFP picks it up"
+        },
+        {
+          "date": "2026-12-05",
+          "text": "WHO and UNAIDS jointly warn travel-linked HIV testing is ineffective and stigmatising"
+        },
+        {
+          "date": "2026-12-09",
+          "text": "Samoa's health ministry weighed airport HIV tests; Attorney General says law doesn't allow it"
+        },
+        {
+          "date": "2026-12-09",
+          "text": "Fiji Medical Association condemns the order, citing the International Health Regulations"
+        },
+        {
+          "date": "2026-12-09",
+          "text": "Fiji PM Rabuka calls Nauru's order a sovereign matter, despite doctors' calls to act"
+        },
+        {
+          "date": "2026-12-14",
+          "text": "PACNEWS: Pacific HIV infections up 65% since 2010; French Polynesia at highest since 1987"
+        }
+      ],
+      "obscurity": 3,
+      "place": "Yaren",
+      "region": "Oceania",
+      "signal": "high",
+      "source": "PACNEWS (Islands Business)",
+      "summary": "Nauru's public health order, in force since 1 December, requires every arrival from Fiji aged 13 and over to show a recent HIV test or be tested on arrival. Samoa's health ministry also weighed airport HIV tests before its Attorney General found the law does not allow them, and regional reporting now puts new Pacific HIV infections up 65% since 2010, with French Polynesia at its highest annual total since 1987.",
+      "url": "https://islandsbusiness.com/pacnews/pacnews-two-14-december-2026/",
+      "watchFor": "Whether Samoa or another Pacific state changes its law to copy Nauru, or Nauru amends its rule after Fiji's protest and the WHO-UNAIDS criticism.",
+      "why": "A second Pacific government weighing origin-based HIV screening suggests Nauru's rule could spread; if it does, Fiji's epidemic could become a regional travel and diplomatic issue and dent its role as the Pacific's hub."
+    },
+    {
+      "bigScore": 2,
+      "category": "Environment",
+      "country": "Canada",
+      "date": "2026-12-11",
+      "firstFlagged": "2026-12-15",
+      "headline": "Northwest Territories files a formal dispute with Alberta over releasing oil sands water into the Athabasca",
+      "id": "nwt-alberta-tailings-dispute",
+      "lat": 57,
+      "lon": -111.47,
+      "missed": "The head of Canada's Impact Assessment Agency acknowledged 'potential adverse effects' and noted treat and release is not currently legal under federal law, yet still declined a federal review.",
+      "momentum": [
+        {
+          "date": "2026-12-02",
+          "text": "N.W.T. asks Ottawa for a full federal impact assessment of Suncor's release plant"
+        },
+        {
+          "date": "2026-12-11",
+          "text": "N.W.T. files formal dispute with Alberta under the bilateral water agreement"
+        }
+      ],
+      "obscurity": 4,
+      "place": "Athabasca River, north of Fort McMurray",
+      "region": "Americas",
+      "signal": "medium",
+      "source": "Cabin Radio",
+      "summary": "Environment minister Jay Macdonald has started a formal dispute under the territory's bilateral water agreement with Alberta, saying Alberta failed to consult early on its 'treat and release' rules and on Suncor's planned plant to discharge treated oil sands process water into the Athabasca River. Canada's Impact Assessment Agency has declined to require a federal assessment of the plant, while Ottawa drafts Fisheries Act regulations that could make such releases legal.",
+      "url": "https://cabinradio.ca/326641/news/environment/land-water/nwt-initiates-formal-dispute-with-alberta-over-tailings-release-plan/",
+      "watchFor": "Ottawa's draft Fisheries Act regulations on treat and release, and whether Alberta answers the dispute through the Bilateral Management Committee.",
+      "why": "If Ottawa's new regulations allow it, this would be the first legal release of oil sands process water into a river that flows into the Mackenzie system, setting a precedent for the industry's vast tailings ponds and testing Treaty 8 rights downstream."
+    },
+    {
+      "bigScore": 2,
+      "category": "Environment",
+      "country": "Papua New Guinea",
+      "date": "2026-12-11",
+      "firstFlagged": "2026-12-14",
+      "headline": "Port Moresby's main water dam may not hit bottom until late 2027, Water PNG warns",
+      "id": "png-port-moresby-dam-water",
+      "lat": -9.44,
+      "lon": 147.18,
+      "missed": "Young wants water releases for the Rouna hydropower stations cut within weeks, which means Port Moresby may have to choose between cheaper electricity now and drinking water in 2027.",
+      "momentum": [
+        {
+          "date": "2026-06-29",
+          "text": "PNG Power starts Port Moresby load-shedding as El Niño lowers Sirinumu Dam"
+        },
+        {
+          "date": "2026-12-11",
+          "text": "Water PNG chief says Sirinumu Dam may bottom out around end of November 2027"
+        },
+        {
+          "date": "2026-12-12",
+          "text": "RNZ Pacific reports the capital's water crisis could last to the next dry season"
+        }
+      ],
+      "obscurity": 4,
+      "place": "Port Moresby",
+      "region": "Oceania",
+      "signal": "medium",
+      "source": "The National",
+      "summary": "Water PNG chief executive James Young says Sirinumu Dam, which supplies the capital's drinking water, is still falling despite recent rain, and projects its lowest point around the end of November 2027. He warns the greatest danger comes in the 2027 dry season after El Niño ends, and that extreme rationing could follow if the dam reaches critical levels.",
+      "url": "https://www.thenational.com.pg/worst-yet-to-come/",
+      "watchFor": "Whether Water PNG or the government orders cuts to hydro releases from Sirinumu Dam or announces formal rationing for Port Moresby.",
+      "why": "If the dam runs critically low, Papua New Guinea's capital could face extreme rationing, disease from poor sanitation and business closures, a slow-building emergency with clear political fallout."
+    },
+    {
+      "bigScore": 2,
+      "category": "Environment",
+      "country": "Australia",
+      "date": "2026-12-03",
+      "firstFlagged": "2026-12-05",
+      "headline": "South Australian grain growers warn of a 2027 mouse plague as their strongest bait permit nears expiry",
+      "id": "sa-mice-2027-plague-warning",
+      "lat": -33.68,
+      "lon": 136.92,
+      "missed": "The ZP50 permit only dates from May 2026, and storm damage on the Eyre Peninsula, not just the big harvest, has left extra grain on the ground for mice.",
+      "momentum": [
+        {
+          "date": "2026-12-03",
+          "text": "Growers seek extension of ZP50 bait permit expiring 15 December"
+        }
+      ],
+      "obscurity": 3,
+      "place": "Eyre Peninsula, South Australia",
+      "region": "Oceania",
+      "signal": "medium",
+      "source": "ABC News (ABC Rural)",
+      "summary": "Grain Producers Australia says mice are a concern across nearly all of South Australia's cropping belt, including the Eyre and Yorke peninsulas, and an expected record harvest is leaving extra grain on the ground for them to eat. The emergency permit for ZP50, a 50 g/kg zinc phosphide bait that CSIRO's Steve Henry says cut numbers by 80% or more in over 80% of trials, expires on 15 December; growers have applied for an extension and the regulator has not yet decided.",
+      "url": "https://www.abc.net.au/news/2026-12-03/mice-emergency-bait-permit-ending/107451050",
+      "watchFor": "Whether the APVMA extends the ZP50 bait permit, which expires on 15 December with no decision yet reported.",
+      "why": "If numbers stay high through to sowing without the stronger bait, a 2027 plague could hit one of Australia's main grain regions; the regulator's decision in the next fortnight is the thing to watch."
+    },
+    {
+      "bigScore": 2,
+      "category": "Environment",
+      "country": "Chile",
+      "date": "2026-12-06",
+      "firstFlagged": "2026-12-07",
+      "headline": "Rare-earth exploration claims now cover 132,600 hectares of south-central Chile as firms plan a 2027 plant",
+      "id": "chile-rare-earth-claims",
+      "lat": -36.13,
+      "lon": -72.79,
+      "missed": "Penco's mayor says the 153-hectare mine would sit about 3 km from the town square, and its concentrate would go mainly to the United States, not China.",
+      "momentum": [
+        {
+          "date": "2026-12-04",
+          "text": "Mongabay: 422 active rare-earth claims cover 132,600 ha across four regions"
+        },
+        {
+          "date": "2026-12-06",
+          "text": "Ministers uphold Penco mine permit; mayor pledges support for court appeals"
+        }
+      ],
+      "obscurity": 4,
+      "place": "Cobquecura, Ñuble",
+      "region": "Americas",
+      "signal": "medium",
+      "source": "Duplos",
+      "summary": "Mongabay counts 422 active rare-earth exploration applications across Maule, Ñuble, Biobío and La Araucanía, covering about 132,600 hectares, and NeoRe has applied to exploit 600 hectares near Cobquecura. On 30 November a committee of ministers rejected appeals against Aclara's approved mine at Penco and upheld its environmental permit; Penco's mayor says the council will back groups taking the case to the environmental court in Valdivia.",
+      "url": "https://duplos.cl/actualidad/tierras-raras-penco-aclara-proyecto-minero-alcalde-rodrigo-vera/291159/2026/12/06/",
+      "watchFor": "Appeals to the environmental court in Valdivia against the Penco mine, and the decision on NeoRe's Cobquecura concessions.",
+      "why": "Chile signed a critical-minerals declaration with the US in March, so these clay deposits could become a test case for building non-Chinese rare-earth supply; with local opposition and court fights already under way, it could turn into a national political and environmental battle."
+    },
+    {
+      "bigScore": 2,
+      "category": "Economy",
+      "country": "Kyrgyzstan",
+      "date": "2026-12-10",
+      "firstFlagged": "2026-12-05",
+      "headline": "Kyrgyzstan's central bank has sold $2.7bn propping up the som this year, over three times 2025's total",
+      "id": "kyrgyz-som-interventions",
+      "lat": 42.87,
+      "lon": 74.59,
+      "missed": "All 15 of this year's interventions were dollar sales, and the 1 December one was only $4.55m short of June's record; the bank cites nothing beyond smoothing sharp swings.",
+      "momentum": [
+        {
+          "date": "2026-12-02",
+          "text": "National Bank sells $218m, one of its largest interventions of the year"
+        },
+        {
+          "date": "2026-12-03",
+          "text": "Data show reserves fell about $200m in October; 2026 sales near $2.5bn"
+        },
+        {
+          "date": "2026-12-10",
+          "text": "Som holds at 87.45 per dollar; 2026 sales total about $2.72bn, with no purchases"
+        }
+      ],
+      "obscurity": 4,
+      "place": "Bishkek",
+      "region": "Asia",
+      "signal": "medium",
+      "source": "24.kg",
+      "summary": "Kyrgyzstan's National Bank has sold about $2.72bn in 15 interventions this year, with no dollar purchases, against $853m sold in all of 2025. The latest, $218m on 1 December, was one of the year's largest, and the official rate has since held at 87.45 som to the dollar.",
+      "url": "https://24.kg/article/rubl-i-evro-podrosli-tenge-zametno-podeshevel-kurs-valyut-na-10-dekabrya",
+      "watchFor": "Further large National Bank dollar sales in December, or a sharp fall in the som.",
+      "why": "Selling on this scale steadily drains reserves; if the pressure behind it persists, it could end in a sharper adjustment of the som, which would ripple through a small, import-dependent economy."
+    }
+  ],
+  "date": "2026-12-15",
+  "generatedAt": "2026-12-15T02:15:20Z",
+  "headlines": [
+    {
+      "category": "Disaster",
+      "country": "China",
+      "coveredBy": [
+        "AP",
+        "Reuters",
+        "Al Jazeera",
+        "BBC"
+      ],
+      "date": "2026-12-14",
+      "headline": "Magnitude 5.8 earthquake in China's Gansu province kills at least 62 and injures more than 120",
+      "id": "gansu-huining-earthquake",
+      "lat": 35.69,
+      "lon": 105.05,
+      "missed": "With overnight lows near −15°C forecast for Tuesday, Huining police have banned unauthorised drones and barred crowds from filming or livestreaming in the quake zone.",
+      "place": "Huining County, Gansu",
+      "region": "Asia",
+      "source": "AP",
+      "summary": "The shallow quake struck Huining County at 5:13 on Monday at a depth of 10 km, killing 60 people in Gansu and two in Ningxia's Xiji County, with 124 injured in Gansu, 12 of them seriously. China raised its national earthquake and disaster-relief responses to Level II, and more than 1,000 rescuers were mobilised as Xi Jinping, in Miami for the G20, ordered an all-out rescue.",
+      "url": "https://www.yahoo.com/news/world/articles/strong-earthquake-hits-chinas-gansu-013203017.html"
+    },
+    {
+      "category": "Conflict",
+      "country": "Kuwait",
+      "coveredBy": [
+        "Al Jazeera",
+        "AFP",
+        "AP",
+        "Reuters"
+      ],
+      "date": "2026-12-14",
+      "headline": "Iran claims a drone strike on a US-used Kuwaiti airbase as a projectile sets a Hormuz tanker alight",
+      "id": "hormuz-tankers-mines",
+      "lat": 29.35,
+      "lon": 47.52,
+      "missed": "About 182 ships are waiting at anchor east of the strait, where transits run near 32 a day against roughly 138 before the war, and Iran plans curbs on ships calling at Israeli ports.",
+      "place": "Ali Al Salem Air Base",
+      "region": "Middle East",
+      "source": "Al Jazeera",
+      "summary": "Iran's Revolutionary Guards say missiles and drones destroyed a US drone guidance centre at Kuwait's Ali Al Salem airbase on Monday, calling it retaliation for an attempted strike on Hengam Island; Kuwait and the Gulf Cooperation Council condemned the attack. A projectile set an outbound tanker alight off Oman, Iran's navy says three more tankers hit mines east of the strait, a claim US Central Command has disputed before, and Trump says the US 'may go offensive'.",
+      "url": "https://www.aljazeera.com/news/2026/12/14/why-has-iran-struck-kuwaits-airbase-again"
+    },
+    {
+      "category": "Politics",
+      "country": "United States",
+      "coveredBy": [
+        "Al Jazeera",
+        "AFP",
+        "AP",
+        "Reuters",
+        "BBC",
+        "Bloomberg"
+      ],
+      "date": "2026-12-14",
+      "headline": "Trump floats sending US crude to China for refining as Putin defends his war by video at the Doral G20",
+      "id": "g20-doral-putin-video",
+      "lat": 25.81,
+      "lon": -80.34,
+      "missed": "About 113 km of Florida's Turnpike is closing in stages on Monday for motorcades, as checkpoints and military aircraft disrupt South Florida for the summit.",
+      "place": "Doral, Miami",
+      "region": "Americas",
+      "source": "Al Jazeera",
+      "summary": "Speaking by video for a few minutes on the summit's first day at Trump's Doral resort, Putin cast the war as protecting Russian speakers and questioned Kyiv's legitimacy, drawing rebukes from Merz, von der Leyen, Meloni and Andy Burnham, while Sergei Lavrov skipped the family photo. Trump said he hopes to strike a deal with Xi Jinping to ship American crude to China's refineries, giving no volumes or terms, as Xi called for unfettered trade.",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/14/live-trump-hosts-world-leaders-near-miami-for-g20-summit"
+    },
+    {
+      "category": "Politics",
+      "country": "Israel",
+      "coveredBy": [
+        "Al Jazeera",
+        "AFP",
+        "AP",
+        "Reuters"
+      ],
+      "date": "2026-12-14",
+      "headline": "Israel's new cabinet orders a state inquiry into 7 October as Trump prepares to host Eisenkot",
+      "id": "israel-eisenkot-sworn-in",
+      "lat": 31.78,
+      "lon": 35.22,
+      "missed": "Kibbutz Nir Oz, which lost a quarter of its residents to murder or kidnapping on 7 October, called accountability essential to its recovery; the vote came 1,164 days after the attack.",
+      "place": "Jerusalem",
+      "region": "Middle East",
+      "source": "Al Jazeera",
+      "summary": "Gadi Eisenkot's cabinet voted unanimously on Monday for a five-member state commission covering August 2014 to January 2026, with preliminary findings due within a year and a final report within two. Netanyahu's allies attacked it, Bezalel Smotrich vowing to dismantle it if his bloc returns to power, while Trump is due to host Eisenkot at Mar-a-Lago to discuss Iran and Gaza.",
+      "url": "https://www.aljazeera.com/news/2026/12/14/trump-to-host-israeli-prime-minister-gadi-eisenkot-at-mar-a-lago-next-week"
+    },
+    {
+      "category": "Disaster",
+      "country": "Serbia",
+      "coveredBy": [
+        "Al Jazeera",
+        "AFP",
+        "Reuters",
+        "AP",
+        "BBC"
+      ],
+      "date": "2026-12-14",
+      "headline": "Serbia tightens security at defence sites as the toll from blasts at a Belgrade-area explosives plant hits 14",
+      "id": "serbia-baric-explosives-blast",
+      "lat": 44.65,
+      "lon": 20.26,
+      "missed": "Tap water in the affected area was declared unsafe and 12 tankers sent in, and 14 Chinese nationals were among the injured.",
+      "place": "Baric, Obrenovac",
+      "region": "Europe",
+      "source": "Al Jazeera",
+      "summary": "Saturday's explosions at the Prva Iskra-Namenska Proizvodnja plant in Baric have now killed 14 people and injured 1,772, forced about 6,000 residents from their homes and led to three days of national mourning. Organised crime prosecutors are investigating, sabotage has not been ruled out, and acting President Aleksandar Cupic has ordered tighter security at military facilities.",
+      "url": "https://www.aljazeera.com/news/2026/12/13/serbia-mourns-as-factory-explosions-death-toll-rises-to-13"
+    },
+    {
+      "category": "Conflict",
+      "country": "Ukraine",
+      "coveredBy": [
+        "Al Jazeera",
+        "Reuters"
+      ],
+      "date": "2026-12-14",
+      "headline": "Putin confirms a third holiday truce, over Western Christmas, besides New Year and Orthodox Christmas",
+      "id": "ukraine-holiday-truces",
+      "lat": 50.45,
+      "lon": 30.52,
+      "missed": "The truces were agreed on the same day Russian drones hit two buses in Zaporizhzhia, killing at least 20 people, the city Putin has vowed to take in full.",
+      "place": "Kyiv",
+      "region": "Europe",
+      "source": "Al Jazeera",
+      "summary": "After separate calls with Donald Trump, Moscow and Kyiv accepted pauses from 31 December to 2 January and from 6 to 8 January, and Putin told the G20 on 14 December that a third, over Western Christmas, is also on; Ukraine welcomed it but wants fighting not to resume afterwards. A swap of 3,404 prisoners is tentatively set for 15-16 December, while envoys have yet to bridge the gaps on a wider deal.",
+      "url": "https://www.aljazeera.com/news/2026/12/12/russia-ukraine-agree-holiday-ceasefire-will-it-hold"
+    }
+  ],
+  "note": "Lost and found: a Hittite archive of a fever that killed a baby princess, a frog unseen since 1985, a crab missing since 1880. New on the watchlist: the Northwest Territories versus Alberta over oil sands water.",
+  "stories": [
+    {
+      "category": "History",
+      "country": "Turkey",
+      "date": "2026-12-11",
+      "headline": "Hittite tablets track a fever deadly to infants and a baby princess's funeral, as generals beg for chariots",
+      "id": "hittite-samuha-fever-archive",
+      "lat": 39.93,
+      "lead": true,
+      "lon": 36.5,
+      "missed": "The same archive holds a diary-like log of bird diviners' travels, stops and sightings, and places the princess's illness at Ziulila, a city nobody has yet located.",
+      "obscurity": 4,
+      "place": "Kayalıpınar, Sivas",
+      "region": "Middle East",
+      "source": "HeritageDaily",
+      "summary": "Excavators from Koç University have recovered 131 cuneiform tablets and fragments this year at Kayalıpınar, ancient Šamuḫa, adding to 53 pieces from 2025, in Hittite and Hurrian from the reign of Tudhaliya II. They describe a high fever spreading between cities and especially dangerous to infants: diviners watched over royal children, and a later tablet records an unnamed baby princess's death and funeral. Another letter, from generals in western Anatolia, warns the king the realm is surrounded and the army will be destroyed without soldiers, horses and chariots.",
+      "url": "https://www.heritagedaily.com/2026/12/3400-year-old-hittite-royal-archive-reveals-epidemic-and-military-crisis/160345",
+      "why": "Here a royal court writes about an epidemic as it happens, down to a diviner's report on one sick baby."
+    },
+    {
+      "category": "Animals",
+      "country": "India",
+      "date": "2026-12-14",
+      "headline": "A Himalayan frog known from one 1985 specimen has turned up again, 65 km from where it was found",
+      "id": "dehradun-stream-frog-rediscovered",
+      "lat": 30.74,
+      "lon": 78.53,
+      "missed": "A 2011 'sighting' was later judged a misidentification, and fresh surveys at Chakrata, its only known home, found no trace, so the frog's whole known range has just moved.",
+      "obscurity": 4,
+      "place": "Maneri, Uttarakhand",
+      "region": "Asia",
+      "source": "Mongabay India",
+      "summary": "Researchers surveying 14 streams between 2023 and 2026 found two Dehradun stream frogs (Amolops chakrataensis) among boulders near Maneri, about 65 km east of Chakrata, where the only previous specimen was collected in 1985. The team confirmed the identity by comparing the frogs with that specimen and sequencing DNA from a mouth swab; the species has been listed as critically endangered since 2020.",
+      "url": "https://news.mongabay.com/short-article/2026/12/a-himalayan-frog-last-seen-in-1985-makes-an-unexpected-reappearance/",
+      "why": "A species judged critically endangered from a single 40-year-old specimen turns out to have been living, unrecorded, in another valley all along."
+    },
+    {
+      "category": "Animals",
+      "country": "South Africa",
+      "date": "2026-12-14",
+      "headline": "A coin-sized crab unrecorded in South Africa since 1880 turned up inside Durban's industrial harbour",
+      "id": "inverse-fiddler-crab-durban",
+      "lat": -29.89,
+      "lon": 31.02,
+      "missed": "Its finders use it to argue that mangrove restoration should be judged by returning animals such as crabs, which make up over 70% of mangrove fauna, not by whether planted trees survive.",
+      "obscurity": 4,
+      "place": "Bayhead Natural Heritage Reserve, Durban",
+      "region": "Africa",
+      "source": "Mongabay",
+      "summary": "A camera trained on the mangrove floor of the 20-hectare Bayhead reserve in Durban Bay filmed an inverse fiddler crab (Cranuca inversa) in January, and follow-up surveys found more feeding and keeping burrows. The species had not been definitively recorded in South Africa since 1880; the find came through the Global Wetlands Project, which runs cameras in 15 countries.",
+      "url": "https://news.mongabay.com/2026/12/in-south-africa-sighting-of-long-lost-crab-highlights-a-new-way-to-assess-mangrove-restoration/",
+      "why": "A species missing for 146 years reappeared in one of the most industrialised patches of coast in Africa, not in some pristine refuge."
+    },
+    {
+      "category": "History",
+      "country": "Finland",
+      "date": "2026-12-14",
+      "headline": "A Viking sword from Finland bears a misspelt 'Ulfberht' brand, and its metal doesn't match the others",
+      "id": "poytya-ulfberht-misspelt-sword",
+      "lat": 60.72,
+      "lon": 22.6,
+      "missed": "About 450 Viking Age swords or fragments are known from Finland, and one Hattula blade showed iron from several sources in separate sections, a clue to how metal was traded and reused.",
+      "obscurity": 4,
+      "place": "Pöytyä",
+      "region": "Europe",
+      "source": "HeritageDaily",
+      "summary": "University of Helsinki researchers analysed the metal of 14 Viking Age swords from Finland, including blades inscribed with Ulfberht, the prized brand of the period. The Pöytyä sword's inscription is misspelt and its composition differs markedly from the rest, making it a possible copy, though its origin is not established; six other swords had closely matching lead-isotope signatures.",
+      "url": "https://www.heritagedaily.com/2026/12/metal-analysis-identifies-possible-viking-age-copy-of-prized-ulfberht-sword/160369",
+      "why": "Knock-off branding is not a modern invention: a thousand years ago, someone may have faked the most famous name in swords and spelt it wrong."
+    },
+    {
+      "category": "Science",
+      "country": "Australia",
+      "date": "2026-12-14",
+      "headline": "Tests for a tick-caused red-meat allergy are rising 22% a year, and Sydney's northern beaches top the map",
+      "id": "tick-meat-allergy-hotspots",
+      "lat": -33.64,
+      "lon": 151.29,
+      "missed": "The researchers link the rise to wet La Niña winters from 2020 to 2023 and pandemic-era moves to regional areas, and warn many GPs and allergists still don't recognise it.",
+      "obscurity": 3,
+      "place": "Pittwater, Sydney",
+      "region": "Oceania",
+      "source": "ABC News",
+      "summary": "CSIRO researchers analysed more than 14,000 blood tests over 11 years for the alpha-gal antibody linked to mammalian meat allergy, which follows tick bites; about 36% were positive. Pittwater had the highest rate, followed by the Gold Coast and Sunshine Coast hinterlands, and positives have climbed about 22% a year since 2020, faster than extra testing explains.",
+      "url": "https://www.abc.net.au/news/2026-12-14/csiro-tick-induced-mammalian-meat-allergy-hotspots-qld-nsw/107487486",
+      "why": "One co-author calls it the only food allergy on the planet whose cause is known: a tick bite can quietly turn a steak into a hazard."
+    },
+    {
+      "category": "Culture",
+      "country": "United States",
+      "date": "2026-12-09",
+      "headline": "A Louisiana levee crew built a one-twelfth-scale US Capitol from willow, and will burn it on Christmas Eve",
+      "id": "lutcher-willow-capitol-bonfire",
+      "lat": 30.04,
+      "lon": -90.7,
+      "missed": "The idea came from state Rep. Mike Bayham, who led Louisiana's America250 effort and died this autumn; organisers say the build carries his vision forward.",
+      "obscurity": 4,
+      "place": "Lutcher, Louisiana",
+      "region": "Americas",
+      "source": "Axios New Orleans",
+      "summary": "About 30 builders led by Tory Roper used roughly two dozen 16-foot trailers of willow to raise a one-twelfth-scale Capitol on the Mississippi River levee at Lutcher, in St James Parish. It will be lit at 7pm on Christmas Eve with the area's traditional bonfires, which local lore says light the way for Papa Noël; Roper says it simply honours the nation's 250th birthday.",
+      "url": "https://www.axios.com/local/new-orleans/2026/12/09/us-capitol-bonfire-lutcher-christmas-eve",
+      "why": "Burning a replica of the seat of government sounds like protest, but on this stretch of the Mississippi it is a Christmas tradition and a birthday card."
+    },
+    {
+      "category": "History",
+      "country": "United States",
+      "date": "2026-12-11",
+      "headline": "A visitor found the first Clovis point recorded in Arches National Park, and left it exactly where it lay",
+      "id": "arches-first-clovis-point",
+      "lat": 38.73,
+      "lon": -109.59,
+      "missed": "The point is small for a Clovis tool, which averaged 4 to 5 inches, and is made of quartzite from rock layers within the park itself, suggesting its makers used local stone.",
+      "obscurity": 3,
+      "place": "Arches National Park, Utah",
+      "region": "Americas",
+      "source": "KSL.com",
+      "summary": "Park archaeologists identified the tiny quartzite projectile point as a Clovis point, roughly 12,000 to 13,000 years old, the first recorded in the park. The unnamed visitor left it undisturbed and reported it, which officials praised, noting that once a find's context is disturbed, information can be lost for good.",
+      "url": "https://www.ksl.com/article/51651195/arches-visitor-finds-artifact-dating-back-to-late-ice-age",
+      "why": "The most valuable thing the finder did was nothing: leaving the Ice Age tool in place is what let archaeologists read where and how it was made."
+    },
+    {
+      "category": "History",
+      "country": "Spain",
+      "date": "2026-12-11",
+      "headline": "Forty-two years after Spain's famous Bacchus mosaic, the same Roman town yields a grape-harvest floor",
+      "id": "el-ejido-vintage-mosaic",
+      "lat": 36.78,
+      "lon": -2.81,
+      "missed": "El Ejido's town council announced it rather than a journal, more of the floor lies unexcavated, and one female face resembles figures in the 1984 Bacchus mosaic from the same site.",
+      "obscurity": 4,
+      "place": "Ciavieja, El Ejido, Almería",
+      "region": "Europe",
+      "source": "Arkeonews",
+      "summary": "University of Almería archaeologists led by Carmen Ana Pardo have uncovered a floor mosaic in a Roman bathhouse at Ciavieja, ancient Murgi, showing harvesters, grape bunches, vine leaves, a basket and a wine-mixing krater. About 2.7 square metres are exposed so far, mostly black and white with touches of red, blue and green, still in its original position.",
+      "url": "https://arkeonews.net/new-roman-mosaic-emerges-at-the-site-of-spains-famous-bacchus-mosaic-after-42-years/",
+      "why": "The site that gave Spain its Bacchus mosaic in 1984 is still producing wine imagery, now from the bathhouse floor where the town washed."
+    }
+  ],
+  "track": {
+    "avgLeadDays": null,
+    "flagged": 9,
+    "mainstream": 0,
+    "promoted": [],
+    "since": "2026-12-06"
+  }
+}
