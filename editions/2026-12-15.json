@@ -207,10 +207,10 @@
     "anchorsAt": "2026-12-08T00:02:41.034Z",
     "basedOn": {
       "ug": "2026-12-15T05:42:39Z",
-      "uk": "2026-12-15T07:59:48Z",
-      "world": "2026-12-15T06:40:57Z"
+      "uk": "2026-12-15T14:01:07Z",
+      "world": "2026-12-15T14:16:00Z"
     },
-    "generatedAt": "2026-12-15T08:27:26Z",
+    "generatedAt": "2026-12-15T14:33:24Z",
     "quiet": [
       "commute"
     ],
@@ -220,12 +220,12 @@
         "my-weekly-shop": {
           "cost": 5,
           "favour": 3,
-          "watch": 6
+          "watch": 7
         },
         "ug-bonds": {
           "cost": 0,
           "favour": 0,
-          "watch": 8
+          "watch": 9
         },
         "work": {
           "cost": 0,
@@ -234,14 +234,14 @@
         }
       },
       "days": 6,
-      "line": "Work took the most routes over the past 6 days, all ones to watch; the weekly shop drew a mix of likely costs and things to watch, and the commute stayed quiet."
+      "line": "Work took the most routes over 6 days, all to watch; the weekly shop saw the most likely costs, mostly from fuel and food prices."
     },
     "you": [
       {
         "anchor": "my-weekly-shop",
         "category": "Conflict",
         "ed": "world",
-        "headline": "Iran claims a drone strike on a US-used Kuwaiti airbase as a projectile sets a Hormuz tanker alight",
+        "headline": "Iran claims eight tankers hit mines in Hormuz in a day as a Qatari LNG carrier is struck",
         "id": "hormuz-tankers-mines",
         "impact": {
           "dir": "watch",
@@ -249,19 +249,19 @@
           "size": "small",
           "sure": 2,
           "tag": "Fuel",
-          "text": "Food prices may lose the relief of cheaper fuel if oil climbs again",
+          "text": "Cheaper oil may keep easing food costs unless Hormuz worsens",
           "when": "next few weeks"
         },
-        "place": "Ali Al Salem Air Base",
+        "place": "Strait of Hormuz, off Khasab",
         "route": [
           {
-            "node": "The story: Gulf strikes and Hormuz mines",
-            "source": "Nation Thailand",
+            "node": "The story: Hormuz mines, LNG carrier hit",
+            "source": "Invezz",
             "str": "s",
             "type": "SUPPLY",
-            "url": "https://www.nationthailand.com/news/world/40074501",
-            "verb": "keeps a risk premium on",
-            "why": "Tanker attack fears kept Brent near $90 a barrel on 10 December, outweighing expectations of a global oil surplus."
+            "url": "https://invezz.com/news/2026/12/15/oil-price-today-brent-hits-lowest-since-early-august-surplus-fears/",
+            "verb": "adds supply risk to",
+            "why": "Brent fell to $83.80 on 15 December, its lowest since August, as surplus fears outweighed the tanker attacks."
           },
           {
             "node": "Brent crude price",
@@ -278,13 +278,13 @@
             "type": "SUPPLY",
             "verb": "adds to the cost of",
             "weak": true,
-            "why": "Lorries run on diesel, so dearer fuel can feed slowly into what it costs to get food onto shelves."
+            "why": "Lorries run on diesel, so fuel prices can feed slowly into what it costs to get food onto shelves."
           }
         ],
         "sec": "head",
         "short": "Hormuz mines",
-        "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/14/why-has-iran-struck-kuwaits-airbase-again"
+        "source": "Reuters (Cyprus Mail)",
+        "url": "https://cyprus-mail.com/2026/12/15/lng-tanker-hit-in-strait-of-hormuz-iran-says-two-tankers-struck-naval-mines"
       },
       {
         "anchor": "my-weekly-shop",
@@ -298,7 +298,7 @@
           "size": "small",
           "sure": 2,
           "tag": "Fish",
-          "text": "UK fish such as cod and haddock may stay pricier in shops",
+          "text": "UK-landed fish like cod and haddock may stay pricier",
           "when": "next few months"
         },
         "place": "Lerwick, Shetland",
@@ -340,7 +340,7 @@
           "size": "small",
           "sure": 3,
           "tag": "Scams",
-          "text": "Airline and online shoppers may get more convincing scam emails over Christmas",
+          "text": "Holiday bookings and online orders may bring sharper scam emails",
           "when": "this month"
         },
         "place": "UK-wide",
@@ -370,10 +370,42 @@
         "url": "https://www.itv.com/news/2026-12-14/cyber-attacks-which-companies-have-hackers-recently-targeted"
       },
       {
+        "anchor": "my-weekly-shop",
+        "category": "Economy",
+        "ed": "uk",
+        "headline": "Unemployment rises to 4.7% and real pay stalls for the first time in more than three years",
+        "id": "uk-jobless-real-pay-stall",
+        "impact": {
+          "dir": "watch",
+          "horizon": "months",
+          "size": "small",
+          "sure": 3,
+          "tag": "Real pay",
+          "text": "Average pay no longer beats prices, so the weekly shop won't feel lighter",
+          "when": "this winter"
+        },
+        "place": "Westminster",
+        "route": [
+          {
+            "node": "The story: real pay stalls as jobless rises",
+            "source": "PA Media",
+            "str": "s",
+            "type": "MONEY",
+            "url": "https://www.irishnews.com/news/uk/wage-growth-fails-to-outstrip-inflation-for-first-time-in-more-than-three-years-RAD2XBX2EFIE7NBP2X55P5PI4U/",
+            "verb": "stops easing the cost of",
+            "why": "Regular pay grew 3.4% in the three months to October, only matching inflation for the first time in over three years."
+          }
+        ],
+        "sec": "head",
+        "short": "Real pay stalls",
+        "source": "PA Media",
+        "url": "https://www.irishnews.com/news/uk/wage-growth-fails-to-outstrip-inflation-for-first-time-in-more-than-three-years-RAD2XBX2EFIE7NBP2X55P5PI4U/"
+      },
+      {
         "anchor": "ug-bonds",
         "category": "Conflict",
         "ed": "world",
-        "headline": "Iran claims a drone strike on a US-used Kuwaiti airbase as a projectile sets a Hormuz tanker alight",
+        "headline": "Iran claims eight tankers hit mines in Hormuz in a day as a Qatari LNG carrier is struck",
         "id": "hormuz-tankers-mines",
         "impact": {
           "dir": "watch",
@@ -381,19 +413,19 @@
           "size": "small",
           "sure": 2,
           "tag": "Real yield",
-          "text": "Real returns on Uganda shilling bonds may stay squeezed while inflation runs high",
+          "text": "Real returns on Uganda bonds may stay squeezed while inflation runs high",
           "when": "next few months"
         },
-        "place": "Ali Al Salem Air Base",
+        "place": "Strait of Hormuz, off Khasab",
         "route": [
           {
-            "node": "The story: Gulf strikes and Hormuz mines",
-            "source": "Nation Thailand",
+            "node": "The story: Hormuz mines, LNG carrier hit",
+            "source": "Invezz",
             "str": "s",
             "type": "SUPPLY",
-            "url": "https://www.nationthailand.com/news/world/40074501",
-            "verb": "keeps a risk premium on",
-            "why": "Tanker attack fears kept Brent near $90 a barrel on 10 December, outweighing expectations of a global oil surplus."
+            "url": "https://invezz.com/news/2026/12/15/oil-price-today-brent-hits-lowest-since-early-august-surplus-fears/",
+            "verb": "adds supply risk to",
+            "why": "Brent fell to $83.80 on 15 December, its lowest since August, as surplus fears outweighed the tanker attacks."
           },
           {
             "node": "Brent crude price",
@@ -401,7 +433,7 @@
             "type": "MONEY",
             "verb": "can lift",
             "weak": true,
-            "why": "Uganda imports all its fuel, so dearer crude can feed into its pump and transport prices."
+            "why": "Uganda imports all its fuel, so swings in crude can feed into its pump and transport prices."
           },
           {
             "node": "Uganda's 7.2% inflation",
@@ -415,8 +447,57 @@
         ],
         "sec": "head",
         "short": "Hormuz mines",
-        "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/14/why-has-iran-struck-kuwaits-airbase-again"
+        "source": "Reuters (Cyprus Mail)",
+        "url": "https://cyprus-mail.com/2026/12/15/lng-tanker-hit-in-strait-of-hormuz-iran-says-two-tankers-struck-naval-mines"
+      },
+      {
+        "anchor": "ug-bonds",
+        "category": "Economy",
+        "ed": "uk",
+        "headline": "Unemployment rises to 4.7% and real pay stalls for the first time in more than three years",
+        "id": "uk-jobless-real-pay-stall",
+        "impact": {
+          "dir": "watch",
+          "horizon": "days",
+          "size": "small",
+          "sure": 2,
+          "tag": "GBP/UGX",
+          "text": "Thursday's UK rate call could shift how many Uganda shillings a pound buys",
+          "when": "this week"
+        },
+        "place": "Westminster",
+        "route": [
+          {
+            "node": "The story: real pay stalls as jobless rises",
+            "source": "PA Media",
+            "str": "s",
+            "type": "MONEY",
+            "url": "https://www.irishnews.com/news/uk/wage-growth-fails-to-outstrip-inflation-for-first-time-in-more-than-three-years-RAD2XBX2EFIE7NBP2X55P5PI4U/",
+            "verb": "clouds the odds of",
+            "why": "Unemployment rose to 4.7% and real pay stalled, weaker news than forecast days before a Bank of England decision."
+          },
+          {
+            "node": "Bank of England rate call, 17 Dec",
+            "source": "Pollar",
+            "str": "s",
+            "type": "MONEY",
+            "url": "https://pollar.news/en/event/uk-jobs-data-real-pay-stalls",
+            "verb": "can move",
+            "why": "Markets put about 80% odds on a rise from 4% to 4.25% on Thursday; slowing pay complicates that outlook."
+          },
+          {
+            "node": "The pound-to-shilling rate",
+            "str": "l",
+            "type": "MONEY",
+            "verb": "sets the shilling cost of",
+            "weak": true,
+            "why": "Rate surprises often move sterling, which decides how many Uganda shillings each pound buys."
+          }
+        ],
+        "sec": "head",
+        "short": "Real pay stalls",
+        "source": "PA Media",
+        "url": "https://www.irishnews.com/news/uk/wage-growth-fails-to-outstrip-inflation-for-first-time-in-more-than-three-years-RAD2XBX2EFIE7NBP2X55P5PI4U/"
       },
       {
         "anchor": "work",
@@ -430,7 +511,7 @@
           "size": "small",
           "sure": 2,
           "tag": "Devolution",
-          "text": "Devolution law questions may follow if London takes NI revenue powers",
+          "text": "Taking NI revenue powers could bring new devolution law and legal challenges",
           "when": "early 2027"
         },
         "place": "Stormont, Belfast",
@@ -470,7 +551,7 @@
           "size": "small",
           "sure": 2,
           "tag": "New law",
-          "text": "BBC levy legislation could raise new legal questions next year",
+          "text": "A BBC levy could need new legislation and legal work in 2027",
           "when": "2027"
         },
         "place": "Westminster",
@@ -510,7 +591,7 @@
           "size": "small",
           "sure": 1,
           "tag": "Sanctions",
-          "text": "More UK sanctions decisions may face legal review in the coming months",
+          "text": "More UK sanctions designations can mean more legal reviews and challenges",
           "when": "months"
         },
         "place": "Westminster",
@@ -550,7 +631,7 @@
           "size": "small",
           "sure": 1,
           "tag": "Inflation",
-          "text": "Uganda shilling bonds could earn less in real terms if food prices keep rising",
+          "text": "Uganda bonds could earn less in real terms if food prices keep rising",
           "when": "next few months"
         },
         "place": "Busoga and Buganda cane belt",
@@ -599,7 +680,7 @@
           "size": "small",
           "sure": 1,
           "tag": "Shilling",
-          "text": "Coffee export hold-ups could shift the pound value of Uganda shilling bonds",
+          "text": "Coffee hold-ups could shift the shilling and the pound value of Uganda bonds",
           "when": "1-3 months"
         },
         "place": "Uganda-wide",
