@@ -1,0 +1,314 @@
+{
+  "bubbling": [
+    {
+      "bigScore": 3,
+      "category": "Technology",
+      "country": "Uganda",
+      "date": "2026-12-11",
+      "firstFlagged": "2026-12-08",
+      "headline": "Wi-Fi hotspot amnesty ends with no extension, and telecoms are told to cut off unregistered sellers",
+      "id": "wifi-hotspot-amnesty",
+      "lat": 0.35,
+      "lon": 32.58,
+      "missed": "Campus Bee reports the switch-off is likely to hit thousands of university students in hostels, who rely on hotspot vouchers selling 24 hours of internet for as little as UGX 1,000.",
+      "momentum": [
+        {
+          "date": "2026-10-01",
+          "text": "Hotspot operators petition the Speaker over arrests and equipment seizures"
+        },
+        {
+          "date": "2026-10-20",
+          "text": "Parliament takes up the operators' petition"
+        },
+        {
+          "date": "2026-12-07",
+          "text": "ICT committee: about 1,500 of ~4,000 operators agree to register; amnesty to 12 Dec"
+        },
+        {
+          "date": "2026-12-09",
+          "text": "Parliament adopts committee report on regularising hotspot operators"
+        },
+        {
+          "date": "2026-12-11",
+          "text": "UCC: no more extensions; telecoms told to cut off unregistered hotspots"
+        }
+      ],
+      "nation": "Uganda-wide",
+      "obscurity": 3,
+      "place": "Uganda-wide",
+      "region": "Africa",
+      "signal": "high",
+      "source": "UG Standard",
+      "summary": "The Uganda Communications Commission says there will be no further extensions after the amnesty ended on Saturday 12 December: telecoms and internet providers must cut off hotspots without signed agency agreements, file agent registers by 14 December and face compliance checks from 16 December. UCC has asked the police and army chiefs to support enforcement; KACITA counts more than 4,000 unlicensed sellers.",
+      "url": "https://www.ugstandard.com/ucc-tells-telecoms-to-cut-off-unregistered-wi-fi-hotspots-after-saturday-deadline/",
+      "watchFor": "Hotspots switched off or equipment seized after the 16 December compliance checks, or MPs or KACITA challenging the enforcement.",
+      "why": "Cheap hotspot Wi-Fi is how many low-income Ugandans get online, so enforcement after the amnesty could cut access in neighbourhoods nationwide and test a disputed UGX 148 billion lost-tax claim."
+    },
+    {
+      "bigScore": 3,
+      "category": "Economy",
+      "country": "Uganda",
+      "date": "2026-12-12",
+      "firstFlagged": "2026-12-08",
+      "headline": "Cane growers in Buganda and Busoga halt deliveries to mills, demanding UGX 170,000 a tonne",
+      "id": "sugarcane-supply-halt",
+      "lat": 0.6,
+      "lon": 33.47,
+      "missed": "In Namayingo, Busia, Bugiri and Mayuge, farmers say cane is drying in fields while CN Sugar's mill waits for a licence, and hauling to distant mills costs about UGX 600,000.",
+      "momentum": [
+        {
+          "date": "2026-12-01",
+          "text": "Greater Mukono outgrowers suspend cane deliveries for two weeks"
+        },
+        {
+          "date": "2026-12-01",
+          "text": "Minister of State Diana Mutasingwa pledges talks and a Cabinet briefing"
+        },
+        {
+          "date": "2026-12-05",
+          "text": "Buganda and Busoga growers vow to continue and appeal to Museveni"
+        },
+        {
+          "date": "2026-12-12",
+          "text": "Busoga growers give government a week to license CN Sugar's Namayingo mill"
+        }
+      ],
+      "nation": "Eastern",
+      "obscurity": 3,
+      "place": "Busoga and Buganda cane belt",
+      "region": "Africa",
+      "signal": "medium",
+      "source": "Uganda Broadcasting Corporation",
+      "summary": "The Greater Mukono Sugarcane Outgrowers Co-operative announced a two-week suspension of cane deliveries on 1 December, demanding UGX 170,000 a tonne against the current UGX 140,000 and blaming soaring diesel costs. On 5 December growers' chairman Julius Katerevu said the action would continue until millers and government respond, and appealed to President Museveni to intervene.",
+      "url": "https://ubc.go.ug/2026/12/05/sugarcane-growers-vow-to-continue-protest-over-low-prices",
+      "watchFor": "The suspension extended past mid-December, a Cabinet decision on cane pricing or CN Sugar's licence, or growers' threatened demonstrations at the trade ministry.",
+      "why": "A prolonged supply halt across two sugar regions could hit mill output and sugar prices at a time of rising inflation, and a minister has already promised to take the dispute to Cabinet."
+    },
+    {
+      "bigScore": 3,
+      "category": "Economy",
+      "country": "Uganda",
+      "date": "2026-12-09",
+      "firstFlagged": "2026-12-10",
+      "headline": "With three weeks to EU deforestation rules, only about 40% of Uganda's coffee farms have been mapped",
+      "id": "eudr-coffee-countdown",
+      "lat": 0.35,
+      "lon": 32.58,
+      "missed": "A search found SEATINI Uganda's challenge to the ministry's claim that the second farm-mapping phase has begun reported only by Nile Post; no other national outlet has followed it up.",
+      "momentum": [
+        {
+          "date": "2026-12-09",
+          "text": "Ministry: 1.65m of ~4m coffee farms mapped, about 40% of target"
+        },
+        {
+          "date": "2026-12-09",
+          "text": "SEATINI disputes government claim that second registration phase has begun"
+        }
+      ],
+      "nation": "Uganda-wide",
+      "obscurity": 3,
+      "place": "Uganda-wide",
+      "region": "Africa",
+      "signal": "medium",
+      "source": "Nile Post",
+      "summary": "The EU Deforestation Regulation takes effect on 30 December, requiring coffee sold into Europe to be traceable to a deforestation-free farm. The agriculture ministry says 1.65 million of an estimated 4 million coffee farms have been mapped, about 40% of its target, and that a second registration phase has started; the trade-policy group SEATINI Uganda says that phase has not yet rolled out.",
+      "url": "https://nilepost.co.ug/environment/394070/uganda-faces-21-day-countdown-to-eu-deforestation-rules-as-coffee-traceability-gaps-persist",
+      "watchFor": "Exporters reporting delayed or rejected EU consignments after 30 December, or official confirmation of how far the second farm-mapping phase has got.",
+      "why": "Coffee is one of Uganda's biggest exports and is grown by millions of smallholders, so any shipments held up or farmers shut out of the EU market after 30 December would quickly become a national economic story."
+    },
+    {
+      "bigScore": 2,
+      "category": "Economy",
+      "country": "Uganda",
+      "date": "2026-12-10",
+      "firstFlagged": "2026-12-14",
+      "headline": "Army commander halts Ibanda gold mining until miners add value locally and pay their taxes",
+      "id": "ibanda-gold-suspension",
+      "lat": -0.13,
+      "lon": 30.5,
+      "missed": "When Ibanda last halted mining, in May, the district commissioner acted over damage to Katembe Wetland; this time the army cites exports and taxes, not the environment.",
+      "momentum": [
+        {
+          "date": "2026-05-04",
+          "text": "Ibanda RDC halts Chinese-run gold mining at Katembe Wetland, Rukiri"
+        },
+        {
+          "date": "2026-12-10",
+          "text": "UPDF Second Division commander suspends mining in Kitaka and Kicuzi"
+        },
+        {
+          "date": "2026-12-10",
+          "text": "District asks energy ministry for list of licensed mining companies"
+        }
+      ],
+      "nation": "Western",
+      "obscurity": 4,
+      "place": "Kitaka and Kicuzi, Ibanda",
+      "region": "Africa",
+      "signal": "medium",
+      "source": "Nile Post",
+      "summary": "At a security meeting at Ibanda district headquarters, UPDF Second Division commander Maj Gen Paul Muhanguzi suspended gold mining in Kitaka, Rukiri Sub-county, and in Kicuzi Sub-county over alleged unlicensed operations, raw exports, unpaid taxes and abandoned open pits. Soldiers will reinforce the Mineral Police Protection Unit while the district checks licences with the energy ministry.",
+      "url": "https://nilepost.co.ug/news/394260/updf-orders-suspension-of-gold-mining-in-ibanda-over-compliance-concerns",
+      "watchFor": "Soldiers deployed at the pits, licence holders such as Simba Mining challenging the order, or the energy ministry publishing its list of licensed companies.",
+      "why": "An army-enforced halt tied to local value addition could spread to other goldfields and draw in the energy ministry, licence holders and their Chinese partners, making Ibanda a test case for how mining is policed."
+    },
+    {
+      "bigScore": 2,
+      "category": "Economy",
+      "country": "Uganda",
+      "date": "2026-12-07",
+      "firstFlagged": "2026-12-08",
+      "headline": "Report warns Kitgum's graphite project risks repeating the oil sector's land and compensation failures",
+      "id": "kitgum-graphite-report",
+      "lat": 3.4,
+      "lon": 33.2,
+      "missed": "Residents also reported damage to culturally significant sites, and the researchers want financiers to make funding conditional on independent monitoring and grievance mechanisms.",
+      "momentum": [
+        {
+          "date": "2026-12-01",
+          "text": "Nile Post first reports the EGI, AFIEGO and Fem Earth findings"
+        },
+        {
+          "date": "2026-12-07",
+          "text": "EGI, AFIEGO and Fem Earth publish a case study on Orom-Cross graphite"
+        }
+      ],
+      "nation": "Northern",
+      "obscurity": 4,
+      "place": "Orom, Kitgum",
+      "region": "Africa",
+      "signal": "low",
+      "source": "The Observer",
+      "summary": "A study by EGI, AFIEGO and Fem Earth of Blencowe Resources' Orom-Cross graphite project says some women were paid UGX 400,000 to 650,000 an acre in 2019, and that women hold none of the 60 trustee seats on the local communal land association. Residents reported five water sources shrinking or drying up; the London-listed company has yet to secure most of the roughly US$170 million needed to build the mine.",
+      "url": "https://observer.ug/news/ugandas-graphite-boom-could-repeat-oil-sector-injustices-new-report-warns",
+      "watchFor": "A response from Blencowe or the energy ministry, construction finance being secured, or new community complaints over compensation or water.",
+      "why": "Graphite is a battery mineral drawing international finance, including a US$5 million US DFC grant, so disputes over land, pay-outs or water could make a northern mine a national test of critical-minerals governance."
+    },
+    {
+      "bigScore": 2,
+      "category": "Economy",
+      "country": "Uganda",
+      "date": "2026-12-08",
+      "firstFlagged": "2026-12-09",
+      "headline": "Airtel's Quick Loan has been down for days, locking out even borrowers who repaid",
+      "id": "airtel-quick-loan-outage",
+      "lat": 0.35,
+      "lon": 32.58,
+      "missed": "A search found no national outlet reporting a restoration date or any regulator's comment; the outage is documented only by Nile Post, which cites Airtel's statement to Red Pepper.",
+      "momentum": [
+        {
+          "date": "2026-12-07",
+          "text": "Airtel acknowledges a Quick Loan 'service disruption' on social media"
+        },
+        {
+          "date": "2026-12-08",
+          "text": "Airtel PR blames a system upgrade and reconciliation; no restoration date"
+        }
+      ],
+      "nation": "Uganda-wide",
+      "obscurity": 3,
+      "place": "Uganda-wide",
+      "region": "Africa",
+      "signal": "medium",
+      "source": "Nile Post",
+      "summary": "Airtel Money's Quick Loan, underwritten by Housing Finance Bank, has been unavailable for several days, with customers who say they cleared loans of UGX 230,000 to UGX 800,000 getting the error \"Payer is not allowed to send payments\". Airtel acknowledged a service disruption on Monday and told Red Pepper the service was switched off for a system upgrade and reconciliation that has taken longer than expected.",
+      "url": "https://nilepost.co.ug/businesses/393406/we-promise-to-behave-ugandans-plead-online-as-airtels-quick-loan-goes-silent",
+      "watchFor": "The service staying off past this week, a cause or restoration date from Airtel, or Bank of Uganda, UCC or MPs commenting.",
+      "why": "Mobile-money credit is now a daily lifeline for millions, and the Prime Minister raised concerns about mobile-money borrowing in Parliament in November, so a lengthy outage could draw in MPs or regulators."
+    }
+  ],
+  "date": "2026-12-16",
+  "generatedAt": "2026-12-16T05:36:35Z",
+  "headlines": [
+    {
+      "category": "Politics",
+      "country": "Uganda",
+      "coveredBy": [
+        "Nile Post",
+        "Daily Monitor",
+        "The Independent",
+        "BBC"
+      ],
+      "date": "2026-12-15",
+      "headline": "Army arrests ex-commander and ANT leader Mugisha Muntu, saying he will face the General Court Martial",
+      "id": "muntu-arrest-court-martial",
+      "lat": 0.35,
+      "lon": 32.58,
+      "missed": "The arrest follows Lt Gen (rtd) Peter Elwelu's detention nearly a month earlier; the BBC counts at least a dozen generals and senior officers arrested in the past 15 months.",
+      "nation": "Central",
+      "place": "Kampala",
+      "region": "Africa",
+      "source": "Nile Post",
+      "summary": "The UPDF said on 15 December that retired Maj Gen Gregory Mugisha Muntu, army commander from 1989 to 1998 and founder of the opposition Alliance for National Transformation, is in custody over alleged subversive activities and will be charged in the General Court Martial. The army has not detailed the allegations; ANT's Alice Alaso said she had been unable to reach him.",
+      "url": "https://nilepost.co.ug/news/395038/updf-arrests-gen-muntu"
+    },
+    {
+      "category": "Health",
+      "country": "Uganda",
+      "coveredBy": [
+        "Nile Post",
+        "The Independent",
+        "New Vision"
+      ],
+      "date": "2026-12-15",
+      "headline": "Museveni launches six Ugandan-made malaria drugs at Dei BioPharma's Matugga plant",
+      "id": "dei-biopharma-malaria-drugs",
+      "lat": 0.46,
+      "lon": 32.53,
+      "missed": "The plant already draws about 40 MW and expects to need over 100 MW from May, more than the Kawanda substation can supply, while its 20-plus boreholes cannot meet its daily water use.",
+      "nation": "Central",
+      "place": "Matugga, Wakiso",
+      "region": "Africa",
+      "source": "Nile Post",
+      "summary": "President Museveni launched six locally manufactured antimalarials at Dei BioPharma in Matugga on 15 December, including artesunate/amodiaquine and pyronaridine/artesunate, and pledged further support for the firm, in which the state has invested UGX 723.4 billion. The company says vaccines will follow from next June.",
+      "url": "https://nilepost.co.ug/news/394969/museveni-pledges-support-for-dei-biopharma-as-he-lanuches-six-ugandan-made-malaria-drugs"
+    }
+  ],
+  "note": "Mugisha Muntu's arrest leads a thin morning. Only two national stories and two Margin finds could be fully verified, so we publish fewer rather than pad. The Wi-Fi hotspot compliance checks begin today; all six watchlist items carry over.",
+  "stories": [
+    {
+      "category": "Places",
+      "country": "Uganda",
+      "date": "2026-12-15",
+      "headline": "Five solar mini-grids are planned to power ice-making and electric boats on Lake Victoria's Koome islands",
+      "id": "koome-islands-solar-minigrids",
+      "lat": 0.08,
+      "lead": true,
+      "lon": 32.75,
+      "missed": "The private partner will run the grid for 20 years before handing it to the district, with the Electricity Regulatory Authority setting tariffs, the detail that will decide what islanders pay.",
+      "nation": "Central",
+      "obscurity": 4,
+      "place": "Koome Islands, Mukono",
+      "region": "Africa",
+      "source": "Nile Post",
+      "summary": "A UGX 10 billion partnership between government and Engie Equatorial plans five solar plants totalling about 440 kW on Koome, Sasi and Rangonkul islands in Mukono District, with construction targeted to start in early 2027. Planned uses include fish processing, ice-making, cold storage and electric boats, as well as clinics and schools.",
+      "url": "https://nilepost.co.ug/news/395037/shs10bn-solar-project-to-extend-electricity-access-to-koome-islands",
+      "why": "Island fishing communities have waited since 2024 for reliable power, and cheap ice and cold storage could change what a day's catch is worth."
+    },
+    {
+      "category": "Culture",
+      "country": "Uganda",
+      "date": "2026-12-16",
+      "headline": "A sculpture of the long-horned Ankole cow makes its debut in a Guangzhou museum's Uganda show",
+      "id": "ankole-cow-sculpture-guangzhou",
+      "lat": -0.61,
+      "lon": 30.65,
+      "missed": "It opens the third annual 'Silverback Christmas' run by Uganda's Guangzhou consulate, which says it now wants to sell Uganda through art as well as coffee and the Nile story.",
+      "nation": "Western",
+      "obscurity": 4,
+      "place": "Ankole (exhibition in Guangzhou, China)",
+      "region": "Africa",
+      "source": "Nile Post",
+      "summary": "\"A Journey to Uganda\", an exhibition of Ugandan landscapes, dance and daily life including hair braiding, opens at Another Art Museum in Guangzhou on 18 December and runs to 31 January 2027. Its centrepiece is the Chinese debut of a sculpture of the Ankole cow, the long-horned breed central to western Uganda's pastoral heritage.",
+      "url": "https://nilepost.co.ug/news/395132/uganda-to-showcase-cultural-heritage-through-art-exhibition-in-china",
+      "why": "A western Ugandan cattle breed is becoming the country's cultural calling card in southern China."
+    }
+  ],
+  "track": {
+    "avgLeadDays": null,
+    "flagged": 7,
+    "mainstream": 0,
+    "promoted": [],
+    "since": "2026-12-08"
+  }
+}
