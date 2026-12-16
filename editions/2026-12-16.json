@@ -250,10 +250,10 @@
     "anchorsAt": "2026-12-08T00:02:41.034Z",
     "basedOn": {
       "ug": "2026-12-16T05:36:35Z",
-      "uk": "2026-12-16T08:01:11Z",
-      "world": "2026-12-16T06:41:10Z"
+      "uk": "2026-12-16T14:02:00Z",
+      "world": "2026-12-16T14:32:00Z"
     },
-    "generatedAt": "2026-12-16T08:32:35Z",
+    "generatedAt": "2026-12-16T14:28:07Z",
     "quiet": [
       "commute"
     ],
@@ -324,7 +324,7 @@
         "anchor": "my-weekly-shop",
         "category": "Conflict",
         "ed": "world",
-        "headline": "A Qatari LNG carrier is struck in Hormuz as Iran's Guards claim two more tankers hit mines",
+        "headline": "Iran threatens pre-emptive action against US ships as the Houthis fire at Riyadh for a second day running",
         "id": "hormuz-qatar-lng-hit",
         "impact": {
           "dir": "watch",
@@ -338,13 +338,13 @@
         "place": "Strait of Hormuz, off Khasab",
         "route": [
           {
-            "node": "The story: Qatari LNG carrier hit in Hormuz",
-            "source": "Al Jazeera",
+            "node": "The story: Iran threatens US ships in Hormuz",
+            "source": "AP",
             "str": "s",
             "type": "SUPPLY",
-            "url": "https://www.aljazeera.com/news/2026/12/15/qatar-lng-gas-carrier-hit-by-unidentified-object-in-strait-of-hormuz",
+            "url": "https://www.wral.com/news/ap/2b4e0-saudi-arabia-intercepts-cruise-missile-fired-by-houthis-and-other-mideast-news/",
             "verb": "adds supply risk to",
-            "why": "Qatar's Nakilat says a third Qatari gas carrier was hit in Hormuz; Iran claims two more tankers struck mines."
+            "why": "Iran threatens pre-emptive action on US ships in Hormuz, days after a Qatari LNG carrier was hit there."
           },
           {
             "node": "UK petrol and diesel prices",
@@ -365,15 +365,15 @@
           }
         ],
         "sec": "head",
-        "short": "Hormuz LNG hit",
-        "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/15/qatar-lng-gas-carrier-hit-by-unidentified-object-in-strait-of-hormuz"
+        "short": "Hormuz threats",
+        "source": "AP",
+        "url": "https://www.wral.com/news/ap/2b4e0-saudi-arabia-intercepts-cruise-missile-fired-by-houthis-and-other-mideast-news/"
       },
       {
         "anchor": "ug-bonds",
         "category": "Conflict",
         "ed": "world",
-        "headline": "A Qatari LNG carrier is struck in Hormuz as Iran's Guards claim two more tankers hit mines",
+        "headline": "Iran threatens pre-emptive action against US ships as the Houthis fire at Riyadh for a second day running",
         "id": "hormuz-qatar-lng-hit",
         "impact": {
           "dir": "watch",
@@ -381,25 +381,25 @@
           "size": "small",
           "sure": 2,
           "tag": "Real yield",
-          "text": "Real returns on Uganda bonds may stay squeezed while inflation runs high",
+          "text": "Real returns on Uganda bonds may stay squeezed if oil keeps inflation high",
           "when": "next few months"
         },
         "place": "Strait of Hormuz, off Khasab",
         "route": [
           {
-            "node": "The story: Qatari LNG carrier hit in Hormuz",
-            "source": "Al Jazeera",
+            "node": "The story: Iran threatens US ships in Hormuz",
+            "source": "Al-Monitor",
             "str": "s",
             "type": "SUPPLY",
-            "url": "https://www.aljazeera.com/news/2026/12/15/qatar-lng-gas-carrier-hit-by-unidentified-object-in-strait-of-hormuz",
-            "verb": "adds supply risk to",
-            "why": "Qatar's Nakilat says a third Qatari gas carrier was hit in Hormuz; Iran claims two more tankers struck mines."
+            "url": "https://www.al-monitor.com/originals/2026/12/oil-breaches-96-hormuz-tensions-unsettle-markets-despite-supply-gains",
+            "verb": "pushes up",
+            "why": "Renewed Hormuz attacks on shipping sent Brent back above $96 in December after an 18% fall in November."
           },
           {
             "node": "Brent crude price",
             "str": "l",
             "type": "MONEY",
-            "verb": "can lift",
+            "verb": "can feed into",
             "weak": true,
             "why": "Uganda imports all its fuel, so swings in crude can feed into its pump and transport prices."
           },
@@ -414,9 +414,9 @@
           }
         ],
         "sec": "head",
-        "short": "Hormuz LNG hit",
-        "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/15/qatar-lng-gas-carrier-hit-by-unidentified-object-in-strait-of-hormuz"
+        "short": "Hormuz threats",
+        "source": "AP",
+        "url": "https://www.wral.com/news/ap/2b4e0-saudi-arabia-intercepts-cruise-missile-fired-by-houthis-and-other-mideast-news/"
       },
       {
         "anchor": "my-weekly-shop",
