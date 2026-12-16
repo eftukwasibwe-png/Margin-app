@@ -754,8 +754,46 @@
       }
     ]
   },
-  "generatedAt": "2026-12-16T02:30:00Z",
+  "generatedAt": "2026-12-16T06:16:00Z",
   "headlines": [
+    {
+      "category": "Conflict",
+      "country": "Ukraine",
+      "coveredBy": [
+        "Al Jazeera",
+        "AFP"
+      ],
+      "date": "2026-12-15",
+      "headline": "Trump ends the G20 saying Putin wants a deal and Zelensky doesn't, as Russian missiles kill seven in Kyiv",
+      "id": "g20-ends-kyiv-strike",
+      "lat": 50.45,
+      "lon": 30.52,
+      "missed": "The strike damaged a critical infrastructure facility in Kyiv, which could disrupt heating in the Obolonskyi and Podilskyi districts in midwinter, and also killed a woman in Dnipro.",
+      "place": "Kyiv",
+      "region": "Europe",
+      "source": "Al Jazeera",
+      "summary": "Closing the summit at his Doral resort on Tuesday, Trump said he believed Putin wanted a peace deal but Zelensky did not, while the Doral Declaration called for safe navigation in the Black Sea without naming Russia's war. That evening Russian ballistic missiles killed at least seven people in Kyiv, as Ukraine received its first 500 soldiers in a planned 1,702-for-1,702 prisoner swap in Belarus.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/trump-criticises-zelenskyy-talks-china-ai-in-final-g20-address-2"
+    },
+    {
+      "category": "Disaster",
+      "country": "China",
+      "coveredBy": [
+        "Al Jazeera",
+        "AP"
+      ],
+      "date": "2026-12-15",
+      "headline": "A strong earthquake kills at least 62 in Gansu's Huining county, leaving thousands in the freezing cold",
+      "id": "gansu-huining-earthquake",
+      "lat": 35.69,
+      "lon": 105.05,
+      "missed": "Most victims in Liujiacha village had lived in simple mud-brick houses, and the Beijing News reported that poor building standards may partly explain the high toll.",
+      "place": "Huining county, Gansu",
+      "region": "Asia",
+      "source": "Al Jazeera",
+      "summary": "The shallow quake, put at magnitude 5.8 by state media and 5.4 by the USGS, struck rural Huining county early on Monday, killing at least 62 people, two of them in neighbouring Ningxia, and injuring more than 140. Over 7,000 people have been relocated to tents or relatives' homes as snow falls, with temperatures around -4°C and forecast to drop to -15°C.",
+      "url": "https://www.aljazeera.com/gallery/2026/12/15/photos-deadly-quake-in-china-leaves-thousands-homeless-in-freezing-cold"
+    },
     {
       "category": "Conflict",
       "country": "Oman",
@@ -796,6 +834,25 @@
       "url": "https://www.aljazeera.com/gallery/2026/12/15/photos-rescue-teams-race-to-save-trapped-coal-miners-in-west-bengal-india"
     },
     {
+      "category": "Conflict",
+      "country": "Lebanon",
+      "coveredBy": [
+        "Al Jazeera",
+        "Reuters"
+      ],
+      "date": "2026-12-15",
+      "headline": "Israel's new Eisenkot government approves its first strikes in Lebanon, hitting Hezbollah sites in the Bekaa",
+      "id": "israel-bekaa-first-eisenkot-strike",
+      "lat": 33.85,
+      "lon": 35.9,
+      "missed": "The strikes came as Hezbollah supporters blocked Beirut roads over a weapons-smuggling and explosives case against the group, raising fears of unrest inside Lebanon itself.",
+      "place": "Bekaa Valley",
+      "region": "Middle East",
+      "source": "Al Jazeera",
+      "summary": "The Israeli military says it struck underground Hezbollah infrastructure in eastern Lebanon, including a former missile production site, without evacuation warnings; no casualties were immediately reported. Israeli media say Prime Minister Gadi Eisenkot and Defence Minister Avigdor Lieberman approved the first such strike under the new government.",
+      "url": "https://www.aljazeera.com/news/2026/12/15/israel-strikes-lebanon-in-first-attack-under-new-eisenkot-government"
+    },
+    {
       "category": "Politics",
       "country": "Colombia",
       "coveredBy": [
@@ -814,25 +871,6 @@
       "source": "Al Jazeera",
       "summary": "President Abelardo de la Espriella cut diplomatic ties with both governments in a televised address on Monday, citing human rights abuses by 'authoritarian regimes', then brought forward the deadline for Cuba's ambassador to leave. Havana called the move unjustified and hostile and accused Bogotá of following US policy.",
       "url": "https://www.aljazeera.com/news/2026/12/15/colombia-cuts-ties-with-cuba-and-nicaragua-orders-diplomats-to-leave"
-    },
-    {
-      "category": "Conflict",
-      "country": "Lebanon",
-      "coveredBy": [
-        "Al Jazeera",
-        "Reuters"
-      ],
-      "date": "2026-12-15",
-      "headline": "Israel's new Eisenkot government approves its first strikes in Lebanon, hitting Hezbollah sites in the Bekaa",
-      "id": "israel-bekaa-first-eisenkot-strike",
-      "lat": 33.85,
-      "lon": 35.9,
-      "missed": "The strikes came as Hezbollah supporters blocked Beirut roads over a weapons-smuggling and explosives case against the group, raising fears of unrest inside Lebanon itself.",
-      "place": "Bekaa Valley",
-      "region": "Middle East",
-      "source": "Al Jazeera",
-      "summary": "The Israeli military says it struck underground Hezbollah infrastructure in eastern Lebanon, including a former missile production site, without evacuation warnings; no casualties were immediately reported. Israeli media say Prime Minister Gadi Eisenkot and Defence Minister Avigdor Lieberman approved the first such strike under the new government.",
-      "url": "https://www.aljazeera.com/news/2026/12/15/israel-strikes-lebanon-in-first-attack-under-new-eisenkot-government"
     },
     {
       "category": "Economy",
