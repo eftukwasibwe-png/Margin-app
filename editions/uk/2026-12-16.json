@@ -198,8 +198,29 @@
     }
   ],
   "date": "2026-12-16",
-  "generatedAt": "2026-12-16T14:02:00Z",
+  "generatedAt": "2026-12-16T20:05:00Z",
   "headlines": [
+    {
+      "category": "Politics",
+      "country": "United Kingdom",
+      "coveredBy": [
+        "PA Media",
+        "ITV News",
+        "The Times"
+      ],
+      "date": "2026-12-16",
+      "headline": "Nandy confirms a £150 'national media licence' for every UK household, replacing the BBC licence fee",
+      "id": "bbc-funding-white-paper",
+      "lat": 51.5,
+      "lon": -0.13,
+      "missed": "The rise to £185 due in April 2027 is scrapped, and non-payers would face civil rather than criminal sanctions, with the BBC given access to limited government-held data to chase them.",
+      "nation": "UK-wide",
+      "place": "Westminster",
+      "region": "Europe",
+      "source": "PA Media",
+      "summary": "Culture Secretary Lisa Nandy told MPs the licence fee will become a £150-a-year charge paid by all households from 2028, collected by TV Licensing, with a possible £100 basic tier for those who struggle to pay. About 3.8 million more households would pay; critics call it a poll tax, while Nandy says the BBC would 'die' without reform.",
+      "url": "https://www.expressandstar.com/uk-news/nandy-says-bbc-will-die-without-funding-reform-as-she-confirms-ps150-annual-levy-9510329"
+    },
     {
       "category": "Politics",
       "country": "United Kingdom",
@@ -223,6 +244,26 @@
       "url": "https://www.irishnews.com/news/uk/trumps-friendship-with-putin-preventing-ukraine-peace-ambassador-to-us-warns-RPAHPAKGE5JT3BANMZHW4BPEOE/"
     },
     {
+      "category": "Politics",
+      "country": "United Kingdom",
+      "coveredBy": [
+        "Channel 4 News",
+        "PA Media"
+      ],
+      "date": "2026-12-16",
+      "headline": "Burnham says Thursday's ten-year 'Plan for Britain' will be paid for by 'reprioritisation', not tax cuts",
+      "id": "burnham-plan-for-britain-cuts",
+      "lat": 51.5,
+      "lon": -0.13,
+      "missed": "Asked whether he had given up on electoral reform, Burnham answered 'No', and he said the plan also tackles councils too stretched to fix basics such as potholes.",
+      "nation": "UK-wide",
+      "place": "Westminster",
+      "region": "Europe",
+      "source": "PA Media",
+      "summary": "Pressed by Channel 4 News on whether his decade-long plan, due on Thursday, means spending cuts, Burnham said people could call it what they liked; the plan is expected to promise major state intervention in social care and housing, and to push power out of Westminster. He signalled it will contain no roadmap to lower taxes, now estimated at their highest since the Second World War.",
+      "url": "https://www.expressandstar.com/uk-news/burnham-10-year-plan-will-feature-spending-cuts-to-pay-for-major-overhauls-9511270"
+    },
+    {
       "category": "Economy",
       "country": "United Kingdom",
       "coveredBy": [
@@ -230,7 +271,7 @@
         "Reuters UK"
       ],
       "date": "2026-12-16",
-      "headline": "Inflation unexpectedly holds at 3.6% as pump prices post their biggest monthly fall in two years",
+      "headline": "Inflation holds at 3.6%, leaving Thursday's Bank of England rate decision a close call",
       "id": "uk-cpi-november-holds",
       "lat": 51.5,
       "lon": -0.13,
@@ -239,8 +280,27 @@
       "place": "Westminster",
       "region": "Europe",
       "source": "PA Media",
-      "summary": "CPI inflation stayed at 3.6% in November, below the 3.7% economists expected, as motor fuel prices fell 3.7% in a month, the sharpest drop in more than two years. Food inflation rose for the first time since March and clothing got dearer, a day before the Bank of England's rate decision with Bank Rate at 4%.",
-      "url": "https://uk.news.yahoo.com/inflation-unexpectedly-holds-3-6-071512972.html"
+      "summary": "CPI inflation stayed at 3.6% in November, below the 3.7% expected, as motor fuel fell 3.7% in a month while food inflation rose to 1.5% from 0.9%. Economists are split on whether the Bank of England raises rates from 4% to 4.25% on Thursday, with a 26% energy price cap rise due in January.",
+      "url": "https://www.expressandstar.com/uk-news/interest-rate-hike-a-close-call-for-bank-of-england-after-inflation-steadies-9510541"
+    },
+    {
+      "category": "Health",
+      "country": "United Kingdom",
+      "coveredBy": [
+        "PA Media"
+      ],
+      "date": "2026-12-16",
+      "headline": "NHS declares a blood amber alert with O negative, B negative and Ro stocks critically low",
+      "id": "nhsbt-blood-amber-alert",
+      "lat": 51.5,
+      "lon": -0.13,
+      "missed": "Ro blood, needed for sickle cell patients, is about ten times more common in people of black heritage, and cold weather can trigger sickle cell crises just as stocks run short.",
+      "nation": "England",
+      "place": "England",
+      "region": "Europe",
+      "source": "PA Media",
+      "summary": "NHS Blood and Transplant has issued its second-highest alert, asking hospitals to use emergency protocols to cut blood use, so planned hip and knee operations may be cancelled while emergency, cancer and transplant surgery continue. More than 6,000 donor appointments were cancelled through illness in the first week of December.",
+      "url": "https://www.expressandstar.com/uk-news/pre-planned-operations-could-be-cancelled-due-to-critically-low-blood-stocks-9509806"
     },
     {
       "category": "Economy",
@@ -262,47 +322,6 @@
       "url": "https://www.irishnews.com/news/uk/wage-growth-fails-to-outstrip-inflation-for-first-time-in-more-than-three-years-RAD2XBX2EFIE7NBP2X55P5PI4U/"
     },
     {
-      "category": "Politics",
-      "country": "United Kingdom",
-      "coveredBy": [
-        "ITV News",
-        "PA Media"
-      ],
-      "date": "2026-12-15",
-      "headline": "Burnham says he took a 'firm line' on Russia as Johnson attacks his G20 'strategic defeat' remark",
-      "id": "burnham-g20-strategic-defeat-row",
-      "lat": 51.5,
-      "lon": -0.13,
-      "missed": "Lost in the row: Burnham told the summit that ending the Ukraine and Middle East wars was the biggest single step to lower living costs, days before an expected Bank of England rate rise.",
-      "nation": "UK-wide",
-      "place": "Westminster (G20 summit, Doral, Miami)",
-      "region": "Europe",
-      "source": "PA Media",
-      "summary": "Burnham told the G20 in Miami that Britain does not seek Russia's strategic defeat; Boris Johnson called it a catastrophic U-turn, and Burnham says he took a firm line and was restating long-standing policy. He took over the G20 presidency from Trump on Tuesday, aiming to broker an AI safety agreement.",
-      "url": "https://www.irishnews.com/news/uk/burnham-says-he-took-firm-line-against-russia-amid-row-over-g20-comments-B6545WFNPVLXTOUGJHPO5ZH3ME/"
-    },
-    {
-      "category": "Conflict",
-      "country": "United Kingdom",
-      "coveredBy": [
-        "PA Media",
-        "ITV News",
-        "Sky News"
-      ],
-      "date": "2026-12-14",
-      "headline": "Russia's FSB hacked a small UK power generator in June, Burnham reveals, as Britain sanctions Centre 16",
-      "id": "fsb-centre16-uk-generator",
-      "lat": 51.5,
-      "lon": -0.13,
-      "missed": "The UK publicly named the same unit, then dubbed Energetic Bear, in 2022 for targeting British energy companies; June's breach is the first it is known to have landed here.",
-      "nation": "UK-wide",
-      "place": "Westminster",
-      "region": "Europe",
-      "source": "PA Media",
-      "summary": "Burnham told reporters on his way to the G20 in Miami that the June attack was almost certainly the work of FSB Centre 16, the unit's first on British soil, identified with help from Polish intelligence. Downing Street says a relatively small generator was hit and supply was never threatened; the Kremlin told Sky News the claims were 'completely groundless'.",
-      "url": "https://uk.news.yahoo.com/uk-sanctions-russian-spies-over-070036210.html"
-    },
-    {
       "category": "Technology",
       "country": "United Kingdom",
       "coveredBy": [
@@ -321,50 +340,9 @@
       "source": "ITV News",
       "summary": "New Look paused its website and app at the Christmas peak while investigating a cyber incident, hours after AJ Bell said some customer data had been accessed. They follow breaches affecting 500,000 Ryanair and 75,000 Jet2 passengers, Hargreaves Lansdown and Wizz Air in the past week.",
       "url": "https://www.itv.com/news/2026-12-14/cyber-attacks-which-companies-have-hackers-recently-targeted"
-    },
-    {
-      "category": "Politics",
-      "country": "United Kingdom",
-      "coveredBy": [
-        "ITV News",
-        "The Times",
-        "PA Media"
-      ],
-      "date": "2026-12-15",
-      "headline": "BBC still hasn't seen its funding white paper as Burnham weighs a £150 household charge or streaming licence",
-      "id": "bbc-funding-white-paper",
-      "lat": 51.5,
-      "lon": -0.13,
-      "missed": "Council tax is devolved and Northern Ireland has none, so a levy would need devolved consent; Tax Policy Associates finds students and the poorest households could pay nothing.",
-      "nation": "UK-wide",
-      "place": "Westminster",
-      "region": "Europe",
-      "source": "ITV News",
-      "summary": "ITV's Robert Peston reports the white paper, due on Thursday alongside the ten-year plan, has not been shown to the BBC because the Prime Minister has yet to choose between a roughly £150-a-year charge collected through council tax and making the licence compulsory for streaming subscribers. Director-general Matt Brittin now says ministers are 'heading' towards a household levy, while Lisa Nandy says current payers will not pay more.",
-      "url": "https://www.itv.com/news/2026-12-13/bbc-is-yet-to-be-told-its-funding-future"
-    },
-    {
-      "category": "Society",
-      "country": "United Kingdom",
-      "coveredBy": [
-        "PA Media",
-        "The Independent"
-      ],
-      "date": "2026-12-14",
-      "headline": "Grooming gangs inquiry opens with its chair warning that similar abuse is 'still happening now'",
-      "id": "grooming-gangs-inquiry-opens",
-      "lat": 51.5,
-      "lon": -0.13,
-      "missed": "The inquiry's own counsel said there is no reliable national data on perpetrators or victims; only three police areas, Greater Manchester, South and West Yorkshire, hold usable figures.",
-      "nation": "UK-wide",
-      "place": "Central London",
-      "region": "Europe",
-      "source": "PA Media",
-      "summary": "Baroness Anne Longfield opened the statutory inquiry, which will examine how gangs operated across England and Wales and how police, councils, schools and health services responded, including whether ethnicity or culture influenced offending. Victims were often aged 11 to 14, and the government is putting £100m into victim support and policing.",
-      "url": "https://www.expressandstar.com/uk-news/abuse-of-children-still-happening-now-says-grooming-gangs-inquiry-chairwoman-9504523"
     }
   ],
-  "note": "Burnham now says Britain has apologised over the leaked Turner memo and the leaker faces criminal sanctions, while Leeds weighs emergency borrowing for equal pay. In the margins: Lerwick's £500 row over Christmas gifts for a lunch club.",
+  "note": "Nandy has confirmed a £150 levy on every household to replace the licence fee, and Burnham says Thursday's ten-year plan means 'reprioritisation'. In the margins: a 1723 Freemasons' rulebook rescued from a mouldy Cardiff Oxfam box.",
   "stories": [
     {
       "category": "People",
@@ -474,6 +452,24 @@
       "summary": "The Royal Voluntary Service asked Lerwick Community Council for £2,160 so the town's lunch club could give presents to 144 clients at a Christmas meal the islands council already pays for. One member asked whether the grant encouraged a dependency culture; the chairman proposed giving nothing, and a single remote vote settled on £500, about £3.50 a head.",
       "url": "https://www.shetlandtimes.co.uk/news/bah-humbug-community-council-concerned-about-dependency-452671/",
       "why": "A row over lunch-club Christmas presents shows how a tiny community grant pot forces neighbours to weigh one small kindness against another."
+    },
+    {
+      "category": "History",
+      "country": "United Kingdom",
+      "date": "2026-12-16",
+      "headline": "A 1723 Freemasons' rulebook found in a mouldy donations box at a Cardiff Oxfam sold for £8,450",
+      "id": "cardiff-oxfam-1723-freemasons-constitutions",
+      "lat": 51.48,
+      "lon": -3.18,
+      "missed": "Only Nation.Cymru has reported the sale; a search found no national coverage, though Oxfam Cymru is using it to urge people to check unwanted books before giving them away.",
+      "nation": "Wales",
+      "obscurity": 4,
+      "place": "Oxfam Caerdydd bookshop, Cardiff",
+      "region": "Europe",
+      "source": "Nation.Cymru",
+      "summary": "Shop manager Diana Wood spotted aged leather and hand-cut pages at the bottom of a dusty box of donations: it was James Anderson's The Constitutions of the Free-Masons, printed in 1723. Staff and volunteers researched it before it sold at auction for £8,450, with the money going to Oxfam's anti-poverty work.",
+      "url": "https://nation.cymru/news/rare-300-year-old-book-found-in-welsh-oxfam-shop-sells-for-thousands",
+      "why": "Only the second book ever printed on Freemasonry, it served as the order's standard reference for more than 150 years, yet still ended up in a charity donation box."
     }
   ],
   "track": {
