@@ -249,11 +249,11 @@
     ],
     "anchorsAt": "2026-12-08T00:02:41.034Z",
     "basedOn": {
-      "ug": "2026-12-15T05:42:39Z",
-      "uk": "2026-12-16T02:23:47Z",
-      "world": "2026-12-16T02:30:00Z"
+      "ug": "2026-12-16T05:36:35Z",
+      "uk": "2026-12-16T08:01:11Z",
+      "world": "2026-12-16T06:41:10Z"
     },
-    "generatedAt": "2026-12-16T02:32:51Z",
+    "generatedAt": "2026-12-16T08:32:35Z",
     "quiet": [
       "commute"
     ],
@@ -261,9 +261,9 @@
     "week": {
       "byAnchor": {
         "my-weekly-shop": {
-          "cost": 5,
+          "cost": 6,
           "favour": 1,
-          "watch": 9
+          "watch": 8
         },
         "ug-bonds": {
           "cost": 0,
@@ -277,9 +277,49 @@
         }
       },
       "days": 5,
-      "line": "Work took the most routes this week, all ones to watch; the weekly shop leaned towards higher costs and Uganda bonds stayed on watch."
+      "line": "Over 5 days Work took the most routes, all to watch, while the weekly shop leaned towards higher prices."
     },
     "you": [
+      {
+        "anchor": "my-weekly-shop",
+        "category": "Economy",
+        "ed": "uk",
+        "headline": "Inflation unexpectedly holds at 3.6% as pump prices post their biggest monthly fall in two years",
+        "id": "uk-cpi-november-holds",
+        "impact": {
+          "dir": "cost",
+          "horizon": "months",
+          "size": "small",
+          "sure": 3,
+          "tag": "Food",
+          "text": "Supermarket food prices are rising faster again this winter",
+          "when": "this winter"
+        },
+        "place": "Westminster",
+        "route": [
+          {
+            "node": "The story: inflation holds at 3.6%",
+            "source": "PA Media",
+            "str": "s",
+            "type": "MONEY",
+            "url": "https://uk.news.yahoo.com/inflation-unexpectedly-holds-3-6-071512972.html",
+            "verb": "shows rising",
+            "why": "Food inflation rose in November for the first time since March, even as motor fuel fell 3.7% in a month."
+          },
+          {
+            "node": "UK supermarket food prices",
+            "str": "l",
+            "type": "MONEY",
+            "verb": "raises the cost of",
+            "weak": true,
+            "why": "Food is most of a weekly shop, so faster food inflation usually shows up at the till within weeks."
+          }
+        ],
+        "sec": "head",
+        "short": "Food prices",
+        "source": "PA Media",
+        "url": "https://uk.news.yahoo.com/inflation-unexpectedly-holds-3-6-071512972.html"
+      },
       {
         "anchor": "my-weekly-shop",
         "category": "Conflict",
@@ -292,7 +332,7 @@
           "size": "small",
           "sure": 2,
           "tag": "Fuel",
-          "text": "Cheaper oil may keep easing food costs unless Hormuz worsens",
+          "text": "Cheaper fuel may ease food costs a little unless Hormuz attacks lift oil",
           "when": "next few weeks"
         },
         "place": "Strait of Hormuz, off Khasab",
@@ -307,21 +347,21 @@
             "why": "Qatar's Nakilat says a third Qatari gas carrier was hit in Hormuz; Iran claims two more tankers struck mines."
           },
           {
-            "node": "Brent crude price",
-            "source": "Express & Star (PA)",
+            "node": "UK petrol and diesel prices",
+            "source": "PA Media",
             "str": "s",
             "type": "MONEY",
-            "url": "https://www.expressandstar.com/uk-news/oil-prices-sink-to-lowest-level-since-august-9500055",
-            "verb": "keeps easing",
-            "why": "Brent fell below $85 on 11 December, its lowest since August, which should help keep pump prices easing."
+            "url": "https://uk.news.yahoo.com/inflation-unexpectedly-holds-3-6-071512972.html",
+            "verb": "feed into",
+            "why": "Motor fuel prices fell 3.7% in November, the sharpest monthly drop in more than two years."
           },
           {
-            "node": "UK pump prices",
+            "node": "Lorry costs for food deliveries",
             "str": "l",
             "type": "SUPPLY",
             "verb": "adds to the cost of",
             "weak": true,
-            "why": "Lorries run on diesel, so fuel prices can feed slowly into what it costs to get food onto shelves."
+            "why": "Food reaches shops by diesel lorry, so fuel prices can feed slowly into what groceries cost."
           }
         ],
         "sec": "head",
@@ -341,7 +381,7 @@
           "size": "small",
           "sure": 2,
           "tag": "Real yield",
-          "text": "Real returns on Uganda shilling bonds may stay squeezed while inflation runs high",
+          "text": "Real returns on Uganda bonds may stay squeezed while inflation runs high",
           "when": "next few months"
         },
         "place": "Strait of Hormuz, off Khasab",
@@ -390,7 +430,7 @@
           "size": "small",
           "sure": 2,
           "tag": "Fish",
-          "text": "UK-landed fish such as cod and haddock may stay pricier",
+          "text": "Fish like cod and haddock may stay pricier in UK shops",
           "when": "next few months"
         },
         "place": "Lerwick, Shetland",
@@ -432,7 +472,7 @@
           "size": "small",
           "sure": 3,
           "tag": "Scams",
-          "text": "Holiday bookers and online shoppers may see sharper scam emails this Christmas",
+          "text": "Holiday bookings and online orders may bring sharper scam emails this Christmas",
           "when": "this month"
         },
         "place": "UK-wide",
@@ -460,38 +500,6 @@
         "short": "Hack wave",
         "source": "ITV News",
         "url": "https://www.itv.com/news/2026-12-14/cyber-attacks-which-companies-have-hackers-recently-targeted"
-      },
-      {
-        "anchor": "my-weekly-shop",
-        "category": "Economy",
-        "ed": "uk",
-        "headline": "Unemployment rises to 4.7% and real pay stalls for the first time in more than three years",
-        "id": "uk-jobless-real-pay-stall",
-        "impact": {
-          "dir": "watch",
-          "horizon": "months",
-          "size": "small",
-          "sure": 3,
-          "tag": "Real pay",
-          "text": "Average pay no longer beats prices, so the weekly shop won't feel any lighter",
-          "when": "this winter"
-        },
-        "place": "Westminster",
-        "route": [
-          {
-            "node": "The story: real pay stalls as jobless rises",
-            "source": "PA Media",
-            "str": "s",
-            "type": "MONEY",
-            "url": "https://www.irishnews.com/news/uk/wage-growth-fails-to-outstrip-inflation-for-first-time-in-more-than-three-years-RAD2XBX2EFIE7NBP2X55P5PI4U/",
-            "verb": "stops easing the cost of",
-            "why": "Regular pay grew 3.4% in the three months to October, only matching inflation for the first time in over three years."
-          }
-        ],
-        "sec": "head",
-        "short": "Real pay stalls",
-        "source": "PA Media",
-        "url": "https://www.irishnews.com/news/uk/wage-growth-fails-to-outstrip-inflation-for-first-time-in-more-than-three-years-RAD2XBX2EFIE7NBP2X55P5PI4U/"
       },
       {
         "anchor": "ug-bonds",
@@ -554,7 +562,7 @@
           "size": "small",
           "sure": 2,
           "tag": "Devolution",
-          "text": "Public lawyers may face devolution questions if London takes NI revenue powers",
+          "text": "Public lawyers may meet devolution questions if London takes NI revenue powers",
           "when": "early 2027"
         },
         "place": "Stormont, Belfast",
@@ -634,7 +642,7 @@
           "size": "small",
           "sure": 2,
           "tag": "Fares",
-          "text": "Budget seats on Scottish island flights now cost a little more",
+          "text": "Scottish island trips on Loganair's cheapest seats now cost a little more",
           "when": "now"
         },
         "place": "Sumburgh, Shetland",
@@ -666,7 +674,7 @@
           "size": "small",
           "sure": 1,
           "tag": "Shilling",
-          "text": "Coffee hold-ups could change what Uganda shilling bonds are worth in pounds",
+          "text": "Coffee export hold-ups could change what Uganda bonds are worth in pounds",
           "when": "1-3 months"
         },
         "place": "Kampala",
@@ -715,7 +723,7 @@
           "size": "small",
           "sure": 1,
           "tag": "Inflation",
-          "text": "Uganda shilling bonds could earn less in real terms if food prices keep rising",
+          "text": "Uganda bonds could earn less in real terms if food prices keep rising",
           "when": "next few months"
         },
         "place": "Busoga and Buganda cane belt",
@@ -754,7 +762,7 @@
       }
     ]
   },
-  "generatedAt": "2026-12-16T06:16:00Z",
+  "generatedAt": "2026-12-16T06:41:10Z",
   "headlines": [
     {
       "category": "Conflict",
@@ -893,7 +901,7 @@
       "url": "https://www.aljazeera.com/economy/2026/12/14/us-and-india-announce-trade-deal-at-g20-summit"
     }
   ],
-  "note": "Old readings get a second look: Tolkien's etymology recasts a Roman shrine, and vulture swabs reveal a forest's dead. On the watchlist, Uganda's coffee has two weeks before EU traceability rules apply.",
+  "note": "Endurance, two ways: an 81-year-old from Cairns walks to Everest Base Camp, while False Bay's trek-net crews keep hauling through seven lean years. The watchlist holds steady, with Uganda's coffee a fortnight from EU traceability rules.",
   "stories": [
     {
       "category": "History",
@@ -1014,6 +1022,40 @@
       "summary": "The oak figure vanished from the Kornmarkt crib on the second weekend of Advent; police think several people carried it off. It turned up at a church entrance with a candle and a letter, was reinstalled on Tuesday with four extra-long screws, and Bishop Georg Bätzing is due to bless the crib on Wednesday.",
       "url": "https://www.hessenschau.de/panorama/limburg-bischof-will-gestohlene-jesusfigur-segnen-v2,jesusfigur-limburg-104.html",
       "why": "A 26-year-old old-town tradition now comes with security hardware, which a local organiser admits 'looks a bit strange'."
+    },
+    {
+      "category": "People",
+      "country": "Australia",
+      "date": "2026-12-16",
+      "headline": "A Cairns great-grandmother of 81 trained for two years with weighted packs, then walked to Everest Base Camp",
+      "id": "cairns-81-everest-base-camp",
+      "lat": -16.92,
+      "lon": 145.77,
+      "missed": "The 'world's oldest woman' title is unofficial: it rests on beating an 80-year-old New South Wales woman from 2025, and her own guide claims only that she is his oldest client.",
+      "obscurity": 4,
+      "place": "Cairns, Queensland",
+      "region": "Oceania",
+      "source": "ABC News (ABC Far North)",
+      "summary": "Roslyn Hansford, 81, from Cairns, completed the two-week, 132 km trek to Everest Base Camp at 5,364 m in October with a tour group that included her 26-year-old granddaughter. Two group members turned back with altitude sickness; she was unaffected after two years of training on local trails and in the gym.",
+      "url": "https://www.abc.net.au/news/2026-12-16/queensland-great-grandmother-oldest-woman-everest-base-camp-hike/107486962",
+      "why": "Her fascination began with a Year 3 lesson on the 1953 first ascent of Everest, and took about seven decades to act on."
+    },
+    {
+      "category": "Culture",
+      "country": "South Africa",
+      "date": "2026-12-16",
+      "headline": "False Bay trek-net crews once hauled 32 tonnes at one beach; now they say the fish stopped coming 7 years ago",
+      "id": "false-bay-trek-net-fishers",
+      "lat": -34.19,
+      "lon": 18.43,
+      "missed": "Beyond the dwindling fish, crews say swimmers, kayakers and pleasure boats now scare shoals away, while the daily commute from Ocean View eats into their earnings.",
+      "obscurity": 4,
+      "place": "Simon's Town, Cape Town",
+      "region": "Africa",
+      "source": "GroundUp",
+      "summary": "Families from Ocean View still drag beach-seine nets along False Bay near Simon's Town from September to May, with a spotter on Redhill watching for shoals. Third-generation fisher Moegseen Jenkins, whose family was forcibly removed from Simon's Town in 1969, says fish have barely entered the bay for about seven years; yellowtail fetches up to R60 a kilo.",
+      "url": "https://groundup.org.za/article/in-photos-meet-cape-towns-trek-net-fishers/",
+      "why": "A family craft that outlasted apartheid's forced removals now hangs on a lookout on a hill, a daily commute from the township families were moved to, and fish that no longer arrive."
     }
   ],
   "track": {
