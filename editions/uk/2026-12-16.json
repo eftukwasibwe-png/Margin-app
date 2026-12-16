@@ -198,7 +198,7 @@
     }
   ],
   "date": "2026-12-16",
-  "generatedAt": "2026-12-16T08:01:11Z",
+  "generatedAt": "2026-12-16T14:02:00Z",
   "headlines": [
     {
       "category": "Politics",
@@ -209,8 +209,8 @@
         "BBC News",
         "The Independent"
       ],
-      "date": "2026-12-15",
-      "headline": "Leaked envoy memo calls Trump 'more angry bird than lame duck' as No 10 opens a leak inquiry",
+      "date": "2026-12-16",
+      "headline": "Burnham says the UK has apologised over the leaked Trump 'angry bird' memo and the leaker faces sanctions",
       "id": "turner-memo-leak",
       "lat": 51.5,
       "lon": -0.13,
@@ -219,7 +219,7 @@
       "place": "Westminster",
       "region": "Europe",
       "source": "PA Media",
-      "summary": "A memo from ambassador Sir Christian Turner, obtained by The Times, told Burnham before the G20 that Trump's friendship with Putin is blocking a Ukraine peace and that the White House will likely double down. Downing Street has launched a leak inquiry, says the PM has full confidence in Turner, and rejected Trump's claim that it 'takes two to tango'.",
+      "summary": "A memo from ambassador Sir Christian Turner, obtained by The Times, told Burnham before the G20 that Trump's friendship with Putin is blocking a Ukraine peace. Burnham told the BBC on Wednesday that Britain has apologised and whoever leaked it faces criminal sanctions if identified, while No 10 says Turner keeps his confidence.",
       "url": "https://www.irishnews.com/news/uk/trumps-friendship-with-putin-preventing-ukraine-peace-ambassador-to-us-warns-RPAHPAKGE5JT3BANMZHW4BPEOE/"
     },
     {
@@ -364,7 +364,7 @@
       "url": "https://www.expressandstar.com/uk-news/abuse-of-children-still-happening-now-says-grooming-gangs-inquiry-chairwoman-9504523"
     }
   ],
-  "note": "Inflation held at 3.6% this morning, a day before the Bank's rate call, with the Turner memo row and Thursday's ten-year plan still looming. In the margins: Fermanagh, where poultry outnumber cattle more than seven to one.",
+  "note": "Burnham now says Britain has apologised over the leaked Turner memo and the leaker faces criminal sanctions, while Leeds weighs emergency borrowing for equal pay. In the margins: Lerwick's £500 row over Christmas gifts for a lunch club.",
   "stories": [
     {
       "category": "People",
@@ -456,6 +456,24 @@
       "summary": "DAERA's 2026 agricultural census counted 1,158,234 poultry birds in County Fermanagh on 1 June, against 152,825 cattle, 125,122 sheep and just 2,062 pigs. The county's farming is otherwise dominated by about 2,500 hill cattle and sheep farms, while the birds sit on only 49 poultry farms.",
       "url": "https://fermanaghherald.com/2026/12/fermanagh-has-more-than-1-15-million-poultry-birds/",
       "why": "A county known for lakes and hill farms turns out, by headcount, to be a poultry county."
+    },
+    {
+      "category": "People",
+      "country": "United Kingdom",
+      "date": "2026-12-15",
+      "headline": "Lerwick councillors asked if gifts for 144 lunch-club diners fed a 'dependency culture', then gave £500",
+      "id": "lerwick-lunch-club-gift-grant",
+      "lat": 60.15,
+      "lon": -1.15,
+      "missed": "Last year the club asked for £1,960 and got £400, and one member asked why the money wasn't given as vouchers for local shops instead.",
+      "nation": "Scotland",
+      "obscurity": 5,
+      "place": "Lerwick, Shetland",
+      "region": "Europe",
+      "source": "The Shetland Times",
+      "summary": "The Royal Voluntary Service asked Lerwick Community Council for £2,160 so the town's lunch club could give presents to 144 clients at a Christmas meal the islands council already pays for. One member asked whether the grant encouraged a dependency culture; the chairman proposed giving nothing, and a single remote vote settled on £500, about £3.50 a head.",
+      "url": "https://www.shetlandtimes.co.uk/news/bah-humbug-community-council-concerned-about-dependency-452671/",
+      "why": "A row over lunch-club Christmas presents shows how a tiny community grant pot forces neighbours to weigh one small kindness against another."
     }
   ],
   "track": {
