@@ -1,0 +1,458 @@
+{
+  "bubbling": [
+    {
+      "bigScore": 3,
+      "category": "Health",
+      "country": "Nauru",
+      "date": "2026-12-15",
+      "firstFlagged": "2026-12-06",
+      "headline": "Nauru orders HIV tests for everyone arriving from Fiji, citing Fiji's national HIV emergency",
+      "id": "nauru-hiv-tests-fiji",
+      "lat": -0.55,
+      "lon": 166.92,
+      "missed": "Fiji recorded 2,016 new HIV diagnoses in 2025, twelve times its 2010 figure, and Nauru's rule covers every traveller from Fiji aged 13 and over, not only adults.",
+      "momentum": [
+        {
+          "date": "2026-12-05",
+          "text": "Nauru gazettes HIV-test rule for arrivals from Fiji; AFP picks it up"
+        },
+        {
+          "date": "2026-12-09",
+          "text": "Samoa's health ministry weighed airport HIV tests; Attorney General says law doesn't allow it"
+        },
+        {
+          "date": "2026-12-09",
+          "text": "Fiji Medical Association condemns the order, citing the International Health Regulations"
+        },
+        {
+          "date": "2026-12-09",
+          "text": "Fiji PM Rabuka calls Nauru's order a sovereign matter, despite doctors' calls to act"
+        },
+        {
+          "date": "2026-12-14",
+          "text": "PACNEWS: Pacific HIV infections up 65% since 2010; French Polynesia at highest since 1987"
+        },
+        {
+          "date": "2026-12-15",
+          "text": "Pacific health expert questions the rule; results must be emailed to a Gmail address"
+        }
+      ],
+      "obscurity": 3,
+      "place": "Yaren",
+      "region": "Oceania",
+      "signal": "high",
+      "source": "PACNEWS (Islands Business)",
+      "summary": "Nauru's public health order, in force since 1 December, requires every arrival from Fiji aged 13 and over to show a recent HIV test or be tested on arrival. Samoa's health ministry also weighed airport HIV tests before its Attorney General found the law does not allow them, and regional reporting now puts new Pacific HIV infections up 65% since 2010, with French Polynesia at its highest annual total since 1987.",
+      "url": "https://islandsbusiness.com/pacnews/pacnews-two-15-december-2026/",
+      "watchFor": "Whether Samoa or another Pacific state changes its law to copy Nauru, or Nauru amends its rule after Fiji's protest and the WHO-UNAIDS criticism.",
+      "why": "A second Pacific government weighing origin-based HIV screening suggests Nauru's rule could spread; if it does, Fiji's epidemic could become a regional travel and diplomatic issue and dent its role as the Pacific's hub."
+    },
+    {
+      "bigScore": 2,
+      "category": "Environment",
+      "country": "Canada",
+      "date": "2026-12-11",
+      "firstFlagged": "2026-12-15",
+      "headline": "Northwest Territories files a formal dispute with Alberta over releasing oil sands water into the Athabasca",
+      "id": "nwt-alberta-tailings-dispute",
+      "lat": 57,
+      "lon": -111.47,
+      "missed": "The head of Canada's Impact Assessment Agency acknowledged 'potential adverse effects' and noted treat and release is not currently legal under federal law, yet still declined a federal review.",
+      "momentum": [
+        {
+          "date": "2026-12-02",
+          "text": "N.W.T. asks Ottawa for a full federal impact assessment of Suncor's release plant"
+        },
+        {
+          "date": "2026-12-11",
+          "text": "N.W.T. files formal dispute with Alberta under the bilateral water agreement"
+        }
+      ],
+      "obscurity": 4,
+      "place": "Athabasca River, north of Fort McMurray",
+      "region": "Americas",
+      "signal": "medium",
+      "source": "Cabin Radio",
+      "summary": "Environment minister Jay Macdonald has started a formal dispute under the territory's bilateral water agreement with Alberta, saying Alberta failed to consult early on its 'treat and release' rules and on Suncor's planned plant to discharge treated oil sands process water into the Athabasca River. Canada's Impact Assessment Agency has declined to require a federal assessment of the plant, while Ottawa drafts Fisheries Act regulations that could make such releases legal.",
+      "url": "https://cabinradio.ca/326641/news/environment/land-water/nwt-initiates-formal-dispute-with-alberta-over-tailings-release-plan/",
+      "watchFor": "Ottawa's draft Fisheries Act regulations on treat and release, and whether Alberta answers the dispute through the Bilateral Management Committee.",
+      "why": "If Ottawa's new regulations allow it, this would be the first legal release of oil sands process water into a river that flows into the Mackenzie system, setting a precedent for the industry's vast tailings ponds and testing Treaty 8 rights downstream."
+    },
+    {
+      "bigScore": 2,
+      "category": "Environment",
+      "country": "Papua New Guinea",
+      "date": "2026-12-14",
+      "firstFlagged": "2026-12-14",
+      "headline": "Port Moresby's main water dam may not hit bottom until late 2027, Water PNG warns",
+      "id": "png-port-moresby-dam-water",
+      "lat": -9.44,
+      "lon": 147.18,
+      "missed": "PNG Power says that during cuts it will protect feeders serving customers who pay about K1 million or more a month, because their bills fund diesel for smaller towns.",
+      "momentum": [
+        {
+          "date": "2026-06-29",
+          "text": "PNG Power starts Port Moresby load-shedding as El Niño lowers Sirinumu Dam"
+        },
+        {
+          "date": "2026-12-11",
+          "text": "Water PNG chief says Sirinumu Dam may bottom out around end of November 2027"
+        },
+        {
+          "date": "2026-12-12",
+          "text": "RNZ Pacific reports the capital's water crisis could last to the next dry season"
+        },
+        {
+          "date": "2026-12-14",
+          "text": "PNG Power: Sirinumu at 32.18%; turbines may shut at 20% to save drinking water"
+        }
+      ],
+      "obscurity": 4,
+      "place": "Port Moresby",
+      "region": "Oceania",
+      "signal": "medium",
+      "source": "The National",
+      "summary": "Sirinumu Dam, which supplies Port Moresby's drinking water and hydro power, stood at 32.18% on 14 December, and PNG Power says it may shut all its turbines there at 20% to keep the water for drinking. Water PNG's chief has warned the dam may not bottom out until late 2027, with extreme rationing possible.",
+      "url": "https://www.thenational.com.pg/sirinumu-dam-turbines-face-shutdown-if-water-hits-20pc/",
+      "watchFor": "Whether the dam falls to 20%, when PNG Power says it may shut the Sirinumu turbines, or formal water rationing is announced.",
+      "why": "If the dam runs critically low, Papua New Guinea's capital could face extreme rationing, disease from poor sanitation and business closures, a slow-building emergency with clear political fallout."
+    },
+    {
+      "bigScore": 2,
+      "category": "Environment",
+      "country": "Chile",
+      "date": "2026-12-14",
+      "firstFlagged": "2026-12-07",
+      "headline": "Rare-earth exploration claims now cover 132,600 hectares of south-central Chile as firms plan 2027 builds",
+      "id": "chile-rare-earth-claims",
+      "lat": -36.13,
+      "lon": -72.79,
+      "missed": "Penco's mayor says the 153-hectare mine would sit about 3 km from the town square, and its concentrate would go mainly to the United States, not China.",
+      "momentum": [
+        {
+          "date": "2026-12-04",
+          "text": "Mongabay: 422 active rare-earth claims cover 132,600 ha across four regions"
+        },
+        {
+          "date": "2026-12-06",
+          "text": "Ministers uphold Penco mine permit; mayor pledges support for court appeals"
+        },
+        {
+          "date": "2026-12-14",
+          "text": "Aclara now targets end-2027 construction at Penco; NeoRe plans 10-15 modules from 2027"
+        }
+      ],
+      "obscurity": 4,
+      "place": "Cobquecura, Ñuble",
+      "region": "Americas",
+      "signal": "medium",
+      "source": "Bio Bio Noticias",
+      "summary": "Mongabay counts 422 active rare-earth exploration applications across Maule, Ñuble, Biobío and La Araucanía, covering about 132,600 hectares, and on 30 November ministers upheld the permit for Aclara's mine at Penco. Aclara now says construction will start at the end of 2027, while NeoRe plans 10 to 15 extraction modules in Biobío from January 2027, with concession applications from Penco to Cobquecura.",
+      "url": "https://biobionoticias.cl/2026/12/14/cchc-concepcion-articula-trabajo-publico-y-privado-para-impulsar-la-nueva-industria-minera-de-tierras-raras/36411",
+      "watchFor": "Appeals to the environmental court in Valdivia against the Penco mine, and the decision on NeoRe's Cobquecura concessions.",
+      "why": "Chile signed a critical-minerals declaration with the US in March, so these clay deposits could become a test case for building non-Chinese rare-earth supply; with local opposition and court fights already under way, it could turn into a national political and environmental battle."
+    },
+    {
+      "bigScore": 2,
+      "category": "Economy",
+      "country": "Kyrgyzstan",
+      "date": "2026-12-15",
+      "firstFlagged": "2026-12-05",
+      "headline": "Kyrgyzstan's central bank has sold $2.85bn propping up the som this year, over three times 2025's total",
+      "id": "kyrgyz-som-interventions",
+      "lat": 42.87,
+      "lon": 74.59,
+      "missed": "All 16 of this year's interventions were dollar sales, $353m of them in December's first fortnight, yet the bank gives no reason beyond smoothing sharp swings.",
+      "momentum": [
+        {
+          "date": "2026-12-02",
+          "text": "National Bank sells $218m, one of its largest interventions of the year"
+        },
+        {
+          "date": "2026-12-03",
+          "text": "Data show reserves fell about $200m in October; 2026 sales near $2.5bn"
+        },
+        {
+          "date": "2026-12-10",
+          "text": "Som holds at 87.45 per dollar; 2026 sales total about $2.72bn, with no purchases"
+        },
+        {
+          "date": "2026-12-15",
+          "text": "16th intervention: $135m sold; 2026 total $2.85bn, 3.35 times 2025's"
+        }
+      ],
+      "obscurity": 4,
+      "place": "Bishkek",
+      "region": "Asia",
+      "signal": "medium",
+      "source": "Economist.kg",
+      "summary": "Kyrgyzstan's National Bank sold another $135m on 15 December, its 16th intervention of the year, taking 2026 dollar sales to about $2.85bn with no purchases. That is 3.35 times the $853m it sold in all of 2025, and $353m has gone in the first half of December alone.",
+      "url": "https://economist.kg/dengi/2026/12/15/natsbank-prodal-eshche-135-mln-obem-interventsii-s-nachala-goda-dostig-2-85-mlrd/",
+      "watchFor": "Further large National Bank dollar sales in December, or a sharp fall in the som.",
+      "why": "Selling on this scale steadily drains reserves; if the pressure behind it persists, it could end in a sharper adjustment of the som, which would ripple through a small, import-dependent economy."
+    },
+    {
+      "bigScore": 3,
+      "category": "Economy",
+      "country": "Uganda",
+      "date": "2026-12-09",
+      "firstFlagged": "2026-12-16",
+      "headline": "Two weeks before EU deforestation rules bite, only about 40% of Uganda's coffee farms are mapped",
+      "id": "uganda-coffee-eudr",
+      "lat": 0.35,
+      "lon": 32.58,
+      "missed": "A coffee agency official concedes non-compliant exporters may have to seek other markets, and campaigners question how farmers' personal data gathered for registration will be protected.",
+      "momentum": [
+        {
+          "date": "2026-09-14",
+          "text": "Roadshow told 1.6m of 2.8m coffee farms mapped as of March; EU rules from 30 Dec"
+        },
+        {
+          "date": "2026-12-09",
+          "text": "Ministry: 1.65m of about 4m farms mapped, 40% of target; second phase deployed"
+        }
+      ],
+      "obscurity": 4,
+      "place": "Kampala",
+      "region": "Africa",
+      "signal": "high",
+      "source": "Nile Post",
+      "summary": "The EU Deforestation Regulation applies to large and medium operators from 30 December, requiring coffee to be traceable to the plot where it was grown. Uganda's agriculture ministry says 1.65 million of an estimated four million coffee farms are mapped, about 40% of its target, and that a second registration phase is under way; a trade-policy group says that phase has not yet been rolled out.",
+      "url": "https://nilepost.co.ug/environment/394070/uganda-faces-21-day-countdown-to-eu-deforestation-rules-as-coffee-traceability-gaps-persist",
+      "watchFor": "Whether EU importers begin turning away Ugandan coffee lots once the rules apply to large and medium operators on 30 December.",
+      "why": "Uganda supplies about 9% of the coffee entering the EU and Europe takes most of its exports, so hold-ups at EU borders could hit the country's biggest export and the smallholders who grow about 80% of it."
+    }
+  ],
+  "date": "2026-12-16",
+  "generatedAt": "2026-12-16T02:30:00Z",
+  "headlines": [
+    {
+      "category": "Conflict",
+      "country": "Oman",
+      "coveredBy": [
+        "Al Jazeera",
+        "Reuters"
+      ],
+      "date": "2026-12-15",
+      "headline": "A Qatari LNG carrier is struck in Hormuz as Iran's Guards claim two more tankers hit mines",
+      "id": "hormuz-qatar-lng-hit",
+      "lat": 26.35,
+      "lon": 56.35,
+      "missed": "Shipping monitors UKMTO and JMIC have repeatedly failed to confirm Iran's claimed mine sinkings, and the Guards gave no names, ID numbers or wreck sites for six tankers they said sank.",
+      "place": "Strait of Hormuz, off Khasab",
+      "region": "Middle East",
+      "source": "Al Jazeera",
+      "summary": "Qatar's Nakilat says its LNG carrier Al Kharsaah was hit by an 'unidentified object' while transiting the Strait of Hormuz on Monday, with no crew hurt, the third Qatari gas carrier hit in recent weeks. Iran's Revolutionary Guards claimed two more tankers struck mines the same day, claims US Central Command has repeatedly rejected.",
+      "url": "https://www.aljazeera.com/news/2026/12/15/qatar-lng-gas-carrier-hit-by-unidentified-object-in-strait-of-hormuz"
+    },
+    {
+      "category": "Disaster",
+      "country": "India",
+      "coveredBy": [
+        "Al Jazeera",
+        "AP",
+        "Reuters"
+      ],
+      "date": "2026-12-16",
+      "headline": "Seven bodies recovered and about 50 miners still trapped after a methane blast at a West Bengal colliery",
+      "id": "india-chinakuri-mine-blast",
+      "lat": 23.73,
+      "lon": 86.85,
+      "missed": "The bodies recovered so far are so badly decomposed that the district magistrate says special technology will be needed to identify them, and rescuers report hydrogen as well as methane underground.",
+      "place": "Chinakuri, Kulti, near Asansol",
+      "region": "Asia",
+      "source": "Al Jazeera",
+      "summary": "Rescuers have recovered seven bodies from Chinakuri No 3, a colliery owned by state-run Eastern Coalfields but run by a private operator, since Sunday evening's suspected methane explosion, and about 50 workers are still feared trapped. Toxic gases and a damaged ventilation system have slowed teams, five rescuers have collapsed, and 85 Army personnel were sent on Tuesday night to join the effort.",
+      "url": "https://www.aljazeera.com/gallery/2026/12/15/photos-rescue-teams-race-to-save-trapped-coal-miners-in-west-bengal-india"
+    },
+    {
+      "category": "Politics",
+      "country": "Colombia",
+      "coveredBy": [
+        "Al Jazeera",
+        "AP",
+        "Bloomberg"
+      ],
+      "date": "2026-12-15",
+      "headline": "Colombia breaks off relations with Cuba and Nicaragua and orders their diplomats out within a day",
+      "id": "colombia-cuts-cuba-nicaragua-ties",
+      "lat": 4.71,
+      "lon": -74.07,
+      "missed": "Colombia's foreign ministry says consular relations survive the break, so Colombians living in Cuba and Nicaragua will still get consular help even as the embassy in Managua closes.",
+      "place": "Bogotá",
+      "region": "Americas",
+      "source": "Al Jazeera",
+      "summary": "President Abelardo de la Espriella cut diplomatic ties with both governments in a televised address on Monday, citing human rights abuses by 'authoritarian regimes', then brought forward the deadline for Cuba's ambassador to leave. Havana called the move unjustified and hostile and accused Bogotá of following US policy.",
+      "url": "https://www.aljazeera.com/news/2026/12/15/colombia-cuts-ties-with-cuba-and-nicaragua-orders-diplomats-to-leave"
+    },
+    {
+      "category": "Conflict",
+      "country": "Lebanon",
+      "coveredBy": [
+        "Al Jazeera",
+        "Reuters"
+      ],
+      "date": "2026-12-15",
+      "headline": "Israel's new Eisenkot government approves its first strikes in Lebanon, hitting Hezbollah sites in the Bekaa",
+      "id": "israel-bekaa-first-eisenkot-strike",
+      "lat": 33.85,
+      "lon": 35.9,
+      "missed": "The strikes came as Hezbollah supporters blocked Beirut roads over a weapons-smuggling and explosives case against the group, raising fears of unrest inside Lebanon itself.",
+      "place": "Bekaa Valley",
+      "region": "Middle East",
+      "source": "Al Jazeera",
+      "summary": "The Israeli military says it struck underground Hezbollah infrastructure in eastern Lebanon, including a former missile production site, without evacuation warnings; no casualties were immediately reported. Israeli media say Prime Minister Gadi Eisenkot and Defence Minister Avigdor Lieberman approved the first such strike under the new government.",
+      "url": "https://www.aljazeera.com/news/2026/12/15/israel-strikes-lebanon-in-first-attack-under-new-eisenkot-government"
+    },
+    {
+      "category": "Economy",
+      "country": "United States",
+      "coveredBy": [
+        "Al Jazeera",
+        "NYT",
+        "Reuters"
+      ],
+      "date": "2026-12-14",
+      "headline": "The US and India sign an interim trade deal at the Doral G20, with India pledging $500bn of US purchases",
+      "id": "us-india-interim-trade-deal",
+      "lat": 25.81,
+      "lon": -80.36,
+      "missed": "Washington's Section 301 overcapacity investigations into India remain open, and a pending US bill could still impose tariffs of up to 100% on countries buying Russian oil.",
+      "place": "Doral, Florida",
+      "region": "Americas",
+      "source": "Al Jazeera",
+      "summary": "Signed on the summit sidelines at Trump National Doral, the deal has India buying about $500bn of American energy, aircraft and data-centre equipment over five years, and Modi says Indian goods now face an 18% US tariff. It takes effect only once the final text is signed and India completes its legal procedures.",
+      "url": "https://www.aljazeera.com/economy/2026/12/14/us-and-india-announce-trade-deal-at-g20-summit"
+    }
+  ],
+  "note": "Old readings get a second look: Tolkien's etymology recasts a Roman shrine, and vulture swabs reveal a forest's dead. On the watchlist, Uganda's coffee has two weeks before EU traceability rules apply.",
+  "stories": [
+    {
+      "category": "History",
+      "country": "United Kingdom",
+      "date": "2026-12-15",
+      "headline": "A 1932 Tolkien note and bronze dogs suggest a Roman 'healing' temple in Gloucestershire was about hunting",
+      "id": "lydney-nodens-tolkien-hunting",
+      "lat": 51.72,
+      "lead": true,
+      "lon": -2.55,
+      "missed": "A funnel beside one mosaic let pilgrims send offerings straight into the ground, linking the shrine to far older habits of depositing objects in water and wetlands.",
+      "obscurity": 4,
+      "place": "Lydney Park, Gloucestershire",
+      "region": "Europe",
+      "source": "Arkeonews",
+      "summary": "For nearly two centuries the temple of Nodens at Lydney Park has been read as a healing sanctuary, a view cemented by Mortimer and Tessa Wheeler's 1928-29 dig. Southampton archaeologist Louise Revell argues in the Journal of Roman Archaeology that its bronze dogs, a hound-and-hare knife handle and marine imagery point to hunting and fishing, fitting J.R.R. Tolkien's proposal that 'Nodens' was linked to catching or trapping.",
+      "url": "https://arkeonews.net/bronze-dogs-and-a-clue-from-tolkien-suggest-a-roman-temple-in-britain-was-more-than-a-place-of-healing/",
+      "why": "Tolkien, then a philologist, wrote on the god's name for the Wheelers' excavation report, and his reading is now widely accepted by scholars."
+    },
+    {
+      "category": "Animals",
+      "country": "Australia",
+      "date": "2026-12-14",
+      "headline": "Over 60 bats hold after-dark 'raves' in a Margaret River cave, a swarming habit rarely recorded in Australia",
+      "id": "margaret-river-bat-raves",
+      "lat": -34.06,
+      "lon": 115.03,
+      "missed": "To follow individual bats next, the team plans Bluetooth tags that iPhones can detect, and is asking the public to donate old, working iPhones.",
+      "obscurity": 4,
+      "place": "Mammoth Cave, near Margaret River",
+      "region": "Oceania",
+      "source": "Murdoch University (via Scimex)",
+      "summary": "Murdoch University researchers recorded groups of more than 60 chocolate wattled bats arriving three to four hours after sunset, chasing each other and calling, then leaving before sunrise. The study in Australian Mammalogy used acoustic detectors, thermal cameras and infrared video over four nights in March, after a tour guide pointed out a large pile of droppings near the entrance.",
+      "url": "https://www.scimex.org/newsfeed/researchers-uncover-mysterious-bat-raves-in-margaret-river-cave",
+      "why": "Autumn swarming, thought to be linked to mating and choosing winter roosts, is well documented in Europe and North America but almost unknown in Australia."
+    },
+    {
+      "category": "Animals",
+      "country": "Costa Rica",
+      "date": "2026-12-14",
+      "headline": "Swabs from Costa Rican king vultures carry sperm whale DNA, among traces of 86 animal species",
+      "id": "vulture-swabs-whale-dna",
+      "lat": 8.54,
+      "lon": -83.5,
+      "missed": "Cattle DNA turned up in every Costa Rican king vulture sampled and in 80% of Peruvian ones, showing livestock carcasses reach even remote Amazon scavengers.",
+      "obscurity": 4,
+      "place": "Osa Peninsula",
+      "region": "Americas",
+      "source": "Mongabay",
+      "summary": "Researchers trapped 45 king and greater yellow-headed vultures in Costa Rica's Osa Peninsula and the Peruvian Amazon and swabbed their mouths and cloacas. The 89 swabs held DNA from 86 species, from 13 primates to five wild cats; sperm and dwarf sperm whale DNA appeared only in Costa Rica, probably from whales washed up on Pacific beaches.",
+      "url": "https://news.mongabay.com/2026/12/dna-swabs-reveal-vultures-mysterious-eating-habits-and-whales-are-on-the-menu/",
+      "why": "Scavengers range widely and eat whatever has died, so what they carry gives a rare snapshot of a forest's animals, from monkeys to whales."
+    },
+    {
+      "category": "Animals",
+      "country": "Nepal",
+      "date": "2026-12-15",
+      "headline": "Nepal counts over 104,000 crop-raiding macaques in its hills, and a task force wants a fund to pay farmers",
+      "id": "nepal-macaque-relief-fund",
+      "lat": 27.21,
+      "lon": 86.79,
+      "missed": "The relief fund's money is described as 'prospective rather than committed', and a ministry official says the task force had under three months to draw up its plans.",
+      "obscurity": 4,
+      "place": "Nepal's mid-hills (Diktel)",
+      "region": "Asia",
+      "source": "Mongabay",
+      "summary": "In a survey of 1,846 farmers across 44 municipalities, 98% named rhesus macaques as their main problem animal, and nearly 300 families in one village have left their settlements. A government task force's unreleased report, seen by Mongabay, proposes moving claims to ward offices, scrapping the 10,000-rupee cap and piloting sterilisation, while ruling out culling.",
+      "url": "https://news.mongabay.com/2026/12/nepal-task-force-wants-new-fund-to-pay-for-monkey-damage-claims/",
+      "why": "Monkeys, not tigers or elephants, have become the wildlife conflict pushing families out of Nepal's hill villages."
+    },
+    {
+      "category": "People",
+      "country": "Spain",
+      "date": "2026-12-11",
+      "headline": "A Salamanca village of 38 people strings about 3 km of Christmas lights, powered from one man's house",
+      "id": "peralejos-village-lights",
+      "lat": 41,
+      "lon": -6.31,
+      "missed": "The display costs almost nothing: the town hall lends a room for Saturday craft workshops, and Laureano says he is already sketching next year's plans.",
+      "obscurity": 5,
+      "place": "Peralejos de Arriba, Salamanca",
+      "region": "Europe",
+      "source": "SALAMANCArtv AL DÍA",
+      "summary": "In Peralejos de Arriba, where just over 20 people live all year, resident Laureano spends about two months each November installing roughly 3 km of lights around 'grandma Toña's house', run from his own electricity. Neighbours have added a nativity built from bottles and milk cartons, a crocheted crib that took six months and life-size Three Kings made by five local women.",
+      "url": "https://salamancartvaldia.es/noticia/2026-12-11-peralejos-de-arriba-el-pueblo-de-38-vecinos-que-esconde-un-impresionante-mini-vigo-con-tres-kilometros-de-luces-y-una-navidad-hecha-entre-todos-402462",
+      "why": "With nothing like a city's Christmas budget, a tiny village has hand-built an attraction that now draws visitors from towns around it."
+    },
+    {
+      "category": "History",
+      "country": "Iraq",
+      "date": "2026-12-14",
+      "headline": "Two 5,000-year-old rooms in the Sumerian city of Nigin were stocked for handing out food and drink",
+      "id": "nigin-sumerian-food-rooms",
+      "lat": 31.37,
+      "lon": 46.33,
+      "missed": "A proto-cuneiform tablet found earlier at the site records fish and baskets of fish, and an older Uruk text may be the earliest economic mention of Nigin itself.",
+      "obscurity": 5,
+      "place": "Nigin (Tell Zurghul), Dhi Qar",
+      "region": "Middle East",
+      "source": "Sapienza University of Rome",
+      "summary": "Sapienza University of Rome's ninth season at Nigin, one of the three main cities of the Lagash state in southern Iraq, found two rooms packed with pottery from around 3100-2900 BC. Spouted jars in one suggest liquids were stored and dispensed there, while mass-produced bowls in the other probably held solid food awaiting redistribution.",
+      "url": "https://www.uniroma1.it/it/notizia/allalba-della-civilta-urbana-nuove-evidenze-dallantica-citta-sumerica-di-nigin",
+      "why": "The rooms date from the dawn of city life, when Sumerian settlements were reorganising around central stores and shared rations."
+    },
+    {
+      "category": "Mishaps",
+      "country": "Germany",
+      "date": "2026-12-15",
+      "headline": "A stolen 40 kg baby Jesus is back in Limburg's crib, held by four long screws while its neighbours are chained",
+      "id": "limburg-baby-jesus-screws",
+      "lat": 50.39,
+      "lon": 8.07,
+      "missed": "Police will not say what the letter left with the returned figure contains, and their theft investigation remains open.",
+      "obscurity": 5,
+      "place": "Limburg an der Lahn, Hesse",
+      "region": "Europe",
+      "source": "hessenschau",
+      "summary": "The oak figure vanished from the Kornmarkt crib on the second weekend of Advent; police think several people carried it off. It turned up at a church entrance with a candle and a letter, was reinstalled on Tuesday with four extra-long screws, and Bishop Georg Bätzing is due to bless the crib on Wednesday.",
+      "url": "https://www.hessenschau.de/panorama/limburg-bischof-will-gestohlene-jesusfigur-segnen-v2,jesusfigur-limburg-104.html",
+      "why": "A 26-year-old old-town tradition now comes with security hardware, which a local organiser admits 'looks a bit strange'."
+    }
+  ],
+  "track": {
+    "avgLeadDays": null,
+    "flagged": 10,
+    "mainstream": 0,
+    "promoted": [],
+    "since": "2026-12-06"
+  }
+}
