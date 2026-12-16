@@ -762,47 +762,49 @@
       }
     ]
   },
-  "generatedAt": "2026-12-16T10:12:00Z",
+  "generatedAt": "2026-12-16T14:32:00Z",
   "headlines": [
     {
       "category": "Conflict",
       "country": "Ukraine",
       "coveredBy": [
+        "Reuters",
+        "BBC",
         "Al Jazeera",
         "AP",
-        "Reuters",
         "AFP"
       ],
       "date": "2026-12-16",
-      "headline": "Russian missiles kill at least seven in Kyiv as the war's biggest prisoner swap gets under way in Belarus",
+      "headline": "Russia and Ukraine complete the war's biggest prisoner swap in Belarus as overnight strikes kill seven in Kyiv",
       "id": "g20-ends-kyiv-strike",
       "lat": 50.45,
       "lon": 30.52,
       "missed": "The strike damaged a critical infrastructure facility in Kyiv, which could disrupt heating in the Obolonskyi and Podilskyi districts in midwinter, and also killed a woman in Dnipro.",
       "place": "Kyiv",
       "region": "Europe",
-      "source": "Al Jazeera",
-      "summary": "Overnight Russian strikes killed at least seven people in Kyiv and four more in other regions, injured at least 20 including four children, and hit a substation in the capital's heating network. They came as at least 500 prisoners were exchanged at Homel in Belarus, the first stage of a US-brokered swap of 3,404 people due to finish on Wednesday.",
-      "url": "https://www.aljazeera.com/news/2026/12/16/russia-hits-ukraine-with-deadly-attacks-as-biggest-prisoner-swap-under-way"
+      "source": "Reuters",
+      "summary": "The second day of a US-brokered exchange ended on Wednesday at the Novaya Guta border crossing in Belarus, overseen by envoys Jared Kushner and Steve Witkoff, who said 3,404 prisoners of war were returning home; both sides had already agreed to observe ceasefires over Christmas and New Year. Hours earlier, Russian strikes killed 11 people across Ukraine, seven of them in Kyiv, according to Ukraine's national police.",
+      "url": "https://uk.news.yahoo.com/us-envoys-arrive-belarus-second-085742366.html"
     },
     {
       "category": "Conflict",
       "country": "Oman",
       "coveredBy": [
+        "AP",
         "Al Jazeera",
         "Reuters"
       ],
       "date": "2026-12-16",
-      "headline": "Iran says its forces have orders to break the US blockade, after a Qatari LNG carrier is hit in Hormuz",
+      "headline": "Iran threatens pre-emptive action against US ships as the Houthis fire at Riyadh for a second day running",
       "id": "hormuz-qatar-lng-hit",
       "lat": 26.35,
       "lon": 56.35,
       "missed": "Shipping monitors UKMTO and JMIC have repeatedly failed to confirm Iran's claimed mine sinkings, and the Guards gave no names, ID numbers or wreck sites for six tankers they said sank.",
       "place": "Strait of Hormuz, off Khasab",
       "region": "Middle East",
-      "source": "Al Jazeera",
-      "summary": "Iranian security chief Mohsen Rezaei said steps to 'break' the US naval blockade were under way and that the armed forces had received orders to act on a set timeline. On Monday Qatar's Nakilat said its LNG carrier Al Kharsaah was hit by an 'unidentified object' in the strait, the third Qatari gas carrier hit in recent weeks, as the Guards claimed two more tankers struck mines.",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/16/iran-war-live-tehran-moves-to-break-the-blockade-as-orders-go-out"
+      "source": "AP",
+      "summary": "Iranian security chief Mohsen Rezaei said steps to break the US naval blockade of Iran's ports were already under way, and the head of the army's strategic studies centre threatened pre-emptive operations against US vessels in the strait, days after a Qatari LNG carrier was hit there. Saudi Arabia said it destroyed a Houthi cruise missile aimed at Riyadh on Wednesday, a day after downing a missile and three drones, and a week after a Houthi strike on a Riyadh skyscraper wounded 13.",
+      "url": "https://www.wral.com/news/ap/2b4e0-saudi-arabia-intercepts-cruise-missile-fired-by-houthis-and-other-mideast-news/"
     },
     {
       "category": "Disaster",
@@ -903,7 +905,7 @@
       "url": "https://www.aljazeera.com/news/2026/12/15/colombia-cuts-ties-with-cuba-and-nicaragua-orders-diplomats-to-leave"
     }
   ],
-  "note": "Endurance, two ways: an 81-year-old from Cairns walks to Everest Base Camp, while False Bay's trek-net crews keep hauling through seven lean years. The watchlist holds steady, with Uganda's coffee a fortnight from EU traceability rules.",
+  "note": "Three overlooked creatures join the day: a shrew lighter than a coin, a glowing Andean scorpion and an Indonesian loris that may not be extinct after all. The watchlist holds steady, with Uganda's coffee a fortnight from EU traceability rules.",
   "stories": [
     {
       "category": "History",
@@ -1058,6 +1060,57 @@
       "summary": "Families from Ocean View still drag beach-seine nets along False Bay near Simon's Town from September to May, with a spotter on Redhill watching for shoals. Third-generation fisher Moegseen Jenkins, whose family was forcibly removed from Simon's Town in 1969, says fish have barely entered the bay for about seven years; yellowtail fetches up to R60 a kilo.",
       "url": "https://groundup.org.za/article/in-photos-meet-cape-towns-trek-net-fishers/",
       "why": "A family craft that outlasted apartheid's forced removals now hangs on a lookout on a hill, a daily commute from the township families were moved to, and fish that no longer arrive."
+    },
+    {
+      "category": "Animals",
+      "country": "Indonesia",
+      "date": "2026-12-11",
+      "headline": "An Indonesian rescue centre has released 86 slow lorises that look like a species listed as possibly extinct",
+      "id": "bangka-slow-loris-possibly-extinct",
+      "lat": -2.13,
+      "lon": 106.11,
+      "missed": "The IUCN's 'possibly extinct' tag rests on a 1937 record the paper's authors say is uncited, and no tissue samples have yet been taken to settle the question.",
+      "obscurity": 4,
+      "place": "Bangka Island",
+      "region": "Asia",
+      "source": "Mongabay",
+      "summary": "Alobi Wildlife Rescue Center on Bangka Island has taken in more than 90 slow lorises since 2015 and released 86, and opened a dedicated loris rehabilitation unit on 15 December. A new paper in Spixiana uses its records of 43 animals since 2021 to argue that the Bangka slow loris, listed by the IUCN as critically endangered and possibly extinct, still survives, though none has yet been genetically confirmed.",
+      "url": "https://news.mongabay.com/2026/12/indonesia-rescue-center-to-open-new-bangka-slow-loris-facility-urges-review-of-possibly-extinct-status/",
+      "why": "A primate written off on the strength of a single pre-war record may have been passing through one local rescue centre's hands for a decade."
+    },
+    {
+      "category": "Science",
+      "country": "United States",
+      "date": "2026-12-15",
+      "headline": "A Colorado shrew lighter than a US nickel is the first new US land mammal from fresh specimens since 1938",
+      "id": "colorado-tiny-shrew-1938",
+      "lat": 37.8,
+      "lon": -107.6,
+      "missed": "Only nine individuals have ever been found, all in a narrow band about 2,300-2,600 m up, so it may have the smallest range of any Colorado mammal.",
+      "obscurity": 3,
+      "place": "San Juan Mountains, Colorado",
+      "region": "Americas",
+      "source": "CU Boulder Today",
+      "summary": "CU Boulder researchers have named Sorex miipuvuchi, a shrew about 7.5 cm long from Colorado's San Juan Mountains, after the Ute word for tiny. Christy McCain noticed unusual specimens she had caught in 2012; two more caught in 2024, skull micro-CT scans and genome sequencing confirmed a new species. The last new US land mammal described from newly collected specimens was a Texas pocket mouse in 1938.",
+      "url": "https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades",
+      "why": "Even in one of the most thoroughly surveyed countries on Earth, a mammal sat unrecognised among a researcher's own specimens for more than a decade."
+    },
+    {
+      "category": "Animals",
+      "country": "Chile",
+      "date": "2026-12-10",
+      "headline": "A scorpion that glows under UV light turned up at 4,000 m on a Chilean salt flat, 400 km from its kin",
+      "id": "ascotan-glowing-scorpion",
+      "lat": -21.55,
+      "lon": -68.27,
+      "missed": "Its tiny known range lies where mining, groundwater extraction and geothermal exploration are under way, and nobody yet knows its conservation status.",
+      "obscurity": 4,
+      "place": "Ascotán Salt Flat, Antofagasta",
+      "region": "Americas",
+      "source": "Mongabay",
+      "summary": "Researchers surveying the upper Loa River basin found Brachistosternus ascotan, a yellowish-brown scorpion 3-4 cm long, on volcanic ground around the Ascotán Salt Flat at about 3,770-4,060 m, spotting it at night because it glows under ultraviolet light. Described in PLOS ONE, it is known from only a few spots, and its closest relative lives in southern Bolivia, more than 400 km away.",
+      "url": "https://news.mongabay.com/short-article/2026/12/in-chiles-volcanic-highlands-a-tiny-scorpion-emerges-as-a-new-species/",
+      "why": "A high Andean salt flat is still yielding unnamed animals, found simply by sweeping ultraviolet lamps across the ground after dark."
     }
   ],
   "track": {
