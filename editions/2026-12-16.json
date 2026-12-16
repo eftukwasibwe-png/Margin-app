@@ -762,7 +762,7 @@
       }
     ]
   },
-  "generatedAt": "2026-12-16T14:32:00Z",
+  "generatedAt": "2026-12-16T18:10:40Z",
   "headlines": [
     {
       "category": "Conflict",
@@ -805,6 +805,27 @@
       "source": "AP",
       "summary": "Iranian security chief Mohsen Rezaei said steps to break the US naval blockade of Iran's ports were already under way, and the head of the army's strategic studies centre threatened pre-emptive operations against US vessels in the strait, days after a Qatari LNG carrier was hit there. Saudi Arabia said it destroyed a Houthi cruise missile aimed at Riyadh on Wednesday, a day after downing a missile and three drones, and a week after a Houthi strike on a Riyadh skyscraper wounded 13.",
       "url": "https://www.wral.com/news/ap/2b4e0-saudi-arabia-intercepts-cruise-missile-fired-by-houthis-and-other-mideast-news/"
+    },
+    {
+      "category": "Conflict",
+      "country": "Syria",
+      "coveredBy": [
+        "BBC",
+        "AP",
+        "Al Jazeera",
+        "Bloomberg"
+      ],
+      "date": "2026-12-16",
+      "headline": "Israeli artillery kills two Nepalese UN peacekeepers and wounds 12 at a UN post in southern Syria",
+      "id": "undof-nepal-peacekeepers-killed",
+      "lat": 33.3,
+      "lon": 35.83,
+      "missed": "Where the wounded went is disputed: Israel says it evacuated them to Israel, and AP photographed them at Haifa's Rambam Hospital, but a Syrian source says they went to the occupied Golan.",
+      "place": "UN buffer zone near Mount Hermon",
+      "region": "Middle East",
+      "source": "BBC",
+      "summary": "An Israeli shell hit a facility of the UN Disengagement Observer Force near Mount Hermon on Wednesday, killing two Nepalese peacekeepers and wounding 12 more, UN Secretary-General António Guterres said. Israel called the strike inadvertent and apologised to Nepal, with Prime Minister Gadi Eisenkot ordering an investigation, while Syria condemned it as a blatant attack and an escalation.",
+      "url": "https://www.yahoo.com/news/world/articles/two-un-peacekeepers-killed-israeli-164818196.html"
     },
     {
       "category": "Disaster",
