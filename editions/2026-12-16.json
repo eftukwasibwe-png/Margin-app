@@ -250,10 +250,10 @@
     "anchorsAt": "2026-12-08T00:02:41.034Z",
     "basedOn": {
       "ug": "2026-12-16T05:36:35Z",
-      "uk": "2026-12-16T14:02:00Z",
-      "world": "2026-12-16T14:32:00Z"
+      "uk": "2026-12-16T20:05:00Z",
+      "world": "2026-12-16T18:41:20Z"
     },
-    "generatedAt": "2026-12-16T14:28:07Z",
+    "generatedAt": "2026-12-16T20:32:30Z",
     "quiet": [
       "commute"
     ],
@@ -284,7 +284,7 @@
         "anchor": "my-weekly-shop",
         "category": "Economy",
         "ed": "uk",
-        "headline": "Inflation unexpectedly holds at 3.6% as pump prices post their biggest monthly fall in two years",
+        "headline": "Inflation holds at 3.6%, leaving Thursday's Bank of England rate decision a close call",
         "id": "uk-cpi-november-holds",
         "impact": {
           "dir": "cost",
@@ -302,9 +302,9 @@
             "source": "PA Media",
             "str": "s",
             "type": "MONEY",
-            "url": "https://uk.news.yahoo.com/inflation-unexpectedly-holds-3-6-071512972.html",
+            "url": "https://www.expressandstar.com/uk-news/interest-rate-hike-a-close-call-for-bank-of-england-after-inflation-steadies-9510541",
             "verb": "shows rising",
-            "why": "Food inflation rose in November for the first time since March, even as motor fuel fell 3.7% in a month."
+            "why": "Food inflation rose to 1.5% in November from 0.9%, even as motor fuel fell 3.7% in a month."
           },
           {
             "node": "UK supermarket food prices",
@@ -318,7 +318,7 @@
         "sec": "head",
         "short": "Food prices",
         "source": "PA Media",
-        "url": "https://uk.news.yahoo.com/inflation-unexpectedly-holds-3-6-071512972.html"
+        "url": "https://www.expressandstar.com/uk-news/interest-rate-hike-a-close-call-for-bank-of-england-after-inflation-steadies-9510541"
       },
       {
         "anchor": "my-weekly-shop",
@@ -483,7 +483,7 @@
             "str": "s",
             "type": "TECH",
             "url": "https://www.itv.com/news/2026-12-14/cyber-attacks-which-companies-have-hackers-recently-targeted",
-            "verb": "exposed details of",
+            "verb": "exposed data on",
             "why": "Breaches via the payments platform Apexx hit 500,000 Ryanair and 75,000 Jet2 passengers, as New Look paused online sales."
           },
           {
@@ -493,7 +493,7 @@
             "type": "TECH",
             "url": "https://www.itv.com/news/2026-12-12/ryanair-and-jet2-hit-by-data-breach-involving-575000-passengers",
             "verb": "can fuel scams aimed at",
-            "why": "Ryanair says names, contact details and booking references leaked; Which? urges caution with unexpected calls or emails."
+            "why": "Ryanair says names, contact info and booking references leaked; Which? urges caution with unexpected calls or emails."
           }
         ],
         "sec": "head",
@@ -562,7 +562,7 @@
           "size": "small",
           "sure": 2,
           "tag": "Devolution",
-          "text": "Public lawyers may meet devolution questions if London takes NI revenue powers",
+          "text": "Devolution law could be tested if London takes NI revenue powers",
           "when": "early 2027"
         },
         "place": "Stormont, Belfast",
@@ -594,41 +594,41 @@
         "anchor": "work",
         "category": "Politics",
         "ed": "uk",
-        "headline": "BBC still hasn't seen its funding white paper as Burnham weighs a £150 household charge or streaming licence",
+        "headline": "Nandy confirms a £150 'national media licence' for every UK household, replacing the BBC licence fee",
         "id": "bbc-funding-white-paper",
         "impact": {
           "dir": "watch",
           "horizon": "year",
           "size": "small",
-          "sure": 2,
+          "sure": 3,
           "tag": "New law",
-          "text": "Public lawyers could meet BBC levy legislation next year",
+          "text": "A BBC household levy is likely to need new legislation before 2028",
           "when": "2027"
         },
         "place": "Westminster",
         "route": [
           {
-            "node": "The story: BBC funding white paper",
-            "source": "ITV News",
+            "node": "The story: £150 BBC household levy",
+            "source": "PA Media",
             "str": "s",
             "type": "LAW",
-            "url": "https://www.itv.com/news/2026-12-13/bbc-is-yet-to-be-told-its-funding-future",
-            "verb": "could bring a levy needing",
-            "why": "The PM is choosing between a roughly £150 household charge via council tax and a streaming licence; the paper is due Thursday."
+            "url": "https://www.expressandstar.com/uk-news/nandy-says-bbc-will-die-without-funding-reform-as-she-confirms-ps150-annual-levy-9510329",
+            "verb": "will need new law for",
+            "why": "Nandy confirmed a £150-a-year charge on every household from 2028, collected by TV Licensing, replacing the licence fee."
           },
           {
-            "node": "New law for a BBC household charge",
+            "node": "Replacing the TV licence fee in law",
             "str": "l",
             "type": "LAW",
-            "verb": "raises legal questions for",
+            "verb": "brings new questions for",
             "weak": true,
-            "why": "Council tax is devolved and Northern Ireland has none, so collecting a BBC charge through it could raise legal questions."
+            "why": "The licence fee is set in statute, so charging every household instead would likely need new law and could draw challenge."
           }
         ],
         "sec": "head",
-        "short": "BBC funding",
-        "source": "ITV News",
-        "url": "https://www.itv.com/news/2026-12-13/bbc-is-yet-to-be-told-its-funding-future"
+        "short": "BBC levy",
+        "source": "PA Media",
+        "url": "https://www.expressandstar.com/uk-news/nandy-says-bbc-will-die-without-funding-reform-as-she-confirms-ps150-annual-levy-9510329"
       },
       {
         "anchor": "my-weekly-shop",
@@ -674,7 +674,7 @@
           "size": "small",
           "sure": 1,
           "tag": "Shilling",
-          "text": "Coffee export hold-ups could change what Uganda bonds are worth in pounds",
+          "text": "Coffee export hold-ups could change the pound value of Uganda bonds",
           "when": "1-3 months"
         },
         "place": "Kampala",
@@ -762,7 +762,7 @@
       }
     ]
   },
-  "generatedAt": "2026-12-16T18:10:40Z",
+  "generatedAt": "2026-12-16T18:41:20Z",
   "headlines": [
     {
       "category": "Conflict",
@@ -926,7 +926,7 @@
       "url": "https://www.aljazeera.com/news/2026/12/15/colombia-cuts-ties-with-cuba-and-nicaragua-orders-diplomats-to-leave"
     }
   ],
-  "note": "Three overlooked creatures join the day: a shrew lighter than a coin, a glowing Andean scorpion and an Indonesian loris that may not be extinct after all. The watchlist holds steady, with Uganda's coffee a fortnight from EU traceability rules.",
+  "note": "A 13th-century Jurchen hillfort in Russia's Far East joins the day, its stone-filled gabions raised against the Mongols. The watchlist holds at six, with Uganda's coffee a fortnight from EU traceability rules and Nauru's HIV-test rule still drawing Pacific criticism.",
   "stories": [
     {
       "category": "History",
@@ -1132,6 +1132,23 @@
       "summary": "Researchers surveying the upper Loa River basin found Brachistosternus ascotan, a yellowish-brown scorpion 3-4 cm long, on volcanic ground around the Ascotán Salt Flat at about 3,770-4,060 m, spotting it at night because it glows under ultraviolet light. Described in PLOS ONE, it is known from only a few spots, and its closest relative lives in southern Bolivia, more than 400 km away.",
       "url": "https://news.mongabay.com/short-article/2026/12/in-chiles-volcanic-highlands-a-tiny-scorpion-emerges-as-a-new-species/",
       "why": "A high Andean salt flat is still yielding unnamed animals, found simply by sweeping ultraviolet lamps across the ground after dark."
+    },
+    {
+      "category": "History",
+      "country": "Russia",
+      "date": "2026-12-15",
+      "headline": "Jurchens bracing for the Mongols faced a Primorye hillfort with stone-filled gabions, a first for East Asia",
+      "id": "primorye-jurchen-gabion-fort",
+      "lat": 43.36,
+      "lon": 132.48,
+      "missed": "The authors say the fort's bastion-style features, such as redans and cut-off ditches, are unknown among other East Asian peoples; only Russian science outlets and one English heritage site have reported it.",
+      "obscurity": 4,
+      "place": "Smolyaninovskoye hillfort, Shkotovsky district, Primorsky Krai",
+      "region": "Asia",
+      "source": "Nauka Mail",
+      "summary": "Excavations at the Smolyaninovskoye hillfort near Vladivostok found ramparts of clay and small stones topped with rammed earth, their outer faces locked with flat slabs set end-on up to about 3 m high. Researchers from the Russian Academy of Sciences' Far Eastern branch also identified gabions, frames of rods packed with stone and soil, built by the short-lived Jurchen state of Eastern Xia before the Mongols destroyed it in 1233.",
+      "url": "https://science.mail.ru/news/62520-v-primore-raskryli-tehnologiyu-stroitelstva-kamennyh-krepostej-chzhurchzhenej/",
+      "why": "The rock-filled baskets that shore up today's motorway embankments had a 13th-century forerunner on a frontier bracing for the Mongol armies."
     }
   ],
   "track": {
