@@ -1,0 +1,430 @@
+{
+  "bubbling": [
+    {
+      "bigScore": 4,
+      "category": "Politics",
+      "country": "United Kingdom",
+      "date": "2026-12-09",
+      "firstFlagged": "2026-12-06",
+      "headline": "Stormont ministers refuse London's demand to raise £600m, as the NIO threatens to take revenue powers itself",
+      "id": "stormont-budget-stalemate",
+      "lat": 54.6,
+      "lon": -5.83,
+      "missed": "O'Dowd told MLAs the £250m demanded for 2027/28 alone would mean a 20% rise in Stormont charges, and the offer also asks ministers to look at shrinking the NI Civil Service.",
+      "momentum": [
+        {
+          "date": "2026-12-07",
+          "text": "Deputy FM says Executive is in the 'last days' of talks; UUP expects new Treasury offer"
+        },
+        {
+          "date": "2026-12-07",
+          "text": "O'Neill calls it a 'very critical week' as revised UK offer is expected imminently"
+        },
+        {
+          "date": "2026-12-08",
+          "text": "NIO's revised offer asks Stormont to raise £600m in extra revenue over 2027-29"
+        },
+        {
+          "date": "2026-12-08",
+          "text": "BBC: ministers refuse the £600m demand; NIO says it may take revenue powers itself"
+        },
+        {
+          "date": "2026-12-09",
+          "text": "Irish Times: deadlock holds; 95% contingency budget runs out in January"
+        },
+        {
+          "date": "2026-12-09",
+          "text": "O'Dowd calls NIO conditions 'insulting'; says £250m equals a 20% rise in charges"
+        }
+      ],
+      "nation": "Northern Ireland",
+      "obscurity": 3,
+      "place": "Stormont, Belfast",
+      "region": "Europe",
+      "signal": "high",
+      "source": "The Irish Times",
+      "summary": "London's revised offer of about £1.5bn over three years comes with conditions, including raising more than £600m over two years through options such as higher tuition fees, rates and public transport fares, and ministers have so far rejected it. Stormont is running on contingency funding capped at 95% of last year's budget, which runs out in January, while nurses take action short of a strike and some schools have told pupils to wear more clothes to save on heating. An earlier NIO paper seen by the BBC said the government may take powers to raise the money itself.",
+      "url": "https://irishtimes.com/ireland/2026/12/09/stalemate-over-stormonts-budget-continues-despite-updated-uk-government-offer",
+      "watchFor": "A second Burnham meeting, any move by the NIO to legislate for revenue-raising, or Nipsa strike dates for January.",
+      "why": "If Westminster uses its own powers to raise revenue in Northern Ireland over the heads of a sitting Executive, it would be a constitutional first that London outlets could not ignore."
+    },
+    {
+      "bigScore": 3,
+      "category": "Economy",
+      "country": "United Kingdom",
+      "date": "2026-12-08",
+      "firstFlagged": "2026-12-06",
+      "headline": "Retired teachers report missing pensions after Tata took over the two-million-member scheme",
+      "id": "teachers-pensions-tcs",
+      "lat": 51.5,
+      "lon": -0.13,
+      "missed": "Ill-health pensioners are among those cut off, including a stroke survivor locked out of her account by a typo in her email address, and the handover had already slipped by a year.",
+      "momentum": [
+        {
+          "date": "2026-11-29",
+          "text": "Retired teachers say payments stopped after the 1 November handover to TCS"
+        },
+        {
+          "date": "2026-12-03",
+          "text": "Unions press the Education Secretary to intervene"
+        },
+        {
+          "date": "2026-12-04",
+          "text": "NASUWT demands urgent government action on the pension \"breakdown\""
+        },
+        {
+          "date": "2026-12-07",
+          "text": "DfE calls delays 'not acceptable' and says 99.9% of payments were made"
+        },
+        {
+          "date": "2026-12-08",
+          "text": "Five education unions write to Lucy Powell; about 560 pensions still unpaid"
+        },
+        {
+          "date": "2026-12-10",
+          "text": "Schools Week: retirees, including ill-health pensioners, describe weeks without income"
+        }
+      ],
+      "nation": "UK-wide",
+      "obscurity": 3,
+      "place": "England and Wales",
+      "region": "Europe",
+      "signal": "high",
+      "source": "Tes",
+      "summary": "Tata Consultancy Services took over the Teachers' Pension Scheme from Capita on 1 November under a £233m contract meant to fix years of poor service. About 560 of 700,000 pensions are not being paid, the Department for Education calls the problems not acceptable and says it monitors TCS daily, and five unions have written to Education Secretary Lucy Powell.",
+      "url": "https://www.tes.com/magazine/news/general/unions-demand-urgent-action-teacher-pension-chaos",
+      "watchFor": "Whether Powell guarantees pensions and lump sums for teachers retiring on 1 January, and whether December payments arrive in full.",
+      "why": "If retirements at New Year go unpaid across England and Wales, a contract the Department for Education owns becomes a national political problem."
+    },
+    {
+      "bigScore": 2,
+      "category": "Society",
+      "country": "United Kingdom",
+      "date": "2026-12-08",
+      "firstFlagged": "2026-12-08",
+      "headline": "Prisons chief urges the Justice Secretary to step in at Strangeways, now Britain's most violent jail",
+      "id": "hmp-manchester-norris-letter",
+      "lat": 53.49,
+      "lon": -2.25,
+      "missed": "HMPPS's published reply, dated 2 December, promises anti-drone netting, window replacement and more staff hours, but sets no figures for staffing or time out of cell.",
+      "momentum": [
+        {
+          "date": "2026-12-02",
+          "text": "HMPPS replies to inspectors: drone netting and new windows, but no staffing targets"
+        },
+        {
+          "date": "2026-12-08",
+          "text": "Chief inspector writes to Justice Secretary urging him to intervene"
+        }
+      ],
+      "nation": "England",
+      "obscurity": 3,
+      "place": "HMP Manchester (Strangeways)",
+      "region": "Europe",
+      "signal": "medium",
+      "source": "ITV News Granada",
+      "summary": "Chief Inspector of Prisons Charlie Taylor has written to Justice Secretary Alex Norris after a progress review found HMP Manchester running at about 65% of the officers it needs, with violence up 39% and incidents against staff up about 50% since January's inspection. Serious assault rates for staff and prisoners are the highest of any adult male prison, about 60% of prisoners have no regular purposeful activity, and inspectors found drones, drugs and rats.",
+      "url": "https://www.itv.com/news/granada/2026-12-08/justice-secretary-urged-to-intervene-at-uks-most-violent-prison",
+      "watchFor": "Whether Alex Norris responds publicly or announces new measures, and whether national outlets or MPs take up the review.",
+      "why": "A direct appeal from the chief inspector to a new Justice Secretary, more than two years after an urgent notification, puts pressure on ministers to explain why special measures have not worked."
+    },
+    {
+      "bigScore": 2,
+      "category": "Economy",
+      "country": "United Kingdom",
+      "date": "2026-12-11",
+      "firstFlagged": "2026-12-13",
+      "headline": "Leeds council to ask ministers for emergency borrowing to settle about 6,000 equal pay claims",
+      "id": "leeds-equal-pay-efs",
+      "lat": 53.8,
+      "lon": -1.55,
+      "missed": "The GMB frames the claims as mostly female roles such as teaching assistants against mostly male bin crews, whose task-and-finish system let them clock off once rounds were done.",
+      "momentum": [
+        {
+          "date": "2026-12-11",
+          "text": "Council report says reserves fall short; it will seek exceptional financial support"
+        },
+        {
+          "date": "2026-12-11",
+          "text": "Trade press LGC and The MJ pick up the bid; GMB puts claims in the hundreds of millions"
+        }
+      ],
+      "nation": "England",
+      "obscurity": 3,
+      "place": "Leeds",
+      "region": "Europe",
+      "signal": "medium",
+      "source": "Yorkshire Evening Post",
+      "summary": "Leeds City Council says its reserves cannot cover the claims, linked to 'task and finish' working for bin crews, and plans to apply to the housing ministry for exceptional financial support, in effect permission to borrow. It will not put a figure on the bill, but the GMB says it could reach hundreds of millions of pounds; the council also proposes a 4.99% council tax rise to close a £23.6m gap.",
+      "url": "https://www.yorkshireeveningpost.co.uk/news/politics/council/council-seeks-emergency-funding-to-cover-thousands-of-equal-pay-claims-9499824",
+      "watchFor": "The executive board's budget meeting at Leeds Civic Hall on Wednesday, the size of the support requested, and any settlement with the GMB, Unison and Unite.",
+      "why": "If ministers must let a major city council borrow to meet claims the GMB values in the hundreds of millions, equal pay could become a national council-finance story."
+    },
+    {
+      "bigScore": 2,
+      "category": "Economy",
+      "country": "United Kingdom",
+      "date": "2026-12-10",
+      "firstFlagged": "2026-12-14",
+      "headline": "Shetland fishermen press the fisheries minister for fuel aid as subsidised EU boats fish the same waters",
+      "id": "fishing-fleet-fuel-aid",
+      "lat": 60.15,
+      "lon": -1.15,
+      "missed": "EU rules let member states compensate fleets for exceptional energy costs until the end of 2026, and those subsidised boats can fish UK waters under the access agreement.",
+      "momentum": [
+        {
+          "date": "2026-09-24",
+          "text": "Cornish Fish Producers warn red diesel above £1 a litre threatens fleet viability"
+        },
+        {
+          "date": "2026-12-10",
+          "text": "Shetland fishermen put fuel aid to fisheries minister Stephen Morgan in Lerwick"
+        },
+        {
+          "date": "2026-12-14",
+          "text": "Carmichael tells MPs Shetland and Orkney boats are spending less time at sea over diesel"
+        }
+      ],
+      "nation": "Scotland",
+      "obscurity": 4,
+      "place": "Lerwick, Shetland",
+      "region": "Europe",
+      "signal": "medium",
+      "source": "The Shetland Times",
+      "summary": "The Shetland Fishermen's Association used a visit to Lerwick by UK fisheries minister Stephen Morgan to ask for emergency fuel support comparable to what some EU fleets receive, saying prices have more than doubled since January. The National Federation of Fishermen's Organisations says fuel now makes up as much as 40% of the cost of a trip for some vessels, and Cornish producers raised the same alarm in September.",
+      "url": "https://www.shetlandtimes.co.uk/news/foreign-rivals-gain-upper-hand-on-fuel-aid-as-shetland-fishe-452303/",
+      "watchFor": "Any UK fuel support package or ministerial statement after the Lerwick visit, and whether English fleets and MPs join the call.",
+      "why": "If fleets from Cornwall to Shetland keep losing ground to subsidised EU rivals in UK waters, fuel aid could become a national fairness row over the UK-EU fishing access deal."
+    }
+  ],
+  "date": "2026-12-16",
+  "generatedAt": "2026-12-16T02:23:47Z",
+  "headlines": [
+    {
+      "category": "Politics",
+      "country": "United Kingdom",
+      "coveredBy": [
+        "The Times",
+        "PA Media",
+        "BBC News",
+        "The Independent"
+      ],
+      "date": "2026-12-15",
+      "headline": "Leaked envoy memo calls Trump 'more angry bird than lame duck' as No 10 opens a leak inquiry",
+      "id": "turner-memo-leak",
+      "lat": 51.5,
+      "lon": -0.13,
+      "missed": "The memo also warned that Burnham's flagship G20 AI-safety plan could be read in Washington as a call for international controls, the agenda he inherited from Trump on Tuesday.",
+      "nation": "UK-wide",
+      "place": "Westminster",
+      "region": "Europe",
+      "source": "PA Media",
+      "summary": "A memo from ambassador Sir Christian Turner, obtained by The Times, told Burnham before the G20 that Trump's friendship with Putin is blocking a Ukraine peace and that the White House will likely double down. Downing Street has launched a leak inquiry, says the PM has full confidence in Turner, and rejected Trump's claim that it 'takes two to tango'.",
+      "url": "https://www.irishnews.com/news/uk/trumps-friendship-with-putin-preventing-ukraine-peace-ambassador-to-us-warns-RPAHPAKGE5JT3BANMZHW4BPEOE/"
+    },
+    {
+      "category": "Economy",
+      "country": "United Kingdom",
+      "coveredBy": [
+        "PA Media"
+      ],
+      "date": "2026-12-15",
+      "headline": "Unemployment rises to 4.7% and real pay stalls for the first time in more than three years",
+      "id": "uk-jobless-real-pay-stall",
+      "lat": 51.5,
+      "lon": -0.13,
+      "missed": "The ONS says an HMRC processing change has shifted jobs into small firms on its business register, pulling measured pay growth down by about 0.2 points since early 2026.",
+      "nation": "UK-wide",
+      "place": "Westminster",
+      "region": "Europe",
+      "source": "PA Media",
+      "summary": "Unemployment rose to 4.7% in the three months to October, against forecasts that it would hold, while regular pay growth slowed to 3.4%, leaving wages flat after inflation for the first time in over three years. Vacancies fell to about 704,000, some 27,000 fewer than a year earlier.",
+      "url": "https://www.irishnews.com/news/uk/wage-growth-fails-to-outstrip-inflation-for-first-time-in-more-than-three-years-RAD2XBX2EFIE7NBP2X55P5PI4U/"
+    },
+    {
+      "category": "Politics",
+      "country": "United Kingdom",
+      "coveredBy": [
+        "ITV News",
+        "PA Media"
+      ],
+      "date": "2026-12-15",
+      "headline": "Burnham says he took a 'firm line' on Russia as Johnson attacks his G20 'strategic defeat' remark",
+      "id": "burnham-g20-strategic-defeat-row",
+      "lat": 51.5,
+      "lon": -0.13,
+      "missed": "Lost in the row: Burnham told the summit that ending the Ukraine and Middle East wars was the biggest single step to lower living costs, days before an expected Bank of England rate rise.",
+      "nation": "UK-wide",
+      "place": "Westminster (G20 summit, Doral, Miami)",
+      "region": "Europe",
+      "source": "PA Media",
+      "summary": "Burnham told the G20 in Miami that Britain does not seek Russia's strategic defeat; Boris Johnson called it a catastrophic U-turn, and Burnham says he took a firm line and was restating long-standing policy. He took over the G20 presidency from Trump on Tuesday, aiming to broker an AI safety agreement.",
+      "url": "https://www.irishnews.com/news/uk/burnham-says-he-took-firm-line-against-russia-amid-row-over-g20-comments-B6545WFNPVLXTOUGJHPO5ZH3ME/"
+    },
+    {
+      "category": "Conflict",
+      "country": "United Kingdom",
+      "coveredBy": [
+        "PA Media",
+        "ITV News",
+        "Sky News"
+      ],
+      "date": "2026-12-14",
+      "headline": "Russia's FSB hacked a small UK power generator in June, Burnham reveals, as Britain sanctions Centre 16",
+      "id": "fsb-centre16-uk-generator",
+      "lat": 51.5,
+      "lon": -0.13,
+      "missed": "The UK publicly named the same unit, then dubbed Energetic Bear, in 2022 for targeting British energy companies; June's breach is the first it is known to have landed here.",
+      "nation": "UK-wide",
+      "place": "Westminster",
+      "region": "Europe",
+      "source": "PA Media",
+      "summary": "Burnham told reporters on his way to the G20 in Miami that the June attack was almost certainly the work of FSB Centre 16, the unit's first on British soil, identified with help from Polish intelligence. Downing Street says a relatively small generator was hit and supply was never threatened; the Kremlin told Sky News the claims were 'completely groundless'.",
+      "url": "https://uk.news.yahoo.com/uk-sanctions-russian-spies-over-070036210.html"
+    },
+    {
+      "category": "Technology",
+      "country": "United Kingdom",
+      "coveredBy": [
+        "ITV News",
+        "PA Media"
+      ],
+      "date": "2026-12-14",
+      "headline": "New Look pulls online sales and AJ Bell loses customer data as a wave of hacks hits UK firms",
+      "id": "uk-cyber-attack-wave",
+      "lat": 51.5,
+      "lon": -0.13,
+      "missed": "Several breaches came through suppliers rather than the brands themselves: Ryanair's and Jet2's via the payments platform Apexx, and Next's via a third party, a weak point no single firm can patch.",
+      "nation": "UK-wide",
+      "place": "UK-wide",
+      "region": "Europe",
+      "source": "ITV News",
+      "summary": "New Look paused its website and app at the Christmas peak while investigating a cyber incident, hours after AJ Bell said some customer data had been accessed. They follow breaches affecting 500,000 Ryanair and 75,000 Jet2 passengers, Hargreaves Lansdown and Wizz Air in the past week.",
+      "url": "https://www.itv.com/news/2026-12-14/cyber-attacks-which-companies-have-hackers-recently-targeted"
+    },
+    {
+      "category": "Politics",
+      "country": "United Kingdom",
+      "coveredBy": [
+        "ITV News",
+        "The Times",
+        "PA Media"
+      ],
+      "date": "2026-12-15",
+      "headline": "BBC still hasn't seen its funding white paper as Burnham weighs a £150 household charge or streaming licence",
+      "id": "bbc-funding-white-paper",
+      "lat": 51.5,
+      "lon": -0.13,
+      "missed": "Council tax is devolved and Northern Ireland has none, so a levy would need devolved consent; Tax Policy Associates finds students and the poorest households could pay nothing.",
+      "nation": "UK-wide",
+      "place": "Westminster",
+      "region": "Europe",
+      "source": "ITV News",
+      "summary": "ITV's Robert Peston reports the white paper, due on Thursday alongside the ten-year plan, has not been shown to the BBC because the Prime Minister has yet to choose between a roughly £150-a-year charge collected through council tax and making the licence compulsory for streaming subscribers. Director-general Matt Brittin now says ministers are 'heading' towards a household levy, while Lisa Nandy says current payers will not pay more.",
+      "url": "https://www.itv.com/news/2026-12-13/bbc-is-yet-to-be-told-its-funding-future"
+    },
+    {
+      "category": "Society",
+      "country": "United Kingdom",
+      "coveredBy": [
+        "PA Media",
+        "The Independent"
+      ],
+      "date": "2026-12-14",
+      "headline": "Grooming gangs inquiry opens with its chair warning that similar abuse is 'still happening now'",
+      "id": "grooming-gangs-inquiry-opens",
+      "lat": 51.5,
+      "lon": -0.13,
+      "missed": "The inquiry's own counsel said there is no reliable national data on perpetrators or victims; only three police areas, Greater Manchester, South and West Yorkshire, hold usable figures.",
+      "nation": "UK-wide",
+      "place": "Central London",
+      "region": "Europe",
+      "source": "PA Media",
+      "summary": "Baroness Anne Longfield opened the statutory inquiry, which will examine how gangs operated across England and Wales and how police, councils, schools and health services responded, including whether ethnicity or culture influenced offending. Victims were often aged 11 to 14, and the government is putting £100m into victim support and policing.",
+      "url": "https://www.expressandstar.com/uk-news/abuse-of-children-still-happening-now-says-grooming-gangs-inquiry-chairwoman-9504523"
+    }
+  ],
+  "note": "The Turner memo leak still dominates before Thursday's crunch: Burnham's 10-year plan, a likely rate rise and a civil service strike. In the margins: a Shetland coder catching Loganair's fares rebalancing.",
+  "stories": [
+    {
+      "category": "People",
+      "country": "United Kingdom",
+      "date": "2026-12-10",
+      "headline": "A Shetland coder logged Loganair's fares 191 times and found its cheapest seats got dearer as top fares fell",
+      "id": "loganair-fare-tracker-shetland",
+      "lat": 59.88,
+      "lead": true,
+      "lon": -1.29,
+      "missed": "His data suggests the change went live on 4 November, two weeks before Loganair announced cheaper fares, and 78 of 98 Aberdeen dates got dearer; only Shetland News has reported it.",
+      "nation": "Scotland",
+      "obscurity": 5,
+      "place": "Sumburgh, Shetland",
+      "region": "Europe",
+      "source": "Shetland News",
+      "summary": "Software developer James Stewart read Loganair's public fare calendar every five and a half hours from 10 October to 25 November, covering six island routes. When the airline cut its highest fares by about 22%, the cheapest fares rose by £3 to £22, with Sumburgh–Edinburgh's lowest climbing from £149.99 to £169.99; across 1,730 flight dates the average change was a fall of just £1.",
+      "url": "https://www.shetnews.co.uk/2026/12/10/loganairs-lowest-fares-rose-higher/",
+      "why": "One islander with a homemade tracker has given remote communities an independent check on lifeline routes that only one airline flies."
+    },
+    {
+      "category": "Animals",
+      "country": "United Kingdom",
+      "date": "2026-12-15",
+      "headline": "A farmer near Cardiff who never knew his donkey was pregnant found twin foals at 5am",
+      "id": "cardiff-donkey-twins-holly-ivy",
+      "lat": 51.48,
+      "lon": -3.18,
+      "missed": "Vets treat twin pregnancies in donkeys and horses as an emergency because the womb is built for one foal; twins are a leading cause of pregnancy loss, and one foal still needs extra feeding.",
+      "nation": "Wales",
+      "obscurity": 4,
+      "place": "Farm near Cardiff",
+      "region": "Europe",
+      "source": "BBC Wales",
+      "summary": "Neil Johnson, who keeps beef and sheep, spotted 'two sets of eyes shining back' on a night check and found that Annabelle had delivered twins, now named Holly and Ivy, perhaps two hours earlier. He had bought the donkeys as a cheaper alternative when his children asked for a pony, and puts the odds of both twins surviving at roughly one in 10,000.",
+      "url": "https://www.yahoo.com/lifestyle/pets-animals/articles/donkey-twins-born-farm-one-225216557.html",
+      "why": "Twin donkeys that both survive are so rare that most equine twin pregnancies end long before birth."
+    },
+    {
+      "category": "Places",
+      "country": "United Kingdom",
+      "date": "2026-12-13",
+      "headline": "A 3,400-guest Margaritaville party liner leaves Harland & Wolff after Belfast's biggest cruise refit",
+      "id": "belfast-margaritaville-beachcomber-refit",
+      "lat": 54.61,
+      "lon": -5.9,
+      "missed": "Six Northern Ireland supply-chain firms worked on the job, and the same yard refitted sister ship Islander in 2024, so Belfast is quietly becoming a repeat stop for the Miami cruise brand.",
+      "nation": "Northern Ireland",
+      "obscurity": 4,
+      "place": "Harland & Wolff, Queen's Island, Belfast",
+      "region": "Europe",
+      "source": "CruiseMapper",
+      "summary": "The 14-deck, 893ft Beachcomber has left the Belfast yard after a roughly 90-day refit, including underwater work, and is heading for Miami to sail under the Margaritaville at Sea brand in 2027. The yard's owner, Navantia UK, called it its largest cruise refit to date, and the job is estimated to have brought about £40m to Northern Ireland's economy.",
+      "url": "https://www.cruisemapper.com/news/17048-margaritaville-at-sea-beachcomber-ship-departs-belfast-after-refit",
+      "why": "A beach-bar-themed cruise ship being remade in a Belfast winter shows how the city's historic yard now earns its living."
+    },
+    {
+      "category": "Science",
+      "country": "United Kingdom",
+      "date": "2026-12-08",
+      "headline": "Five museums split 90 fossils, including a rare Whitby sea-crocodile skull, to keep them from private buyers",
+      "id": "whitby-sea-crocodile-fossils-five-museums",
+      "lat": 53.96,
+      "lon": -1.09,
+      "missed": "York Museums Trust says rising market prices make such collections hard for public museums to buy, and without the deal the fossils risked going to private collectors in Britain or abroad.",
+      "nation": "England",
+      "obscurity": 4,
+      "place": "Yorkshire Museum, York",
+      "region": "Europe",
+      "source": "York Museums Trust",
+      "summary": "York, Lyme Regis, Dorchester, the Isle of Wight's Dinosaur Isle and Birmingham's Lapworth Museum have each taken the fossils from their own region, backed by a £292,740 National Heritage Memorial Fund grant. York's 13 specimens, valued at £17,477.50, include an exceptionally rare skull and partial skeleton of Steneosaurus bollensis, a crocodile-like marine reptile from Whitby, with the last £1,600 raised from public donations.",
+      "url": "https://www.yorkmuseumstrust.org.uk/blog/rare-yorkshire-fossils-join-the-yorkshire-museums-collection/",
+      "why": "Carving up one collection by region is a neat workaround for museums that can no longer afford to buy whole fossil collections."
+    }
+  ],
+  "track": {
+    "avgLeadDays": null,
+    "flagged": 6,
+    "mainstream": 0,
+    "promoted": [],
+    "since": "2026-12-06"
+  }
+}
