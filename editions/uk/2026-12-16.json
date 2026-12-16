@@ -198,7 +198,7 @@
     }
   ],
   "date": "2026-12-16",
-  "generatedAt": "2026-12-16T02:23:47Z",
+  "generatedAt": "2026-12-16T08:01:11Z",
   "headlines": [
     {
       "category": "Politics",
@@ -221,6 +221,26 @@
       "source": "PA Media",
       "summary": "A memo from ambassador Sir Christian Turner, obtained by The Times, told Burnham before the G20 that Trump's friendship with Putin is blocking a Ukraine peace and that the White House will likely double down. Downing Street has launched a leak inquiry, says the PM has full confidence in Turner, and rejected Trump's claim that it 'takes two to tango'.",
       "url": "https://www.irishnews.com/news/uk/trumps-friendship-with-putin-preventing-ukraine-peace-ambassador-to-us-warns-RPAHPAKGE5JT3BANMZHW4BPEOE/"
+    },
+    {
+      "category": "Economy",
+      "country": "United Kingdom",
+      "coveredBy": [
+        "PA Media",
+        "Reuters UK"
+      ],
+      "date": "2026-12-16",
+      "headline": "Inflation unexpectedly holds at 3.6% as pump prices post their biggest monthly fall in two years",
+      "id": "uk-cpi-november-holds",
+      "lat": 51.5,
+      "lon": -0.13,
+      "missed": "Homes off the gas grid feel energy costs differently: Scotland has opened a third £300 heating-oil payment, taking help to £900, with 9,810 awards made by 11 December.",
+      "nation": "UK-wide",
+      "place": "Westminster",
+      "region": "Europe",
+      "source": "PA Media",
+      "summary": "CPI inflation stayed at 3.6% in November, below the 3.7% economists expected, as motor fuel prices fell 3.7% in a month, the sharpest drop in more than two years. Food inflation rose for the first time since March and clothing got dearer, a day before the Bank of England's rate decision with Bank Rate at 4%.",
+      "url": "https://uk.news.yahoo.com/inflation-unexpectedly-holds-3-6-071512972.html"
     },
     {
       "category": "Economy",
@@ -344,7 +364,7 @@
       "url": "https://www.expressandstar.com/uk-news/abuse-of-children-still-happening-now-says-grooming-gangs-inquiry-chairwoman-9504523"
     }
   ],
-  "note": "The Turner memo leak still dominates before Thursday's crunch: Burnham's 10-year plan, a likely rate rise and a civil service strike. In the margins: a Shetland coder catching Loganair's fares rebalancing.",
+  "note": "Inflation held at 3.6% this morning, a day before the Bank's rate call, with the Turner memo row and Thursday's ten-year plan still looming. In the margins: Fermanagh, where poultry outnumber cattle more than seven to one.",
   "stories": [
     {
       "category": "People",
@@ -418,6 +438,24 @@
       "summary": "York, Lyme Regis, Dorchester, the Isle of Wight's Dinosaur Isle and Birmingham's Lapworth Museum have each taken the fossils from their own region, backed by a £292,740 National Heritage Memorial Fund grant. York's 13 specimens, valued at £17,477.50, include an exceptionally rare skull and partial skeleton of Steneosaurus bollensis, a crocodile-like marine reptile from Whitby, with the last £1,600 raised from public donations.",
       "url": "https://www.yorkmuseumstrust.org.uk/blog/rare-yorkshire-fossils-join-the-yorkshire-museums-collection/",
       "why": "Carving up one collection by region is a neat workaround for museums that can no longer afford to buy whole fossil collections."
+    },
+    {
+      "category": "Animals",
+      "country": "United Kingdom",
+      "date": "2026-12-15",
+      "headline": "Fermanagh's farms hold 1.16 million poultry birds, more than seven for every head of cattle",
+      "id": "fermanagh-poultry-census",
+      "lat": 54.35,
+      "lon": -7.64,
+      "missed": "Split across just 49 poultry farms, the 1.16 million birds average roughly 23,600 per farm, a scale the county's small-hill-farm image hides.",
+      "nation": "Northern Ireland",
+      "obscurity": 4,
+      "place": "County Fermanagh",
+      "region": "Europe",
+      "source": "The Fermanagh Herald",
+      "summary": "DAERA's 2026 agricultural census counted 1,158,234 poultry birds in County Fermanagh on 1 June, against 152,825 cattle, 125,122 sheep and just 2,062 pigs. The county's farming is otherwise dominated by about 2,500 hill cattle and sheep farms, while the birds sit on only 49 poultry farms.",
+      "url": "https://fermanaghherald.com/2026/12/fermanagh-has-more-than-1-15-million-poultry-birds/",
+      "why": "A county known for lakes and hill farms turns out, by headcount, to be a poultry county."
     }
   ],
   "track": {
