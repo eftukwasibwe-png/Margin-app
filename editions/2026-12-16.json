@@ -762,17 +762,19 @@
       }
     ]
   },
-  "generatedAt": "2026-12-16T06:41:10Z",
+  "generatedAt": "2026-12-16T10:12:00Z",
   "headlines": [
     {
       "category": "Conflict",
       "country": "Ukraine",
       "coveredBy": [
         "Al Jazeera",
+        "AP",
+        "Reuters",
         "AFP"
       ],
-      "date": "2026-12-15",
-      "headline": "Trump ends the G20 saying Putin wants a deal and Zelensky doesn't, as Russian missiles kill seven in Kyiv",
+      "date": "2026-12-16",
+      "headline": "Russian missiles kill at least seven in Kyiv as the war's biggest prisoner swap gets under way in Belarus",
       "id": "g20-ends-kyiv-strike",
       "lat": 50.45,
       "lon": 30.52,
@@ -780,8 +782,47 @@
       "place": "Kyiv",
       "region": "Europe",
       "source": "Al Jazeera",
-      "summary": "Closing the summit at his Doral resort on Tuesday, Trump said he believed Putin wanted a peace deal but Zelensky did not, while the Doral Declaration called for safe navigation in the Black Sea without naming Russia's war. That evening Russian ballistic missiles killed at least seven people in Kyiv, as Ukraine received its first 500 soldiers in a planned 1,702-for-1,702 prisoner swap in Belarus.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/trump-criticises-zelenskyy-talks-china-ai-in-final-g20-address-2"
+      "summary": "Overnight Russian strikes killed at least seven people in Kyiv and four more in other regions, injured at least 20 including four children, and hit a substation in the capital's heating network. They came as at least 500 prisoners were exchanged at Homel in Belarus, the first stage of a US-brokered swap of 3,404 people due to finish on Wednesday.",
+      "url": "https://www.aljazeera.com/news/2026/12/16/russia-hits-ukraine-with-deadly-attacks-as-biggest-prisoner-swap-under-way"
+    },
+    {
+      "category": "Conflict",
+      "country": "Oman",
+      "coveredBy": [
+        "Al Jazeera",
+        "Reuters"
+      ],
+      "date": "2026-12-16",
+      "headline": "Iran says its forces have orders to break the US blockade, after a Qatari LNG carrier is hit in Hormuz",
+      "id": "hormuz-qatar-lng-hit",
+      "lat": 26.35,
+      "lon": 56.35,
+      "missed": "Shipping monitors UKMTO and JMIC have repeatedly failed to confirm Iran's claimed mine sinkings, and the Guards gave no names, ID numbers or wreck sites for six tankers they said sank.",
+      "place": "Strait of Hormuz, off Khasab",
+      "region": "Middle East",
+      "source": "Al Jazeera",
+      "summary": "Iranian security chief Mohsen Rezaei said steps to 'break' the US naval blockade were under way and that the armed forces had received orders to act on a set timeline. On Monday Qatar's Nakilat said its LNG carrier Al Kharsaah was hit by an 'unidentified object' in the strait, the third Qatari gas carrier hit in recent weeks, as the Guards claimed two more tankers struck mines.",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/16/iran-war-live-tehran-moves-to-break-the-blockade-as-orders-go-out"
+    },
+    {
+      "category": "Disaster",
+      "country": "India",
+      "coveredBy": [
+        "Al Jazeera",
+        "AP",
+        "Reuters"
+      ],
+      "date": "2026-12-16",
+      "headline": "Seven bodies recovered and about 50 miners still trapped after a methane blast at a West Bengal colliery",
+      "id": "india-chinakuri-mine-blast",
+      "lat": 23.73,
+      "lon": 86.85,
+      "missed": "The bodies recovered so far are so badly decomposed that the district magistrate says special technology will be needed to identify them, and rescuers report hydrogen as well as methane underground.",
+      "place": "Chinakuri, Kulti, near Asansol",
+      "region": "Asia",
+      "source": "Al Jazeera",
+      "summary": "Rescuers have recovered seven bodies from Chinakuri No 3, a colliery owned by state-run Eastern Coalfields but run by a private operator, since Sunday evening's suspected methane explosion, and about 50 workers are still feared trapped. Toxic gases and a damaged ventilation system have slowed teams, five rescuers have collapsed, and 85 Army personnel were sent on Tuesday night to join the effort.",
+      "url": "https://www.aljazeera.com/gallery/2026/12/15/photos-rescue-teams-race-to-save-trapped-coal-miners-in-west-bengal-india"
     },
     {
       "category": "Disaster",
@@ -804,42 +845,23 @@
     },
     {
       "category": "Conflict",
-      "country": "Oman",
-      "coveredBy": [
-        "Al Jazeera",
-        "Reuters"
-      ],
-      "date": "2026-12-15",
-      "headline": "A Qatari LNG carrier is struck in Hormuz as Iran's Guards claim two more tankers hit mines",
-      "id": "hormuz-qatar-lng-hit",
-      "lat": 26.35,
-      "lon": 56.35,
-      "missed": "Shipping monitors UKMTO and JMIC have repeatedly failed to confirm Iran's claimed mine sinkings, and the Guards gave no names, ID numbers or wreck sites for six tankers they said sank.",
-      "place": "Strait of Hormuz, off Khasab",
-      "region": "Middle East",
-      "source": "Al Jazeera",
-      "summary": "Qatar's Nakilat says its LNG carrier Al Kharsaah was hit by an 'unidentified object' while transiting the Strait of Hormuz on Monday, with no crew hurt, the third Qatari gas carrier hit in recent weeks. Iran's Revolutionary Guards claimed two more tankers struck mines the same day, claims US Central Command has repeatedly rejected.",
-      "url": "https://www.aljazeera.com/news/2026/12/15/qatar-lng-gas-carrier-hit-by-unidentified-object-in-strait-of-hormuz"
-    },
-    {
-      "category": "Disaster",
-      "country": "India",
+      "country": "Pakistan",
       "coveredBy": [
         "Al Jazeera",
         "AP",
         "Reuters"
       ],
-      "date": "2026-12-16",
-      "headline": "Seven bodies recovered and about 50 miners still trapped after a methane blast at a West Bengal colliery",
-      "id": "india-chinakuri-mine-blast",
-      "lat": 23.73,
-      "lon": 86.85,
-      "missed": "The bodies recovered so far are so badly decomposed that the district magistrate says special technology will be needed to identify them, and rescuers report hydrogen as well as methane underground.",
-      "place": "Chinakuri, Kulti, near Asansol",
+      "date": "2026-12-15",
+      "headline": "Separatist gunmen kill 10 civilians on Balochistan's coastal highway at Pasni, Pakistan's military says",
+      "id": "pasni-coastal-highway-attack",
+      "lat": 25.26,
+      "lon": 63.47,
+      "missed": "Geo News reports that a bank and several vehicles locals relied on for their livelihoods were wrecked, and ties the raid to the 4-5 December attack on the Reko Diq mine camp in Chagai.",
+      "place": "Pasni, Gwadar district",
       "region": "Asia",
       "source": "Al Jazeera",
-      "summary": "Rescuers have recovered seven bodies from Chinakuri No 3, a colliery owned by state-run Eastern Coalfields but run by a private operator, since Sunday evening's suspected methane explosion, and about 50 workers are still feared trapped. Toxic gases and a damaged ventilation system have slowed teams, five rescuers have collapsed, and 85 Army personnel were sent on Tuesday night to join the effort.",
-      "url": "https://www.aljazeera.com/gallery/2026/12/15/photos-rescue-teams-race-to-save-trapped-coal-miners-in-west-bengal-india"
+      "summary": "Pakistan's military says militants killed 10 civilians and a soldier along the coastal highway at Pasni on Tuesday, and that six attackers, including a woman, died in the clearance operation that followed. The Balochistan Liberation Front said it had attacked the navy and coastguard headquarters in Pasni, an account at odds with the military's.",
+      "url": "https://www.aljazeera.com/news/2026/12/16/separatists-attack-highway-in-pakistans-balochistan-killing-10-civilians"
     },
     {
       "category": "Conflict",
@@ -879,26 +901,6 @@
       "source": "Al Jazeera",
       "summary": "President Abelardo de la Espriella cut diplomatic ties with both governments in a televised address on Monday, citing human rights abuses by 'authoritarian regimes', then brought forward the deadline for Cuba's ambassador to leave. Havana called the move unjustified and hostile and accused Bogotá of following US policy.",
       "url": "https://www.aljazeera.com/news/2026/12/15/colombia-cuts-ties-with-cuba-and-nicaragua-orders-diplomats-to-leave"
-    },
-    {
-      "category": "Economy",
-      "country": "United States",
-      "coveredBy": [
-        "Al Jazeera",
-        "NYT",
-        "Reuters"
-      ],
-      "date": "2026-12-14",
-      "headline": "The US and India sign an interim trade deal at the Doral G20, with India pledging $500bn of US purchases",
-      "id": "us-india-interim-trade-deal",
-      "lat": 25.81,
-      "lon": -80.36,
-      "missed": "Washington's Section 301 overcapacity investigations into India remain open, and a pending US bill could still impose tariffs of up to 100% on countries buying Russian oil.",
-      "place": "Doral, Florida",
-      "region": "Americas",
-      "source": "Al Jazeera",
-      "summary": "Signed on the summit sidelines at Trump National Doral, the deal has India buying about $500bn of American energy, aircraft and data-centre equipment over five years, and Modi says Indian goods now face an 18% US tariff. It takes effect only once the final text is signed and India completes its legal procedures.",
-      "url": "https://www.aljazeera.com/economy/2026/12/14/us-and-india-announce-trade-deal-at-g20-summit"
     }
   ],
   "note": "Endurance, two ways: an 81-year-old from Cairns walks to Everest Base Camp, while False Bay's trek-net crews keep hauling through seven lean years. The watchlist holds steady, with Uganda's coffee a fortnight from EU traceability rules.",
