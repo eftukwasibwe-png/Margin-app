@@ -249,11 +249,11 @@
     ],
     "anchorsAt": "2026-12-08T00:02:41.034Z",
     "basedOn": {
-      "ug": "2026-12-16T05:36:35Z",
-      "uk": "2026-12-17T02:34:03Z",
-      "world": "2026-12-17T02:10:49Z"
+      "ug": "2026-12-17T05:41:00Z",
+      "uk": "2026-12-17T08:20:00Z",
+      "world": "2026-12-17T06:40:45Z"
     },
-    "generatedAt": "2026-12-17T02:40:46Z",
+    "generatedAt": "2026-12-17T08:27:30Z",
     "quiet": [
       "commute"
     ],
@@ -339,12 +339,12 @@
         "route": [
           {
             "node": "The story: Iran threatens blockade ships",
-            "source": "Al-Monitor",
+            "source": "Bloomberg via Energy Connects",
             "str": "s",
             "type": "SUPPLY",
-            "url": "https://www.al-monitor.com/originals/2026/12/oil-breaches-96-hormuz-tensions-unsettle-markets-despite-supply-gains",
-            "verb": "pushes up",
-            "why": "Renewed attacks on Hormuz shipping pushed Brent past $96 earlier this month, reversing part of November's fall."
+            "url": "https://www.energyconnects.com/news/oil/2026/december/oil-trades-near-four-month-low-as-glut-outweighs-hormuz-risks/",
+            "verb": "can push up",
+            "why": "Iran says tankers hit mines in Hormuz this week; Brent is near a four-month low of about $84, but attacks risk new spikes."
           },
           {
             "node": "Brent crude price",
@@ -388,12 +388,12 @@
         "route": [
           {
             "node": "The story: Iran threatens blockade ships",
-            "source": "Al-Monitor",
+            "source": "Bloomberg via Energy Connects",
             "str": "s",
             "type": "SUPPLY",
-            "url": "https://www.al-monitor.com/originals/2026/12/oil-breaches-96-hormuz-tensions-unsettle-markets-despite-supply-gains",
-            "verb": "pushes up",
-            "why": "Renewed attacks on Hormuz shipping pushed Brent past $96 earlier this month, reversing part of November's fall."
+            "url": "https://www.energyconnects.com/news/oil/2026/december/oil-trades-near-four-month-low-as-glut-outweighs-hormuz-risks/",
+            "verb": "can push up",
+            "why": "Iran says tankers hit mines in Hormuz this week; Brent is near a four-month low of about $84, but attacks risk new spikes."
           },
           {
             "node": "Brent crude price",
@@ -726,10 +726,50 @@
         "short": "Cane halt",
         "source": "Uganda Broadcasting Corporation",
         "url": "https://ubc.go.ug/2026/12/05/sugarcane-growers-vow-to-continue-protest-over-low-prices"
+      },
+      {
+        "anchor": "ug-bonds",
+        "category": "Economy",
+        "ed": "ug",
+        "headline": "Cabinet proposes a smaller UGX 79.22 trillion budget for 2027/28 as the framework paper goes to Parliament",
+        "id": "budget-2027-28-framework",
+        "impact": {
+          "dir": "watch",
+          "horizon": "year",
+          "size": "small",
+          "sure": 1,
+          "tag": "Yields",
+          "text": "Less borrowing from July 2027 could mean fewer bonds and softer yields",
+          "when": "from July 2027"
+        },
+        "place": "Uganda-wide",
+        "route": [
+          {
+            "node": "The story: smaller 2027/28 budget",
+            "source": "The Rio Times",
+            "str": "s",
+            "type": "MONEY",
+            "url": "https://www.riotimesonline.com/uganda-proposes-us-18-9-billion-budget-for-2027-28/",
+            "verb": "plans less borrowing for",
+            "why": "Cabinet cut the budget 6.1% to UGX 79.22tn, citing lower borrowing needs and a plan to fund more from tax revenue."
+          },
+          {
+            "node": "Uganda's Treasury bond auctions",
+            "str": "l",
+            "type": "MONEY",
+            "verb": "can shape yields on",
+            "weak": true,
+            "why": "If government borrows less at home, bond auctions can shrink, which often eases the yields on offer."
+          }
+        ],
+        "sec": "head",
+        "short": "Smaller budget",
+        "source": "Nile Post",
+        "url": "https://nilepost.co.ug/news/394952/government-proposes-shs79-trillion-budget-for-2027-28"
       }
     ]
   },
-  "generatedAt": "2026-12-17T06:10:28Z",
+  "generatedAt": "2026-12-17T06:40:45Z",
   "headlines": [
     {
       "category": "Conflict",
@@ -852,7 +892,7 @@
       "url": "https://www.aljazeera.com/news/2026/12/16/separatists-attack-highway-in-pakistans-balochistan-killing-10-civilians"
     }
   ],
-  "note": "Lamp-lit Etruscan rites, a Charlemagne-era refuge and a Bulgarian pipeline dig give the day an archaeological tilt, while Fiji weighs naming blackbirded labourers' descendants in its constitution. The watchlist holds at six.",
+  "note": "Old maps are being redrawn today: AI reads Assyrian merchants' letters for lost cities, an eroding Neuquén stream bank yields a 2,500-year-old cemetery, and a parrot new to Brazil turns up in the Amazon. The watchlist holds steady at six.",
   "stories": [
     {
       "category": "History",
@@ -990,6 +1030,57 @@
       "summary": "Rescue excavations near Todorichene in northern Bulgaria, carried out in 2020 before a gas pipeline was replaced, uncovered a 6.5 by 2.6 m building destroyed by fire in the late 3rd or early 2nd century BC. Under the collapse lay ten ceramic objects, including a grey calyx cup modelled on Macedonian metal banqueting vessels.",
       "url": "https://greekreporter.com/2026/12/17/hellenistic-building-northern-bulgaria/",
       "why": "A clay copy of a luxury metal drinking cup shows Hellenistic table fashions reaching a small hilltop far inland."
+    },
+    {
+      "category": "History",
+      "country": "Argentina",
+      "date": "2026-12-16",
+      "headline": "A villager spotted odd bones by a Neuquén stream; they belong to a cemetery up to 2,500 years old",
+      "id": "neuquen-barrancas-ancient-cemetery",
+      "lat": -36.8,
+      "lon": -69.9,
+      "missed": "Only burials threatened by erosion were dug up; the rest stay underground under provincial policy, and no signs will mark the site, a deliberate choice to keep looters away.",
+      "obscurity": 4,
+      "place": "Cochico Márquez, Barrancas basin",
+      "region": "Americas",
+      "source": "El Doce",
+      "summary": "A resident of Paraje Cochico Márquez, in the Río Barrancas basin of northern Neuquén, saw bones on a stream bank that did not look like an animal's, after erosion had exposed them. Conicet and provincial specialists recovered ceramic vessels, projectile points and grinding stones, and radiocarbon dating of a human bone puts the site at about 2,400 to 2,500 years old.",
+      "url": "https://eldoce.tv/actualidad/2026/12/16/vio-huesos-a-orillas-de-un-arroyo-y-encontraron-un-cementerio-de-hasta-2500-anos/",
+      "why": "It is the northernmost cemetery of its kind found in the province, pushing the known map of these ancient burial customs up towards Mendoza."
+    },
+    {
+      "category": "Science",
+      "country": "Turkey",
+      "date": "2026-12-17",
+      "headline": "AI read 4,000-year-old merchants' tablets and placed one lost Anatolian city 200 km from earlier guesses",
+      "id": "anatolia-ai-lost-assyrian-cities",
+      "lat": 38.85,
+      "lon": 35.63,
+      "missed": "The authors themselves call the results promising rather than definitive: the average error of about 94 km beat a 2019 model, but not significantly when compared city by city.",
+      "obscurity": 4,
+      "place": "Kültepe (ancient Kaneš), near Kayseri",
+      "region": "Middle East",
+      "source": "Arkeonews",
+      "summary": "Bilkent University researchers fed trade links and directional clues from Old Assyrian merchants' tablets, about 90% of them from 1895-1865 BC, into a graph neural network to estimate where ten lost Bronze Age cities stood. Of 25 settlements named in the records, 15 are located; the model puts Zalpa between Pınarbaşı and Bünyan, more than 200 km from earlier estimates.",
+      "url": "https://arkeonews.net/ai-identifies-possible-locations-of-ten-lost-bronze-age-cities-in-anatolia-using-4000-year-old-assyrian-tablets/",
+      "why": "Business correspondence from a 19th-century BC trading colony is being turned into a map, letting machine learning do the detective work on cities known only by name."
+    },
+    {
+      "category": "Animals",
+      "country": "Brazil",
+      "date": "2026-12-14",
+      "headline": "A small parrot never before recorded in Brazil turned up in Amapá's vast Tumucumaque national park",
+      "id": "tumucumaque-parrotlet-first-brazil",
+      "lat": 1.8,
+      "lon": -52.7,
+      "missed": "The find came from a single mapping expedition whose data researchers say they are only now starting to catalogue, so more surprises from the same survey may follow.",
+      "obscurity": 5,
+      "place": "Montanhas do Tumucumaque National Park, Amapá",
+      "region": "Americas",
+      "source": "Portal Amazônia (Rede Amazônica)",
+      "summary": "Researchers mapping biodiversity in the Montanhas do Tumucumaque National Park recorded the lilac-tailed parrotlet, Touit batavicus, in November, the first record of the species in Brazil. The park straddles Amapá and Pará and covers 3.7 million hectares, Brazil's largest fully protected conservation unit.",
+      "url": "https://portalamazonia.com/meio-ambiente/passaro-raro-registrado-uc-ap",
+      "why": "A parrot can still slip unnoticed into a country as well studied for birds as Brazil, a reminder of how little of its northern Amazon has been surveyed."
     }
   ],
   "track": {
