@@ -230,8 +230,28 @@
     }
   ],
   "date": "2026-12-17",
-  "generatedAt": "2026-12-17T08:20:00Z",
+  "generatedAt": "2026-12-17T14:02:00Z",
   "headlines": [
+    {
+      "category": "Economy",
+      "country": "United Kingdom",
+      "coveredBy": [
+        "PA Media",
+        "The Independent"
+      ],
+      "date": "2026-12-17",
+      "headline": "Bank of England holds rates at 4% by a 5-4 vote, wrong-footing markets that expected a second rise",
+      "id": "boe-holds-4pc-dec",
+      "lat": 51.51,
+      "lon": -0.09,
+      "missed": "The Bank cut its forecast for the inflation peak to about 4% in mid-2027, from roughly 5% a month ago, which is what tipped a close vote towards holding.",
+      "nation": "UK-wide",
+      "place": "Threadneedle Street, London",
+      "region": "Europe",
+      "source": "PA Media",
+      "summary": "Governor Andrew Bailey sided with the five members who voted to keep Bank Rate at 4%, while four wanted 4.25%, after traders had priced in an 80% chance of a hike. The minutes say a rise as soon as February is possible, with a 26% energy price cap increase due in January.",
+      "url": "https://uk.news.yahoo.com/bank-england-holds-interest-rates-123419423.html"
+    },
     {
       "category": "Politics",
       "country": "United Kingdom",
@@ -242,8 +262,8 @@
         "Channel 4 News",
         "PA Media"
       ],
-      "date": "2026-12-16",
-      "headline": "Burnham unveils his 10-year 'Hope for Britain' plan, letting councils seize neglected rented homes",
+      "date": "2026-12-17",
+      "headline": "Burnham's 10-year plan caps rail fares at 60p a mile and replaces the Lords with an elected Senate",
       "id": "burnham-plan-for-britain-cuts",
       "lat": 51.5,
       "lon": -0.13,
@@ -252,28 +272,8 @@
       "place": "Westminster",
       "region": "Europe",
       "source": "BBC News",
-      "summary": "The prime minister sets out the plan in a speech and a Commons statement on Parliament's last day before Christmas, promising a free-at-the-point-of-use National Care Service, AI 'clusters', and powers for English councils to tax empty shops and seize homes from landlords who fail to maintain them. Downing Street talks of 'downpayments', with some measures funded only at next year's spending review, and the plan stops short of nationalising water.",
+      "summary": "The plan, launched on Parliament's last day before Christmas, promises a £60bn council housing fund, buses in England back under public control, free bus travel for 16 and 17-year-olds from 2028, nine new reservoirs and fast-track powers for councils to seize neglected rented homes. No 10 calls it fully funded within the fiscal rules, and the House of Lords would give way to an elected Senate of the Nations and Regions.",
       "url": "https://www.yahoo.com/news/articles/burnham-unveil-10-plan-put-223120616.html"
-    },
-    {
-      "category": "Economy",
-      "country": "United Kingdom",
-      "coveredBy": [
-        "PA Media",
-        "Reuters UK"
-      ],
-      "date": "2026-12-16",
-      "headline": "Inflation holds at 3.6%, leaving Thursday's Bank of England rate decision a close call",
-      "id": "uk-cpi-november-holds",
-      "lat": 51.5,
-      "lon": -0.13,
-      "missed": "Homes off the gas grid feel energy costs differently: Scotland has opened a third £300 heating-oil payment, taking help to £900, with 9,810 awards made by 11 December.",
-      "nation": "UK-wide",
-      "place": "Westminster",
-      "region": "Europe",
-      "source": "PA Media",
-      "summary": "CPI inflation stayed at 3.6% in November, below the 3.7% expected, as motor fuel fell 3.7% in a month while food inflation rose to 1.5% from 0.9%. Economists are split on whether the Bank of England raises rates from 4% to 4.25% on Thursday, with a 26% energy price cap rise due in January.",
-      "url": "https://www.expressandstar.com/uk-news/interest-rate-hike-a-close-call-for-bank-of-england-after-inflation-steadies-9510541"
     },
     {
       "category": "Politics",
@@ -336,28 +336,9 @@
       "source": "PA Media",
       "summary": "NHS Blood and Transplant has issued its second-highest alert, asking hospitals to use emergency protocols to cut blood use, so planned hip and knee operations may be cancelled while emergency, cancer and transplant surgery continue. More than 6,000 donor appointments were cancelled through illness in the first week of December.",
       "url": "https://www.expressandstar.com/uk-news/pre-planned-operations-could-be-cancelled-due-to-critically-low-blood-stocks-9509806"
-    },
-    {
-      "category": "Economy",
-      "country": "United Kingdom",
-      "coveredBy": [
-        "PA Media"
-      ],
-      "date": "2026-12-15",
-      "headline": "Unemployment rises to 4.7% and real pay stalls for the first time in more than three years",
-      "id": "uk-jobless-real-pay-stall",
-      "lat": 51.5,
-      "lon": -0.13,
-      "missed": "The ONS says an HMRC processing change has shifted jobs into small firms on its business register, pulling measured pay growth down by about 0.2 points since early 2026.",
-      "nation": "UK-wide",
-      "place": "Westminster",
-      "region": "Europe",
-      "source": "PA Media",
-      "summary": "Unemployment rose to 4.7% in the three months to October, against forecasts that it would hold, while regular pay growth slowed to 3.4%, leaving wages flat after inflation for the first time in over three years. Vacancies fell to about 704,000, some 27,000 fewer than a year earlier.",
-      "url": "https://www.irishnews.com/news/uk/wage-growth-fails-to-outstrip-inflation-for-first-time-in-more-than-three-years-RAD2XBX2EFIE7NBP2X55P5PI4U/"
     }
   ],
-  "note": "The Bank of England decides on rates today while Stormont's budget talks run up against Christmas. In the margins: the Haverfordwest courtroom that tried the Rebecca Rioters is to become a theatre.",
+  "note": "The Bank of England surprised the markets by holding at 4%, and Burnham's ten-year plan is out. In the margins: Rousay's fourth winter-white stoat, and a Pembrokeshire courtroom turning into a theatre.",
   "stories": [
     {
       "category": "Animals",
