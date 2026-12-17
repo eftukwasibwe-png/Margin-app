@@ -1,0 +1,394 @@
+{
+ "bubbling": [
+  {
+   "bigScore": 2,
+   "category": "Economy",
+   "country": "Uganda",
+   "date": "2026-12-16",
+   "firstFlagged": "2026-12-17",
+   "headline": "Contractor hands back UGX 16.8bn advance after Kigezi tourism roads reach 2% of planned progress",
+   "id": "kabale-bunyonyi-road-refund",
+   "lat": -1.25,
+   "lon": 29.99,
+   "missed": "The IG's findings say only a 920-metre stretch of the Bunyonyi road had been excavated by April, and the campsite, equipment and supervisor facilities had not even been set up.",
+   "momentum": [
+    {
+     "date": "2025-03-24",
+     "text": "UGX 16.8bn advance paid to Samcrete after Works ministry approval"
+    },
+    {
+     "date": "2026-04-30",
+     "text": "Works at 2.13% against a planned 37.15%"
+    },
+    {
+     "date": "2026-12-16",
+     "text": "IG announces full refund of the advance to the Consolidated Fund"
+    }
+   ],
+   "nation": "Western",
+   "obscurity": 4,
+   "place": "Kabale and Kisoro",
+   "region": "Africa",
+   "signal": "medium",
+   "source": "Nile Post",
+   "summary": "The Inspectorate of Government says Samcrete Egypt Engineers and Contractors has refunded the full UGX 16.8 billion advance on the UGX 112 billion contract to tarmac 33.2 km of the Kabale-Lake Bunyonyi and Kisoro-Mgahinga roads. By the end of April the works stood at 2.13% against a planned 37.15%, and the IG has told the Works ministry to cash the contractor's performance security by 22 December.",
+   "url": "https://nilepost.co.ug/news/395385/ig-recovers-shs17-billion-from-contractor-over-delayed-road-project",
+   "watchFor": "The Works ministry liquidating Samcrete's performance security by 22 December, the contract being terminated, or MPs from Kigezi demanding a new contractor.",
+   "why": "The roads serve two of Uganda's main tourism draws, so a cashed guarantee or terminated contract would leave government needing a new plan and raise questions about how the advance was approved."
+  },
+  {
+   "bigScore": 3,
+   "category": "Technology",
+   "country": "Uganda",
+   "date": "2026-12-11",
+   "firstFlagged": "2026-12-08",
+   "headline": "Wi-Fi hotspot amnesty ends with no extension, and telecoms are told to cut off unregistered sellers",
+   "id": "wifi-hotspot-amnesty",
+   "lat": 0.35,
+   "lon": 32.58,
+   "missed": "Campus Bee reports the switch-off is likely to hit thousands of university students in hostels, who rely on hotspot vouchers selling 24 hours of internet for as little as UGX 1,000.",
+   "momentum": [
+    {
+     "date": "2026-10-01",
+     "text": "Hotspot operators petition the Speaker over arrests and equipment seizures"
+    },
+    {
+     "date": "2026-10-20",
+     "text": "Parliament takes up the operators' petition"
+    },
+    {
+     "date": "2026-12-07",
+     "text": "ICT committee: about 1,500 of ~4,000 operators agree to register; amnesty to 12 Dec"
+    },
+    {
+     "date": "2026-12-09",
+     "text": "Parliament adopts committee report on regularising hotspot operators"
+    },
+    {
+     "date": "2026-12-11",
+     "text": "UCC: no more extensions; telecoms told to cut off unregistered hotspots"
+    }
+   ],
+   "nation": "Uganda-wide",
+   "obscurity": 3,
+   "place": "Uganda-wide",
+   "region": "Africa",
+   "signal": "high",
+   "source": "UG Standard",
+   "summary": "The Uganda Communications Commission says there will be no further extensions after the amnesty ended on Saturday 12 December: telecoms and internet providers must cut off hotspots without signed agency agreements, file agent registers by 14 December and face compliance checks from 16 December. UCC has asked the police and army chiefs to support enforcement; KACITA counts more than 4,000 unlicensed sellers.",
+   "url": "https://www.ugstandard.com/ucc-tells-telecoms-to-cut-off-unregistered-wi-fi-hotspots-after-saturday-deadline/",
+   "watchFor": "Hotspots switched off or equipment seized after the 16 December compliance checks, or MPs or KACITA challenging the enforcement.",
+   "why": "Cheap hotspot Wi-Fi is how many low-income Ugandans get online, so enforcement after the amnesty could cut access in neighbourhoods nationwide and test a disputed UGX 148 billion lost-tax claim."
+  },
+  {
+   "bigScore": 3,
+   "category": "Economy",
+   "country": "Uganda",
+   "date": "2026-12-12",
+   "firstFlagged": "2026-12-08",
+   "headline": "Cane growers in Buganda and Busoga halt deliveries to mills, demanding UGX 170,000 a tonne",
+   "id": "sugarcane-supply-halt",
+   "lat": 0.6,
+   "lon": 33.47,
+   "missed": "In Namayingo, Busia, Bugiri and Mayuge, farmers say cane is drying in fields while CN Sugar's mill waits for a licence, and hauling to distant mills costs about UGX 600,000.",
+   "momentum": [
+    {
+     "date": "2026-12-01",
+     "text": "Greater Mukono outgrowers suspend cane deliveries for two weeks"
+    },
+    {
+     "date": "2026-12-01",
+     "text": "Minister of State Diana Mutasingwa pledges talks and a Cabinet briefing"
+    },
+    {
+     "date": "2026-12-05",
+     "text": "Buganda and Busoga growers vow to continue and appeal to Museveni"
+    },
+    {
+     "date": "2026-12-12",
+     "text": "Busoga growers give government a week to license CN Sugar's Namayingo mill"
+    }
+   ],
+   "nation": "Eastern",
+   "obscurity": 3,
+   "place": "Busoga and Buganda cane belt",
+   "region": "Africa",
+   "signal": "medium",
+   "source": "Uganda Broadcasting Corporation",
+   "summary": "The Greater Mukono Sugarcane Outgrowers Co-operative announced a two-week suspension of cane deliveries on 1 December, demanding UGX 170,000 a tonne against the current UGX 140,000 and blaming soaring diesel costs. On 5 December growers' chairman Julius Katerevu said the action would continue until millers and government respond, and appealed to President Museveni to intervene.",
+   "url": "https://ubc.go.ug/2026/12/05/sugarcane-growers-vow-to-continue-protest-over-low-prices",
+   "watchFor": "The suspension extended past mid-December, a Cabinet decision on cane pricing or CN Sugar's licence, or growers' threatened demonstrations at the trade ministry.",
+   "why": "A prolonged supply halt across two sugar regions could hit mill output and sugar prices at a time of rising inflation, and a minister has already promised to take the dispute to Cabinet."
+  },
+  {
+   "bigScore": 3,
+   "category": "Economy",
+   "country": "Uganda",
+   "date": "2026-12-09",
+   "firstFlagged": "2026-12-10",
+   "headline": "With three weeks to EU deforestation rules, only about 40% of Uganda's coffee farms have been mapped",
+   "id": "eudr-coffee-countdown",
+   "lat": 0.35,
+   "lon": 32.58,
+   "missed": "A search found SEATINI Uganda's challenge to the ministry's claim that the second farm-mapping phase has begun reported only by Nile Post; no other national outlet has followed it up.",
+   "momentum": [
+    {
+     "date": "2026-12-09",
+     "text": "Ministry: 1.65m of ~4m coffee farms mapped, about 40% of target"
+    },
+    {
+     "date": "2026-12-09",
+     "text": "SEATINI disputes government claim that second registration phase has begun"
+    }
+   ],
+   "nation": "Uganda-wide",
+   "obscurity": 3,
+   "place": "Uganda-wide",
+   "region": "Africa",
+   "signal": "medium",
+   "source": "Nile Post",
+   "summary": "The EU Deforestation Regulation takes effect on 30 December, requiring coffee sold into Europe to be traceable to a deforestation-free farm. The agriculture ministry says 1.65 million of an estimated 4 million coffee farms have been mapped, about 40% of its target, and that a second registration phase has started; the trade-policy group SEATINI Uganda says that phase has not yet rolled out.",
+   "url": "https://nilepost.co.ug/environment/394070/uganda-faces-21-day-countdown-to-eu-deforestation-rules-as-coffee-traceability-gaps-persist",
+   "watchFor": "Exporters reporting delayed or rejected EU consignments after 30 December, or official confirmation of how far the second farm-mapping phase has got.",
+   "why": "Coffee is one of Uganda's biggest exports and is grown by millions of smallholders, so any shipments held up or farmers shut out of the EU market after 30 December would quickly become a national economic story."
+  },
+  {
+   "bigScore": 2,
+   "category": "Economy",
+   "country": "Uganda",
+   "date": "2026-12-10",
+   "firstFlagged": "2026-12-14",
+   "headline": "Army commander halts Ibanda gold mining until miners add value locally and pay their taxes",
+   "id": "ibanda-gold-suspension",
+   "lat": -0.13,
+   "lon": 30.5,
+   "missed": "When Ibanda last halted mining, in May, the district commissioner acted over damage to Katembe Wetland; this time the army cites exports and taxes, not the environment.",
+   "momentum": [
+    {
+     "date": "2026-05-04",
+     "text": "Ibanda RDC halts Chinese-run gold mining at Katembe Wetland, Rukiri"
+    },
+    {
+     "date": "2026-12-10",
+     "text": "UPDF Second Division commander suspends mining in Kitaka and Kicuzi"
+    },
+    {
+     "date": "2026-12-10",
+     "text": "District asks energy ministry for list of licensed mining companies"
+    }
+   ],
+   "nation": "Western",
+   "obscurity": 4,
+   "place": "Kitaka and Kicuzi, Ibanda",
+   "region": "Africa",
+   "signal": "medium",
+   "source": "Nile Post",
+   "summary": "At a security meeting at Ibanda district headquarters, UPDF Second Division commander Maj Gen Paul Muhanguzi suspended gold mining in Kitaka, Rukiri Sub-county, and in Kicuzi Sub-county over alleged unlicensed operations, raw exports, unpaid taxes and abandoned open pits. Soldiers will reinforce the Mineral Police Protection Unit while the district checks licences with the energy ministry.",
+   "url": "https://nilepost.co.ug/news/394260/updf-orders-suspension-of-gold-mining-in-ibanda-over-compliance-concerns",
+   "watchFor": "Soldiers deployed at the pits, licence holders such as Simba Mining challenging the order, or the energy ministry publishing its list of licensed companies.",
+   "why": "An army-enforced halt tied to local value addition could spread to other goldfields and draw in the energy ministry, licence holders and their Chinese partners, making Ibanda a test case for how mining is policed."
+  },
+  {
+   "bigScore": 2,
+   "category": "Economy",
+   "country": "Uganda",
+   "date": "2026-12-08",
+   "firstFlagged": "2026-12-09",
+   "headline": "Airtel's Quick Loan has been down for days, locking out even borrowers who repaid",
+   "id": "airtel-quick-loan-outage",
+   "lat": 0.35,
+   "lon": 32.58,
+   "missed": "A search found no national outlet reporting a restoration date or any regulator's comment; the outage is documented only by Nile Post, which cites Airtel's statement to Red Pepper.",
+   "momentum": [
+    {
+     "date": "2026-12-07",
+     "text": "Airtel acknowledges a Quick Loan 'service disruption' on social media"
+    },
+    {
+     "date": "2026-12-08",
+     "text": "Airtel PR blames a system upgrade and reconciliation; no restoration date"
+    }
+   ],
+   "nation": "Uganda-wide",
+   "obscurity": 3,
+   "place": "Uganda-wide",
+   "region": "Africa",
+   "signal": "medium",
+   "source": "Nile Post",
+   "summary": "Airtel Money's Quick Loan, underwritten by Housing Finance Bank, has been unavailable for several days, with customers who say they cleared loans of UGX 230,000 to UGX 800,000 getting the error \"Payer is not allowed to send payments\". Airtel acknowledged a service disruption on Monday and told Red Pepper the service was switched off for a system upgrade and reconciliation that has taken longer than expected.",
+   "url": "https://nilepost.co.ug/businesses/393406/we-promise-to-behave-ugandans-plead-online-as-airtels-quick-loan-goes-silent",
+   "watchFor": "The service staying off past this week, a cause or restoration date from Airtel, or Bank of Uganda, UCC or MPs commenting.",
+   "why": "Mobile-money credit is now a daily lifeline for millions, and the Prime Minister raised concerns about mobile-money borrowing in Parliament in November, so a lengthy outage could draw in MPs or regulators."
+  }
+ ],
+ "date": "2026-12-17",
+ "generatedAt": "2026-12-17T05:41:00Z",
+ "headlines": [
+  {
+   "category": "Politics",
+   "country": "Uganda",
+   "coveredBy": [
+    "Nile Post",
+    "New Vision",
+    "Daily Monitor"
+   ],
+   "date": "2026-12-16",
+   "headline": "Army holds Mugisha Muntu as ANT says his whereabouts are unknown and police block its offices",
+   "id": "muntu-whereabouts-unknown",
+   "lat": 0.3,
+   "lon": 32.54,
+   "missed": "Uganda Law Society rapid-response lawyers searched Kampala police stations and known detention sites without finding him, and police told ANT that entering its own offices needed the IGP's clearance.",
+   "nation": "Central",
+   "place": "Lungujja, Kampala",
+   "region": "Africa",
+   "source": "Nile Post",
+   "summary": "The UPDF says former army commander and ANT leader Mugisha Muntu, 68, will face the General Court Martial over alleged subversive activities, but it has not detailed charges or produced him in court. ANT and FDC demand his release or production before a civilian court within 48 hours, and police blocked a joint opposition press conference at ANT's Lungujja offices on 16 December.",
+   "url": "https://nilepost.co.ug/news/395279/ant-accuses-government-of-political-persecution-as-gen-muntus-whereabouts-remain-unknown"
+  },
+  {
+   "category": "Economy",
+   "country": "Uganda",
+   "coveredBy": [
+    "Nile Post",
+    "Daily Monitor",
+    "Uganda Radio Network"
+   ],
+   "date": "2026-12-15",
+   "headline": "Cabinet proposes a smaller UGX 79.22 trillion budget for 2027/28 as the framework paper goes to Parliament",
+   "id": "budget-2027-28-framework",
+   "lat": 0.35,
+   "lon": 32.58,
+   "missed": "The budget strategy also proposes banning projects that start before they are ready, and pledges to clear all domestic arrears owed to contractors and suppliers within three financial years.",
+   "nation": "Uganda-wide",
+   "place": "Uganda-wide",
+   "region": "Africa",
+   "source": "Nile Post",
+   "summary": "Cabinet's 2027/28 framework is 6.1% below this year's UGX 84.39 trillion, aims to borrow less and lift domestic revenue by UGX 4.88 trillion, and steers about 90% of spending to agro-industry, tourism, minerals and science. Cabinet also approved a UGX 4.987 trillion supplementary for this year, covering AFCON preparations and security.",
+   "url": "https://nilepost.co.ug/news/394952/government-proposes-shs79-trillion-budget-for-2027-28"
+  },
+  {
+   "category": "Politics",
+   "country": "Uganda",
+   "coveredBy": [
+    "New Vision",
+    "Nile Post"
+   ],
+   "date": "2026-12-16",
+   "headline": "Uganda Law Society votes on Friday without nine struck-off candidates as Ssemakadde seeks to halt the poll",
+   "id": "uls-election-appeal",
+   "lat": 0.06,
+   "lon": 32.46,
+   "missed": "Beyond the presidency, the treasurer's post and the Central and Eastern regional council seats will go to unopposed candidates, so part of the new council is settled before any vote is cast.",
+   "nation": "Central",
+   "place": "Entebbe",
+   "region": "Africa",
+   "source": "New Vision",
+   "summary": "High Court judge Simon Peter Kinobe ordered nine candidates, including Isaac Ssemakadde, off the ballot for breaching nomination rules; they appealed on 15 December, and Ssemakadde has asked the election committee to suspend the 18 December vote in Entebbe until the Court of Appeal rules. Four presidential candidates remain: Isaac Atukunda, Linda Alinda Ikanza, Kenneth Muhangi and Ahmed Kalule Mukasa.",
+   "url": "https://www.newvision.co.ug/category/news/lawyer-ssemakadde-seeks-freeze-on-law-society-NV_245921_122026"
+  },
+  {
+   "category": "Politics",
+   "country": "Uganda",
+   "coveredBy": [
+    "New Vision",
+    "Daily Monitor",
+    "NTV Uganda"
+   ],
+   "date": "2026-12-16",
+   "headline": "Besigye's treason trial is adjourned to 13 January as the High Court cites a crowded calendar",
+   "id": "besigye-trial-january",
+   "lat": 0.31,
+   "lon": 32.58,
+   "missed": "The case now leans on digital evidence: in November the court admitted forensic reports on three phones and six covert audio devices, while the police cyber-crime chief is still mid-testimony.",
+   "nation": "Central",
+   "place": "Kampala",
+   "region": "Africa",
+   "source": "New Vision",
+   "summary": "Justice Emmanuel Baguma adjourned the treason and misprision of treason trial of Kizza Besigye, his aide Obeid Lutale and UPDF Capt Denish Oyaa Oola, setting daily hearings from 13 to 28 January 2027. Prosecutors allege the three conspired in Switzerland, Greece, Kenya and Uganda in 2023-2024 to overthrow the government by force.",
+   "url": "https://www.newvision.co.ug/category/news/besigye-treason-trial-adjourned-to-january-20-NV_245930_122026"
+  }
+ ],
+ "note": "A courts-and-custody morning: Muntu's detention, Besigye's adjournment and a law society vote under appeal. In the margins, a rhino named by Jamaican dancehall stars, a weed with 16,000 seeds, and why your 81st unit of power costs less.",
+ "stories": [
+  {
+   "category": "Animals",
+   "country": "Uganda",
+   "date": "2026-12-16",
+   "headline": "Jamaican dancehall group T.O.K. names a Ziwa rhino 'Foot Prince', at US$10,000 a name",
+   "id": "ziwa-rhino-foot-prince",
+   "lat": 1.5,
+   "lead": true,
+   "lon": 32.08,
+   "missed": "With rhinos returned to Ajai and Kidepo this year, UWA is aiming for at least 20 in each, and 17 more Ziwa rhinos are due to be named on 19 January 2027.",
+   "nation": "Central",
+   "obscurity": 4,
+   "place": "Ziwa Rhino Sanctuary, Nakasongola",
+   "region": "Africa",
+   "source": "Nile Post",
+   "summary": "Visiting Jamaican group T.O.K. named a rhino at Ziwa 'Foot Prince', a nod to its big footprints and the band's 'Tribe of Kings' identity. The Uganda Wildlife Authority says a naming costs US$10,000 and confers no ownership; Uganda now has 63 rhinos, 51 of them at Ziwa, after losing its wild rhinos by 1983.",
+   "url": "https://nilepost.co.ug/animal-conservation/395291/jamaican-group-t-o-k-names-baby-rhino-foot-prince-at-ziwa",
+   "why": "Celebrity rhino-naming has quietly become a funding stream for rebuilding a species Uganda once lost entirely."
+  },
+  {
+   "category": "Science",
+   "country": "Uganda",
+   "date": "2026-12-15",
+   "headline": "A golden parasitic weed that can shed 16,000 seeds in three months has moved on to Teso's cassava",
+   "id": "teso-golden-dodder",
+   "lat": 1.75,
+   "lon": 33.65,
+   "missed": "NARO plans a selective bioherbicide, and its entomologist has asked wildlife authorities for help because the weed also threatens protected areas and national parks.",
+   "nation": "Eastern",
+   "obscurity": 4,
+   "place": "Gweri and Asuret, Soroti",
+   "region": "Africa",
+   "source": "New Vision",
+   "summary": "Golden dodder, a South American parasite known in Teso as 'Okodikod', has spread across Soroti district, forcing a Gweri farmer to cut down mango trees and leaving citrus in Okunguro without fruit. NARO entomologist Dr Kasifa Katono says a single plant can produce up to 16,000 seeds in three months, and agriculture ministry inspectors say it is now attacking cassava, Teso's staple.",
+   "url": "https://www.newvision.co.ug/category/agriculture/how-golden-dodder-weed-threatens-farmers-food-NV_245858_122026",
+   "why": "A weed that arrived more than 50 years ago has only now reached the crop the region eats."
+  },
+  {
+   "category": "Science",
+   "country": "Uganda",
+   "date": "2026-12-17",
+   "headline": "Uganda's electricity gets cheaper after the 80th unit each month, to tempt households off charcoal",
+   "id": "power-cooking-tariff",
+   "lat": 0.35,
+   "lon": 32.58,
+   "missed": "ERA set the cooking block using World Bank-supported research suggesting electric cooking adds only about 20 to 40 units a month to a household's consumption.",
+   "nation": "Uganda-wide",
+   "obscurity": 4,
+   "place": "Uganda-wide",
+   "region": "Africa",
+   "source": "Daily Express",
+   "summary": "The Electricity Regulatory Authority says units 81 to 150 each month are billed at a 'cooking tariff' of UGX 412 per kWh, well below the UGX 779.4 charged for units 16 to 80, because surveys found households use about 80 units before they cook with power. The same money also buys fewer units on the month's first token, which carries a UGX 3,360 service charge, and for connection-loan customers, who lose 15% of every purchase.",
+   "url": "https://dailyexpress.co.ug/2026/12/17/explainer-why-prepaid-electricity-units-vary-even-with-same-amount/",
+   "why": "It solves a puzzle familiar to every prepaid-meter buyer and shows a power tariff doubling as climate policy."
+  },
+  {
+   "category": "Culture",
+   "country": "Uganda",
+   "date": "2026-12-16",
+   "headline": "Gulu healers who kept their knowledge alive through the war are urged to guard it as intellectual property",
+   "id": "gulu-healers-ip",
+   "lat": 2.78,
+   "lon": 32.3,
+   "missed": "URSB presents the Gulu session as one of a series pitching intellectual property as a way to add value to heritage, not merely to preserve it.",
+   "nation": "Northern",
+   "obscurity": 5,
+   "place": "Gulu City",
+   "region": "Africa",
+   "source": "Daily Express",
+   "summary": "At a Uganda Registration Services Bureau meeting in Gulu City on 16 December, traditional healers and cultural leaders were urged to use intellectual-property tools to document, brand and protect traditional medicine, music, poetry and architecture. Prof Alice Lamwaka told elders: \"your knowledge survived the war because you carried it in your heads\", and warned it could vanish if never written down.",
+   "url": "https://dailyexpress.co.ug/2026/12/17/ursb-urges-use-of-intellectual-property-to-preserve-indigenous-knowledge/",
+   "why": "Knowledge that survived a war in people's memories now faces a quieter threat: never being recorded."
+  }
+ ],
+ "track": {
+  "avgLeadDays": null,
+  "flagged": 8,
+  "mainstream": 0,
+  "promoted": [],
+  "since": "2026-12-08"
+ }
+}
