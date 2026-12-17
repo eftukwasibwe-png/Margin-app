@@ -769,7 +769,7 @@
       }
     ]
   },
-  "generatedAt": "2026-12-17T06:40:45Z",
+  "generatedAt": "2026-12-17T10:20:00Z",
   "headlines": [
     {
       "category": "Conflict",
@@ -779,8 +779,8 @@
         "Reuters",
         "AP"
       ],
-      "date": "2026-12-16",
-      "headline": "Iran threatens pre-emptive strikes on US warships enforcing the blockade as tankers are hit across the region",
+      "date": "2026-12-17",
+      "headline": "Iran threatens pre-emptive strikes on US blockade ships and claims four tankers are ablaze in Hormuz",
       "id": "iran-break-blockade-orders",
       "lat": 27.18,
       "lon": 56.27,
@@ -788,7 +788,7 @@
       "place": "Strait of Hormuz, off Bandar Abbas",
       "region": "Middle East",
       "source": "Al Jazeera",
-      "summary": "Mohsen Rezaei, secretary of Iran's Supreme National Security Council, said the armed forces have orders to neutralise the US blockade in stages, and an army think-tank chief has threatened pre-emptive operations against US vessels in the Strait of Hormuz. A tanker sank off Djibouti after a projectile hit it and other vessels were reportedly struck off Saudi Arabia and Iraq, according to the UK maritime agency UKMTO.",
+      "summary": "Iran's Revolutionary Guards navy said four oil tankers caught fire in the Strait of Hormuz, two after striking mines, while the Hong Kong-flagged Mulberry was hit with an engine-room fire and three crew missing. An Iranian army official has threatened pre-emptive strikes on US vessels enforcing the blockade, and the UK maritime agency UKMTO reported a tanker sunk off Djibouti and others hit off Saudi Arabia and Iraq.",
       "url": "https://www.aljazeera.com/news/liveblog/2026/12/16/iran-war-live-tehran-moves-to-break-the-blockade-as-orders-go-out"
     },
     {
@@ -829,6 +829,25 @@
       "source": "Reuters (via Free Malaysia Today)",
       "summary": "An Israeli artillery shell struck a UNDOF facility in southern Syria, killing at least four Nepalese peacekeepers and wounding 12, though the UN Secretary-General's statement referred to two dead. Israel's military said a reserve battery's shell deviated from its target, expressed regret and ordered an investigation; Syria called it a flagrant violation of international law.",
       "url": "https://www.freemalaysiatoday.com/category/highlight/2026/12/17/israeli-strike-kills-at-least-4-nepalese-peacekeepers-at-un-facility-in-syria"
+    },
+    {
+      "category": "Disaster",
+      "country": "India",
+      "coveredBy": [
+        "Reuters",
+        "AFP"
+      ],
+      "date": "2026-12-17",
+      "headline": "Death toll from India's Chinakuri coal mine blast rises to 33, with dozens of miners still missing",
+      "id": "asansol-coal-mine-blast",
+      "lat": 23.7,
+      "lon": 86.9,
+      "missed": "Trapped workers are believed to be near Level 32, about 3 km from the entrance, where carbon monoxide topped 2,000 ppm; five rescuers reportedly lost consciousness.",
+      "place": "Chinakuri No. 3 Colliery, near Asansol",
+      "region": "Asia",
+      "source": "Reuters (via Dawn)",
+      "summary": "Officials said on Thursday that 33 people have died after the 13 December explosion at the Chinakuri No. 3 colliery in West Bengal, and West Bengal's chief minister has put the number missing at about 60. A coal workers' federation alleges blasting continued for hours while the main ventilation was down, and an Australian rescue team has joined teams working through toxic gas.",
+      "url": "https://www.dawn.com/news/2051860/india-coal-mine-blast-toll-rises-to-33-dozens-trapped"
     },
     {
       "category": "Conflict",
