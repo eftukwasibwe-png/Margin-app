@@ -224,6 +224,511 @@
     }
   ],
   "date": "2026-12-17",
+  "degrees": {
+    "anchors": [
+      {
+        "id": "ug-bonds",
+        "kind": "money",
+        "label": "Uganda bonds"
+      },
+      {
+        "id": "commute",
+        "kind": "place",
+        "label": "Commute"
+      },
+      {
+        "id": "work",
+        "kind": "work",
+        "label": "Work"
+      },
+      {
+        "id": "my-weekly-shop",
+        "kind": "money",
+        "label": "My weekly shop"
+      }
+    ],
+    "anchorsAt": "2026-12-08T00:02:41.034Z",
+    "basedOn": {
+      "ug": "2026-12-16T05:36:35Z",
+      "uk": "2026-12-17T02:34:03Z",
+      "world": "2026-12-17T02:10:49Z"
+    },
+    "generatedAt": "2026-12-17T02:40:46Z",
+    "quiet": [
+      "commute"
+    ],
+    "v": 2,
+    "week": {
+      "byAnchor": {
+        "my-weekly-shop": {
+          "cost": 8,
+          "favour": 1,
+          "watch": 9
+        },
+        "ug-bonds": {
+          "cost": 0,
+          "favour": 0,
+          "watch": 12
+        },
+        "work": {
+          "cost": 0,
+          "favour": 0,
+          "watch": 19
+        }
+      },
+      "days": 6,
+      "line": "Over 6 days the weekly shop leaned towards higher prices, while Work and Uganda bonds had routes to watch."
+    },
+    "you": [
+      {
+        "anchor": "my-weekly-shop",
+        "category": "Economy",
+        "ed": "uk",
+        "headline": "Inflation holds at 3.6%, leaving Thursday's Bank of England rate decision a close call",
+        "id": "uk-cpi-november-holds",
+        "impact": {
+          "dir": "cost",
+          "horizon": "months",
+          "size": "small",
+          "sure": 3,
+          "tag": "Food",
+          "text": "Supermarket food prices are rising faster again this winter",
+          "when": "this winter"
+        },
+        "place": "Westminster",
+        "route": [
+          {
+            "node": "The story: inflation holds at 3.6%",
+            "source": "PA Media",
+            "str": "s",
+            "type": "MONEY",
+            "url": "https://www.expressandstar.com/uk-news/interest-rate-hike-a-close-call-for-bank-of-england-after-inflation-steadies-9510541",
+            "verb": "shows rising",
+            "why": "Food inflation rose to 1.5% in November from 0.9%, even as motor fuel fell 3.7% in a month."
+          },
+          {
+            "node": "UK supermarket food prices",
+            "str": "l",
+            "type": "MONEY",
+            "verb": "raises the cost of",
+            "weak": true,
+            "why": "Food is most of a weekly shop, so faster food inflation usually shows up at the till within weeks."
+          }
+        ],
+        "sec": "head",
+        "short": "Food prices",
+        "source": "PA Media",
+        "url": "https://www.expressandstar.com/uk-news/interest-rate-hike-a-close-call-for-bank-of-england-after-inflation-steadies-9510541"
+      },
+      {
+        "anchor": "my-weekly-shop",
+        "category": "Conflict",
+        "ed": "world",
+        "headline": "Iran threatens pre-emptive strikes on US warships enforcing the blockade as tankers are hit across the region",
+        "id": "iran-break-blockade-orders",
+        "impact": {
+          "dir": "watch",
+          "horizon": "weeks",
+          "size": "small",
+          "sure": 2,
+          "tag": "Fuel",
+          "text": "Fuel relief on food prices may stall if Hormuz attacks lift oil again",
+          "when": "next few weeks"
+        },
+        "place": "Strait of Hormuz, off Bandar Abbas",
+        "route": [
+          {
+            "node": "The story: Iran threatens blockade ships",
+            "source": "Al-Monitor",
+            "str": "s",
+            "type": "SUPPLY",
+            "url": "https://www.al-monitor.com/originals/2026/12/oil-breaches-96-hormuz-tensions-unsettle-markets-despite-supply-gains",
+            "verb": "pushes up",
+            "why": "Renewed attacks on Hormuz shipping pushed Brent past $96 earlier this month, reversing part of November's fall."
+          },
+          {
+            "node": "Brent crude price",
+            "source": "PetrolPrices.co.uk",
+            "str": "s",
+            "type": "MONEY",
+            "url": "https://petrolprices.co.uk/christmas-getaway-fuel-prices-record-fall-slowing-december-2026.php",
+            "verb": "sets the price of",
+            "why": "Further UK pump-price cuts depend on oil, PetrolPrices says, with diesel still about 182p a litre."
+          },
+          {
+            "node": "UK diesel prices",
+            "str": "l",
+            "type": "SUPPLY",
+            "verb": "adds to the cost of",
+            "weak": true,
+            "why": "Diesel moves food from farms to shops, so dearer fuel can slowly feed into grocery prices."
+          }
+        ],
+        "sec": "head",
+        "short": "Iran blockade",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/16/iran-war-live-tehran-moves-to-break-the-blockade-as-orders-go-out"
+      },
+      {
+        "anchor": "ug-bonds",
+        "category": "Conflict",
+        "ed": "world",
+        "headline": "Iran threatens pre-emptive strikes on US warships enforcing the blockade as tankers are hit across the region",
+        "id": "iran-break-blockade-orders",
+        "impact": {
+          "dir": "watch",
+          "horizon": "months",
+          "size": "small",
+          "sure": 2,
+          "tag": "Real yield",
+          "text": "Real returns on Uganda bonds may stay squeezed if oil lifts inflation",
+          "when": "coming months"
+        },
+        "place": "Strait of Hormuz, off Bandar Abbas",
+        "route": [
+          {
+            "node": "The story: Iran threatens blockade ships",
+            "source": "Al-Monitor",
+            "str": "s",
+            "type": "SUPPLY",
+            "url": "https://www.al-monitor.com/originals/2026/12/oil-breaches-96-hormuz-tensions-unsettle-markets-despite-supply-gains",
+            "verb": "pushes up",
+            "why": "Renewed attacks on Hormuz shipping pushed Brent past $96 earlier this month, reversing part of November's fall."
+          },
+          {
+            "node": "Brent crude price",
+            "str": "l",
+            "type": "MONEY",
+            "verb": "feeds into",
+            "weak": true,
+            "why": "Uganda imports its fuel, so dearer crude tends to reach its pump prices and fares within weeks."
+          },
+          {
+            "node": "Uganda's 7.2% inflation",
+            "source": "The Rio Times",
+            "str": "s",
+            "type": "MONEY",
+            "url": "https://www.riotimesonline.com/uganda-inflation-november-2026/",
+            "verb": "cuts the real return on",
+            "why": "UBOS put November inflation at 7.2%, with petrol 37.7% and diesel 54.1% dearer than a year earlier."
+          }
+        ],
+        "sec": "head",
+        "short": "Iran blockade",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/16/iran-war-live-tehran-moves-to-break-the-blockade-as-orders-go-out"
+      },
+      {
+        "anchor": "my-weekly-shop",
+        "category": "Economy",
+        "ed": "uk",
+        "headline": "Shetland fishermen press the fisheries minister for fuel aid as subsidised EU boats fish the same waters",
+        "id": "fishing-fleet-fuel-aid",
+        "impact": {
+          "dir": "cost",
+          "horizon": "months",
+          "size": "small",
+          "sure": 2,
+          "tag": "Fish",
+          "text": "Fish like cod and haddock may stay pricier in UK shops",
+          "when": "next few months"
+        },
+        "place": "Lerwick, Shetland",
+        "route": [
+          {
+            "node": "The story: Shetland boats seek fuel aid",
+            "source": "The Shetland Times",
+            "str": "s",
+            "type": "SUPPLY",
+            "url": "https://www.shetlandtimes.co.uk/news/foreign-rivals-gain-upper-hand-on-fuel-aid-as-shetland-fishe-452303/",
+            "verb": "shows soaring costs for",
+            "why": "Shetland fishermen say fuel prices have more than doubled since January, up to 40% of a trip's cost for some boats."
+          },
+          {
+            "node": "UK fishing boats' fuel bills",
+            "source": "Caithness Business",
+            "str": "s",
+            "type": "MONEY",
+            "url": "https://caithness-business.co.uk/article/31244",
+            "verb": "can raise fish prices in",
+            "weak": true,
+            "why": "Dearer fuel means fewer trips and smaller landings, and shops often pass the cost on; cod and haddock have got dearer."
+          }
+        ],
+        "sec": "bub",
+        "short": "Fishing fuel",
+        "source": "The Shetland Times",
+        "url": "https://www.shetlandtimes.co.uk/news/foreign-rivals-gain-upper-hand-on-fuel-aid-as-shetland-fishe-452303/"
+      },
+      {
+        "anchor": "ug-bonds",
+        "category": "Economy",
+        "ed": "uk",
+        "headline": "Unemployment rises to 4.7% and real pay stalls for the first time in more than three years",
+        "id": "uk-jobless-real-pay-stall",
+        "impact": {
+          "dir": "watch",
+          "horizon": "now",
+          "size": "small",
+          "sure": 2,
+          "tag": "GBP/UGX",
+          "text": "Today's rate decision could shift how many Uganda shillings a pound buys",
+          "when": "today"
+        },
+        "place": "Westminster",
+        "route": [
+          {
+            "node": "The story: real pay stalls as jobless rises",
+            "source": "PA Media",
+            "str": "s",
+            "type": "MONEY",
+            "url": "https://www.irishnews.com/news/uk/wage-growth-fails-to-outstrip-inflation-for-first-time-in-more-than-three-years-RAD2XBX2EFIE7NBP2X55P5PI4U/",
+            "verb": "clouds the odds of",
+            "why": "Unemployment rose to 4.7% and real pay stalled, weaker news than forecast days before a Bank of England decision."
+          },
+          {
+            "node": "Bank of England rate call, 17 Dec",
+            "source": "Global Banking & Finance Review (Reuters)",
+            "str": "s",
+            "type": "MONEY",
+            "url": "https://www.globalbankingandfinance.com/boe-hold-rates-4-00-december-17-narrow-majority-economists/",
+            "verb": "can move",
+            "why": "A Reuters poll found 30 of 56 economists expect a hold at 4% and 26 a rise, with markets pricing a near 90% chance of a move."
+          },
+          {
+            "node": "The pound-to-shilling rate",
+            "str": "l",
+            "type": "MONEY",
+            "verb": "sets the shilling cost of",
+            "weak": true,
+            "why": "Rate surprises often move sterling, which decides how many Uganda shillings each pound buys."
+          }
+        ],
+        "sec": "head",
+        "short": "Real pay stalls",
+        "source": "PA Media",
+        "url": "https://www.irishnews.com/news/uk/wage-growth-fails-to-outstrip-inflation-for-first-time-in-more-than-three-years-RAD2XBX2EFIE7NBP2X55P5PI4U/"
+      },
+      {
+        "anchor": "work",
+        "category": "Politics",
+        "ed": "uk",
+        "headline": "Burnham unveils his 10-year 'Hope for Britain' plan, letting councils seize neglected rented homes",
+        "id": "burnham-plan-for-britain-cuts",
+        "impact": {
+          "dir": "watch",
+          "horizon": "year",
+          "size": "noticeable",
+          "sure": 2,
+          "tag": "New law",
+          "text": "Care and council-powers bills could follow the ten-year plan through 2027",
+          "when": "2027"
+        },
+        "place": "Westminster",
+        "route": [
+          {
+            "node": "The story: Burnham's ten-year plan",
+            "source": "BBC News",
+            "str": "s",
+            "type": "LAW",
+            "url": "https://www.yahoo.com/news/articles/burnham-unveil-10-plan-put-223120616.html",
+            "verb": "could bring bills on",
+            "why": "The plan promises a National Care Service and powers for councils to tax empty shops and seize neglected homes."
+          },
+          {
+            "node": "New care and council-powers laws",
+            "str": "l",
+            "type": "LAW",
+            "verb": "creates new work in",
+            "weak": true,
+            "why": "Big shifts of power and duties usually need new statutes, which bring fresh drafting, advice and legal challenges."
+          }
+        ],
+        "sec": "head",
+        "short": "Plan for Britain",
+        "source": "BBC News",
+        "url": "https://www.yahoo.com/news/articles/burnham-unveil-10-plan-put-223120616.html"
+      },
+      {
+        "anchor": "work",
+        "category": "Politics",
+        "ed": "uk",
+        "headline": "Stormont ministers refuse London's demand to raise £600m, as the NIO threatens to take revenue powers itself",
+        "id": "stormont-budget-stalemate",
+        "impact": {
+          "dir": "watch",
+          "horizon": "months",
+          "size": "small",
+          "sure": 2,
+          "tag": "Devolution",
+          "text": "Devolution law could be tested if London takes NI revenue powers",
+          "when": "early 2027"
+        },
+        "place": "Stormont, Belfast",
+        "route": [
+          {
+            "node": "The story: Stormont's £600m budget standoff",
+            "source": "The Irish Times",
+            "str": "s",
+            "type": "LAW",
+            "url": "https://irishtimes.com/ireland/2026/12/09/stalemate-over-stormonts-budget-continues-despite-updated-uk-government-offer",
+            "verb": "could bring new law on",
+            "why": "Ministers rejected London's terms, and an NIO paper said the government may take powers to raise the money itself."
+          },
+          {
+            "node": "Westminster powers over NI revenue",
+            "str": "l",
+            "type": "LAW",
+            "verb": "raises questions for",
+            "weak": true,
+            "why": "Taking revenue powers from a devolved government would likely need legislation and could invite legal challenge."
+          }
+        ],
+        "sec": "bub",
+        "short": "Stormont budget",
+        "source": "The Irish Times",
+        "url": "https://irishtimes.com/ireland/2026/12/09/stalemate-over-stormonts-budget-continues-despite-updated-uk-government-offer"
+      },
+      {
+        "anchor": "work",
+        "category": "Politics",
+        "ed": "uk",
+        "headline": "Nandy confirms a £150 'national media licence' for every UK household, replacing the BBC licence fee",
+        "id": "bbc-funding-white-paper",
+        "impact": {
+          "dir": "watch",
+          "horizon": "year",
+          "size": "small",
+          "sure": 3,
+          "tag": "New law",
+          "text": "A BBC household levy is likely to need new legislation before 2028",
+          "when": "2027"
+        },
+        "place": "Westminster",
+        "route": [
+          {
+            "node": "The story: £150 BBC household levy",
+            "source": "PA Media",
+            "str": "s",
+            "type": "LAW",
+            "url": "https://www.expressandstar.com/uk-news/nandy-says-bbc-will-die-without-funding-reform-as-she-confirms-ps150-annual-levy-9510329",
+            "verb": "will need new law for",
+            "why": "Nandy confirmed a £150-a-year charge on every household from 2028, collected by TV Licensing, replacing the licence fee."
+          },
+          {
+            "node": "Replacing the TV licence fee in law",
+            "str": "l",
+            "type": "LAW",
+            "verb": "brings new questions for",
+            "weak": true,
+            "why": "The licence fee is set in statute, so charging every household instead would likely need new law and could draw challenge."
+          }
+        ],
+        "sec": "head",
+        "short": "BBC levy",
+        "source": "PA Media",
+        "url": "https://www.expressandstar.com/uk-news/nandy-says-bbc-will-die-without-funding-reform-as-she-confirms-ps150-annual-levy-9510329"
+      },
+      {
+        "anchor": "ug-bonds",
+        "category": "Economy",
+        "ed": "world",
+        "headline": "Two weeks before EU deforestation rules bite, only about 40% of Uganda's coffee farms are mapped",
+        "id": "uganda-coffee-eudr",
+        "impact": {
+          "dir": "watch",
+          "horizon": "months",
+          "size": "small",
+          "sure": 1,
+          "tag": "Shilling",
+          "text": "Coffee export hold-ups could change the pound value of Uganda bonds",
+          "when": "1-3 months"
+        },
+        "place": "Kampala",
+        "route": [
+          {
+            "node": "The story: EU coffee rules from 30 Dec",
+            "source": "Nile Post",
+            "str": "s",
+            "type": "LAW",
+            "url": "https://nilepost.co.ug/environment/394070/uganda-faces-21-day-countdown-to-eu-deforestation-rules-as-coffee-traceability-gaps-persist",
+            "verb": "could hold up",
+            "why": "Coffee sold into Europe must be traceable from 30 December, but only about 40% of Uganda's coffee farms are mapped."
+          },
+          {
+            "node": "Uganda's coffee sales to Europe",
+            "source": "Uganda coffee export report, Feb 2026",
+            "str": "s",
+            "type": "MONEY",
+            "url": "https://ugandacoffee.go.ug/sites/default/files/2026-03/05-February%202026%20Report%20pptx.pdf",
+            "verb": "bring dollars that support",
+            "why": "Europe took 58% of Uganda's coffee exports in February 2026, with Italy the largest buyer at about 29%."
+          },
+          {
+            "node": "The Uganda shilling",
+            "str": "l",
+            "type": "MONEY",
+            "verb": "sets the pound value of",
+            "weak": true,
+            "why": "A weaker shilling would change the pound value of shilling bonds, either way for a buyer."
+          }
+        ],
+        "sec": "bub",
+        "short": "EU coffee rules",
+        "source": "Nile Post",
+        "url": "https://nilepost.co.ug/environment/394070/uganda-faces-21-day-countdown-to-eu-deforestation-rules-as-coffee-traceability-gaps-persist"
+      },
+      {
+        "anchor": "ug-bonds",
+        "category": "Economy",
+        "ed": "ug",
+        "headline": "Cane growers in Buganda and Busoga halt deliveries to mills, demanding UGX 170,000 a tonne",
+        "id": "sugarcane-supply-halt",
+        "impact": {
+          "dir": "watch",
+          "horizon": "months",
+          "size": "small",
+          "sure": 1,
+          "tag": "Inflation",
+          "text": "Uganda bonds could earn less in real terms if food prices keep rising",
+          "when": "next few months"
+        },
+        "place": "Busoga and Buganda cane belt",
+        "route": [
+          {
+            "node": "The story: cane growers halt deliveries",
+            "source": "Uganda Broadcasting Corporation",
+            "str": "s",
+            "type": "SUPPLY",
+            "url": "https://ubc.go.ug/2026/12/05/sugarcane-growers-vow-to-continue-protest-over-low-prices",
+            "verb": "could raise the price of",
+            "why": "Growers halted cane deliveries from 1 December, demanding UGX 170,000 a tonne, and vow to go on until millers respond."
+          },
+          {
+            "node": "Sugar in Ugandan shops",
+            "str": "l",
+            "type": "MONEY",
+            "verb": "adds to",
+            "weak": true,
+            "why": "Food is a big part of what Ugandans buy, so a sugar price rise could add a little to inflation."
+          },
+          {
+            "node": "Uganda's 7.2% inflation",
+            "source": "Daily Monitor",
+            "str": "s",
+            "type": "MONEY",
+            "url": "https://www.monitor.co.ug/uganda/news/national/high-food-prices-and-transport-charges-push-up-uganda-s-inflation-to-7-2-per-cent-5690896",
+            "verb": "cuts the real return on",
+            "why": "High food prices and transport costs pushed Uganda's annual inflation to 7.2% in the year to November, up from 5.8%."
+          }
+        ],
+        "sec": "bub",
+        "short": "Cane halt",
+        "source": "Uganda Broadcasting Corporation",
+        "url": "https://ubc.go.ug/2026/12/05/sugarcane-growers-vow-to-continue-protest-over-low-prices"
+      }
+    ]
+  },
   "generatedAt": "2026-12-17T02:10:49Z",
   "headlines": [
     {
