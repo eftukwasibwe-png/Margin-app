@@ -192,10 +192,10 @@
       "why": "Selling on this scale steadily drains reserves; if the pressure behind it persists, it could end in a sharper adjustment of the som, which would ripple through a small, import-dependent economy."
     },
     {
-      "bigScore": 3,
+      "bigScore": 4,
       "category": "Economy",
       "country": "Uganda",
-      "date": "2026-12-09",
+      "date": "2026-12-17",
       "firstFlagged": "2026-12-16",
       "headline": "Two weeks before EU deforestation rules bite, only about 40% of Uganda's coffee farms are mapped",
       "id": "uganda-coffee-eudr",
@@ -210,6 +210,10 @@
         {
           "date": "2026-12-09",
           "text": "Ministry: 1.65m of about 4m farms mapped, 40% of target; second phase deployed"
+        },
+        {
+          "date": "2026-12-17",
+          "text": "Deputy Speaker urges MPs to prepare farmers; ministry says $1.47bn a year at risk"
         }
       ],
       "obscurity": 4,
@@ -217,8 +221,8 @@
       "region": "Africa",
       "signal": "high",
       "source": "Nile Post",
-      "summary": "The EU Deforestation Regulation applies to large and medium operators from 30 December, requiring coffee to be traceable to the plot where it was grown. Uganda's agriculture ministry says 1.65 million of an estimated four million coffee farms are mapped, about 40% of its target, and that a second registration phase is under way; a trade-policy group says that phase has not yet been rolled out.",
-      "url": "https://nilepost.co.ug/environment/394070/uganda-faces-21-day-countdown-to-eu-deforestation-rules-as-coffee-traceability-gaps-persist",
+      "summary": "The EU Deforestation Regulation applies to large and medium operators from 30 December, requiring coffee to be traceable to the plot where it was grown. Deputy Speaker Thomas Tayebwa has urged MPs to make preparing farmers an immediate priority, as the agriculture ministry warns over $1.47bn a year in coffee earnings could be at risk; about 1.65 million of an estimated four million farms are mapped.",
+      "url": "https://nilepost.co.ug/news/395412/tayebwa-urges-mps-to-prepare-farmers-for-eu-anti-deforestation-rules",
       "watchFor": "Whether EU importers begin turning away Ugandan coffee lots once the rules apply to large and medium operators on 30 December.",
       "why": "Uganda supplies about 9% of the coffee entering the EU and Europe takes most of its exports, so hold-ups at EU borders could hit the country's biggest export and the smallholders who grow about 80% of it."
     }
@@ -250,10 +254,10 @@
     "anchorsAt": "2026-12-08T00:02:41.034Z",
     "basedOn": {
       "ug": "2026-12-17T05:41:00Z",
-      "uk": "2026-12-17T14:02:00Z",
-      "world": "2026-12-17T14:10:41Z"
+      "uk": "2026-12-17T20:07:08Z",
+      "world": "2026-12-17T18:41:22Z"
     },
-    "generatedAt": "2026-12-17T14:33:00Z",
+    "generatedAt": "2026-12-17T20:27:22Z",
     "quiet": [
       "commute"
     ],
@@ -262,7 +266,7 @@
       "byAnchor": {
         "my-weekly-shop": {
           "cost": 8,
-          "favour": 1,
+          "favour": 2,
           "watch": 9
         },
         "ug-bonds": {
@@ -277,7 +281,7 @@
         }
       },
       "days": 6,
-      "line": "Over 6 days the weekly shop leaned towards higher prices, while Work and Uganda bonds had routes to watch."
+      "line": "Over 6 days the weekly shop leaned to likely costs, while work and Uganda bonds drew only routes to watch."
     },
     "you": [
       {
@@ -679,6 +683,47 @@
         "url": "https://www.expressandstar.com/uk-news/nandy-says-bbc-will-die-without-funding-reform-as-she-confirms-ps150-annual-levy-9510329"
       },
       {
+        "anchor": "my-weekly-shop",
+        "category": "Politics",
+        "ed": "uk",
+        "headline": "Burnham's 10-year plan caps rail fares at 60p a mile and replaces the Lords with an elected Senate",
+        "id": "burnham-plan-for-britain-cuts",
+        "impact": {
+          "dir": "favour",
+          "horizon": "year",
+          "size": "noticeable",
+          "sure": 3,
+          "tag": "Rail fares",
+          "text": "Last-minute long-distance train fares from London may fall in 2027",
+          "when": "2027"
+        },
+        "place": "Westminster",
+        "route": [
+          {
+            "node": "The story: Burnham's 60p-a-mile rail cap",
+            "source": "AOL (Independent analysis)",
+            "str": "s",
+            "type": "MONEY",
+            "url": "https://www.aol.co.uk/articles/train-fares-calculator-much-save-092355000.html",
+            "verb": "caps the price of",
+            "why": "The plan caps peak Anytime long-distance singles at 60p a mile from next year, as Great British Railways launches."
+          },
+          {
+            "node": "Long-distance Anytime rail fares",
+            "source": "AOL (Independent analysis)",
+            "str": "s",
+            "type": "MONEY",
+            "url": "https://www.aol.co.uk/articles/train-fares-calculator-much-save-092355000.html",
+            "verb": "can cut the cost of",
+            "why": "London to Bristol Anytime fares would roughly halve, though most Advance tickets already sit below the cap."
+          }
+        ],
+        "sec": "head",
+        "short": "Rail fare cap",
+        "source": "BBC News",
+        "url": "https://www.yahoo.com/news/articles/burnham-unveil-10-plan-put-223120616.html"
+      },
+      {
         "anchor": "ug-bonds",
         "category": "Economy",
         "ed": "ug",
@@ -769,7 +814,7 @@
       }
     ]
   },
-  "generatedAt": "2026-12-17T18:15:08Z",
+  "generatedAt": "2026-12-17T18:41:22Z",
   "headlines": [
     {
       "category": "Conflict",
@@ -930,7 +975,7 @@
       "url": "https://www.aljazeera.com/news/2026/12/16/iraqi-pm-al-zaidi-orders-three-kataib-hezbollah-linked-brigades-to-disband"
     }
   ],
-  "note": "Two old puzzles got answers today: soot arrows from an 1867 survey help date a 2,800-year-old Jerusalem rainwater channel, and a North Carolina co-op logged an outage as 'fish on a transformer'. The watchlist holds steady at six.",
+  "note": "Two homecomings of a sort: 11 Inuvialuit ancestors return to the Arctic after 90 years in New Mexico, and a Shetland tribunal weighs whether a croft is a bothy or a home. Uganda's EU coffee deadline, 13 days off, now rates 4 on the watchlist.",
   "stories": [
     {
       "category": "History",
@@ -1153,6 +1198,40 @@
       "summary": "About 40 customers of the Carteret-Craven Electric Cooperative on the Bogue Sound coast lost power for around half an hour on 11 December after a gar landed on a transformer. An osprey apparently dropped its catch in flight; crews removed the fish and restored the supply.",
       "url": "https://www.businessinsurance.com/power-outage-has-fishy-explanation/",
       "why": "Line crews used to blaming squirrels now have a fish in the outage log, a reminder of how much wildlife quietly shares the grid."
+    },
+    {
+      "category": "History",
+      "country": "Canada",
+      "date": "2026-12-16",
+      "headline": "Bones of 11 Inuvialuit ancestors dug up on the Yukon coast in the 1930s come home from a New Mexico museum",
+      "id": "inuvialuit-ancestors-new-mexico-return",
+      "lat": 68.22,
+      "lon": -135.01,
+      "missed": "Only Cabin Radio has reported the return so far; a search found no national or international outlet covering it.",
+      "obscurity": 5,
+      "place": "Aklavik, Northwest Territories",
+      "region": "Americas",
+      "source": "Cabin Radio",
+      "summary": "Partial remains of 11 Inuvialuit ancestors, dug up on the Yukon North Slope by American anthropologists in the 1930s, have been returned from the University of New Mexico's Maxwell Museum of Anthropology, along with burial belongings. They are being held at Yellowknife's Prince of Wales Northern Heritage Centre while the community of Aklavik decides how to rebury them.",
+      "url": "https://cabinradio.ca/327408/news/beaufort-delta/aklavik/remains-of-11-inuvialuit-ancestors-returned-from-new-mexico-to-nwt/",
+      "why": "It shows how far 1930s field anthropology carried Arctic graves, to a desert museum in another country, and how slowly they are finding their way back."
+    },
+    {
+      "category": "People",
+      "country": "United Kingdom",
+      "date": "2026-12-11",
+      "headline": "A Shetland tribunal must rule if a remote Bressay croft with a wind generator is a bothy or a taxable home",
+      "id": "bressay-bothy-council-tax",
+      "lat": 60.14,
+      "lon": -1.09,
+      "missed": "Only Shetland News has reported the hearing; a search found no national Scottish or UK outlet covering the bothy-versus-dwelling dispute.",
+      "obscurity": 5,
+      "place": "Gorie, Bressay, Shetland",
+      "region": "Europe",
+      "source": "Shetland News",
+      "summary": "Former councillor and crofter Jonathan Wills is appealing a council tax bill of more than £1,750 on a restored croft house at Gorie, which he says is a bothy used by himself, volunteers and passing walkers. The assessor argues that its sitting room, bedroom, bathroom, private water supply and wind-powered electricity make it a dwelling; a written ruling is expected around Christmas.",
+      "url": "https://www.shetnews.co.uk/2026/12/11/when-is-a-bothy-a-dwelling-and-a-dwelling-a-bothy/",
+      "why": "A tax tribunal is being asked a surprisingly philosophical question: how basic must a shelter be before the law stops calling it a home?"
     }
   ],
   "track": {
