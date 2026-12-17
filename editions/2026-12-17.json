@@ -769,7 +769,7 @@
       }
     ]
   },
-  "generatedAt": "2026-12-17T10:20:00Z",
+  "generatedAt": "2026-12-17T14:10:41Z",
   "headlines": [
     {
       "category": "Conflict",
@@ -792,23 +792,43 @@
       "url": "https://www.aljazeera.com/news/liveblog/2026/12/16/iran-war-live-tehran-moves-to-break-the-blockade-as-orders-go-out"
     },
     {
-      "category": "Economy",
-      "country": "Belgium",
+      "category": "Politics",
+      "country": "Philippines",
       "coveredBy": [
-        "AP",
+        "Al Jazeera",
         "Reuters"
       ],
-      "date": "2026-12-16",
-      "headline": "India and the EU sign their long-awaited free trade deal in Brussels, cutting duties on almost all goods",
-      "id": "india-eu-fta-signed",
-      "lat": 50.85,
-      "lon": 4.35,
-      "missed": "India's dairy sector is excluded entirely, and the pact gives no exemption from the EU's carbon border levy on steel and aluminium, only a €500m decarbonisation package and parity with future concessions.",
-      "place": "Brussels",
-      "region": "Europe",
-      "source": "AP (via News4Jax)",
-      "summary": "Trade Commissioner Maroš Šefčovič and India's commerce minister Piyush Goyal signed the agreement in Brussels on 16 December, ending nearly two decades of talks and cutting or removing duties on about 96.6% of EU exports to India and over 99% of Indian exports to the EU. The European Parliament must still approve it, expected in the first half of 2027, and India's commerce secretary says tariff cuts should begin by mid-2027.",
-      "url": "https://www.news4jax.com/business/2026/12/16/india-and-the-eu-sign-mother-of-all-deals-as-they-build-trade-partnerships-away-from-the-us/"
+      "date": "2026-12-17",
+      "headline": "Philippine Senate convicts Vice-President Sara Duterte, removing her and barring her from office for life",
+      "id": "sara-duterte-convicted",
+      "lat": 14.54,
+      "lon": 120.98,
+      "missed": "Neither the Senate president nor the speaker steps up: Marcos must nominate a sitting senator or House member, who needs majorities in both chambers and serves until 30 June 2028.",
+      "place": "Senate of the Philippines, Pasay",
+      "region": "Asia",
+      "source": "Al Jazeera",
+      "summary": "Fifteen senator-judges voted to convict on the one remaining article, unexplained wealth and irregularities in her asset declarations, against four for acquittal, one more than the 14 needed. Duterte, who had planned to run for president in 2028, called the trial political persecution; prosecutors allege about $13m in undisclosed assets.",
+      "url": "https://www.aljazeera.com/news/2026/12/17/philippine-senate-votes-to-impeach-vp-sarah-duterte"
+    },
+    {
+      "category": "Politics",
+      "country": "United States",
+      "coveredBy": [
+        "AP",
+        "Reuters",
+        "Al Jazeera"
+      ],
+      "date": "2026-12-17",
+      "headline": "Trump vetoes a second Epstein files bill, and the House moves straight to an override vote",
+      "id": "epstein-files-act-ii-veto",
+      "lat": 38.89,
+      "lon": -77.01,
+      "missed": "New Mexico's attorney general, one of 17 who backed the bill, has spent 10 months investigating alleged sex crimes at Epstein's former ranch near Santa Fe and is racing a statute of limitations.",
+      "place": "Washington, DC",
+      "region": "Americas",
+      "source": "AP (via WRAL)",
+      "summary": "Trump vetoed the Epstein Files Transparency Act II minutes before it would have become law, saying the Justice Department had already released every permissible document. The bill, passed 419-4 in the House and unanimously in the Senate, would let state attorneys general and victims sue to force releases, and the House scheduled an override vote for Thursday morning.",
+      "url": "https://www.wral.com/news/ap/14fa6-trump-vetoes-jeffrey-epstein-files-bill-rejecting-bipartisan-demands-for-more-transparency/"
     },
     {
       "category": "Conflict",
@@ -850,6 +870,25 @@
       "url": "https://www.dawn.com/news/2051860/india-coal-mine-blast-toll-rises-to-33-dozens-trapped"
     },
     {
+      "category": "Economy",
+      "country": "Belgium",
+      "coveredBy": [
+        "AP",
+        "Reuters"
+      ],
+      "date": "2026-12-16",
+      "headline": "India and the EU sign their long-awaited free trade deal in Brussels, cutting duties on almost all goods",
+      "id": "india-eu-fta-signed",
+      "lat": 50.85,
+      "lon": 4.35,
+      "missed": "India's dairy sector is excluded entirely, and the pact gives no exemption from the EU's carbon border levy on steel and aluminium, only a €500m decarbonisation package and parity with future concessions.",
+      "place": "Brussels",
+      "region": "Europe",
+      "source": "AP (via News4Jax)",
+      "summary": "Trade Commissioner Maroš Šefčovič and India's commerce minister Piyush Goyal signed the agreement in Brussels on 16 December, ending nearly two decades of talks and cutting or removing duties on about 96.6% of EU exports to India and over 99% of Indian exports to the EU. The European Parliament must still approve it, expected in the first half of 2027, and India's commerce secretary says tariff cuts should begin by mid-2027.",
+      "url": "https://www.news4jax.com/business/2026/12/16/india-and-the-eu-sign-mother-of-all-deals-as-they-build-trade-partnerships-away-from-the-us/"
+    },
+    {
       "category": "Conflict",
       "country": "Belarus",
       "coveredBy": [
@@ -889,29 +928,9 @@
       "source": "Al Jazeera",
       "summary": "Prime Minister Ali al-Zaidi ordered the 45th, 46th and 47th Popular Mobilisation Forces brigades and a related command to disband, giving fighters 72 hours to report to camps and hand weapons, vehicles and buildings to the state. Reuters sources say at least 2,000 Kataib Hezbollah fighters still hold four positions around Jurf al-Sakhar, and the group's spokesman said the order broke agreements with the ruling Shia coalition.",
       "url": "https://www.aljazeera.com/news/2026/12/16/iraqi-pm-al-zaidi-orders-three-kataib-hezbollah-linked-brigades-to-disband"
-    },
-    {
-      "category": "Conflict",
-      "country": "Pakistan",
-      "coveredBy": [
-        "Al Jazeera",
-        "AP",
-        "Reuters"
-      ],
-      "date": "2026-12-16",
-      "headline": "Separatist gunmen kill 10 civilians on Balochistan's coastal highway at Pasni, Pakistan's military says",
-      "id": "pasni-coastal-highway-attack",
-      "lat": 25.26,
-      "lon": 63.47,
-      "missed": "It came less than two weeks after separatists seized hostages at the Reko Diq copper-gold mine, killing eight, a project backed by more than $1bn in US EXIM pledges.",
-      "place": "Pasni, Gwadar district",
-      "region": "Asia",
-      "source": "Al Jazeera",
-      "summary": "Attackers fired on vehicles on the coastal highway at Pasni, killing at least 10 civilians and wounding three, while a soldier and six fighters also died, according to the military. The Balochistan Liberation Front said it had targeted navy and coastguard headquarters in the town.",
-      "url": "https://www.aljazeera.com/news/2026/12/16/separatists-attack-highway-in-pakistans-balochistan-killing-10-civilians"
     }
   ],
-  "note": "Old maps are being redrawn today: AI reads Assyrian merchants' letters for lost cities, an eroding Neuquén stream bank yields a 2,500-year-old cemetery, and a parrot new to Brazil turns up in the Amazon. The watchlist holds steady at six.",
+  "note": "Two old puzzles got answers today: soot arrows from an 1867 survey help date a 2,800-year-old Jerusalem rainwater channel, and a North Carolina co-op logged an outage as 'fish on a transformer'. The watchlist holds steady at six.",
   "stories": [
     {
       "category": "History",
@@ -1100,6 +1119,40 @@
       "summary": "Researchers mapping biodiversity in the Montanhas do Tumucumaque National Park recorded the lilac-tailed parrotlet, Touit batavicus, in November, the first record of the species in Brazil. The park straddles Amapá and Pará and covers 3.7 million hectares, Brazil's largest fully protected conservation unit.",
       "url": "https://portalamazonia.com/meio-ambiente/passaro-raro-registrado-uc-ap",
       "why": "A parrot can still slip unnoticed into a country as well studied for birds as Brazil, a reminder of how little of its northern Amazon has been surveyed."
+    },
+    {
+      "category": "History",
+      "country": "Israel",
+      "date": "2026-12-17",
+      "headline": "Soot arrows left by an 1867 explorer help date a 2,800-year-old rainwater channel under Jerusalem",
+      "id": "jerusalem-warren-soot-arrows-channel",
+      "lat": 31.77,
+      "lon": 35.24,
+      "missed": "The channel served for roughly 200 years until the Babylonian destruction of 586 BCE, and the houses above it, with ivory inlays and seals, look like an elite quarter tied to Judah's court.",
+      "obscurity": 4,
+      "place": "City of David, Jerusalem",
+      "region": "Middle East",
+      "source": "Archaeology News Online Magazine",
+      "summary": "Excavators have documented 156 metres of a stone channel, about 1.1 m high, that carried rainwater from below the Temple Mount south towards a dam near the Pool of Siloam. Charles Warren crawled about 183 m along it in 1867 but could not say when it was built; arrows probably drawn in soot by his team confirmed it was the same passage, now dated to the First Temple period.",
+      "url": "https://archaeologymag.com/2026/12/water-channel-in-jerusalem-solves-160-year-old-mystery/",
+      "why": "A Victorian explorer's graffiti has become evidence, closing a 160-year-old question about who built Jerusalem's drains and why."
+    },
+    {
+      "category": "Mishaps",
+      "country": "United States",
+      "date": "2026-12-15",
+      "headline": "An 18-inch gar fell on a North Carolina transformer, and the co-op logged the cause as 'fish on a transformer'",
+      "id": "cedar-point-gar-on-transformer",
+      "lat": 34.69,
+      "lon": -77.08,
+      "missed": "The detail only surfaced because the National Rural Electric Cooperative Association published the co-op's official cause code; the cooperative says squirrels are its more usual culprits.",
+      "obscurity": 4,
+      "place": "Cedar Point, Carteret County",
+      "region": "Americas",
+      "source": "Business Insurance",
+      "summary": "About 40 customers of the Carteret-Craven Electric Cooperative on the Bogue Sound coast lost power for around half an hour on 11 December after a gar landed on a transformer. An osprey apparently dropped its catch in flight; crews removed the fish and restored the supply.",
+      "url": "https://www.businessinsurance.com/power-outage-has-fishy-explanation/",
+      "why": "Line crews used to blaming squirrels now have a fish in the outage log, a reminder of how much wildlife quietly shares the grid."
     }
   ],
   "track": {
