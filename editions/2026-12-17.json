@@ -814,7 +814,7 @@
       }
     ]
   },
-  "generatedAt": "2026-12-17T18:41:22Z",
+  "generatedAt": "2026-12-17T22:13:00Z",
   "headlines": [
     {
       "category": "Conflict",
@@ -825,7 +825,7 @@
         "AP"
       ],
       "date": "2026-12-17",
-      "headline": "Iran threatens pre-emptive strikes on US blockade ships and claims four tankers are ablaze in Hormuz",
+      "headline": "Iran hits at least eight tankers in 24 hours, its most in a single day since the war began",
       "id": "iran-break-blockade-orders",
       "lat": 27.18,
       "lon": 56.27,
@@ -833,8 +833,8 @@
       "place": "Strait of Hormuz, off Bandar Abbas",
       "region": "Middle East",
       "source": "Al Jazeera",
-      "summary": "Iran's Revolutionary Guards navy said four oil tankers caught fire in the Strait of Hormuz, two after striking mines, while the Hong Kong-flagged Mulberry was hit with an engine-room fire and three crew missing. An Iranian army official has threatened pre-emptive strikes on US vessels enforcing the blockade, and the UK maritime agency UKMTO reported a tanker sunk off Djibouti and others hit off Saudi Arabia and Iraq.",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/16/iran-war-live-tehran-moves-to-break-the-blockade-as-orders-go-out"
+      "summary": "Maritime security sources told Reuters that Iran struck at least eight tankers in 24 hours, six of them carrying crude, with drones hitting two off Basra and three at Fujairah and a projectile striking another in the Strait of Hormuz early on Thursday. Separately, the tanker Lilac sank off Djibouti with seven people missing, while an Iranian army study centre has said Tehran may launch pre-emptive operations against US ships enforcing the blockade.",
+      "url": "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war"
     },
     {
       "category": "Politics",
@@ -896,6 +896,27 @@
       "url": "https://www.freemalaysiatoday.com/category/highlight/2026/12/17/israeli-strike-kills-at-least-4-nepalese-peacekeepers-at-un-facility-in-syria"
     },
     {
+      "category": "Politics",
+      "country": "Iraq",
+      "coveredBy": [
+        "Al Jazeera",
+        "AFP",
+        "Reuters",
+        "AP"
+      ],
+      "date": "2026-12-17",
+      "headline": "Kataib Hezbollah fighters begin leaving Jurf al-Sakhar as Iraq's deadline to disband three brigades nears",
+      "id": "iraq-kataib-hezbollah-brigades-disband",
+      "lat": 32.87,
+      "lon": 44.17,
+      "missed": "Thousands of families displaced from Jurf al-Sakhar since ISIS was driven out in 2014 still cannot return, and local sources say moving the group's arsenal is what slows any pullout.",
+      "place": "Jurf al-Sakhar, Babil",
+      "region": "Middle East",
+      "source": "Al Jazeera",
+      "summary": "Prime Minister Ali al-Zaidi ordered the 45th, 46th and 47th Popular Mobilisation Forces brigades to disband on Tuesday, giving fighters until Friday to hand over weapons, vehicles and buildings or be treated as outlaws. On Thursday about 80 fighters left positions in Anbar and al-Qaim and large numbers left Jurf al-Sakhar, though the group still rejects the order and has urged its members to show restraint.",
+      "url": "https://www.aljazeera.com/news/2026/12/17/dozens-of-kataib-hezbollah-fighters-leave-iraq-stronghold"
+    },
+    {
       "category": "Disaster",
       "country": "India",
       "coveredBy": [
@@ -953,26 +974,6 @@
       "source": "Al Jazeera",
       "summary": "After 1,000 captives were exchanged in Belarus's Homel region on the first day, US envoys Steve Witkoff and Jared Kushner oversaw the final phase on Wednesday, with Kushner saying 3,404 prisoners of war were returning home. Overnight, Russian missile strikes killed at least seven people in Kyiv and four more elsewhere in Ukraine.",
       "url": "https://www.aljazeera.com/news/2026/12/16/russia-hits-ukraine-with-deadly-attacks-as-biggest-prisoner-swap-under-way"
-    },
-    {
-      "category": "Politics",
-      "country": "Iraq",
-      "coveredBy": [
-        "Al Jazeera",
-        "Reuters",
-        "AP"
-      ],
-      "date": "2026-12-16",
-      "headline": "Iraq orders three Kataib Hezbollah-linked brigades to disband after the group refuses to quit Jurf al-Sakhar",
-      "id": "iraq-kataib-hezbollah-brigades-disband",
-      "lat": 32.87,
-      "lon": 44.17,
-      "missed": "The standoff is also about oil: an Iraqi investigation confirmed smuggling along the pipeline through Jurf al-Sakhar, and the Energy Police were ordered to take over guarding it.",
-      "place": "Jurf al-Sakhar, Babil",
-      "region": "Middle East",
-      "source": "Al Jazeera",
-      "summary": "Prime Minister Ali al-Zaidi ordered the 45th, 46th and 47th Popular Mobilisation Forces brigades and a related command to disband, giving fighters 72 hours to report to camps and hand weapons, vehicles and buildings to the state. Reuters sources say at least 2,000 Kataib Hezbollah fighters still hold four positions around Jurf al-Sakhar, and the group's spokesman said the order broke agreements with the ruling Shia coalition.",
-      "url": "https://www.aljazeera.com/news/2026/12/16/iraqi-pm-al-zaidi-orders-three-kataib-hezbollah-linked-brigades-to-disband"
     }
   ],
   "note": "Two homecomings of a sort: 11 Inuvialuit ancestors return to the Arctic after 90 years in New Mexico, and a Shetland tribunal weighs whether a croft is a bothy or a home. Uganda's EU coffee deadline, 13 days off, now rates 4 on the watchlist.",
