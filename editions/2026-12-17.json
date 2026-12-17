@@ -1,0 +1,498 @@
+{
+  "bubbling": [
+    {
+      "bigScore": 3,
+      "category": "Health",
+      "country": "Nauru",
+      "date": "2026-12-15",
+      "firstFlagged": "2026-12-06",
+      "headline": "Nauru orders HIV tests for everyone arriving from Fiji, citing Fiji's national HIV emergency",
+      "id": "nauru-hiv-tests-fiji",
+      "lat": -0.55,
+      "lon": 166.92,
+      "missed": "Fiji recorded 2,016 new HIV diagnoses in 2025, twelve times its 2010 figure, and Nauru's rule covers every traveller from Fiji aged 13 and over, not only adults.",
+      "momentum": [
+        {
+          "date": "2026-12-05",
+          "text": "Nauru gazettes HIV-test rule for arrivals from Fiji; AFP picks it up"
+        },
+        {
+          "date": "2026-12-09",
+          "text": "Samoa's health ministry weighed airport HIV tests; Attorney General says law doesn't allow it"
+        },
+        {
+          "date": "2026-12-09",
+          "text": "Fiji Medical Association condemns the order, citing the International Health Regulations"
+        },
+        {
+          "date": "2026-12-09",
+          "text": "Fiji PM Rabuka calls Nauru's order a sovereign matter, despite doctors' calls to act"
+        },
+        {
+          "date": "2026-12-14",
+          "text": "PACNEWS: Pacific HIV infections up 65% since 2010; French Polynesia at highest since 1987"
+        },
+        {
+          "date": "2026-12-15",
+          "text": "Pacific health expert questions the rule; results must be emailed to a Gmail address"
+        }
+      ],
+      "obscurity": 3,
+      "place": "Yaren",
+      "region": "Oceania",
+      "signal": "high",
+      "source": "PACNEWS (Islands Business)",
+      "summary": "Nauru's public health order, in force since 1 December, requires every arrival from Fiji aged 13 and over to show a recent HIV test or be tested on arrival. Samoa's health ministry also weighed airport HIV tests before its Attorney General found the law does not allow them, and regional reporting now puts new Pacific HIV infections up 65% since 2010, with French Polynesia at its highest annual total since 1987.",
+      "url": "https://islandsbusiness.com/pacnews/pacnews-two-15-december-2026/",
+      "watchFor": "Whether Samoa or another Pacific state changes its law to copy Nauru, or Nauru amends its rule after Fiji's protest and the WHO-UNAIDS criticism.",
+      "why": "A second Pacific government weighing origin-based HIV screening suggests Nauru's rule could spread; if it does, Fiji's epidemic could become a regional travel and diplomatic issue and dent its role as the Pacific's hub."
+    },
+    {
+      "bigScore": 2,
+      "category": "Environment",
+      "country": "Canada",
+      "date": "2026-12-11",
+      "firstFlagged": "2026-12-15",
+      "headline": "Northwest Territories files a formal dispute with Alberta over releasing oil sands water into the Athabasca",
+      "id": "nwt-alberta-tailings-dispute",
+      "lat": 57,
+      "lon": -111.47,
+      "missed": "The head of Canada's Impact Assessment Agency acknowledged 'potential adverse effects' and noted treat and release is not currently legal under federal law, yet still declined a federal review.",
+      "momentum": [
+        {
+          "date": "2026-12-02",
+          "text": "N.W.T. asks Ottawa for a full federal impact assessment of Suncor's release plant"
+        },
+        {
+          "date": "2026-12-11",
+          "text": "N.W.T. files formal dispute with Alberta under the bilateral water agreement"
+        }
+      ],
+      "obscurity": 4,
+      "place": "Athabasca River, north of Fort McMurray",
+      "region": "Americas",
+      "signal": "medium",
+      "source": "Cabin Radio",
+      "summary": "Environment minister Jay Macdonald has started a formal dispute under the territory's bilateral water agreement with Alberta, saying Alberta failed to consult early on its 'treat and release' rules and on Suncor's planned plant to discharge treated oil sands process water into the Athabasca River. Canada's Impact Assessment Agency has declined to require a federal assessment of the plant, while Ottawa drafts Fisheries Act regulations that could make such releases legal.",
+      "url": "https://cabinradio.ca/326641/news/environment/land-water/nwt-initiates-formal-dispute-with-alberta-over-tailings-release-plan/",
+      "watchFor": "Ottawa's draft Fisheries Act regulations on treat and release, and whether Alberta answers the dispute through the Bilateral Management Committee.",
+      "why": "If Ottawa's new regulations allow it, this would be the first legal release of oil sands process water into a river that flows into the Mackenzie system, setting a precedent for the industry's vast tailings ponds and testing Treaty 8 rights downstream."
+    },
+    {
+      "bigScore": 2,
+      "category": "Environment",
+      "country": "Papua New Guinea",
+      "date": "2026-12-14",
+      "firstFlagged": "2026-12-14",
+      "headline": "Port Moresby's main water dam may not hit bottom until late 2027, Water PNG warns",
+      "id": "png-port-moresby-dam-water",
+      "lat": -9.44,
+      "lon": 147.18,
+      "missed": "PNG Power says that during cuts it will protect feeders serving customers who pay about K1 million or more a month, because their bills fund diesel for smaller towns.",
+      "momentum": [
+        {
+          "date": "2026-06-29",
+          "text": "PNG Power starts Port Moresby load-shedding as El Niño lowers Sirinumu Dam"
+        },
+        {
+          "date": "2026-12-11",
+          "text": "Water PNG chief says Sirinumu Dam may bottom out around end of November 2027"
+        },
+        {
+          "date": "2026-12-12",
+          "text": "RNZ Pacific reports the capital's water crisis could last to the next dry season"
+        },
+        {
+          "date": "2026-12-14",
+          "text": "PNG Power: Sirinumu at 32.18%; turbines may shut at 20% to save drinking water"
+        }
+      ],
+      "obscurity": 4,
+      "place": "Port Moresby",
+      "region": "Oceania",
+      "signal": "medium",
+      "source": "The National",
+      "summary": "Sirinumu Dam, which supplies Port Moresby's drinking water and hydro power, stood at 32.18% on 14 December, and PNG Power says it may shut all its turbines there at 20% to keep the water for drinking. Water PNG's chief has warned the dam may not bottom out until late 2027, with extreme rationing possible.",
+      "url": "https://www.thenational.com.pg/sirinumu-dam-turbines-face-shutdown-if-water-hits-20pc/",
+      "watchFor": "Whether the dam falls to 20%, when PNG Power says it may shut the Sirinumu turbines, or formal water rationing is announced.",
+      "why": "If the dam runs critically low, Papua New Guinea's capital could face extreme rationing, disease from poor sanitation and business closures, a slow-building emergency with clear political fallout."
+    },
+    {
+      "bigScore": 2,
+      "category": "Environment",
+      "country": "Chile",
+      "date": "2026-12-14",
+      "firstFlagged": "2026-12-07",
+      "headline": "Rare-earth exploration claims now cover 132,600 hectares of south-central Chile as firms plan 2027 builds",
+      "id": "chile-rare-earth-claims",
+      "lat": -36.13,
+      "lon": -72.79,
+      "missed": "Penco's mayor says the 153-hectare mine would sit about 3 km from the town square, and its concentrate would go mainly to the United States, not China.",
+      "momentum": [
+        {
+          "date": "2026-12-04",
+          "text": "Mongabay: 422 active rare-earth claims cover 132,600 ha across four regions"
+        },
+        {
+          "date": "2026-12-06",
+          "text": "Ministers uphold Penco mine permit; mayor pledges support for court appeals"
+        },
+        {
+          "date": "2026-12-14",
+          "text": "Aclara now targets end-2027 construction at Penco; NeoRe plans 10-15 modules from 2027"
+        }
+      ],
+      "obscurity": 4,
+      "place": "Cobquecura, Ñuble",
+      "region": "Americas",
+      "signal": "medium",
+      "source": "Bio Bio Noticias",
+      "summary": "Mongabay counts 422 active rare-earth exploration applications across Maule, Ñuble, Biobío and La Araucanía, covering about 132,600 hectares, and on 30 November ministers upheld the permit for Aclara's mine at Penco. Aclara now says construction will start at the end of 2027, while NeoRe plans 10 to 15 extraction modules in Biobío from January 2027, with concession applications from Penco to Cobquecura.",
+      "url": "https://biobionoticias.cl/2026/12/14/cchc-concepcion-articula-trabajo-publico-y-privado-para-impulsar-la-nueva-industria-minera-de-tierras-raras/36411",
+      "watchFor": "Appeals to the environmental court in Valdivia against the Penco mine, and the decision on NeoRe's Cobquecura concessions.",
+      "why": "Chile signed a critical-minerals declaration with the US in March, so these clay deposits could become a test case for building non-Chinese rare-earth supply; with local opposition and court fights already under way, it could turn into a national political and environmental battle."
+    },
+    {
+      "bigScore": 2,
+      "category": "Economy",
+      "country": "Kyrgyzstan",
+      "date": "2026-12-15",
+      "firstFlagged": "2026-12-05",
+      "headline": "Kyrgyzstan's central bank has sold $2.85bn propping up the som this year, over three times 2025's total",
+      "id": "kyrgyz-som-interventions",
+      "lat": 42.87,
+      "lon": 74.59,
+      "missed": "All 16 of this year's interventions were dollar sales, $353m of them in December's first fortnight, yet the bank gives no reason beyond smoothing sharp swings.",
+      "momentum": [
+        {
+          "date": "2026-12-02",
+          "text": "National Bank sells $218m, one of its largest interventions of the year"
+        },
+        {
+          "date": "2026-12-03",
+          "text": "Data show reserves fell about $200m in October; 2026 sales near $2.5bn"
+        },
+        {
+          "date": "2026-12-10",
+          "text": "Som holds at 87.45 per dollar; 2026 sales total about $2.72bn, with no purchases"
+        },
+        {
+          "date": "2026-12-15",
+          "text": "16th intervention: $135m sold; 2026 total $2.85bn, 3.35 times 2025's"
+        }
+      ],
+      "obscurity": 4,
+      "place": "Bishkek",
+      "region": "Asia",
+      "signal": "medium",
+      "source": "Economist.kg",
+      "summary": "Kyrgyzstan's National Bank sold another $135m on 15 December, its 16th intervention of the year, taking 2026 dollar sales to about $2.85bn with no purchases. That is 3.35 times the $853m it sold in all of 2025, and $353m has gone in the first half of December alone.",
+      "url": "https://economist.kg/dengi/2026/12/15/natsbank-prodal-eshche-135-mln-obem-interventsii-s-nachala-goda-dostig-2-85-mlrd/",
+      "watchFor": "Further large National Bank dollar sales in December, or a sharp fall in the som.",
+      "why": "Selling on this scale steadily drains reserves; if the pressure behind it persists, it could end in a sharper adjustment of the som, which would ripple through a small, import-dependent economy."
+    },
+    {
+      "bigScore": 3,
+      "category": "Economy",
+      "country": "Uganda",
+      "date": "2026-12-09",
+      "firstFlagged": "2026-12-16",
+      "headline": "Two weeks before EU deforestation rules bite, only about 40% of Uganda's coffee farms are mapped",
+      "id": "uganda-coffee-eudr",
+      "lat": 0.35,
+      "lon": 32.58,
+      "missed": "A coffee agency official concedes non-compliant exporters may have to seek other markets, and campaigners question how farmers' personal data gathered for registration will be protected.",
+      "momentum": [
+        {
+          "date": "2026-09-14",
+          "text": "Roadshow told 1.6m of 2.8m coffee farms mapped as of March; EU rules from 30 Dec"
+        },
+        {
+          "date": "2026-12-09",
+          "text": "Ministry: 1.65m of about 4m farms mapped, 40% of target; second phase deployed"
+        }
+      ],
+      "obscurity": 4,
+      "place": "Kampala",
+      "region": "Africa",
+      "signal": "high",
+      "source": "Nile Post",
+      "summary": "The EU Deforestation Regulation applies to large and medium operators from 30 December, requiring coffee to be traceable to the plot where it was grown. Uganda's agriculture ministry says 1.65 million of an estimated four million coffee farms are mapped, about 40% of its target, and that a second registration phase is under way; a trade-policy group says that phase has not yet been rolled out.",
+      "url": "https://nilepost.co.ug/environment/394070/uganda-faces-21-day-countdown-to-eu-deforestation-rules-as-coffee-traceability-gaps-persist",
+      "watchFor": "Whether EU importers begin turning away Ugandan coffee lots once the rules apply to large and medium operators on 30 December.",
+      "why": "Uganda supplies about 9% of the coffee entering the EU and Europe takes most of its exports, so hold-ups at EU borders could hit the country's biggest export and the smallholders who grow about 80% of it."
+    }
+  ],
+  "date": "2026-12-17",
+  "generatedAt": "2026-12-17T02:10:49Z",
+  "headlines": [
+    {
+      "category": "Conflict",
+      "country": "Iran",
+      "coveredBy": [
+        "Al Jazeera",
+        "Reuters",
+        "AP"
+      ],
+      "date": "2026-12-16",
+      "headline": "Iran threatens pre-emptive strikes on US warships enforcing the blockade as tankers are hit across the region",
+      "id": "iran-break-blockade-orders",
+      "lat": 27.18,
+      "lon": 56.27,
+      "missed": "Iran's own statistics show food and drink prices up 112.6% in a year to October, and schools and universities in at least five provinces have been shut to save power.",
+      "place": "Strait of Hormuz, off Bandar Abbas",
+      "region": "Middle East",
+      "source": "Al Jazeera",
+      "summary": "Mohsen Rezaei, secretary of Iran's Supreme National Security Council, said the armed forces have orders to neutralise the US blockade in stages, and an army think-tank chief has threatened pre-emptive operations against US vessels in the Strait of Hormuz. A tanker sank off Djibouti after a projectile hit it and other vessels were reportedly struck off Saudi Arabia and Iraq, according to the UK maritime agency UKMTO.",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/16/iran-war-live-tehran-moves-to-break-the-blockade-as-orders-go-out"
+    },
+    {
+      "category": "Conflict",
+      "country": "Syria",
+      "coveredBy": [
+        "Reuters",
+        "Al Jazeera",
+        "CNN"
+      ],
+      "date": "2026-12-16",
+      "headline": "Israeli artillery kills Nepalese UN peacekeepers at a post near Mount Hermon in southern Syria",
+      "id": "undof-nepal-peacekeepers-killed",
+      "lat": 33.33,
+      "lon": 35.85,
+      "missed": "Nepal's foreign ministry called it a 'heinous attack'; Nepal is among the largest contributors to UNDOF, whose force numbered 952 troops last June, alongside Uruguay, India, Fiji and Kazakhstan.",
+      "place": "Mount Hermon area",
+      "region": "Middle East",
+      "source": "Reuters (via Free Malaysia Today)",
+      "summary": "An Israeli artillery shell struck a UNDOF facility in southern Syria, killing at least four Nepalese peacekeepers according to Reuters, though the UN Secretary-General's statement referred to two. Israel's military said a reserve battery's shell deviated from its target, expressed regret and ordered an investigation; Syria called it a flagrant violation of international law.",
+      "url": "https://www.freemalaysiatoday.com/category/highlight/2026/12/17/israeli-strike-kills-at-least-4-nepalese-peacekeepers-at-un-facility-in-syria"
+    },
+    {
+      "category": "Conflict",
+      "country": "Belarus",
+      "coveredBy": [
+        "Al Jazeera",
+        "AP",
+        "Reuters",
+        "BBC"
+      ],
+      "date": "2026-12-16",
+      "headline": "Russia and Ukraine finish the war's largest prisoner swap in Belarus, overseen by US envoys",
+      "id": "ukraine-russia-500-swap-homel",
+      "lat": 52.44,
+      "lon": 30.98,
+      "missed": "Neither side publishes how many prisoners of war it still holds; the Moscow Times puts the total returned since February 2022, soldiers and civilians, at more than 18,000.",
+      "place": "Homel region",
+      "region": "Europe",
+      "source": "Al Jazeera",
+      "summary": "After 1,000 captives were exchanged in Belarus's Homel region on the first day, US envoys Steve Witkoff and Jared Kushner oversaw the final phase on Wednesday, with Kushner saying 3,404 prisoners of war were returning home. Overnight, Russian missile strikes killed at least seven people in Kyiv and four more elsewhere in Ukraine.",
+      "url": "https://www.aljazeera.com/news/2026/12/16/russia-hits-ukraine-with-deadly-attacks-as-biggest-prisoner-swap-under-way"
+    },
+    {
+      "category": "Politics",
+      "country": "Iraq",
+      "coveredBy": [
+        "Al Jazeera",
+        "Reuters",
+        "AP"
+      ],
+      "date": "2026-12-16",
+      "headline": "Iraq orders three Kataib Hezbollah-linked brigades to disband after the group refuses to quit Jurf al-Sakhar",
+      "id": "iraq-kataib-hezbollah-brigades-disband",
+      "lat": 32.87,
+      "lon": 44.17,
+      "missed": "The standoff is also about oil: an Iraqi investigation confirmed smuggling along the pipeline through Jurf al-Sakhar, and the Energy Police were ordered to take over guarding it.",
+      "place": "Jurf al-Sakhar, Babil",
+      "region": "Middle East",
+      "source": "Al Jazeera",
+      "summary": "Prime Minister Ali al-Zaidi ordered the 45th, 46th and 47th Popular Mobilisation Forces brigades and a related command to disband, giving fighters 72 hours to report to camps and hand weapons, vehicles and buildings to the state. Reuters sources say at least 2,000 Kataib Hezbollah fighters still hold four positions around Jurf al-Sakhar, and the group's spokesman said the order broke agreements with the ruling Shia coalition.",
+      "url": "https://www.aljazeera.com/news/2026/12/16/iraqi-pm-al-zaidi-orders-three-kataib-hezbollah-linked-brigades-to-disband"
+    },
+    {
+      "category": "Conflict",
+      "country": "Pakistan",
+      "coveredBy": [
+        "Al Jazeera",
+        "AP",
+        "Reuters"
+      ],
+      "date": "2026-12-16",
+      "headline": "Separatist gunmen kill 10 civilians on Balochistan's coastal highway at Pasni, Pakistan's military says",
+      "id": "pasni-coastal-highway-attack",
+      "lat": 25.26,
+      "lon": 63.47,
+      "missed": "It came less than two weeks after separatists seized hostages at the Reko Diq copper-gold mine, killing eight, a project backed by more than $1bn in US EXIM pledges.",
+      "place": "Pasni, Gwadar district",
+      "region": "Asia",
+      "source": "Al Jazeera",
+      "summary": "Attackers fired on vehicles on the coastal highway at Pasni, killing at least 10 civilians and wounding three, while a soldier and six fighters also died, according to the military. The Balochistan Liberation Front said it had targeted navy and coastguard headquarters in the town.",
+      "url": "https://www.aljazeera.com/news/2026/12/16/separatists-attack-highway-in-pakistans-balochistan-killing-10-civilians"
+    },
+    {
+      "category": "Politics",
+      "country": "Spain",
+      "coveredBy": [
+        "Al Jazeera",
+        "AFP",
+        "Reuters"
+      ],
+      "date": "2026-12-16",
+      "headline": "Spain's ex-interior minister gets 12 years for a police spying operation against his own party's treasurer",
+      "id": "spain-kitchen-case-sentences",
+      "lat": 40.42,
+      "lon": -3.7,
+      "missed": "The verdict lands as the People's Party prepares to return to government after winning last month's snap election; the Bárcenas family driver who copied the phones was sentenced to nine years.",
+      "place": "Madrid",
+      "region": "Europe",
+      "source": "Al Jazeera",
+      "summary": "Spain's High Court sentenced Jorge Fernández Díaz and his deputy Francisco Martínez to 12 years and three months each over Operation Kitchen, a 2013 scheme to covertly seize evidence held by former People's Party treasurer Luis Bárcenas. Three police commissioners were also jailed, and the ruling can be appealed to the Supreme Court.",
+      "url": "https://www.aljazeera.com/news/2026/12/16/former-spanish-interior-minister-sentenced-to-12-years-in-corruption-case"
+    }
+  ],
+  "note": "Lamp-lit Etruscan rites, a Charlemagne-era refuge and a Bulgarian pipeline dig give the day an archaeological tilt, while Fiji weighs naming blackbirded labourers' descendants in its constitution. The watchlist holds at six.",
+  "stories": [
+    {
+      "category": "History",
+      "country": "Italy",
+      "date": "2026-12-14",
+      "headline": "Hundreds of oil lamps at an Etruscan shrine on Lake Bolsena hint that its worshippers came at night",
+      "id": "pozzarello-etruscan-night-lamps",
+      "lat": 42.64,
+      "lead": true,
+      "lon": 11.99,
+      "missed": "The team floats a bolder idea: noble families from Etruscan Orvieto may have moved to Bolsena before Rome destroyed their city in 264 BC. Digging runs until 2029.",
+      "obscurity": 4,
+      "place": "Pozzarello, Bolsena",
+      "region": "Europe",
+      "source": "La Brújula Verde",
+      "summary": "Excavations at Pozzarello, on a terrace above Lake Bolsena in Lazio, have found dozens of intact altars with offerings still where worshippers left them, miniature cups, coins and hundreds of terracotta oil lamps. Walls of an older sanctuary date to the late 4th century BC, and a terracotta dolphin probably crowned the temple's pediment.",
+      "url": "https://www.labrujulaverde.com/en/2026/12/an-etruscan-sanctuary-beside-lake-bolsena-is-larger-and-older-than-thought-dozens-of-intact-altars-emerge-with-offerings-still-where-worshippers-left-them/",
+      "why": "The site was looted in the 19th century and dug in 1904 and 1961, yet the structures now emerging barely match the old plans, so a 'known' sanctuary is largely new."
+    },
+    {
+      "category": "History",
+      "country": "Czech Republic",
+      "date": "2026-12-14",
+      "headline": "Bohemia's tallest ramparts hid two identical army camps, with Avar and Frankish gear from Charlemagne's era",
+      "id": "cesov-hillfort-twin-camps",
+      "lat": 50.33,
+      "lon": 15.34,
+      "missed": "The Czech Academy of Sciences ties the finds to 805-806, when Charlemagne's armies invaded Bohemia, and most of the work used geophysics, metal-detecting and soil chemistry rather than digging.",
+      "obscurity": 4,
+      "place": "Češov, near Jičín",
+      "region": "Europe",
+      "source": "Archaeology Magazine",
+      "summary": "Surveys at the Češov hillfort, whose 4-5 m ramparts enclose almost 40 hectares, found two identical 270 by 170 m enclosures, each ringed by a ditch 10 m wide and 3 m deep. One held more than 60 bronze and gilded belt and harness fittings, spurs and arrowheads, and radiocarbon dates point to a single building project in the late 8th or 9th century.",
+      "url": "https://archaeology.org/news/2026/12/14/medieval-hillfort-excavated-in-the-czech-republic/",
+      "why": "Archaeologists think this giant fort was never a town but an emergency refuge, thrown up in a hurry against one specific threat."
+    },
+    {
+      "category": "Animals",
+      "country": "Japan",
+      "date": "2026-12-16",
+      "headline": "A tropical tiger shark was netted off Niigata, and Uozu Aquarium is showing one for the first time",
+      "id": "uozu-tiger-shark-first",
+      "lat": 36.82,
+      "lon": 137.39,
+      "missed": "A warm-water shark in a Sea of Japan set net is the kind of stray record that matters for tracking whether tropical species are reaching further north; NHK's report gives no explanation.",
+      "obscurity": 4,
+      "place": "Uozu, Toyama",
+      "region": "Asia",
+      "source": "NHK (Toyama)",
+      "summary": "A juvenile tiger shark about 1.2 m long, caught in a fixed set net off Niigata Prefecture, has gone on display at Uozu Aquarium in Toyama, the first time the aquarium has shown the species. Tiger sharks live mainly in tropical and subtropical waters, so one on the Sea of Japan coast is unusual.",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261216de92297",
+      "why": "Set nets catch whatever swims past, making them an accidental census of the sea, and this one logged a predator far from its usual range."
+    },
+    {
+      "category": "Culture",
+      "country": "Fiji",
+      "date": "2026-12-17",
+      "headline": "Fiji's new constitution would name Kioa Islanders and descendants of blackbirded labourers in its preamble",
+      "id": "fiji-kioa-blackbirding-preamble",
+      "lat": -18.14,
+      "lon": 178.44,
+      "missed": "Assistant Minister Aliki Bia, sworn in in 2022, is the first MP of Solomon Islands and Vanuatu descent, and the same bill would shield a prime minister from no-confidence votes for 18 months.",
+      "obscurity": 5,
+      "place": "Suva",
+      "region": "Oceania",
+      "source": "PACNEWS (Islands Business)",
+      "summary": "Amendments before Fiji's parliament would add descendants of Solomon Islanders and ni-Vanuatu, whose ancestors were brought by blackbirders, and the Kioa Island community to the constitution's preamble. Parliament was expected to vote on the bill on 17 December.",
+      "url": "https://islandsbusiness.com/uncategorized/pacnews-one-17-december-2026/",
+      "why": "A preamble is where a nation says who it is, and these communities have lived in Fiji for generations without being named there."
+    },
+    {
+      "category": "Science",
+      "country": "Fiji",
+      "date": "2026-12-15",
+      "headline": "Pacific tide calendars now cover 73 places in 20 countries, and a Braille version is being explored",
+      "id": "spc-tide-calendars-braille",
+      "lat": -18.14,
+      "lon": 178.44,
+      "missed": "The calendars arrive as 15 Pacific nations have declared El Niño-related emergencies in what PACNEWS calls the strongest El Niño since modern records began in 1950.",
+      "obscurity": 5,
+      "place": "Suva",
+      "region": "Oceania",
+      "source": "PACNEWS (Islands Business)",
+      "summary": "The Pacific Community's 2027 tide calendars cover 73 locations across 20 countries and territories, 33 of them new, the broadest coverage yet. They are the first calendars the organisation has produced itself, and a Braille trial is being explored.",
+      "url": "https://islandsbusiness.com/pacnews/pacnews-two-15-december-2026/",
+      "why": "On low islands a printed tide table on the wall is still everyday infrastructure for fishers, reef gleaners and boat crews."
+    },
+    {
+      "category": "Places",
+      "country": "China",
+      "date": "2026-12-16",
+      "headline": "Hong Kong is fitting 1940s tidal shrimp ponds with remote-controlled sluice gates to soak up typhoon floods",
+      "id": "mai-po-smart-gei-wai",
+      "lat": 22.49,
+      "lon": 114.04,
+      "missed": "The ponds sit beside the HK$224bn Northern Metropolis plan, which will remove 240 hectares of wetland, and experts warn smart ponds protect only nearby areas.",
+      "obscurity": 4,
+      "place": "Mai Po, Hong Kong",
+      "region": "Asia",
+      "source": "Mongabay",
+      "summary": "WWF is installing smart sluice gates at the 17 gei wai, tidal shrimp ponds introduced by immigrant farmers in the 1940s, that it manages at Mai Po, with more than 100 sensors linked to Hong Kong Observatory forecasts so gates can open automatically. During Super Typhoon Ragasa in 2025, drained ponds reportedly shielded more than 5,000 nearby houses.",
+      "url": "https://news.mongabay.com/2026/12/hong-kong-turns-traditional-shrimp-ponds-into-smart-wetlands-to-curb-flooding/",
+      "why": "A farming trick built to trap shrimp on the tide is being turned into flood defence for one of the world's densest cities."
+    },
+    {
+      "category": "Animals",
+      "country": "Ethiopia",
+      "date": "2026-12-16",
+      "headline": "Forty-one solar torches and some horns cut elephant raids near an Ethiopian park, but the batteries are dying",
+      "id": "chebera-elephant-solar-torches",
+      "lat": 6.95,
+      "lon": 36.73,
+      "missed": "Ethiopia has no legal provision to compensate farmers for crops, injuries or deaths caused by elephants, and the wildlife authority's 40% figure has not been made public.",
+      "obscurity": 4,
+      "place": "Chebera-Churchura National Park",
+      "region": "Africa",
+      "source": "Mongabay",
+      "summary": "Around Chebera-Churchura National Park in south-western Ethiopia, home to nearly half the country's estimated 2,500 elephants, three villages received watch towers, 41 solar-charged flashlights and warning horns about three years ago. The wildlife authority reports a 40% fall in crop losses and no deaths since January 2023, but batteries are hard to replace and some horns no longer work.",
+      "url": "https://news.mongabay.com/2026/12/in-ethiopia-elephant-conflict-measures-offer-some-relief-with-locals-awaiting-lasting-solutions/",
+      "why": "Low-tech scare tactics bought a few quiet years, yet an ecologist says the root problem is that people settled along old elephant migration routes."
+    },
+    {
+      "category": "History",
+      "country": "Bulgaria",
+      "date": "2026-12-17",
+      "headline": "A Bulgarian pipeline dig found a burned 2,200-year-old house with a clay cup copying Macedonian metalware",
+      "id": "todorichene-burned-hellenistic-house",
+      "lat": 43.13,
+      "lon": 24.73,
+      "missed": "The find sat unpublished for six years after a routine utility dig, until a 2026 study by Atanas Danov and Vladislav Zhivkov of Bulgaria's National Archaeological Institute.",
+      "obscurity": 4,
+      "place": "Todorichene, Lovech region",
+      "region": "Europe",
+      "source": "Greek Reporter",
+      "summary": "Rescue excavations near Todorichene in northern Bulgaria, carried out in 2020 before a gas pipeline was replaced, uncovered a 6.5 by 2.6 m building destroyed by fire in the late 3rd or early 2nd century BC. Under the collapse lay ten ceramic objects, including a grey calyx cup modelled on Macedonian metal banqueting vessels.",
+      "url": "https://greekreporter.com/2026/12/17/hellenistic-building-northern-bulgaria/",
+      "why": "A clay copy of a luxury metal drinking cup shows Hellenistic table fashions reaching a small hilltop far inland."
+    }
+  ],
+  "track": {
+    "avgLeadDays": null,
+    "flagged": 10,
+    "mainstream": 0,
+    "promoted": [],
+    "since": "2026-12-06"
+  }
+}
