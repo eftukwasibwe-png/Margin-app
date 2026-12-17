@@ -769,7 +769,7 @@
       }
     ]
   },
-  "generatedAt": "2026-12-17T14:10:41Z",
+  "generatedAt": "2026-12-17T18:15:08Z",
   "headlines": [
     {
       "category": "Conflict",
@@ -793,6 +793,26 @@
     },
     {
       "category": "Politics",
+      "country": "United States",
+      "coveredBy": [
+        "AP",
+        "Reuters",
+        "Al Jazeera"
+      ],
+      "date": "2026-12-17",
+      "headline": "House overrides Trump's veto of the second Epstein files bill by 415 votes to 5, sending it to the Senate",
+      "id": "epstein-files-act-ii-veto",
+      "lat": 38.89,
+      "lon": -77.01,
+      "missed": "New Mexico's attorney general, one of 17 who backed the bill, has spent 10 months investigating alleged sex crimes at Epstein's former ranch near Santa Fe and is racing a statute of limitations.",
+      "place": "Washington, DC",
+      "region": "Americas",
+      "source": "AP (via WRAL)",
+      "summary": "Trump vetoed the Epstein Files Transparency Act II minutes before it would have become law, saying the Justice Department had already released every permissible document. On Thursday the House voted 415-5 to override him, and the bill, which lets state attorneys general and victims sue to force further releases, now goes to the Senate.",
+      "url": "https://www.wral.com/news/ap/14fa6-trump-vetoes-jeffrey-epstein-files-bill-rejecting-bipartisan-demands-for-more-transparency/"
+    },
+    {
+      "category": "Politics",
       "country": "Philippines",
       "coveredBy": [
         "Al Jazeera",
@@ -809,26 +829,6 @@
       "source": "Al Jazeera",
       "summary": "Fifteen senator-judges voted to convict on the one remaining article, unexplained wealth and irregularities in her asset declarations, against four for acquittal, one more than the 14 needed. Duterte, who had planned to run for president in 2028, called the trial political persecution; prosecutors allege about $13m in undisclosed assets.",
       "url": "https://www.aljazeera.com/news/2026/12/17/philippine-senate-votes-to-impeach-vp-sarah-duterte"
-    },
-    {
-      "category": "Politics",
-      "country": "United States",
-      "coveredBy": [
-        "AP",
-        "Reuters",
-        "Al Jazeera"
-      ],
-      "date": "2026-12-17",
-      "headline": "Trump vetoes a second Epstein files bill, and the House moves straight to an override vote",
-      "id": "epstein-files-act-ii-veto",
-      "lat": 38.89,
-      "lon": -77.01,
-      "missed": "New Mexico's attorney general, one of 17 who backed the bill, has spent 10 months investigating alleged sex crimes at Epstein's former ranch near Santa Fe and is racing a statute of limitations.",
-      "place": "Washington, DC",
-      "region": "Americas",
-      "source": "AP (via WRAL)",
-      "summary": "Trump vetoed the Epstein Files Transparency Act II minutes before it would have become law, saying the Justice Department had already released every permissible document. The bill, passed 419-4 in the House and unanimously in the Senate, would let state attorneys general and victims sue to force releases, and the House scheduled an override vote for Thursday morning.",
-      "url": "https://www.wral.com/news/ap/14fa6-trump-vetoes-jeffrey-epstein-files-bill-rejecting-bipartisan-demands-for-more-transparency/"
     },
     {
       "category": "Conflict",
