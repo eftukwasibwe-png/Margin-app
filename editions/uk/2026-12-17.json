@@ -1,0 +1,461 @@
+{
+  "bubbling": [
+    {
+      "bigScore": 4,
+      "category": "Politics",
+      "country": "United Kingdom",
+      "date": "2026-12-09",
+      "firstFlagged": "2026-12-06",
+      "headline": "Stormont ministers refuse London's demand to raise £600m, as the NIO threatens to take revenue powers itself",
+      "id": "stormont-budget-stalemate",
+      "lat": 54.6,
+      "lon": -5.83,
+      "missed": "O'Dowd told MLAs the £250m demanded for 2027/28 alone would mean a 20% rise in Stormont charges, and the offer also asks ministers to look at shrinking the NI Civil Service.",
+      "momentum": [
+        {
+          "date": "2026-12-07",
+          "text": "Deputy FM says Executive is in the 'last days' of talks; UUP expects new Treasury offer"
+        },
+        {
+          "date": "2026-12-07",
+          "text": "O'Neill calls it a 'very critical week' as revised UK offer is expected imminently"
+        },
+        {
+          "date": "2026-12-08",
+          "text": "NIO's revised offer asks Stormont to raise £600m in extra revenue over 2027-29"
+        },
+        {
+          "date": "2026-12-08",
+          "text": "BBC: ministers refuse the £600m demand; NIO says it may take revenue powers itself"
+        },
+        {
+          "date": "2026-12-09",
+          "text": "Irish Times: deadlock holds; 95% contingency budget runs out in January"
+        },
+        {
+          "date": "2026-12-09",
+          "text": "O'Dowd calls NIO conditions 'insulting'; says £250m equals a 20% rise in charges"
+        }
+      ],
+      "nation": "Northern Ireland",
+      "obscurity": 3,
+      "place": "Stormont, Belfast",
+      "region": "Europe",
+      "signal": "high",
+      "source": "The Irish Times",
+      "summary": "London's revised offer of about £1.5bn over three years comes with conditions, including raising more than £600m over two years through options such as higher tuition fees, rates and public transport fares, and ministers have so far rejected it. Stormont is running on contingency funding capped at 95% of last year's budget, which runs out in January, while nurses take action short of a strike and some schools have told pupils to wear more clothes to save on heating. An earlier NIO paper seen by the BBC said the government may take powers to raise the money itself.",
+      "url": "https://irishtimes.com/ireland/2026/12/09/stalemate-over-stormonts-budget-continues-despite-updated-uk-government-offer",
+      "watchFor": "A second Burnham meeting, any move by the NIO to legislate for revenue-raising, or Nipsa strike dates for January.",
+      "why": "If Westminster uses its own powers to raise revenue in Northern Ireland over the heads of a sitting Executive, it would be a constitutional first that London outlets could not ignore."
+    },
+    {
+      "bigScore": 3,
+      "category": "Economy",
+      "country": "United Kingdom",
+      "date": "2026-12-08",
+      "firstFlagged": "2026-12-06",
+      "headline": "Retired teachers report missing pensions after Tata took over the two-million-member scheme",
+      "id": "teachers-pensions-tcs",
+      "lat": 51.5,
+      "lon": -0.13,
+      "missed": "Ill-health pensioners are among those cut off, including a stroke survivor locked out of her account by a typo in her email address, and the handover had already slipped by a year.",
+      "momentum": [
+        {
+          "date": "2026-11-29",
+          "text": "Retired teachers say payments stopped after the 1 November handover to TCS"
+        },
+        {
+          "date": "2026-12-03",
+          "text": "Unions press the Education Secretary to intervene"
+        },
+        {
+          "date": "2026-12-04",
+          "text": "NASUWT demands urgent government action on the pension \"breakdown\""
+        },
+        {
+          "date": "2026-12-07",
+          "text": "DfE calls delays 'not acceptable' and says 99.9% of payments were made"
+        },
+        {
+          "date": "2026-12-08",
+          "text": "Five education unions write to Lucy Powell; about 560 pensions still unpaid"
+        },
+        {
+          "date": "2026-12-10",
+          "text": "Schools Week: retirees, including ill-health pensioners, describe weeks without income"
+        }
+      ],
+      "nation": "UK-wide",
+      "obscurity": 3,
+      "place": "England and Wales",
+      "region": "Europe",
+      "signal": "high",
+      "source": "Tes",
+      "summary": "Tata Consultancy Services took over the Teachers' Pension Scheme from Capita on 1 November under a £233m contract meant to fix years of poor service. About 560 of 700,000 pensions are not being paid, the Department for Education calls the problems not acceptable and says it monitors TCS daily, and five unions have written to Education Secretary Lucy Powell.",
+      "url": "https://www.tes.com/magazine/news/general/unions-demand-urgent-action-teacher-pension-chaos",
+      "watchFor": "Whether Powell guarantees pensions and lump sums for teachers retiring on 1 January, and whether December payments arrive in full.",
+      "why": "If retirements at New Year go unpaid across England and Wales, a contract the Department for Education owns becomes a national political problem."
+    },
+    {
+      "bigScore": 2,
+      "category": "Society",
+      "country": "United Kingdom",
+      "date": "2026-12-08",
+      "firstFlagged": "2026-12-08",
+      "headline": "Prisons chief urges the Justice Secretary to step in at Strangeways, now Britain's most violent jail",
+      "id": "hmp-manchester-norris-letter",
+      "lat": 53.49,
+      "lon": -2.25,
+      "missed": "HMPPS's published reply, dated 2 December, promises anti-drone netting, window replacement and more staff hours, but sets no figures for staffing or time out of cell.",
+      "momentum": [
+        {
+          "date": "2026-12-02",
+          "text": "HMPPS replies to inspectors: drone netting and new windows, but no staffing targets"
+        },
+        {
+          "date": "2026-12-08",
+          "text": "Chief inspector writes to Justice Secretary urging him to intervene"
+        }
+      ],
+      "nation": "England",
+      "obscurity": 3,
+      "place": "HMP Manchester (Strangeways)",
+      "region": "Europe",
+      "signal": "medium",
+      "source": "ITV News Granada",
+      "summary": "Chief Inspector of Prisons Charlie Taylor has written to Justice Secretary Alex Norris after a progress review found HMP Manchester running at about 65% of the officers it needs, with violence up 39% and incidents against staff up about 50% since January's inspection. Serious assault rates for staff and prisoners are the highest of any adult male prison, about 60% of prisoners have no regular purposeful activity, and inspectors found drones, drugs and rats.",
+      "url": "https://www.itv.com/news/granada/2026-12-08/justice-secretary-urged-to-intervene-at-uks-most-violent-prison",
+      "watchFor": "Whether Alex Norris responds publicly or announces new measures, and whether national outlets or MPs take up the review.",
+      "why": "A direct appeal from the chief inspector to a new Justice Secretary, more than two years after an urgent notification, puts pressure on ministers to explain why special measures have not worked."
+    },
+    {
+      "bigScore": 2,
+      "category": "Economy",
+      "country": "United Kingdom",
+      "date": "2026-12-11",
+      "firstFlagged": "2026-12-13",
+      "headline": "Leeds council to ask ministers for emergency borrowing to settle about 6,000 equal pay claims",
+      "id": "leeds-equal-pay-efs",
+      "lat": 53.8,
+      "lon": -1.55,
+      "missed": "The GMB frames the claims as mostly female roles such as teaching assistants against mostly male bin crews, whose task-and-finish system let them clock off once rounds were done.",
+      "momentum": [
+        {
+          "date": "2026-12-11",
+          "text": "Council report says reserves fall short; it will seek exceptional financial support"
+        },
+        {
+          "date": "2026-12-11",
+          "text": "Trade press LGC and The MJ pick up the bid; GMB puts claims in the hundreds of millions"
+        }
+      ],
+      "nation": "England",
+      "obscurity": 3,
+      "place": "Leeds",
+      "region": "Europe",
+      "signal": "medium",
+      "source": "Yorkshire Evening Post",
+      "summary": "Leeds City Council says its reserves cannot cover the claims, linked to 'task and finish' working for bin crews, and plans to apply to the housing ministry for exceptional financial support, in effect permission to borrow. It will not put a figure on the bill, but the GMB says it could reach hundreds of millions of pounds; the council also proposes a 4.99% council tax rise to close a £23.6m gap.",
+      "url": "https://www.yorkshireeveningpost.co.uk/news/politics/council/council-seeks-emergency-funding-to-cover-thousands-of-equal-pay-claims-9499824",
+      "watchFor": "The executive board's budget meeting at Leeds Civic Hall on Wednesday, the size of the support requested, and any settlement with the GMB, Unison and Unite.",
+      "why": "If ministers must let a major city council borrow to meet claims the GMB values in the hundreds of millions, equal pay could become a national council-finance story."
+    },
+    {
+      "bigScore": 2,
+      "category": "Economy",
+      "country": "United Kingdom",
+      "date": "2026-12-10",
+      "firstFlagged": "2026-12-14",
+      "headline": "Shetland fishermen press the fisheries minister for fuel aid as subsidised EU boats fish the same waters",
+      "id": "fishing-fleet-fuel-aid",
+      "lat": 60.15,
+      "lon": -1.15,
+      "missed": "EU rules let member states compensate fleets for exceptional energy costs until the end of 2026, and those subsidised boats can fish UK waters under the access agreement.",
+      "momentum": [
+        {
+          "date": "2026-09-24",
+          "text": "Cornish Fish Producers warn red diesel above £1 a litre threatens fleet viability"
+        },
+        {
+          "date": "2026-12-10",
+          "text": "Shetland fishermen put fuel aid to fisheries minister Stephen Morgan in Lerwick"
+        },
+        {
+          "date": "2026-12-14",
+          "text": "Carmichael tells MPs Shetland and Orkney boats are spending less time at sea over diesel"
+        }
+      ],
+      "nation": "Scotland",
+      "obscurity": 4,
+      "place": "Lerwick, Shetland",
+      "region": "Europe",
+      "signal": "medium",
+      "source": "The Shetland Times",
+      "summary": "The Shetland Fishermen's Association used a visit to Lerwick by UK fisheries minister Stephen Morgan to ask for emergency fuel support comparable to what some EU fleets receive, saying prices have more than doubled since January. The National Federation of Fishermen's Organisations says fuel now makes up as much as 40% of the cost of a trip for some vessels, and Cornish producers raised the same alarm in September.",
+      "url": "https://www.shetlandtimes.co.uk/news/foreign-rivals-gain-upper-hand-on-fuel-aid-as-shetland-fishe-452303/",
+      "watchFor": "Any UK fuel support package or ministerial statement after the Lerwick visit, and whether English fleets and MPs join the call.",
+      "why": "If fleets from Cornwall to Shetland keep losing ground to subsidised EU rivals in UK waters, fuel aid could become a national fairness row over the UK-EU fishing access deal."
+    },
+    {
+      "bigScore": 2,
+      "category": "Health",
+      "country": "United Kingdom",
+      "date": "2026-12-16",
+      "firstFlagged": "2026-12-17",
+      "headline": "Records show drug-resistant salmonella found again and again in Moy Park's Northern Ireland supply chain",
+      "id": "moy-park-salmonella-records",
+      "lat": 54.75,
+      "lon": -6.32,
+      "missed": "Only enteritidis and typhimurium are fully regulated in Northern Ireland poultry; other strains, even multi-drug-resistant ones, get only 'direction and guidance', and Moy Park would not say where affected flocks went.",
+      "momentum": [
+        {
+          "date": "2026-12-16",
+          "text": "Bureau of Investigative Journalism records published; News Letter runs the findings"
+        },
+        {
+          "date": "2026-12-16",
+          "text": "DAERA does not dispute findings; Gerry Carroll MLA and FoE NI call for action"
+        }
+      ],
+      "nation": "Northern Ireland",
+      "obscurity": 4,
+      "place": "Randalstown, County Antrim",
+      "region": "Europe",
+      "signal": "medium",
+      "source": "News Letter",
+      "summary": "Government records obtained by the Bureau of Investigative Journalism show Salmonella infantis resistant to several antibiotics at County Antrim premises supplying Moy Park in 2022, and the mbandaka strain, linked to a 2021-24 European and UK outbreak, found at its Randalstown feed mill at least 15 times. Litter from infected farms was spread on land as fertiliser at least nine times between 2024 and 2026; Moy Park does not dispute the detections and says it is fully compliant.",
+      "url": "https://www.newsletter.co.uk/business/superbug-salmonella-found-in-moy-park-supply-chain-9509758",
+      "watchFor": "A statement from the Food Standards Agency or DAERA, questions at Stormont's agriculture committee, or pickup by national outlets or supermarkets.",
+      "why": "If the Food Standards Agency, supermarkets or MPs take up how lightly most salmonella strains are regulated in Northern Ireland poultry, it could become a UK-wide food-safety and antibiotic-resistance row."
+    }
+  ],
+  "date": "2026-12-17",
+  "generatedAt": "2026-12-17T02:34:03Z",
+  "headlines": [
+    {
+      "category": "Politics",
+      "country": "United Kingdom",
+      "coveredBy": [
+        "BBC News",
+        "The Guardian",
+        "The Independent",
+        "Channel 4 News",
+        "PA Media"
+      ],
+      "date": "2026-12-16",
+      "headline": "Burnham unveils his 10-year 'Hope for Britain' plan, letting councils seize neglected rented homes",
+      "id": "burnham-plan-for-britain-cuts",
+      "lat": 51.5,
+      "lon": -0.13,
+      "missed": "While the plan promises to push power out of Westminster, ministers have told Cornwall to share one strategic planning strategy with Devon, Plymouth and Torbay, which St Ives MP Andrew George calls 'Devonwall'.",
+      "nation": "UK-wide",
+      "place": "Westminster",
+      "region": "Europe",
+      "source": "BBC News",
+      "summary": "The prime minister sets out the plan in a speech and a Commons statement on Parliament's last day before Christmas, promising a free-at-the-point-of-use National Care Service, AI 'clusters', and powers for English councils to tax empty shops and seize homes from landlords who fail to maintain them. Downing Street talks of 'downpayments', with some measures funded only at next year's spending review, and the plan stops short of nationalising water.",
+      "url": "https://www.yahoo.com/news/articles/burnham-unveil-10-plan-put-223120616.html"
+    },
+    {
+      "category": "Economy",
+      "country": "United Kingdom",
+      "coveredBy": [
+        "PA Media",
+        "Reuters UK"
+      ],
+      "date": "2026-12-16",
+      "headline": "Inflation holds at 3.6%, leaving Thursday's Bank of England rate decision a close call",
+      "id": "uk-cpi-november-holds",
+      "lat": 51.5,
+      "lon": -0.13,
+      "missed": "Homes off the gas grid feel energy costs differently: Scotland has opened a third £300 heating-oil payment, taking help to £900, with 9,810 awards made by 11 December.",
+      "nation": "UK-wide",
+      "place": "Westminster",
+      "region": "Europe",
+      "source": "PA Media",
+      "summary": "CPI inflation stayed at 3.6% in November, below the 3.7% expected, as motor fuel fell 3.7% in a month while food inflation rose to 1.5% from 0.9%. Economists are split on whether the Bank of England raises rates from 4% to 4.25% on Thursday, with a 26% energy price cap rise due in January.",
+      "url": "https://www.expressandstar.com/uk-news/interest-rate-hike-a-close-call-for-bank-of-england-after-inflation-steadies-9510541"
+    },
+    {
+      "category": "Politics",
+      "country": "United Kingdom",
+      "coveredBy": [
+        "PA Media",
+        "ITV News",
+        "The Times"
+      ],
+      "date": "2026-12-16",
+      "headline": "Nandy confirms a £150 'national media licence' for every UK household, replacing the BBC licence fee",
+      "id": "bbc-funding-white-paper",
+      "lat": 51.5,
+      "lon": -0.13,
+      "missed": "The rise to £185 due in April 2027 is scrapped, and non-payers would face civil rather than criminal sanctions, with the BBC given access to limited government-held data to chase them.",
+      "nation": "UK-wide",
+      "place": "Westminster",
+      "region": "Europe",
+      "source": "PA Media",
+      "summary": "Culture Secretary Lisa Nandy told MPs the licence fee will become a £150-a-year charge paid by all households from 2028, collected by TV Licensing, with a possible £100 basic tier for those who struggle to pay. About 3.8 million more households would pay; critics call it a poll tax, while Nandy says the BBC would 'die' without reform.",
+      "url": "https://www.expressandstar.com/uk-news/nandy-says-bbc-will-die-without-funding-reform-as-she-confirms-ps150-annual-levy-9510329"
+    },
+    {
+      "category": "Politics",
+      "country": "United Kingdom",
+      "coveredBy": [
+        "The Times",
+        "PA Media",
+        "BBC News",
+        "The Independent"
+      ],
+      "date": "2026-12-16",
+      "headline": "Burnham says the UK has apologised over the leaked Trump 'angry bird' memo and the leaker faces sanctions",
+      "id": "turner-memo-leak",
+      "lat": 51.5,
+      "lon": -0.13,
+      "missed": "The memo also warned that Burnham's flagship G20 AI-safety plan could be read in Washington as a call for international controls, the agenda he inherited from Trump on Tuesday.",
+      "nation": "UK-wide",
+      "place": "Westminster",
+      "region": "Europe",
+      "source": "PA Media",
+      "summary": "A memo from ambassador Sir Christian Turner, obtained by The Times, told Burnham before the G20 that Trump's friendship with Putin is blocking a Ukraine peace. Burnham told the BBC on Wednesday that Britain has apologised and whoever leaked it faces criminal sanctions if identified, while No 10 says Turner keeps his confidence.",
+      "url": "https://www.irishnews.com/news/uk/trumps-friendship-with-putin-preventing-ukraine-peace-ambassador-to-us-warns-RPAHPAKGE5JT3BANMZHW4BPEOE/"
+    },
+    {
+      "category": "Health",
+      "country": "United Kingdom",
+      "coveredBy": [
+        "PA Media"
+      ],
+      "date": "2026-12-16",
+      "headline": "NHS declares a blood amber alert with O negative, B negative and Ro stocks critically low",
+      "id": "nhsbt-blood-amber-alert",
+      "lat": 51.5,
+      "lon": -0.13,
+      "missed": "Ro blood, needed for sickle cell patients, is about ten times more common in people of black heritage, and cold weather can trigger sickle cell crises just as stocks run short.",
+      "nation": "England",
+      "place": "England",
+      "region": "Europe",
+      "source": "PA Media",
+      "summary": "NHS Blood and Transplant has issued its second-highest alert, asking hospitals to use emergency protocols to cut blood use, so planned hip and knee operations may be cancelled while emergency, cancer and transplant surgery continue. More than 6,000 donor appointments were cancelled through illness in the first week of December.",
+      "url": "https://www.expressandstar.com/uk-news/pre-planned-operations-could-be-cancelled-due-to-critically-low-blood-stocks-9509806"
+    },
+    {
+      "category": "Economy",
+      "country": "United Kingdom",
+      "coveredBy": [
+        "PA Media"
+      ],
+      "date": "2026-12-15",
+      "headline": "Unemployment rises to 4.7% and real pay stalls for the first time in more than three years",
+      "id": "uk-jobless-real-pay-stall",
+      "lat": 51.5,
+      "lon": -0.13,
+      "missed": "The ONS says an HMRC processing change has shifted jobs into small firms on its business register, pulling measured pay growth down by about 0.2 points since early 2026.",
+      "nation": "UK-wide",
+      "place": "Westminster",
+      "region": "Europe",
+      "source": "PA Media",
+      "summary": "Unemployment rose to 4.7% in the three months to October, against forecasts that it would hold, while regular pay growth slowed to 3.4%, leaving wages flat after inflation for the first time in over three years. Vacancies fell to about 704,000, some 27,000 fewer than a year earlier.",
+      "url": "https://www.irishnews.com/news/uk/wage-growth-fails-to-outstrip-inflation-for-first-time-in-more-than-three-years-RAD2XBX2EFIE7NBP2X55P5PI4U/"
+    }
+  ],
+  "note": "Burnham unveils his ten-year 'Hope for Britain' plan today, as the Bank of England weighs a rate rise. In the margins: Rousay traps its fourth stoat, and Kirkwall learns roughly when its sea walls run out.",
+  "stories": [
+    {
+      "category": "Animals",
+      "country": "United Kingdom",
+      "date": "2026-12-16",
+      "headline": "A stoat in its white winter coat, caught near Suso Burn, is the fourth trapped on Rousay since April",
+      "id": "rousay-fourth-stoat",
+      "lat": 59.17,
+      "lead": true,
+      "lon": -3.03,
+      "missed": "The first Rousay sighting alone triggered a £150,000 boost to the project, a measure of how much rides on keeping one island free of breeding stoats.",
+      "nation": "Scotland",
+      "obscurity": 4,
+      "place": "Rousay, Orkney",
+      "region": "Europe",
+      "source": "The Orcadian",
+      "summary": "The Orkney Native Wildlife Project trapped an adult male at the east end of Rousay, probably the same animal a trail camera filmed on 15 November. It is the fourth stoat removed since the first was seen on the island in April, and there is still no sign of females or breeding.",
+      "url": "https://orcadian.co.uk/fourth-stoat-in-rousay-trapped/",
+      "why": "It shows what a £16m eradication project looks like on the ground: one island, one trap line and one animal at a time."
+    },
+    {
+      "category": "Places",
+      "country": "United Kingdom",
+      "date": "2026-12-10",
+      "headline": "Kirkwall's sea defences should hold until about 2070, a report finds, and a 15-flat plan is now in trouble",
+      "id": "kirkwall-sea-defences-2070",
+      "lat": 58.98,
+      "lon": -2.96,
+      "missed": "The developer's agent argues the flats' 50-60 year lifespan ends before the worst forecast flooding, making a building's expected life, not today's risk, the heart of the decision.",
+      "nation": "Scotland",
+      "obscurity": 5,
+      "place": "Kirkwall, Orkney",
+      "region": "Europe",
+      "source": "The Orcadian",
+      "summary": "Consultants hired by Orkney Islands Council judged the town's defences, upgraded in 2018 for £1.75m, adequate until around 2070, with flooding growing steadily worse after that and 'widespread flooding' in an extreme 2100 event. Councillors had backed a three-storey block of 15 flats on Great Western Road over SEPA's objection, but the council's own engineers now object too.",
+      "url": "https://orcadian.co.uk/total-disaster-for-building-in-town-centre/",
+      "why": "It is an early glimpse of climate forecasts, not just past floods, deciding where an island town can build."
+    },
+    {
+      "category": "People",
+      "country": "United Kingdom",
+      "date": "2026-12-14",
+      "headline": "Told their stable home is 'cramped', an Isle of Wight couple say it beats the national space standard",
+      "id": "havenstreet-stables-home",
+      "lat": 50.71,
+      "lon": -1.21,
+      "missed": "The appeal turns partly on nitrates: swapping three horses' stabling for a home with a treatment plant would cut about 55kg of nitrogen a year, a figure Natural England has yet to confirm.",
+      "nation": "England",
+      "obscurity": 5,
+      "place": "Havenstreet, Isle of Wight",
+      "region": "Europe",
+      "source": "OnTheWight",
+      "summary": "Colin and Jo Budden have lived in converted stables at Havenbridge Farm since 2021 while running a smallholding of about 300 birds and a growing herd of pigs. The council's latest enforcement notice, after inspectors quashed two earlier ones, gives them six months to leave, citing 'cramped accommodation', though their consultant says the 111 sq m home beats the 74 sq m national standard.",
+      "url": "https://onthewight.com/couple-appeal-against-iw-council-order-to-stop-living-in-converted-stables/",
+      "why": "A small planning fight that shows how rules written for houses collide with the realities of rural work."
+    },
+    {
+      "category": "History",
+      "country": "United Kingdom",
+      "date": "2026-12-15",
+      "headline": "A lift bridge unique to the Shrewsbury Canal, buried under rubble for decades, is being rebuilt by volunteers",
+      "id": "rodington-canal-lift-bridge",
+      "lat": 52.74,
+      "lon": -2.62,
+      "missed": "Beyond Shropshire Live, no outlet we found has reported the lift; the rebuild is run by the canal trust, Rodington Parish Council and a local footpath group.",
+      "nation": "England",
+      "obscurity": 5,
+      "place": "Rodington, Shropshire",
+      "region": "Europe",
+      "source": "Shropshire Live",
+      "summary": "Volunteers uncovered the bridge at Rodington in 2022, and on 9 December a crane lifted two key components into place, almost four years into the work. Its design is unique to the Shrewsbury Canal, opened in 1797 to carry coal from Telford's collieries to Shrewsbury, and two cross beams of just under a tonne each go up next.",
+      "url": "https://www.shropshirelive.com/news/2026/12/15/historic-shropshire-canal-bridge-lifted-into-place/",
+      "why": "A piece of industrial history that vanished under rubble is being pieced back together by a fortnightly Wednesday work party."
+    },
+    {
+      "category": "History",
+      "country": "United Kingdom",
+      "date": "2026-12-13",
+      "headline": "A metal plate stamped 'Starboard Aft' found by Perranporth litter-pickers is probably from a towed ship's log",
+      "id": "perranporth-starboard-aft",
+      "lat": 50.34,
+      "lon": -5.15,
+      "missed": "The answer came from Dorset rather than Cornwall, and the identification leaves open how long the piece was at sea or which vessel lost it.",
+      "nation": "England",
+      "obscurity": 5,
+      "place": "Perranporth, Cornwall",
+      "region": "Europe",
+      "source": "CornishStuff",
+      "summary": "Paul and Sue found the stamped piece during a litter pick, and Fistral Beach Clean, still stumped after much research, appealed for help. The Weymouth & Portland Marine Litter Project identified it as part of a taffrail log, towed behind a boat so a spinning impeller can measure distance run, though another Dorset group suggested a bracket that guided the log line.",
+      "url": "https://cornishstuff.com/perranporth/the-starboard-aft-mystery-from-perranporth-beach-has-been-solved",
+      "why": "Beach litter-picking turned into a small piece of crowd-sourced maritime detective work across two counties."
+    }
+  ],
+  "track": {
+    "avgLeadDays": null,
+    "flagged": 7,
+    "mainstream": 0,
+    "promoted": [],
+    "since": "2026-12-06"
+  }
+}
