@@ -729,7 +729,7 @@
       }
     ]
   },
-  "generatedAt": "2026-12-17T02:10:49Z",
+  "generatedAt": "2026-12-17T06:10:28Z",
   "headlines": [
     {
       "category": "Conflict",
@@ -752,6 +752,25 @@
       "url": "https://www.aljazeera.com/news/liveblog/2026/12/16/iran-war-live-tehran-moves-to-break-the-blockade-as-orders-go-out"
     },
     {
+      "category": "Economy",
+      "country": "Belgium",
+      "coveredBy": [
+        "AP",
+        "Reuters"
+      ],
+      "date": "2026-12-16",
+      "headline": "India and the EU sign their long-awaited free trade deal in Brussels, cutting duties on almost all goods",
+      "id": "india-eu-fta-signed",
+      "lat": 50.85,
+      "lon": 4.35,
+      "missed": "India's dairy sector is excluded entirely, and the pact gives no exemption from the EU's carbon border levy on steel and aluminium, only a €500m decarbonisation package and parity with future concessions.",
+      "place": "Brussels",
+      "region": "Europe",
+      "source": "AP (via News4Jax)",
+      "summary": "Trade Commissioner Maroš Šefčovič and India's commerce minister Piyush Goyal signed the agreement in Brussels on 16 December, ending nearly two decades of talks and cutting or removing duties on about 96.6% of EU exports to India and over 99% of Indian exports to the EU. The European Parliament must still approve it, expected in the first half of 2027, and India's commerce secretary says tariff cuts should begin by mid-2027.",
+      "url": "https://www.news4jax.com/business/2026/12/16/india-and-the-eu-sign-mother-of-all-deals-as-they-build-trade-partnerships-away-from-the-us/"
+    },
+    {
       "category": "Conflict",
       "country": "Syria",
       "coveredBy": [
@@ -768,7 +787,7 @@
       "place": "Mount Hermon area",
       "region": "Middle East",
       "source": "Reuters (via Free Malaysia Today)",
-      "summary": "An Israeli artillery shell struck a UNDOF facility in southern Syria, killing at least four Nepalese peacekeepers according to Reuters, though the UN Secretary-General's statement referred to two. Israel's military said a reserve battery's shell deviated from its target, expressed regret and ordered an investigation; Syria called it a flagrant violation of international law.",
+      "summary": "An Israeli artillery shell struck a UNDOF facility in southern Syria, killing at least four Nepalese peacekeepers and wounding 12, though the UN Secretary-General's statement referred to two dead. Israel's military said a reserve battery's shell deviated from its target, expressed regret and ordered an investigation; Syria called it a flagrant violation of international law.",
       "url": "https://www.freemalaysiatoday.com/category/highlight/2026/12/17/israeli-strike-kills-at-least-4-nepalese-peacekeepers-at-un-facility-in-syria"
     },
     {
@@ -831,26 +850,6 @@
       "source": "Al Jazeera",
       "summary": "Attackers fired on vehicles on the coastal highway at Pasni, killing at least 10 civilians and wounding three, while a soldier and six fighters also died, according to the military. The Balochistan Liberation Front said it had targeted navy and coastguard headquarters in the town.",
       "url": "https://www.aljazeera.com/news/2026/12/16/separatists-attack-highway-in-pakistans-balochistan-killing-10-civilians"
-    },
-    {
-      "category": "Politics",
-      "country": "Spain",
-      "coveredBy": [
-        "Al Jazeera",
-        "AFP",
-        "Reuters"
-      ],
-      "date": "2026-12-16",
-      "headline": "Spain's ex-interior minister gets 12 years for a police spying operation against his own party's treasurer",
-      "id": "spain-kitchen-case-sentences",
-      "lat": 40.42,
-      "lon": -3.7,
-      "missed": "The verdict lands as the People's Party prepares to return to government after winning last month's snap election; the Bárcenas family driver who copied the phones was sentenced to nine years.",
-      "place": "Madrid",
-      "region": "Europe",
-      "source": "Al Jazeera",
-      "summary": "Spain's High Court sentenced Jorge Fernández Díaz and his deputy Francisco Martínez to 12 years and three months each over Operation Kitchen, a 2013 scheme to covertly seize evidence held by former People's Party treasurer Luis Bárcenas. Three police commissioners were also jailed, and the ruling can be appealed to the Supreme Court.",
-      "url": "https://www.aljazeera.com/news/2026/12/16/former-spanish-interior-minister-sentenced-to-12-years-in-corruption-case"
     }
   ],
   "note": "Lamp-lit Etruscan rites, a Charlemagne-era refuge and a Bulgarian pipeline dig give the day an archaeological tilt, while Fiji weighs naming blackbirded labourers' descendants in its constitution. The watchlist holds at six.",
