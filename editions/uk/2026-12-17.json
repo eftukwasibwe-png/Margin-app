@@ -4,7 +4,7 @@
       "bigScore": 4,
       "category": "Politics",
       "country": "United Kingdom",
-      "date": "2026-12-09",
+      "date": "2026-12-16",
       "firstFlagged": "2026-12-06",
       "headline": "Stormont ministers refuse London's demand to raise £600m, as the NIO threatens to take revenue powers itself",
       "id": "stormont-budget-stalemate",
@@ -12,10 +12,6 @@
       "lon": -5.83,
       "missed": "O'Dowd told MLAs the £250m demanded for 2027/28 alone would mean a 20% rise in Stormont charges, and the offer also asks ministers to look at shrinking the NI Civil Service.",
       "momentum": [
-        {
-          "date": "2026-12-07",
-          "text": "Deputy FM says Executive is in the 'last days' of talks; UUP expects new Treasury offer"
-        },
         {
           "date": "2026-12-07",
           "text": "O'Neill calls it a 'very critical week' as revised UK offer is expected imminently"
@@ -35,6 +31,10 @@
         {
           "date": "2026-12-09",
           "text": "O'Dowd calls NIO conditions 'insulting'; says £250m equals a 20% rise in charges"
+        },
+        {
+          "date": "2026-12-16",
+          "text": "O'Neill unsure of a deal by Christmas; reserve claim and front-loading £1.5bn discussed"
         }
       ],
       "nation": "Northern Ireland",
@@ -42,10 +42,10 @@
       "place": "Stormont, Belfast",
       "region": "Europe",
       "signal": "high",
-      "source": "The Irish Times",
-      "summary": "London's revised offer of about £1.5bn over three years comes with conditions, including raising more than £600m over two years through options such as higher tuition fees, rates and public transport fares, and ministers have so far rejected it. Stormont is running on contingency funding capped at 95% of last year's budget, which runs out in January, while nurses take action short of a strike and some schools have told pupils to wear more clothes to save on heating. An earlier NIO paper seen by the BBC said the government may take powers to raise the money itself.",
-      "url": "https://irishtimes.com/ireland/2026/12/09/stalemate-over-stormonts-budget-continues-despite-updated-uk-government-offer",
-      "watchFor": "A second Burnham meeting, any move by the NIO to legislate for revenue-raising, or Nipsa strike dates for January.",
+      "source": "News Letter",
+      "summary": "London's offer of about £1.5bn over three years, £525m of it this year, comes with conditions including raising more than £600m over two years through options such as higher tuition fees, rates and fares, and ministers have so far rejected it. Departments are on contingency budgets capped at 95% of last year's spend that run out early in the new year, while an unpaid public sector pay uplift would cost about £500m this year. Talks now include a Treasury reserve claim and front-loading more of the £1.5bn into this year.",
+      "url": "https://www.newsletter.co.uk/news/politics/michelle-oneill-says-it-remains-to-be-seen-if-budget-can-be-agreed-by-christmas-9510679",
+      "watchFor": "Thursday's Executive meeting, whether a deal covering the £500m pay uplift lands before Christmas, or any NIO move to legislate for revenue-raising.",
       "why": "If Westminster uses its own powers to raise revenue in Northern Ireland over the heads of a sitting Executive, it would be a constitutional first that London outlets could not ignore."
     },
     {
@@ -230,7 +230,7 @@
     }
   ],
   "date": "2026-12-17",
-  "generatedAt": "2026-12-17T02:34:03Z",
+  "generatedAt": "2026-12-17T08:20:00Z",
   "headlines": [
     {
       "category": "Politics",
@@ -357,7 +357,7 @@
       "url": "https://www.irishnews.com/news/uk/wage-growth-fails-to-outstrip-inflation-for-first-time-in-more-than-three-years-RAD2XBX2EFIE7NBP2X55P5PI4U/"
     }
   ],
-  "note": "Burnham unveils his ten-year 'Hope for Britain' plan today, as the Bank of England weighs a rate rise. In the margins: Rousay traps its fourth stoat, and Kirkwall learns roughly when its sea walls run out.",
+  "note": "The Bank of England decides on rates today while Stormont's budget talks run up against Christmas. In the margins: the Haverfordwest courtroom that tried the Rebecca Rioters is to become a theatre.",
   "stories": [
     {
       "category": "Animals",
@@ -449,6 +449,24 @@
       "summary": "Paul and Sue found the stamped piece during a litter pick, and Fistral Beach Clean, still stumped after much research, appealed for help. The Weymouth & Portland Marine Litter Project identified it as part of a taffrail log, towed behind a boat so a spinning impeller can measure distance run, though another Dorset group suggested a bracket that guided the log line.",
       "url": "https://cornishstuff.com/perranporth/the-starboard-aft-mystery-from-perranporth-beach-has-been-solved",
       "why": "Beach litter-picking turned into a small piece of crowd-sourced maritime detective work across two counties."
+    },
+    {
+      "category": "History",
+      "country": "United Kingdom",
+      "date": "2026-12-16",
+      "headline": "The Haverfordwest courtroom that tried the Rebecca Rioters is to become a theatre, judge's bench and all",
+      "id": "haverfordwest-shire-hall-theatre",
+      "lat": 51.8,
+      "lon": -4.97,
+      "missed": "Its revival rests in private hands: when the courts moved to Hawthorn Rise, the council gave a developer a 999-year lease on the building at a peppercorn rent.",
+      "nation": "Wales",
+      "obscurity": 5,
+      "place": "Shire Hall, Haverfordwest, Pembrokeshire",
+      "region": "Europe",
+      "source": "Nation.Cymru",
+      "summary": "Listed building consent has been granted to turn Shire Hall, an 1835 Grade II* courthouse that Cadw ranks among the finest of its kind in Wales, into a theatre. Most of the court furniture will be removed and stored, but the judge's bench and a scrolled lectern will stay; the upper floors last held a restaurant, thought to have closed around 2010.",
+      "url": "https://nation.cymru/index.php/culture/historic-grade-ii-listed-welsh-courthouse-set-to-become-a-theatre",
+      "why": "A room where the Rebecca Riots were tried in the 1840s gets a second life as a stage rather than another empty high-street shell."
     }
   ],
   "track": {
