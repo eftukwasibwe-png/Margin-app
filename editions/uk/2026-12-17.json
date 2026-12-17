@@ -230,7 +230,7 @@
     }
   ],
   "date": "2026-12-17",
-  "generatedAt": "2026-12-17T14:02:00Z",
+  "generatedAt": "2026-12-17T20:07:08Z",
   "headlines": [
     {
       "category": "Economy",
@@ -274,6 +274,27 @@
       "source": "BBC News",
       "summary": "The plan, launched on Parliament's last day before Christmas, promises a £60bn council housing fund, buses in England back under public control, free bus travel for 16 and 17-year-olds from 2028, nine new reservoirs and fast-track powers for councils to seize neglected rented homes. No 10 calls it fully funded within the fiscal rules, and the House of Lords would give way to an elected Senate of the Nations and Regions.",
       "url": "https://www.yahoo.com/news/articles/burnham-unveil-10-plan-put-223120616.html"
+    },
+    {
+      "category": "Economy",
+      "country": "United Kingdom",
+      "coveredBy": [
+        "The Independent",
+        "BBC News",
+        "Sky News"
+      ],
+      "date": "2026-12-17",
+      "headline": "Poundland bought out of administration by Blackburn investor Salim Patel, saving about 10,500 jobs",
+      "id": "poundland-rescued-patel",
+      "lat": 52.59,
+      "lon": -1.98,
+      "missed": "In Northern Ireland, 28 Poundland shops employ 460 people, and Fermanagh's paper notes the future of individual branches, including Enniskillen's, has still not been confirmed.",
+      "nation": "UK-wide",
+      "place": "Walsall",
+      "region": "Europe",
+      "source": "The Independent",
+      "summary": "A vehicle led by Adhan Group co-founder Salim Patel has agreed to buy Poundland's roughly 600 stores, its Wigan and Harlow depots and its Walsall office, weeks after the chain fell into administration. The UK sale is done; the Irish Dealz shops should follow in about six weeks.",
+      "url": "https://uk.finance.yahoo.com/news/poundland-bought-administration-lifeline-thousands-080756527.html"
     },
     {
       "category": "Politics",
@@ -338,7 +359,7 @@
       "url": "https://www.expressandstar.com/uk-news/pre-planned-operations-could-be-cancelled-due-to-critically-low-blood-stocks-9509806"
     }
   ],
-  "note": "The Bank of England surprised the markets by holding at 4%, and Burnham's ten-year plan is out. In the margins: Rousay's fourth winter-white stoat, and a Pembrokeshire courtroom turning into a theatre.",
+  "note": "Poundland's 600 shops have a buyer, and Burnham's plan promises Shetlanders cheaper wind power. In the margins: the Mackays rallying worldwide to buy back their £20,000 kirk.",
   "stories": [
     {
       "category": "Animals",
@@ -448,6 +469,42 @@
       "summary": "Listed building consent has been granted to turn Shire Hall, an 1835 Grade II* courthouse that Cadw ranks among the finest of its kind in Wales, into a theatre. Most of the court furniture will be removed and stored, but the judge's bench and a scrolled lectern will stay; the upper floors last held a restaurant, thought to have closed around 2010.",
       "url": "https://nation.cymru/index.php/culture/historic-grade-ii-listed-welsh-courthouse-set-to-become-a-theatre",
       "why": "A room where the Rebecca Riots were tried in the 1840s gets a second life as a stage rather than another empty high-street shell."
+    },
+    {
+      "category": "History",
+      "country": "United Kingdom",
+      "date": "2026-12-17",
+      "headline": "A 1680 kirk holding clan chiefs' burial vault is for sale at £20,000, and the Mackays want to buy it",
+      "id": "tongue-church-clan-mackay",
+      "lat": 58.48,
+      "lon": -4.42,
+      "missed": "The sale is part of the Church of Scotland's push to cut costs by shrinking its estate, so rural communities across Scotland face similar fights over historic kirks.",
+      "nation": "Scotland",
+      "obscurity": 4,
+      "place": "Tongue, Sutherland",
+      "region": "Europe",
+      "source": "Press and Journal",
+      "summary": "The Church of Scotland has put St Andrew's in Tongue on the open market at offers over £20,000, though a community study puts repairs at about £220,000. The Clan Mackay Society plans to bid and hold the church until locals can buy it, and is asking its worldwide diaspora for £30,000.",
+      "url": "https://www.pressandjournal.co.uk/fp/news/highlands-islands/7177683/historic-highland-clan-steps-in-to-join-efforts-to-save-17th-century-church-from-being-sold/",
+      "why": "A building rebuilt by the Master of Reay, with a 1729 vault for Lord Reay's family, may be saved by descendants scattered around the globe."
+    },
+    {
+      "category": "History",
+      "country": "United Kingdom",
+      "date": "2026-12-16",
+      "headline": "A jaw a police sergeant took for a sheep's turns out to be human and 'historic', found on a Caithness beach",
+      "id": "dunnet-beach-jawbone",
+      "lat": 58.62,
+      "lon": -3.34,
+      "missed": "It is the second human bone from the same beach in three years: a leg bone found by German tourists in 2023 was dated to about 1,500 years old.",
+      "nation": "Scotland",
+      "obscurity": 3,
+      "place": "Dunnet beach, Caithness",
+      "region": "Europe",
+      "source": "John O'Groat Journal",
+      "summary": "Retired Wick teacher David Shand found a lower jaw with five teeth by the Burn of Dunnet while walking his dog Milo, and handed it in at Thurso. Police later confirmed it was human but historic, needing no further action; Shand hopes isotope tests could reveal who the person was.",
+      "url": "https://www.johnogroat-journal.co.uk/news/human-jawbone-discovered-on-dunnet-beach-during-dog-walk-f-452801/",
+      "why": "Britain's beaches quietly give up the ancient dead, and here a dog walk turned up a possible Pict."
     }
   ],
   "track": {
