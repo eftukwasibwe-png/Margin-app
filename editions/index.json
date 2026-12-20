@@ -4,10 +4,19 @@
       "bubbling": 8,
       "count": 8,
       "date": "2026-12-20",
-      "degrees": "2026-12-20T14:27:19Z",
+      "degrees": "2026-12-20T20:33:12Z",
       "headlines": 8,
       "lead": "A water serpent believed to live in a Pilbara river has helped stop a billionaire's plan for ten weirs",
       "updated": "2026-12-20T18:12:00Z"
+    },
+    {
+      "bubbling": 8,
+      "count": 8,
+      "date": "2026-12-18",
+      "degrees": null,
+      "headlines": 8,
+      "lead": "An 'inside-out' organism known only from Taiwan's cloud forests has turned up in Highland pinewoods",
+      "updated": "2026-12-18T00:46:13Z"
     },
     {
       "bubbling": 6,
@@ -141,5 +150,5 @@
       "lead": "An entire island in Kiribati was told to pack up within 24 hours"
     }
   ],
-  "updated": "2026-12-20T18:12:34Z"
+  "updated": "2026-12-20T20:35:22Z"
 }

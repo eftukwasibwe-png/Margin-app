@@ -328,10 +328,10 @@
     "anchorsAt": "2026-12-08T00:02:41.034Z",
     "basedOn": {
       "ug": "2026-12-17T05:41:00Z",
-      "uk": "2026-12-17T20:07:08Z",
-      "world": "2026-12-20T14:16:00Z"
+      "uk": "2026-12-20T20:12:00Z",
+      "world": "2026-12-20T18:40:37Z"
     },
-    "generatedAt": "2026-12-20T14:27:19Z",
+    "generatedAt": "2026-12-20T20:33:12Z",
     "quiet": [
       "commute"
     ],
@@ -339,23 +339,23 @@
     "week": {
       "byAnchor": {
         "my-weekly-shop": {
-          "cost": 9,
-          "favour": 2,
+          "cost": 8,
+          "favour": 1,
           "watch": 9
         },
         "ug-bonds": {
           "cost": 0,
           "favour": 0,
-          "watch": 13
+          "watch": 12
         },
         "work": {
           "cost": 0,
           "favour": 0,
-          "watch": 17
+          "watch": 18
         }
       },
       "days": 6,
-      "line": "Over 6 days the weekly shop leaned to likely costs, while work and Uganda bonds had only routes to watch."
+      "line": "Over 6 days work drew the most routes, all to watch, while the weekly shop leaned to likely costs and Uganda bonds had only routes to watch."
     },
     "you": [
       {
@@ -509,95 +509,6 @@
         "anchor": "my-weekly-shop",
         "category": "Economy",
         "ed": "uk",
-        "headline": "Bank of England holds rates at 4% by a 5-4 vote, wrong-footing markets that expected a second rise",
-        "id": "boe-holds-4pc-dec",
-        "impact": {
-          "dir": "cost",
-          "horizon": "months",
-          "size": "noticeable",
-          "sure": 3,
-          "tag": "Prices",
-          "text": "UK grocery prices are likely to keep rising into mid-2027, if more slowly",
-          "when": "to mid-2027"
-        },
-        "place": "Threadneedle Street, London",
-        "route": [
-          {
-            "node": "The story: BoE holds rates at 4%",
-            "source": "PA Media",
-            "str": "s",
-            "type": "MONEY",
-            "url": "https://uk.news.yahoo.com/bank-england-holds-interest-rates-123419423.html",
-            "verb": "forecasts a lower peak for",
-            "why": "The Bank now sees inflation peaking near 4% in mid-2027, down from about 5%, with a 26% energy cap rise due in January."
-          },
-          {
-            "node": "UK inflation into mid-2027",
-            "str": "l",
-            "type": "MONEY",
-            "verb": "keeps pushing up",
-            "weak": true,
-            "why": "Shop prices tend to track overall inflation, so a 4% peak still means till totals creeping up through 2027."
-          }
-        ],
-        "sec": "head",
-        "short": "BoE holds 4%",
-        "source": "PA Media",
-        "url": "https://uk.news.yahoo.com/bank-england-holds-interest-rates-123419423.html"
-      },
-      {
-        "anchor": "ug-bonds",
-        "category": "Economy",
-        "ed": "uk",
-        "headline": "Bank of England holds rates at 4% by a 5-4 vote, wrong-footing markets that expected a second rise",
-        "id": "boe-holds-4pc-dec",
-        "impact": {
-          "dir": "watch",
-          "horizon": "weeks",
-          "size": "small",
-          "sure": 2,
-          "tag": "GBP/UGX",
-          "text": "A softer pound buys slightly fewer shillings for UK buyers of Uganda bonds",
-          "when": "coming weeks"
-        },
-        "place": "Threadneedle Street, London",
-        "route": [
-          {
-            "node": "The story: BoE's surprise 4% hold",
-            "source": "PA Media",
-            "str": "s",
-            "type": "MONEY",
-            "url": "https://uk.news.yahoo.com/bank-england-holds-interest-rates-123419423.html",
-            "verb": "pushes down",
-            "why": "Traders had priced an 80% chance of a rise, so the 5-4 vote to hold wrong-footed markets."
-          },
-          {
-            "node": "The pound",
-            "source": "Reuters via Euronext",
-            "str": "s",
-            "type": "MONEY",
-            "url": "https://live.euronext.com/en/financial-news/pound-track-third-weekly-fall-after-boe-holds-rates",
-            "verb": "sets the shilling value of",
-            "why": "The pound hit a 20-month low of $1.271 after the hold and was set for a third straight weekly fall."
-          },
-          {
-            "node": "Pounds converted to shillings",
-            "str": "l",
-            "type": "MONEY",
-            "verb": "sets the pound cost of",
-            "weak": true,
-            "why": "The shilling trades mainly against the dollar, so a softer pound usually buys slightly fewer shillings."
-          }
-        ],
-        "sec": "head",
-        "short": "BoE holds 4%",
-        "source": "PA Media",
-        "url": "https://uk.news.yahoo.com/bank-england-holds-interest-rates-123419423.html"
-      },
-      {
-        "anchor": "my-weekly-shop",
-        "category": "Economy",
-        "ed": "uk",
         "headline": "Shetland fishermen press the fisheries minister for fuel aid as subsidised EU boats fish the same waters",
         "id": "fishing-fleet-fuel-aid",
         "impact": {
@@ -637,87 +548,6 @@
         "url": "https://www.shetlandtimes.co.uk/news/foreign-rivals-gain-upper-hand-on-fuel-aid-as-shetland-fishe-452303/"
       },
       {
-        "anchor": "my-weekly-shop",
-        "category": "Politics",
-        "ed": "uk",
-        "headline": "Burnham's 10-year plan caps rail fares at 60p a mile and replaces the Lords with an elected Senate",
-        "id": "burnham-plan-for-britain-cuts",
-        "impact": {
-          "dir": "favour",
-          "horizon": "year",
-          "size": "noticeable",
-          "sure": 3,
-          "tag": "Rail fares",
-          "text": "Last-minute long-distance UK train trips could cost less from 2027",
-          "when": "2027"
-        },
-        "place": "Westminster",
-        "route": [
-          {
-            "node": "The story: Burnham's 60p-a-mile rail cap",
-            "source": "AOL (Independent analysis)",
-            "str": "s",
-            "type": "MONEY",
-            "url": "https://www.aol.co.uk/articles/train-fares-calculator-much-save-092355000.html",
-            "verb": "caps the price of",
-            "why": "The plan caps peak Anytime long-distance singles at 60p a mile from next year, as Great British Railways launches."
-          },
-          {
-            "node": "Long-distance Anytime rail fares",
-            "source": "AOL (Independent analysis)",
-            "str": "s",
-            "type": "MONEY",
-            "url": "https://www.aol.co.uk/articles/train-fares-calculator-much-save-092355000.html",
-            "verb": "can cut the cost of",
-            "why": "London to Bristol Anytime fares would roughly halve, though most Advance tickets already sit below the cap."
-          }
-        ],
-        "sec": "head",
-        "short": "Rail fare cap",
-        "source": "BBC News",
-        "url": "https://www.yahoo.com/news/articles/burnham-unveil-10-plan-put-223120616.html"
-      },
-      {
-        "anchor": "work",
-        "category": "Politics",
-        "ed": "uk",
-        "headline": "Burnham's 10-year plan caps rail fares at 60p a mile and replaces the Lords with an elected Senate",
-        "id": "burnham-plan-for-britain-cuts",
-        "impact": {
-          "dir": "watch",
-          "horizon": "year",
-          "size": "noticeable",
-          "sure": 2,
-          "tag": "New law",
-          "text": "Public lawyers could see a wave of care and council-powers bills next year",
-          "when": "2027"
-        },
-        "place": "Westminster",
-        "route": [
-          {
-            "node": "The story: Burnham's ten-year plan",
-            "source": "BBC News",
-            "str": "s",
-            "type": "LAW",
-            "url": "https://www.yahoo.com/news/articles/burnham-unveil-10-plan-put-223120616.html",
-            "verb": "could bring bills on",
-            "why": "The plan promises a National Care Service and powers for councils to tax empty shops and seize neglected homes."
-          },
-          {
-            "node": "New care and council-powers laws",
-            "str": "l",
-            "type": "LAW",
-            "verb": "creates new work in",
-            "weak": true,
-            "why": "Big shifts of power and duties usually need new statutes, which bring fresh drafting, advice and legal challenges."
-          }
-        ],
-        "sec": "head",
-        "short": "Plan for Britain",
-        "source": "BBC News",
-        "url": "https://www.yahoo.com/news/articles/burnham-unveil-10-plan-put-223120616.html"
-      },
-      {
         "anchor": "work",
         "category": "Politics",
         "ed": "uk",
@@ -754,48 +584,128 @@
         ],
         "sec": "bub",
         "short": "Stormont budget",
-        "source": "News Letter",
-        "url": "https://www.newsletter.co.uk/news/politics/michelle-oneill-says-it-remains-to-be-seen-if-budget-can-be-agreed-by-christmas-9510679"
+        "source": "PA Media (via KentOnline)",
+        "url": "https://www.kentonline.co.uk/news/national/no-let-up-in-budget-impasse-following-stormont-executive-meeting-175709/"
       },
       {
         "anchor": "work",
         "category": "Politics",
         "ed": "uk",
-        "headline": "Nandy confirms a £150 'national media licence' for every UK household, replacing the BBC licence fee",
-        "id": "bbc-funding-white-paper",
+        "headline": "Tories and Reform demand a leak inquiry after No 10 sources attack the King over plans to scrap the Lords",
+        "id": "burnham-king-lords-briefings",
         "impact": {
           "dir": "watch",
-          "horizon": "year",
-          "size": "small",
+          "horizon": "years",
+          "size": "noticeable",
           "sure": 3,
-          "tag": "New law",
-          "text": "Public lawyers could meet BBC levy legislation before 2028",
-          "when": "2027"
+          "tag": "Lords bill",
+          "text": "Public lawyers may see a bill to replace the Lords before 2029",
+          "when": "before 2029"
         },
-        "place": "Westminster",
+        "place": "Westminster, London",
         "route": [
           {
-            "node": "The story: £150 BBC household levy",
-            "source": "PA Media",
+            "node": "The story: No 10-palace row over the Lords",
+            "source": "Al Jazeera",
             "str": "s",
             "type": "LAW",
-            "url": "https://www.expressandstar.com/uk-news/nandy-says-bbc-will-die-without-funding-reform-as-she-confirms-ps150-annual-levy-9510329",
-            "verb": "will need new law for",
-            "why": "Nandy confirmed a £150-a-year charge on every household from 2028, collected by TV Licensing, replacing the licence fee."
+            "url": "https://www.aljazeera.com/news/2026/12/17/uks-burnham-announces-plan-to-replace-house-of-lords-with-elected-senate",
+            "verb": "keeps on track a bill to",
+            "why": "The government says it will legislate this Parliament to replace the Lords with a smaller Senate; the palace has raised practicalities."
           },
           {
-            "node": "Replacing the TV licence fee in law",
+            "node": "Replacing the Lords with a Senate",
             "str": "l",
             "type": "LAW",
-            "verb": "brings new questions for",
+            "verb": "brings new work to",
             "weak": true,
-            "why": "The licence fee is set in statute, so charging every household instead would likely need new law and could draw challenge."
+            "why": "Abolishing a chamber of Parliament would need a major constitutional bill, which can bring drafting, advice and challenge."
           }
         ],
         "sec": "head",
-        "short": "BBC levy",
-        "source": "PA Media",
-        "url": "https://www.expressandstar.com/uk-news/nandy-says-bbc-will-die-without-funding-reform-as-she-confirms-ps150-annual-levy-9510329"
+        "short": "Lords row",
+        "source": "PA Media (via The Irish News)",
+        "url": "https://www.irishnews.com/news/uk/tories-and-reform-pressure-government-over-unauthorised-briefings-against-king-4TJWBD5HS5MJVJ52K4ASRQFGDA/"
+      },
+      {
+        "anchor": "work",
+        "category": "Economy",
+        "ed": "uk",
+        "headline": "Watchdog says 13 builders and surveyors rigged more than 1,100 tenders, most of them for school repairs",
+        "id": "cma-construction-cartel",
+        "impact": {
+          "dir": "watch",
+          "horizon": "months",
+          "size": "small",
+          "sure": 2,
+          "tag": "Procurement",
+          "text": "Public bodies may face legal questions on barring cartel firms from contracts",
+          "when": "2027"
+        },
+        "place": "England and Wales",
+        "route": [
+          {
+            "node": "The story: CMA finds 1,100 rigged tenders",
+            "source": "Competition and Markets Authority",
+            "str": "s",
+            "type": "LAW",
+            "url": "https://gov.uk/government/news/cma-provisionally-finds-13-businesses-involved-in-illegal-construction-cartel",
+            "verb": "could bar firms from",
+            "why": "If confirmed, firms face fines, exclusion from public tenders and director bans; hundreds of schools may have overpaid."
+          },
+          {
+            "node": "Public contracts for school repairs",
+            "str": "l",
+            "type": "LAW",
+            "verb": "raises legal questions for",
+            "weak": true,
+            "why": "Barring suppliers and recovering overpayments for public bodies usually needs legal advice on procurement and damages."
+          }
+        ],
+        "sec": "head",
+        "short": "Builders cartel",
+        "source": "The Guardian (via AOL)",
+        "url": "https://www.aol.co.uk/articles/contractors-accused-construction-cartel-involving-132731000.html"
+      },
+      {
+        "anchor": "work",
+        "category": "Economy",
+        "ed": "uk",
+        "headline": "Burnham says Britain may need millions more council homes as his £60bn fund borrows from carbon capture",
+        "id": "burnham-council-houses-60bn",
+        "impact": {
+          "dir": "watch",
+          "horizon": "year",
+          "size": "noticeable",
+          "sure": 3,
+          "tag": "New law",
+          "text": "Fast-track compulsory purchase law next year may draw legal challenges",
+          "when": "2027"
+        },
+        "place": "Southall, west London",
+        "route": [
+          {
+            "node": "The story: £60bn council homes push",
+            "source": "GOV.UK",
+            "str": "s",
+            "type": "LAW",
+            "url": "https://www.gov.uk/government/news/pms-10-year-plan-for-britain-to-set-out-major-change-in-housing-policy-starting-with-neglected-homes-to-be-handed-back-to-communities",
+            "verb": "comes with a bill to",
+            "why": "Legislation next year would fast-track compulsory purchase of poor private rentals and cut landlords' compensation."
+          },
+          {
+            "node": "Fast-track compulsory purchase law",
+            "str": "l",
+            "type": "LAW",
+            "verb": "can bring challenges to",
+            "weak": true,
+            "why": "Taking homes faster and paying less compensation touches property rights, which often draws judicial review."
+          }
+        ],
+        "sec": "head",
+        "short": "Council homes",
+        "source": "PA Media (via The Irish News)",
+        "url": "https://www.irishnews.com/news/uk/burnham-says-country-may-need-millions-more-council-houses-NZ7XD4WAH5MFBJ5KWOI3DCA764/"
       },
       {
         "anchor": "ug-bonds",
@@ -888,7 +798,7 @@
       }
     ]
   },
-  "generatedAt": "2026-12-20T18:12:00Z",
+  "generatedAt": "2026-12-20T18:40:37Z",
   "headlines": [
     {
       "category": "Conflict",
@@ -1047,7 +957,7 @@
       "url": "https://www.aljazeera.com/news/2026/12/20/huge-storm-threatening-xmas-travels-in-us-east-coast-what-to-know"
     }
   ],
-  "note": "Old beliefs with modern force: a Pilbara water serpent halts a billionaire's weirs, a Roman head rejoins its body after 130 years, and a shark known from fish markets swims on YouTube. On the watchlist, Chile halts Los Bronces.",
+  "note": "The past keeps sending bills: a Pilbara water serpent halts a billionaire's weirs, a Roman head rejoins its body, and Badajoz villagers ask Rome to mend 'its' road. On the watchlist, Chile's Los Bronces suspension runs to about 29 December.",
   "stories": [
     {
       "category": "Culture",
@@ -1185,6 +1095,23 @@
       "summary": "Excavations ahead of a new factory in San Marzano sul Sarno uncovered 63 pit graves from the Early Iron Age to the Archaic period, many ringed with horseshoe-shaped enclosures and marked with limestone pebbles. Grave goods include amber and bronze ornaments, iron weapons and imported pottery, and tomb 2270 held a miniature bronze cart.",
       "url": "https://archaeologymag.com/2026/12/63-graves-found-at-a-future-factory-site-in-italy/",
       "why": "An industrial building plot turned into a 2,700-year-old cemetery whose dead travelled into the afterlife with a toy-sized vehicle."
+    },
+    {
+      "category": "People",
+      "country": "Spain",
+      "date": "2026-12-14",
+      "headline": "Nobody will mend a Badajoz 'Roman road', so a retired policeman has emailed Italy's prime minister",
+      "id": "valdelacalzada-roman-road-meloni",
+      "lat": 38.89,
+      "lon": -6.7,
+      "missed": "Residents say about 65,000 vehicles a month use a road with no recognised owner, and Valdelacalzada's mayor says a judge may have to decide who is responsible for it.",
+      "obscurity": 4,
+      "place": "Valdelacalzada, Badajoz",
+      "region": "Europe",
+      "source": "Digital Extremadura",
+      "summary": "No administration admits owning the Calzada Romana that links Puebla de la Calzada and Valdelacalzada in Extremadura's Vegas Bajas. Retired police officer Gerardo Tamayo has emailed Giorgia Meloni arguing that, since the Romans built it, Italy should repair it, asking for a truck of asphalt and 'a legion of painters'. About 400 people protested on 5 December.",
+      "url": "https://digitalextremadura.com/que-lo-arregle-meloni-tres-pueblos-de-badajoz-escriben-a-roma-porque-nadie-quiere-reparar-su-calzada-romana/",
+      "why": "A tongue-in-cheek letter to Rome exposes a real legal void: a busy road that has slipped between the river authority and the regional government."
     }
   ],
   "track": {
