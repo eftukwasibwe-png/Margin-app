@@ -798,7 +798,7 @@
       }
     ]
   },
-  "generatedAt": "2026-12-20T18:40:37Z",
+  "generatedAt": "2026-12-20T22:20:00Z",
   "headlines": [
     {
       "category": "Conflict",
@@ -839,6 +839,25 @@
       "source": "Al Jazeera",
       "summary": "Gunmen fired on Hezbollah supporters leaving a rally of up to 200,000 people near the government headquarters, killing two in Beirut's Cola district according to a security source, though Reuters reported one dead; the army says it arrested a gunman. Naim Qassem demanded the expulsion of US ambassador Michel Issa and warned of no limits to the campaign, while Prime Minister Nawaf Salam ordered a swift investigation and refused to reverse course.",
       "url": "https://www.aljazeera.com/news/2026/12/20/hezbollah-rallies-near-government-hq-as-lebanon-power-struggle-intensifies"
+    },
+    {
+      "category": "Health",
+      "country": "Democratic Republic of the Congo",
+      "coveredBy": [
+        "Al Jazeera",
+        "AP"
+      ],
+      "date": "2026-12-18",
+      "headline": "WHO chief seeks a truce in eastern Congo as the country's deadliest Ebola outbreak passes 6,600 deaths",
+      "id": "drc-ebola-who-truce",
+      "lat": 0.49,
+      "lon": 29.47,
+      "missed": "The outbreak is caused by the Bundibugyo strain, for which no licensed vaccine or specific treatment exists; the health ministry and WHO are still trialling candidate vaccines and therapies.",
+      "place": "Kinshasa and Beni, North Kivu",
+      "region": "Africa",
+      "source": "Al Jazeera",
+      "summary": "On his third visit since the outbreak began in May, WHO chief Tedros Adhanom Ghebreyesus called for a pause in fighting across all affected areas, where IRC figures put the toll at more than 6,600 deaths and 13,300 infections. He has counted over 130 attacks on health facilities since May, and MSF says its Ebola treatment centre in Beni was hit by two arson attacks on Wednesday.",
+      "url": "https://www.aljazeera.com/news/2026/12/18/who-chief-urges-end-to-conflict-complicating-congos-bid-to-beat-ebola"
     },
     {
       "category": "Conflict",
@@ -919,42 +938,23 @@
       "url": "https://www.aljazeera.com/news/2026/12/19/seven-killed-as-hasinas-supporters-clash-with-bangladeshi-security-forces"
     },
     {
-      "category": "Politics",
-      "country": "Israel",
+      "category": "Society",
+      "country": "France",
       "coveredBy": [
-        "Al Jazeera",
+        "AP",
         "AFP"
       ],
-      "date": "2026-12-20",
-      "headline": "Israel's biggest protest yet against Eisenkot's new government leaves 29 police officers hurt in Tel Aviv",
-      "id": "israel-protest-eisenkot-tel-aviv",
-      "lat": 32.08,
-      "lon": 34.78,
-      "missed": "Protesters at recent rallies have attacked Arab motorists and passers-by, violence condemned by Eisenkot's national security minister, Yair Golan.",
-      "place": "Tel Aviv",
-      "region": "Middle East",
-      "source": "Al Jazeera",
-      "summary": "Thousands of supporters of Benjamin Netanyahu, now opposition leader, rallied in Tel Aviv and blocked the city's main highway; police said 29 officers were hurt and more than 20 people arrested. Netanyahu calls the government of Gadi Eisenkot, confirmed on 10 December with the backing of Arab parties, illegitimate.",
-      "url": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government"
-    },
-    {
-      "category": "Disaster",
-      "country": "United States",
-      "coveredBy": [
-        "Al Jazeera",
-        "AP"
-      ],
-      "date": "2026-12-20",
-      "headline": "A coast-to-coast US storm threatens record Christmas travel, with 49,000 flights due on the peak day",
-      "id": "us-christmas-storm-travel",
-      "lat": 39.1,
-      "lon": -94.58,
-      "missed": "Beyond snow, forecasters flag a tornado risk on Tuesday in eastern Texas, Oklahoma, Louisiana, Arkansas and Missouri, and minor to moderate coastal flooding around New York at high tide.",
-      "place": "Rockies to the East Coast",
-      "region": "Americas",
-      "source": "Al Jazeera",
-      "summary": "A storm moving inland from the West Coast is forecast to bring snow to the Rockies and upper Midwest and rain and gales to the East Coast by Wednesday, when more than 49,000 flights are scheduled. AAA expects over 121 million Americans to travel at least 50 miles between 23 December and 3 January.",
-      "url": "https://www.aljazeera.com/news/2026/12/20/huge-storm-threatening-xmas-travels-in-us-east-coast-what-to-know"
+      "date": "2026-12-19",
+      "headline": "France arrests hundreds as cost-of-living protesters defy city-centre bans before Christmas",
+      "id": "france-protests-dec19",
+      "lat": 48.86,
+      "lon": 2.35,
+      "missed": "Traders estimate city-centre footfall halved on the last pre-Christmas Saturday, and Intermarché's owner says state protection fell so short that each of its outlets hired private security.",
+      "place": "Paris and other French cities",
+      "region": "Europe",
+      "source": "AP (via ABC News)",
+      "summary": "About 70,000 police were deployed on 19 December as marches were banned in central Paris and other big cities; the interior ministry counted 73,000 protesters nationwide, fewer than in earlier weeks. Police used tear gas in Paris, Marseille, Lyon, Bordeaux, Rennes and Montpellier, and AFP reported more than 660 arrests by the end of the day.",
+      "url": "https://abcnews.com/International/wireStory/france-deploys-70000-police-imposes-restrictions-ahead-cost-139058120"
     }
   ],
   "note": "The past keeps sending bills: a Pilbara water serpent halts a billionaire's weirs, a Roman head rejoins its body, and Badajoz villagers ask Rome to mend 'its' road. On the watchlist, Chile's Los Bronces suspension runs to about 29 December.",
