@@ -888,7 +888,7 @@
       }
     ]
   },
-  "generatedAt": "2026-12-20T14:16:00Z",
+  "generatedAt": "2026-12-20T18:12:00Z",
   "headlines": [
     {
       "category": "Conflict",
@@ -910,6 +910,27 @@
       "url": "https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes"
     },
     {
+      "category": "Politics",
+      "country": "Lebanon",
+      "coveredBy": [
+        "Al Jazeera",
+        "Reuters",
+        "AFP",
+        "AP"
+      ],
+      "date": "2026-12-20",
+      "headline": "Gunfire kills Hezbollah supporters after a mass Beirut rally, as Qassem demands the US envoy's expulsion",
+      "id": "hezbollah-beirut-rally-explosives",
+      "lat": 33.89,
+      "lon": 35.5,
+      "missed": "Road blockades have stopped rubbish trucks reaching a dump, so waste is piling up in Beirut's streets, and more than 150 soldiers and security personnel have been hurt in the protests.",
+      "place": "Riad al-Solh Square and Cola, Beirut",
+      "region": "Middle East",
+      "source": "Al Jazeera",
+      "summary": "Gunmen fired on Hezbollah supporters leaving a rally of up to 200,000 people near the government headquarters, killing two in Beirut's Cola district according to a security source, though Reuters reported one dead; the army says it arrested a gunman. Naim Qassem demanded the expulsion of US ambassador Michel Issa and warned of no limits to the campaign, while Prime Minister Nawaf Salam ordered a swift investigation and refused to reverse course.",
+      "url": "https://www.aljazeera.com/news/2026/12/20/hezbollah-rallies-near-government-hq-as-lebanon-power-struggle-intensifies"
+    },
+    {
       "category": "Conflict",
       "country": "Palestine",
       "coveredBy": [
@@ -917,16 +938,16 @@
         "Reuters"
       ],
       "date": "2026-12-20",
-      "headline": "Israeli strikes kill at least 11 across Gaza as Eisenkot says troops will stay for 'a very long time'",
+      "headline": "A fourth Gaza baby dies of cold as Israeli strikes kill at least 11 and Eisenkot says troops will stay",
       "id": "gaza-strikes-maghazi-eisenkot",
       "lat": 31.42,
       "lon": 34.38,
-      "missed": "UNICEF says only 290 of an expected 4,200 aid trucks entered Gaza in the past week, and a 33-day-old girl became the third infant to die from cold this winter.",
-      "place": "Maghazi, central Gaza",
+      "missed": "By 15 December Gaza had already received 84% of its average seasonal rainfall, and OCHA says Israeli limits on fuel and equipment for heat and power are hampering efforts to protect families.",
+      "place": "Gaza City and Maghazi",
       "region": "Middle East",
       "source": "Al Jazeera",
-      "summary": "Hospital sources say Israeli strikes killed at least 11 people across Gaza on Saturday, including a mother and her 14-year-old daughter in Maghazi, and two more were killed in Deir el-Balah early on Sunday. Palestinian health officials say nearly 1,800 people have died since the October 2025 ceasefire, while Prime Minister Gadi Eisenkot says troops will not withdraw for a very long time.",
-      "url": "https://www.aljazeera.com/news/2026/12/19/israeli-air-attack-on-central-gaza-kills-mother-and-her-teenage-daughter"
+      "summary": "Gaza's health ministry says a baby girl died of severe cold at al-Rantisi children's hospital on Sunday, the fourth infant to die of cold this winter, after Israeli strikes killed at least 11 people across the territory on Saturday. Palestinian officials count 1,805 deaths since the October 2025 ceasefire, while Prime Minister Gadi Eisenkot says troops will not withdraw for a very long time.",
+      "url": "https://www.aljazeera.com/news/2026/12/20/fourth-infant-dies-from-severe-cold-in-gaza"
     },
     {
       "category": "Conflict",
@@ -949,23 +970,43 @@
       "url": "https://aljazeera.com/news/2026/12/18/ukraine-strikes-key-bridge-that-connects-russia-with-crimea"
     },
     {
+      "category": "Conflict",
+      "country": "Yemen",
+      "coveredBy": [
+        "Reuters",
+        "Al Jazeera"
+      ],
+      "date": "2026-12-19",
+      "headline": "Houthis tell workers to leave Saudi Red Sea ports after the coalition acts against ships bound for Ras Isa",
+      "id": "houthis-threaten-saudi-ports",
+      "lat": 15.2,
+      "lon": 42.63,
+      "missed": "Saudi Arabia's energy ministry confirmed a projectile set a transformer alight at Jazan's Al-Madaya station on Friday, two days after another struck a Jazan power plant.",
+      "place": "Ras Isa, Hodeidah",
+      "region": "Middle East",
+      "source": "Reuters (via The Irish Times)",
+      "summary": "The Saudi-led coalition said it acted against three vessels smuggling supplies to the Houthi-held oil port of Ras Isa, accusing them of entering Yemeni waters without permits and bypassing the UN inspection mechanism. Houthi military spokesman Yahya Saree responded by declaring Jeddah and other Saudi Red Sea ports targets and telling workers and shipping companies to evacuate.",
+      "url": "https://www.irishtimes.com/world/middle-east/2026/12/19/yemens-houthis-threaten-saudi-ports-after-ras-isa-operation/"
+    },
+    {
       "category": "Politics",
-      "country": "Lebanon",
+      "country": "Bangladesh",
       "coveredBy": [
         "Al Jazeera",
+        "AP",
         "Reuters"
       ],
-      "date": "2026-12-20",
-      "headline": "Hezbollah buses supporters into central Beirut after three weeks of protests over seized explosives",
-      "id": "hezbollah-beirut-rally-explosives",
-      "lat": 33.89,
-      "lon": 35.5,
-      "missed": "Road blockades have stopped rubbish trucks reaching a dump, so waste is piling up in Beirut's streets, and more than 150 soldiers and security personnel have been hurt in the protests.",
-      "place": "Riad al-Solh Square, Beirut",
-      "region": "Middle East",
+      "date": "2026-12-19",
+      "headline": "Seven killed as Bangladeshi forces fire on Hasina supporters blocking highways over her planned return",
+      "id": "bangladesh-hasina-clashes",
+      "lat": 23.01,
+      "lon": 89.83,
+      "missed": "Soldiers have been deployed to guard the Padma Bridge, which links Dhaka to about two dozen districts, and buses from Khulna were told on Sunday to avoid the Gopalganj route.",
+      "place": "Gopalganj and Madaripur",
+      "region": "Asia",
       "source": "Al Jazeera",
-      "summary": "Hezbollah held a mass rally near Lebanon's government headquarters ahead of a speech by Naim Qassem, after nearly three weeks of protests against the cabinet's decision to send the seizure of half a tonne of explosives to the country's top court. Prime Minister Nawaf Salam offered dialogue but said the government would not reverse decisions he called essential to rebuilding the state.",
-      "url": "https://www.aljazeera.com/news/2026/12/20/hezbollah-rallies-near-government-hq-as-lebanon-power-struggle-intensifies"
+      "summary": "Security forces fired on Awami League supporters blocking highways in Gopalganj, Sheikh Hasina's ancestral home, and neighbouring Madaripur, killing at least seven and injuring dozens, many with gunshot wounds. Hasina, sentenced to death in absentia over the 2024 crackdown, says she will return from India by 31 December, but Prime Minister Tarique Rahman's government has refused her a passport and wants her extradited.",
+      "url": "https://www.aljazeera.com/news/2026/12/19/seven-killed-as-hasinas-supporters-clash-with-bangladeshi-security-forces"
     },
     {
       "category": "Politics",
@@ -1004,45 +1045,6 @@
       "source": "Al Jazeera",
       "summary": "A storm moving inland from the West Coast is forecast to bring snow to the Rockies and upper Midwest and rain and gales to the East Coast by Wednesday, when more than 49,000 flights are scheduled. AAA expects over 121 million Americans to travel at least 50 miles between 23 December and 3 January.",
       "url": "https://www.aljazeera.com/news/2026/12/20/huge-storm-threatening-xmas-travels-in-us-east-coast-what-to-know"
-    },
-    {
-      "category": "Technology",
-      "country": "Australia",
-      "coveredBy": [
-        "Al Jazeera",
-        "AFP",
-        "Reuters"
-      ],
-      "date": "2026-12-20",
-      "headline": "Australia's Home Affairs department takes some online forms offline after a cyber attack",
-      "id": "australia-home-affairs-cyberattack",
-      "lat": -35.28,
-      "lon": 149.13,
-      "missed": "The department has not said which portals are down or whether data was taken, and a security chief told ABC he could not rule out a state group, criminals or an autonomous AI agent.",
-      "place": "Canberra",
-      "region": "Oceania",
-      "source": "Al Jazeera",
-      "summary": "The department, which handles visas, citizenship and border security, said on 20 December it was responding to a cyber incident affecting a limited number of non-core online services and had taken some forms and portals offline. It follows a wave of attacks on Australian organisations this month, including Woolworths, which estimates losses above A$100m, and the federal Attorney-General's Department.",
-      "url": "https://www.aljazeera.com/news/2026/12/20/cyberattack-hits-australias-home-affairs-department"
-    },
-    {
-      "category": "Politics",
-      "country": "Cuba",
-      "coveredBy": [
-        "Al Jazeera",
-        "AFP"
-      ],
-      "date": "2026-12-19",
-      "headline": "Cuba's president warns of 'hell on earth' if attacked, a day after Trump predicts dramatic change there",
-      "id": "cuba-hell-on-earth-warning",
-      "lat": 23.11,
-      "lon": -82.37,
-      "missed": "Under the US oil blockade imposed after Maduro's removal, Cuba's government expects GDP to shrink 12% this year; infant mortality has doubled and life expectancy has fallen for the first time in 75 years.",
-      "place": "Havana",
-      "region": "Americas",
-      "source": "Al Jazeera",
-      "summary": "Miguel Diaz-Canel told Cuba's parliament the island does not want war with the US but would defend itself, while offering serious dialogue on their differences. Trump had said something very dramatic would happen in Cuba within two years, and suggested it could come sooner.",
-      "url": "https://www.aljazeera.com/news/2026/12/19/cubas-leader-warns-of-hell-on-earth-if-attacked-as-tensions-with-us-rise"
     }
   ],
   "note": "Old beliefs with modern force: a Pilbara water serpent halts a billionaire's weirs, a Roman head rejoins its body after 130 years, and a shark known from fish markets swims on YouTube. On the watchlist, Chile halts Los Bronces.",
