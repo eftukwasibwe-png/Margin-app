@@ -1,0 +1,405 @@
+{
+ "bubbling": [
+  {
+   "bigScore": 3,
+   "category": "Politics",
+   "country": "United Kingdom",
+   "date": "2026-12-17",
+   "firstFlagged": "2026-12-06",
+   "headline": "Stormont ministers refuse London's demand to raise £600m, as the NIO threatens to take revenue powers itself",
+   "id": "stormont-budget-stalemate",
+   "lat": 54.6,
+   "lon": -5.83,
+   "missed": "London argues Stormont forgoes about £1.3bn a year through low rates, no domestic water charges and cheaper tuition fees; water charges have been deferred since 2007.",
+   "momentum": [
+    {
+     "date": "2026-12-08",
+     "text": "NIO's revised offer asks Stormont to raise £600m in extra revenue over 2027-29"
+    },
+    {
+     "date": "2026-12-08",
+     "text": "BBC: ministers refuse the £600m demand; NIO says it may take revenue powers itself"
+    },
+    {
+     "date": "2026-12-09",
+     "text": "Irish Times: deadlock holds; 95% contingency budget runs out in January"
+    },
+    {
+     "date": "2026-12-09",
+     "text": "O'Dowd calls NIO conditions 'insulting'; says £250m equals a 20% rise in charges"
+    },
+    {
+     "date": "2026-12-16",
+     "text": "O'Neill unsure of a deal by Christmas; reserve claim and front-loading £1.5bn discussed"
+    },
+    {
+     "date": "2026-12-17",
+     "text": "Executive meets without a deal; O'Neill says 'time is running out'"
+    }
+   ],
+   "nation": "Northern Ireland",
+   "obscurity": 3,
+   "place": "Stormont, Belfast",
+   "region": "Europe",
+   "signal": "high",
+   "source": "PA Media (via KentOnline)",
+   "summary": "The Executive met on 17 December without agreeing a budget, with ministers saying they need more Treasury money to cover an unpaid public sector pay uplift worth about £500m this year; London's offer of about £1.5bn over three years, £525m of it this year, comes with revenue-raising conditions that ministers reject. Departments are on contingency budgets capped at 95% of last year's spend that are expected to run out early in the new year, and First Minister Michelle O'Neill calls it a crunch moment.",
+   "url": "https://www.kentonline.co.uk/news/national/no-let-up-in-budget-impasse-following-stormont-executive-meeting-175709/",
+   "watchFor": "Whether the Executive agrees a budget or the Treasury moves before contingency funding runs out early in the new year, or the NIO legislates to raise revenue itself.",
+   "why": "If Westminster uses its own powers to raise revenue in Northern Ireland over the heads of a sitting Executive, it would be a constitutional first that London outlets could not ignore."
+  },
+  {
+   "bigScore": 3,
+   "category": "Economy",
+   "country": "United Kingdom",
+   "date": "2026-12-08",
+   "firstFlagged": "2026-12-06",
+   "headline": "Retired teachers report missing pensions after Tata took over the two-million-member scheme",
+   "id": "teachers-pensions-tcs",
+   "lat": 51.5,
+   "lon": -0.13,
+   "missed": "Ill-health pensioners are among those cut off, including a stroke survivor locked out of her account by a typo in her email address, and the handover had already slipped by a year.",
+   "momentum": [
+    {
+     "date": "2026-11-29",
+     "text": "Retired teachers say payments stopped after the 1 November handover to TCS"
+    },
+    {
+     "date": "2026-12-03",
+     "text": "Unions press the Education Secretary to intervene"
+    },
+    {
+     "date": "2026-12-04",
+     "text": "NASUWT demands urgent government action on the pension \"breakdown\""
+    },
+    {
+     "date": "2026-12-07",
+     "text": "DfE calls delays 'not acceptable' and says 99.9% of payments were made"
+    },
+    {
+     "date": "2026-12-08",
+     "text": "Five education unions write to Lucy Powell; about 560 pensions still unpaid"
+    },
+    {
+     "date": "2026-12-10",
+     "text": "Schools Week: retirees, including ill-health pensioners, describe weeks without income"
+    }
+   ],
+   "nation": "UK-wide",
+   "obscurity": 3,
+   "place": "England and Wales",
+   "region": "Europe",
+   "signal": "high",
+   "source": "Tes",
+   "summary": "Tata Consultancy Services took over the Teachers' Pension Scheme from Capita on 1 November under a £233m contract meant to fix years of poor service. About 560 of 700,000 pensions are not being paid, the Department for Education calls the problems not acceptable and says it monitors TCS daily, and five unions have written to Education Secretary Lucy Powell.",
+   "url": "https://www.tes.com/magazine/news/general/unions-demand-urgent-action-teacher-pension-chaos",
+   "watchFor": "Whether Powell guarantees pensions and lump sums for teachers retiring on 1 January, and whether December payments arrive in full.",
+   "why": "If retirements at New Year go unpaid across England and Wales, a contract the Department for Education owns becomes a national political problem."
+  },
+  {
+   "bigScore": 2,
+   "category": "Economy",
+   "country": "United Kingdom",
+   "date": "2026-12-11",
+   "firstFlagged": "2026-12-13",
+   "headline": "Leeds council to ask ministers for emergency borrowing to settle about 6,000 equal pay claims",
+   "id": "leeds-equal-pay-efs",
+   "lat": 53.8,
+   "lon": -1.55,
+   "missed": "The GMB frames the claims as mostly female roles such as teaching assistants against mostly male bin crews, whose task-and-finish system let them clock off once rounds were done.",
+   "momentum": [
+    {
+     "date": "2026-12-11",
+     "text": "Council report says reserves fall short; it will seek exceptional financial support"
+    },
+    {
+     "date": "2026-12-11",
+     "text": "Trade press LGC and The MJ pick up the bid; GMB puts claims in the hundreds of millions"
+    }
+   ],
+   "nation": "England",
+   "obscurity": 3,
+   "place": "Leeds",
+   "region": "Europe",
+   "signal": "medium",
+   "source": "Yorkshire Evening Post",
+   "summary": "Leeds City Council says its reserves cannot cover the claims, linked to 'task and finish' working for bin crews, and plans to apply to the housing ministry for exceptional financial support, in effect permission to borrow. It will not put a figure on the bill, but the GMB says it could reach hundreds of millions of pounds; the council also proposes a 4.99% council tax rise to close a £23.6m gap.",
+   "url": "https://www.yorkshireeveningpost.co.uk/news/politics/council/council-seeks-emergency-funding-to-cover-thousands-of-equal-pay-claims-9499824",
+   "watchFor": "The executive board's budget meeting at Leeds Civic Hall on Wednesday, the size of the support requested, and any settlement with the GMB, Unison and Unite.",
+   "why": "If ministers must let a major city council borrow to meet claims the GMB values in the hundreds of millions, equal pay could become a national council-finance story."
+  },
+  {
+   "bigScore": 2,
+   "category": "Economy",
+   "country": "United Kingdom",
+   "date": "2026-12-10",
+   "firstFlagged": "2026-12-14",
+   "headline": "Shetland fishermen press the fisheries minister for fuel aid as subsidised EU boats fish the same waters",
+   "id": "fishing-fleet-fuel-aid",
+   "lat": 60.15,
+   "lon": -1.15,
+   "missed": "EU rules let member states compensate fleets for exceptional energy costs until the end of 2026, and those subsidised boats can fish UK waters under the access agreement.",
+   "momentum": [
+    {
+     "date": "2026-09-24",
+     "text": "Cornish Fish Producers warn red diesel above £1 a litre threatens fleet viability"
+    },
+    {
+     "date": "2026-12-10",
+     "text": "Shetland fishermen put fuel aid to fisheries minister Stephen Morgan in Lerwick"
+    },
+    {
+     "date": "2026-12-14",
+     "text": "Carmichael tells MPs Shetland and Orkney boats are spending less time at sea over diesel"
+    }
+   ],
+   "nation": "Scotland",
+   "obscurity": 4,
+   "place": "Lerwick, Shetland",
+   "region": "Europe",
+   "signal": "medium",
+   "source": "The Shetland Times",
+   "summary": "The Shetland Fishermen's Association used a visit to Lerwick by UK fisheries minister Stephen Morgan to ask for emergency fuel support comparable to what some EU fleets receive, saying prices have more than doubled since January. The National Federation of Fishermen's Organisations says fuel now makes up as much as 40% of the cost of a trip for some vessels, and Cornish producers raised the same alarm in September.",
+   "url": "https://www.shetlandtimes.co.uk/news/foreign-rivals-gain-upper-hand-on-fuel-aid-as-shetland-fishe-452303/",
+   "watchFor": "Any UK fuel support package or ministerial statement after the Lerwick visit, and whether English fleets and MPs join the call.",
+   "why": "If fleets from Cornwall to Shetland keep losing ground to subsidised EU rivals in UK waters, fuel aid could become a national fairness row over the UK-EU fishing access deal."
+  },
+  {
+   "bigScore": 2,
+   "category": "Health",
+   "country": "United Kingdom",
+   "date": "2026-12-16",
+   "firstFlagged": "2026-12-17",
+   "headline": "Records show drug-resistant salmonella found again and again in Moy Park's Northern Ireland supply chain",
+   "id": "moy-park-salmonella-records",
+   "lat": 54.75,
+   "lon": -6.32,
+   "missed": "Only enteritidis and typhimurium are fully regulated in Northern Ireland poultry; other strains, even multi-drug-resistant ones, get only 'direction and guidance', and Moy Park would not say where affected flocks went.",
+   "momentum": [
+    {
+     "date": "2026-12-16",
+     "text": "Bureau of Investigative Journalism records published; News Letter runs the findings"
+    },
+    {
+     "date": "2026-12-16",
+     "text": "DAERA does not dispute findings; Gerry Carroll MLA and FoE NI call for action"
+    }
+   ],
+   "nation": "Northern Ireland",
+   "obscurity": 4,
+   "place": "Randalstown, County Antrim",
+   "region": "Europe",
+   "signal": "medium",
+   "source": "News Letter",
+   "summary": "Government records obtained by the Bureau of Investigative Journalism show Salmonella infantis resistant to several antibiotics at County Antrim premises supplying Moy Park in 2022, and the mbandaka strain, linked to a 2021-24 European and UK outbreak, found at its Randalstown feed mill at least 15 times. Litter from infected farms was spread on land as fertiliser at least nine times between 2024 and 2026; Moy Park does not dispute the detections and says it is fully compliant.",
+   "url": "https://www.newsletter.co.uk/business/superbug-salmonella-found-in-moy-park-supply-chain-9509758",
+   "watchFor": "A statement from the Food Standards Agency or DAERA, questions at Stormont's agriculture committee, or pickup by national outlets or supermarkets.",
+   "why": "If the Food Standards Agency, supermarkets or MPs take up how lightly most salmonella strains are regulated in Northern Ireland poultry, it could become a UK-wide food-safety and antibiotic-resistance row."
+  },
+  {
+   "bigScore": 1,
+   "category": "Economy",
+   "country": "United Kingdom",
+   "date": "2026-12-17",
+   "firstFlagged": "2026-12-20",
+   "headline": "Islanders face a cap of six discounted return flights a year as Scotland trims its Air Discount Scheme",
+   "id": "ads-flight-cap",
+   "lat": 58.98,
+   "lon": -2.96,
+   "missed": "Officials have already counted the saving in next year's air budget while island impact assessments are still under way, which Western Isles MSP Donald Mackinnon called surprising.",
+   "momentum": [
+    {
+     "date": "2026-12-17",
+     "text": "The Orcadian and Shetland News report plans to cap ADS use at six return flights a year"
+    },
+    {
+     "date": "2026-12-17",
+     "text": "Orkney MSP Liam McArthur calls the plan an 'insult to islanders'"
+    },
+    {
+     "date": "2026-12-18",
+     "text": "Shetland News: proposed cap draws criticism from politicians"
+    }
+   ],
+   "nation": "Scotland",
+   "obscurity": 4,
+   "place": "Kirkwall, Orkney",
+   "region": "Europe",
+   "signal": "medium",
+   "source": "The Orcadian",
+   "summary": "The Scottish Government is exploring a cap of six return flights a year under the Air Discount Scheme, which currently has no limit, saving an estimated £3m a year that is already built into a smaller 2027/28 air services budget. Transport secretary Stephen Flynn says 90% of travellers take six or fewer return trips, but Orkney MSP Liam McArthur calls the plan an insult to islanders made without consultation.",
+   "url": "https://orcadian.co.uk/ads-flights-could-be-capped-under-scottish-government-plans/",
+   "watchFor": "Publication of the island communities impact assessment, any formal consultation, and whether the cap survives into the 2027/28 Scottish budget.",
+   "why": "If island MSPs make the cap a sticking point in Holyrood's budget, a cut to a lifeline subsidy for Orkney, Shetland and the Western Isles could become a Scotland-wide row."
+  }
+ ],
+ "date": "2026-12-20",
+ "generatedAt": "2026-12-20T14:36:48Z",
+ "headlines": [
+  {
+   "category": "Politics",
+   "country": "United Kingdom",
+   "coveredBy": [
+    "The Guardian",
+    "The Times",
+    "BBC News",
+    "The Independent"
+   ],
+   "date": "2026-12-20",
+   "headline": "No 10 orders briefings against the King to stop after the palace questions plans to scrap the Lords",
+   "id": "burnham-king-lords-briefings",
+   "lat": 51.5,
+   "lon": -0.13,
+   "missed": "One government source suggested the King's private secretary, likely to be given a Lords seat when he steps down next year, was trying to kill the plan off.",
+   "nation": "UK-wide",
+   "place": "Westminster, London",
+   "region": "Europe",
+   "source": "The Guardian (via AOL)",
+   "summary": "Government sources told the Times the public would have little sympathy for an 'unelected monarch' defending unelected peers, after the palace sought talks on protecting the upper chamber's expertise under Burnham's plan for an elected senate. Downing Street says the briefings must stop immediately and is hunting the source, while Burnham has signalled he is open to compromise and reluctant to force the change through with the Parliament Act.",
+   "url": "https://www.aol.co.uk/articles/no-10-tries-source-briefing-110707000.html"
+  },
+  {
+   "category": "Economy",
+   "country": "United Kingdom",
+   "coveredBy": [
+    "The Guardian"
+   ],
+   "date": "2026-12-18",
+   "headline": "Watchdog says 13 builders and surveyors rigged more than 1,100 tenders, most of them for school repairs",
+   "id": "cma-construction-cartel",
+   "lat": 51.5,
+   "lon": -0.13,
+   "missed": "The CMA says the rigged tenders clustered in central, eastern and south-eastern England, and school jobs were paid from the Department for Education's repair fund, averaging £355,000 an award.",
+   "nation": "UK-wide",
+   "place": "England and Wales",
+   "region": "Europe",
+   "source": "The Guardian (via AOL)",
+   "summary": "The Competition and Markets Authority provisionally found the firms coordinated bids between 2019 and 2024 over WhatsApp, Signal and sometimes burner phones, and staged site visits to make bids look genuine; more than 800 of the tenders were for school repairs. If the findings are confirmed, the firms face fines of up to 10% of turnover, exclusion from public contracts and director disqualification.",
+   "url": "https://www.aol.co.uk/articles/contractors-accused-construction-cartel-involving-132731000.html"
+  },
+  {
+   "category": "Economy",
+   "country": "United Kingdom",
+   "coveredBy": [
+    "PA Media",
+    "Reuters",
+    "The Guardian"
+   ],
+   "date": "2026-12-18",
+   "headline": "Retail sales beat forecasts with a 0.3% rise in November as Black Friday and GTA VI lift spending",
+   "id": "retail-sales-november-2026",
+   "lat": 51.5,
+   "lon": -0.13,
+   "missed": "ONS figures show online's share of sales reached 29.8% in November, and excluding fuel, volumes actually fell 0.1% over the three months to November.",
+   "nation": "UK-wide",
+   "place": "Great Britain",
+   "region": "Europe",
+   "source": "PA Media (via The Irish News)",
+   "summary": "Sales volumes in Great Britain rose 0.3% on the month when economists had expected a fall, with non-food stores up 1.1% as game and console launches and discounts drew shoppers. GfK's consumer confidence index stayed at -22 in December, with households wary of big purchases ahead of a 26% rise in the energy price cap in January.",
+   "url": "https://www.irishnews.com/news/uk/black-friday-and-gta-vi-boost-retail-sales-ahead-of-christmas-GAJFYP4B25OSTE7ESUT746QDLA/"
+  },
+  {
+   "category": "Society",
+   "country": "United Kingdom",
+   "coveredBy": [
+    "PA Media",
+    "The Telegraph"
+   ],
+   "date": "2026-12-19",
+   "headline": "Cambridge academics turn on the vice-chancellor as chancellor Lord Smith steps back during a misconduct probe",
+   "id": "cambridge-chancellor-row",
+   "lat": 52.21,
+   "lon": 0.12,
+   "missed": "An independent report on Cambridge's handling of the Arday affair is also due in the new year, so the university faces two governance reckonings at once.",
+   "nation": "England",
+   "place": "Cambridge",
+   "region": "Europe",
+   "source": "PA Media (via AOL)",
+   "summary": "Lord Smith of Finsbury, 75, has stepped back from some duties after a KC-led inquiry into alleged staff-student relationships during his decade as master of Pembroke College; he is appealing and calls the university's response grossly disproportionate. Academics quoted in the Sunday press accuse vice-chancellor Deborah Prentice of moving against him to distract from criticism of how the university handled the Jason Arday affair.",
+   "url": "https://www.aol.co.uk/articles/cambridge-university-chancellor-facing-serious-061500000.html"
+  }
+ ],
+ "note": "No 10 tells its own side to stop briefing against the King over the Lords. Watch the islands: a cap on discounted flights is brewing. In the margins, an Iron Age woman buried in what may once have been a water tank.",
+ "stories": [
+  {
+   "category": "History",
+   "country": "United Kingdom",
+   "date": "2026-12-17",
+   "headline": "A 2,000-year-old woman near Dornoch was buried in a stone chamber that may first have held water",
+   "id": "dornoch-iron-age-chamber-burial",
+   "lat": 57.89,
+   "lead": true,
+   "lon": -4.08,
+   "missed": "The dig happened only because of a quarry extension, and the quarry's owner is paying for tests on her remains before Treasure Trove Scotland decides which museum gets them.",
+   "nation": "Scotland",
+   "obscurity": 4,
+   "place": "Evelix, near Dornoch, Sutherland",
+   "region": "Europe",
+   "source": "Northern Times",
+   "summary": "Archaeologists working ahead of a quarry extension at Evelix found an Iron Age woman in an oval, stone-lined sunken chamber about 3m long and 1m deep, covered with animal bone, charcoal and metalworking slag and sealed with boulders. Grain dates its construction to between 43 BC and AD 84, and she had an underbite and heavily worn front teeth. The find is on the Dig It! project's list of Scotland's top archaeological discoveries of 2026.",
+   "url": "https://www.northern-times.co.uk/news/dornoch-iron-age-burial-named-among-scotland-s-top-archaeolo-452874/",
+   "why": "A chamber probably dug for water and then reused as a sealed grave is a rare glimpse of how Iron Age Highlanders improvised with their own landscape."
+  },
+  {
+   "category": "Mishaps",
+   "country": "United Kingdom",
+   "date": "2026-12-18",
+   "headline": "An Anglesey community council went more than a decade without preparing annual accounts, auditors find",
+   "id": "rhosyr-council-no-accounts",
+   "lat": 53.17,
+   "lon": -4.35,
+   "missed": "Audit Wales says the failings hold lessons for the whole sector, and a Welsh Conservative MS says many councils still file accounts late; no national outlet has picked up the findings.",
+   "nation": "Wales",
+   "obscurity": 4,
+   "place": "Rhosyr, Anglesey",
+   "region": "Europe",
+   "source": "Nation.Cymru",
+   "summary": "Audit Wales found Rhosyr Community Council had not prepared annual accounts for more than ten years despite earlier warnings, one of four Welsh town and community councils it criticised. At Penmaenmawr an unlawful £1,800 payment was backed by a false invoice, and a £20,000 landscaping invoice that had been refunded later turned up in a grant claim.",
+   "url": "https://nation.cymru/news/community-council-fraud-findings-spark-calls-for-welsh-government-review",
+   "why": "Wales' smallest tier of government handles public money with so little scrutiny that one council could leave its books unwritten for a decade."
+  },
+  {
+   "category": "History",
+   "country": "United Kingdom",
+   "date": "2026-12-18",
+   "headline": "Police hunt night-time metal detectorists at Castell Dinas Brân, once hailed as Wales' strongest castle",
+   "id": "dinas-bran-nighthawking",
+   "lat": 52.98,
+   "lon": -3.16,
+   "missed": "Police have said nothing about whether anything was taken, how much ground was damaged or who they are looking for; only Welsh outlets have reported the investigation.",
+   "nation": "Wales",
+   "obscurity": 4,
+   "place": "Castell Dinas Brân, Llangollen",
+   "region": "Europe",
+   "source": "Nation.Cymru",
+   "summary": "North Wales Police are investigating reports of illegal metal detecting, known as nighthawking, at the 13th-century ruin above Llangollen on the evening of 21 November. Using a detector on a scheduled monument without Cadw's written consent is a criminal offence. The castle, built around 1260 by Gruffudd ap Madog, was set alight by its own Welsh defenders in 1277 as Edward I's campaign advanced.",
+   "url": "https://nation.cymru/news/police-investigate-nighthawking-at-ruins-of-welsh-castle",
+   "why": "A fortress an English earl once called the strongest in Wales is now vulnerable to people with metal detectors and torches."
+  },
+  {
+   "category": "History",
+   "country": "United Kingdom",
+   "date": "2026-12-17",
+   "headline": "A Roman bowl at Inveresk was pieced back together from fragments dug up 20 years apart",
+   "id": "inveresk-samian-bowl-20-years",
+   "lat": 55.94,
+   "lon": -3.05,
+   "missed": "The same list includes a 19th-century 'Let Glasgow Flourish' protest token tied to a right-of-way fight that helped pave the way for Scotland's right-to-roam laws.",
+   "nation": "Scotland",
+   "obscurity": 5,
+   "place": "Inveresk, East Lothian",
+   "region": "Europe",
+   "source": "Northern Times",
+   "summary": "A Samian ware bowl decorated with dolphins, deer and a hunting dog has been reassembled from fragments found two decades apart at Inveresk, the site of a Roman fort near Musselburgh. It is one of six finds named on the Dig It! project's list of Scotland's notable discoveries of 2026, alongside three Viking-age silver arm-rings from Lewis.",
+   "url": "https://www.northern-times.co.uk/news/dornoch-iron-age-burial-named-among-scotland-s-top-archaeolo-452874/",
+   "why": "Half a Roman bowl waited two decades for its other half, a reminder that archaeology's discoveries are often made in the archive rather than the trench."
+  }
+ ],
+ "track": {
+  "avgLeadDays": null,
+  "flagged": 8,
+  "mainstream": 0,
+  "promoted": [],
+  "since": "2026-12-06"
+ }
+}
