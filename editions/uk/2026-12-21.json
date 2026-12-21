@@ -1,0 +1,529 @@
+{
+  "bubbling": [
+    {
+      "bigScore": 3,
+      "category": "Politics",
+      "country": "United Kingdom",
+      "date": "2026-12-17",
+      "firstFlagged": "2026-12-06",
+      "headline": "Stormont ministers refuse London's demand to raise £600m, as the NIO threatens to take revenue powers itself",
+      "id": "stormont-budget-stalemate",
+      "lat": 54.6,
+      "lon": -5.83,
+      "missed": "London argues Stormont forgoes about £1.3bn a year through low rates, no domestic water charges and cheaper tuition fees; water charges have been deferred since 2007.",
+      "momentum": [
+        {
+          "date": "2026-12-08",
+          "text": "NIO's revised offer asks Stormont to raise £600m in extra revenue over 2027-29"
+        },
+        {
+          "date": "2026-12-08",
+          "text": "BBC: ministers refuse the £600m demand; NIO says it may take revenue powers itself"
+        },
+        {
+          "date": "2026-12-09",
+          "text": "Irish Times: deadlock holds; 95% contingency budget runs out in January"
+        },
+        {
+          "date": "2026-12-09",
+          "text": "O'Dowd calls NIO conditions 'insulting'; says £250m equals a 20% rise in charges"
+        },
+        {
+          "date": "2026-12-16",
+          "text": "O'Neill unsure of a deal by Christmas; reserve claim and front-loading £1.5bn discussed"
+        },
+        {
+          "date": "2026-12-17",
+          "text": "Executive meets without a deal; O'Neill says 'time is running out'"
+        }
+      ],
+      "nation": "Northern Ireland",
+      "obscurity": 3,
+      "place": "Stormont, Belfast",
+      "region": "Europe",
+      "signal": "high",
+      "source": "PA Media (via KentOnline)",
+      "summary": "The Executive met on 17 December without agreeing a budget, with ministers saying they need more Treasury money to cover an unpaid public sector pay uplift worth about £500m this year; London's offer of about £1.5bn over three years, £525m of it this year, comes with revenue-raising conditions that ministers reject. Departments are on contingency budgets capped at 95% of last year's spend that are expected to run out early in the new year, and First Minister Michelle O'Neill calls it a crunch moment.",
+      "url": "https://www.kentonline.co.uk/news/national/no-let-up-in-budget-impasse-following-stormont-executive-meeting-175709/",
+      "watchFor": "Whether the Executive agrees a budget or the Treasury moves before contingency funding runs out early in the new year, or the NIO legislates to raise revenue itself.",
+      "why": "If Westminster uses its own powers to raise revenue in Northern Ireland over the heads of a sitting Executive, it would be a constitutional first that London outlets could not ignore."
+    },
+    {
+      "bigScore": 3,
+      "category": "Economy",
+      "country": "United Kingdom",
+      "date": "2026-12-18",
+      "firstFlagged": "2026-12-06",
+      "headline": "Powell orders interim payments as retired teachers go unpaid after Tata's pension takeover",
+      "id": "teachers-pensions-tcs",
+      "lat": 51.5,
+      "lon": -0.13,
+      "missed": "Tes reports that senior Tata representatives were absent from weekly Department for Education meetings, and that some teachers who retired in September are still waiting for their pensions.",
+      "momentum": [
+        {
+          "date": "2026-11-29",
+          "text": "Retired teachers say payments stopped after the 1 November handover to TCS"
+        },
+        {
+          "date": "2026-12-07",
+          "text": "DfE calls delays 'not acceptable' and says 99.9% of payments were made"
+        },
+        {
+          "date": "2026-12-08",
+          "text": "Five education unions write to Lucy Powell; about 560 pensions still unpaid"
+        },
+        {
+          "date": "2026-12-10",
+          "text": "Schools Week: retirees, including ill-health pensioners, describe weeks without income"
+        },
+        {
+          "date": "2026-12-14",
+          "text": "Conservatives write to Powell demanding the number unpaid and the total owed"
+        },
+        {
+          "date": "2026-12-18",
+          "text": "Powell tells Parliament interim payments must be made; ministers to meet TCS bosses"
+        }
+      ],
+      "nation": "UK-wide",
+      "obscurity": 3,
+      "place": "England and Wales",
+      "region": "Europe",
+      "signal": "high",
+      "source": "Tes",
+      "summary": "Tata Consultancy Services took over the Teachers' Pension Scheme from Capita on 1 November, and unions say about 560 of 700,000 pensions are not being paid. Education Secretary Lucy Powell has told Parliament that interim payments must go to members whose benefits cannot be calculated in time, after the Conservatives accused her department of lacking grip.",
+      "url": "https://www.tes.com/magazine/news/general/tories-demand-answers-teacher-pension-chaos",
+      "watchFor": "Whether interim payments reach teachers retiring on 1 January, and what Powell says when she updates the House on TCS's performance.",
+      "why": "If retirements at New Year go unpaid across England and Wales, a contract the Department for Education owns becomes a national political problem."
+    },
+    {
+      "bigScore": 2,
+      "category": "Economy",
+      "country": "United Kingdom",
+      "date": "2026-12-18",
+      "firstFlagged": "2026-12-13",
+      "headline": "Leeds and the GMB strike an outline equal pay deal, but the council still needs leave to borrow for it",
+      "id": "leeds-equal-pay-efs",
+      "lat": 53.8,
+      "lon": -1.55,
+      "missed": "At the council's executive board, a Conservative councillor asked what the contingency plan is if ministers do not approve enough borrowing; reserves alone cannot cover the claims.",
+      "momentum": [
+        {
+          "date": "2026-12-11",
+          "text": "Council report says reserves fall short; it will seek exceptional financial support"
+        },
+        {
+          "date": "2026-12-11",
+          "text": "Trade press LGC and The MJ pick up the bid; GMB puts claims in the hundreds of millions"
+        },
+        {
+          "date": "2026-12-18",
+          "text": "Council and GMB announce an agreement in principle; government decision on borrowing awaited"
+        }
+      ],
+      "nation": "England",
+      "obscurity": 3,
+      "place": "Leeds",
+      "region": "Europe",
+      "signal": "medium",
+      "source": "Leeds City Council",
+      "summary": "Leeds City Council and the GMB have reached an agreement in principle on the outstanding parts of thousands of equal pay claims, subject to approval in the council's 2027/28 budget. The council has asked the housing ministry for exceptional financial support so it can borrow to pay; neither side has published the cost, though the union has spoken of hundreds of millions of pounds.",
+      "url": "https://news.leeds.gov.uk/news/update-from-leeds-city-council-and-gmb-union-regarding-equal-pay-claims",
+      "watchFor": "The ministry's answer on exceptional financial support, the final settlement figure, and the council's 2027/28 budget vote.",
+      "why": "If ministers must let a major city council borrow to meet claims the GMB values in the hundreds of millions, equal pay could become a national council-finance story."
+    },
+    {
+      "bigScore": 2,
+      "category": "Economy",
+      "country": "United Kingdom",
+      "date": "2026-12-18",
+      "firstFlagged": "2026-12-20",
+      "headline": "An SNP islands branch turns on its own government's plan to cap discounted flights at six a year",
+      "id": "ads-flight-cap",
+      "lat": 58.21,
+      "lon": -6.39,
+      "missed": "The heaviest losers would be weekly commuters: one Ness man told local media the scheme is what lets him keep his family home in Lewis while working away.",
+      "momentum": [
+        {
+          "date": "2026-12-17",
+          "text": "The Orcadian and Shetland News report plans to cap ADS use at six return flights a year"
+        },
+        {
+          "date": "2026-12-17",
+          "text": "Orkney MSP Liam McArthur calls the plan an 'insult to islanders'"
+        },
+        {
+          "date": "2026-12-18",
+          "text": "Shetland News: proposed cap draws criticism from politicians"
+        },
+        {
+          "date": "2026-12-18",
+          "text": "SNP's Western Isles branch opposes the cap; Comhairle nan Eilean Siar also urges a rethink"
+        }
+      ],
+      "nation": "Scotland",
+      "obscurity": 4,
+      "place": "Stornoway, Isle of Lewis",
+      "region": "Europe",
+      "signal": "medium",
+      "source": "We Love Stornoway",
+      "summary": "The SNP's Western Isles branch says it will write to transport secretary Stephen Flynn opposing a limit of six return trips a year under the Air Discount Scheme, which halves core fares for islanders and has no cap now. Ministers say about 90% of travellers would be unaffected and expect to save £3m a year; Comhairle nan Eilean Siar also wants a rethink.",
+      "url": "https://welovestornoway.com/index.php/news/general-news/44763-snp-branch-opposes-snp-governments-ads-cuts-plan-2",
+      "watchFor": "Publication of the island communities impact assessment, any formal consultation, and whether the cap survives into the 2027/28 Scottish budget.",
+      "why": "With the governing party's own island branch now opposed, a cut to a lifeline subsidy could become a Scotland-wide row in Holyrood's budget."
+    },
+    {
+      "bigScore": 2,
+      "category": "Health",
+      "country": "United Kingdom",
+      "date": "2026-12-16",
+      "firstFlagged": "2026-12-17",
+      "headline": "Records show drug-resistant salmonella found again and again in Moy Park's Northern Ireland supply chain",
+      "id": "moy-park-salmonella-records",
+      "lat": 54.75,
+      "lon": -6.32,
+      "missed": "Only enteritidis and typhimurium are fully regulated in Northern Ireland poultry; other strains, even multi-drug-resistant ones, get only 'direction and guidance', and Moy Park would not say where affected flocks went.",
+      "momentum": [
+        {
+          "date": "2026-12-16",
+          "text": "Bureau of Investigative Journalism records published; News Letter runs the findings"
+        },
+        {
+          "date": "2026-12-16",
+          "text": "DAERA does not dispute findings; Gerry Carroll MLA and FoE NI call for action"
+        }
+      ],
+      "nation": "Northern Ireland",
+      "obscurity": 4,
+      "place": "Randalstown, County Antrim",
+      "region": "Europe",
+      "signal": "medium",
+      "source": "News Letter",
+      "summary": "Government records obtained by the Bureau of Investigative Journalism show Salmonella infantis resistant to several antibiotics at County Antrim premises supplying Moy Park in 2022, and the mbandaka strain, linked to a 2021-24 European and UK outbreak, found at its Randalstown feed mill at least 15 times. Litter from infected farms was spread on land as fertiliser at least nine times between 2024 and 2026; Moy Park does not dispute the detections and says it is fully compliant.",
+      "url": "https://www.newsletter.co.uk/business/superbug-salmonella-found-in-moy-park-supply-chain-9509758",
+      "watchFor": "A statement from the Food Standards Agency or DAERA, questions at Stormont's agriculture committee, or pickup by national outlets or supermarkets.",
+      "why": "If the Food Standards Agency, supermarkets or MPs take up how lightly most salmonella strains are regulated in Northern Ireland poultry, it could become a UK-wide food-safety and antibiotic-resistance row."
+    },
+    {
+      "bigScore": 2,
+      "category": "Economy",
+      "country": "United Kingdom",
+      "date": "2026-12-10",
+      "firstFlagged": "2026-12-14",
+      "headline": "Shetland fishermen press the fisheries minister for fuel aid as subsidised EU boats fish the same waters",
+      "id": "fishing-fleet-fuel-aid",
+      "lat": 60.15,
+      "lon": -1.15,
+      "missed": "EU rules let member states compensate fleets for exceptional energy costs until the end of 2026, and those subsidised boats can fish UK waters under the access agreement.",
+      "momentum": [
+        {
+          "date": "2026-09-24",
+          "text": "Cornish Fish Producers warn red diesel above £1 a litre threatens fleet viability"
+        },
+        {
+          "date": "2026-12-10",
+          "text": "Shetland fishermen put fuel aid to fisheries minister Stephen Morgan in Lerwick"
+        },
+        {
+          "date": "2026-12-14",
+          "text": "Carmichael tells MPs Shetland and Orkney boats are spending less time at sea over diesel"
+        }
+      ],
+      "nation": "Scotland",
+      "obscurity": 4,
+      "place": "Lerwick, Shetland",
+      "region": "Europe",
+      "signal": "medium",
+      "source": "The Shetland Times",
+      "summary": "The Shetland Fishermen's Association used a visit to Lerwick by UK fisheries minister Stephen Morgan to ask for emergency fuel support comparable to what some EU fleets receive, saying prices have more than doubled since January. The National Federation of Fishermen's Organisations says fuel now makes up as much as 40% of the cost of a trip for some vessels, and Cornish producers raised the same alarm in September.",
+      "url": "https://www.shetlandtimes.co.uk/news/foreign-rivals-gain-upper-hand-on-fuel-aid-as-shetland-fishe-452303/",
+      "watchFor": "Any UK fuel support package or ministerial statement after the Lerwick visit, and whether English fleets and MPs join the call.",
+      "why": "If fleets from Cornwall to Shetland keep losing ground to subsidised EU rivals in UK waters, fuel aid could become a national fairness row over the UK-EU fishing access deal."
+    }
+  ],
+  "date": "2026-12-21",
+  "generatedAt": "2026-12-21T02:20:59Z",
+  "headlines": [
+    {
+      "category": "Politics",
+      "country": "United Kingdom",
+      "coveredBy": [
+        "ITV News",
+        "The Times",
+        "BBC News",
+        "The Guardian",
+        "PA Media",
+        "The Independent"
+      ],
+      "date": "2026-12-20",
+      "headline": "Burnham plays down his Palace row over the Lords as Labour and Tory peers line up against abolition",
+      "id": "burnham-king-lords-briefings",
+      "lat": 51.5,
+      "lon": -0.13,
+      "missed": "Labour's 2024 manifesto promised only to consult on replacing the Lords; this plan legislates in this Parliament, with senators probably drawn from party lists according to votes at the next election.",
+      "nation": "UK-wide",
+      "place": "Westminster, London",
+      "region": "Europe",
+      "source": "ITV News",
+      "summary": "The Prime Minister calls the King's concerns about scrutiny legitimate and has condemned anonymous briefings against him, while the Conservatives and Reform UK demand a leak inquiry and sackings. His bill would replace the Lords with a roughly 400-seat elected senate, and peers from both main parties are reported to be organising resistance.",
+      "url": "https://www.itv.com/news/2026-12-20/tories-and-reform-pressure-government-over-unauthorised-briefings-against-king"
+    },
+    {
+      "category": "Conflict",
+      "country": "United Kingdom",
+      "coveredBy": [
+        "PA Media",
+        "BBC News",
+        "The Independent"
+      ],
+      "date": "2026-12-19",
+      "headline": "New IRA claims a letter bomb campaign as a tenth device is found, this time in Strabane",
+      "id": "new-ira-letter-bombs",
+      "lat": 54.83,
+      "lon": -7.47,
+      "missed": "BBC News NI reports that police think the first target, a Derry hotel, was chosen because the Ministry of Defence had a stall at a careers fair there.",
+      "nation": "Northern Ireland",
+      "place": "Strabane, County Tyrone",
+      "region": "Europe",
+      "source": "PA Media (via KentOnline)",
+      "summary": "Police say a viable device delivered to a Strabane business was meant for the town's police station, the tenth such incident since 27 October: seven in Northern Ireland and three in England. Another ignited at an Enniskillen sorting office on Thursday, and although nobody has been hurt, a senior officer says injury is only a matter of time.",
+      "url": "https://www.kentonline.co.uk/news/national/latest-letter-bomb-device-was-intended-for-psni-station-175749/"
+    },
+    {
+      "category": "Society",
+      "country": "United Kingdom",
+      "coveredBy": [
+        "BBC News",
+        "ITV News",
+        "PA Media"
+      ],
+      "date": "2026-12-20",
+      "headline": "Three people die in a Derry house fire that police do not believe was suspicious",
+      "id": "derry-marlborough-avenue-fire",
+      "lat": 55,
+      "lon": -7.33,
+      "missed": "The local response has centred on Seán Dolan's GAA club, which said it would open its clubhouse to anyone wanting tea, a chat or company.",
+      "nation": "Northern Ireland",
+      "place": "Marlborough Avenue, Derry",
+      "region": "Europe",
+      "source": "BBC News NI (via Head Topics)",
+      "summary": "Torrie Canning, her partner Patrick Maguire and his brother-in-law Matt Thomas died after fire took hold on the ground floor of a house in the early hours of Saturday. Two women were taken to hospital, one of them critically ill, and police and fire investigators are still working to establish the cause.",
+      "url": "https://uk.headtopics.com/news/three-people-die-in-house-fire-in-londonderry-90906108"
+    },
+    {
+      "category": "Society",
+      "country": "United Kingdom",
+      "coveredBy": [
+        "PA Media",
+        "The Independent"
+      ],
+      "date": "2026-12-21",
+      "headline": "Private parking firms must now give drivers grace periods and cap charges at £100 across Britain",
+      "id": "private-parking-code-in-force",
+      "lat": 51.5,
+      "lon": -0.13,
+      "missed": "The law behind the code passed in March 2019; while drivers waited, private tickets rose from 6.8 million a year to 16.9 million, and debt recovery fees are still not banned.",
+      "nation": "UK-wide",
+      "place": "Great Britain",
+      "region": "Europe",
+      "source": "PA Media (via The Irish News)",
+      "summary": "A code of practice in force from today gives motorists at least five minutes to decide whether to stay and 10 minutes to leave, and limits the charge to £20 on appeal for slips such as a mistyped registration. Operators that ignore it risk losing access to DVLA data, though some standards have a transition period.",
+      "url": "https://www.irishnews.com/news/uk/landmark-day-as-drivers-given-more-protection-from-parking-firms-O2YACY7LXRIYBCMPMDWSUWZTI4/"
+    },
+    {
+      "category": "Politics",
+      "country": "United Kingdom",
+      "coveredBy": [
+        "Sky News",
+        "ITV News"
+      ],
+      "date": "2026-12-19",
+      "headline": "Burnham promises police surges and graffiti-scrubbing offenders in an anti-social behaviour crackdown",
+      "id": "burnham-asb-surge-policing",
+      "lat": 51.5,
+      "lon": -0.13,
+      "missed": "The government's own release gives no timetable, cost or officer numbers for the surges; its only stated funding, £1.5m, is for a high-street illegal-working scheme covering Edinburgh, Northampton and Newport.",
+      "nation": "UK-wide",
+      "place": "England and Wales",
+      "region": "Europe",
+      "source": "Sky News (via Yahoo News UK)",
+      "summary": "Extra officers would be sent wherever crime reaches what ministers call an unacceptable level, with facial recognition on some public transport and travel bans for threatening passengers. The model is a Rochdale pilot where the government says neighbourhood crime in the town centre fell by more than 30%.",
+      "url": "https://uk.news.yahoo.com/andy-burnham-announces-extra-police-023000357.html"
+    },
+    {
+      "category": "Economy",
+      "country": "United Kingdom",
+      "coveredBy": [
+        "PA Media",
+        "ITV News"
+      ],
+      "date": "2026-12-20",
+      "headline": "Burnham says Britain may need millions more council homes as his £60bn fund borrows from carbon capture",
+      "id": "burnham-council-houses-60bn",
+      "lat": 51.51,
+      "lon": -0.38,
+      "missed": "The government's own release says the fund starts only in April 2028, and its extra £20bn comes from capital earmarked for future carbon capture and storage projects.",
+      "nation": "England",
+      "place": "Southall, west London",
+      "region": "Europe",
+      "source": "PA Media (via The Irish News)",
+      "summary": "Touring a former gasworks site in Southall, where Ealing Council has moved families from temporary housing into 180 new homes, Burnham blamed right to buy for pushing up housing benefit and said millions more council homes may be needed. His 10-year plan sets up a £60bn council housing fund, and he wants councils to fast-track buying private rentals whose landlords refuse to fix them.",
+      "url": "https://www.irishnews.com/news/uk/burnham-says-country-may-need-millions-more-council-houses-NZ7XD4WAH5MFBJ5KWOI3DCA764/"
+    }
+  ],
+  "note": "New parking rules arrive for drivers, and Northern Ireland faces a letter bomb campaign and a grieving Derry. In the margins, rain finishes a canal restoration early and a mummer called Bold Slasher meets a low beam.",
+  "stories": [
+    {
+      "category": "History",
+      "country": "United Kingdom",
+      "date": "2026-12-16",
+      "headline": "Volunteers planned to refill a long-dry Somerset canal next year, but heavy rain did it in about 12 hours",
+      "id": "paulton-coal-canal-refilled",
+      "lat": 51.31,
+      "lead": true,
+      "lon": -2.5,
+      "missed": "The rival that killed the canal also buried it: the Great Western Railway bought it in 1904 and laid a line over much of the route by 1910, and that closed too.",
+      "nation": "England",
+      "obscurity": 3,
+      "place": "Paulton, Somerset",
+      "region": "Europe",
+      "source": "BBC Somerset (via Yahoo News)",
+      "summary": "The first couple of hundred metres of the Somersetshire Coal Canal, dry for more than a century, are holding water again. Volunteers inspired by reusable stone found under debris in 2022 rebuilt a bridge and repaired a sluice gate, then a downpour beat them to the grand filling. In 1820 the canal carried about 100,000 tonnes of coal a year.",
+      "url": "https://www.yahoo.com/news/world/articles/disused-canal-filled-first-time-063526201.html",
+      "why": "It is a rare restoration that finished ahead of schedule because of bad weather, and it proves that walls which had largely collapsed can hold water again."
+    },
+    {
+      "category": "Places",
+      "country": "United Kingdom",
+      "date": "2026-12-14",
+      "headline": "A greenway being built from Monaghan is heading for a dead end at the Northern Ireland border",
+      "id": "ulster-canal-greenway-border",
+      "lat": 54.3,
+      "lon": -6.84,
+      "missed": "Local papers trace the gap back years: EU money was lined up in 2016 for 85% of the cost, then land problems on the northern side sank the timetable in 2023.",
+      "nation": "Northern Ireland",
+      "obscurity": 4,
+      "place": "Middletown, County Armagh",
+      "region": "Europe",
+      "source": "BBC News NI (via Yahoo News)",
+      "summary": "Crews are building about 7km of walking and cycling path along the old Ulster Canal from Monaghan town to the frontier, but there are no active plans to carry it on into Middletown. An SDLP councillor says the northern side has stalled, while Armagh City, Banbridge and Craigavon Council blames challenges including land matters and promises a report.",
+      "url": "https://www.yahoo.com/news/world/articles/greenway-set-hit-hard-border-000014842.html",
+      "why": "After years of argument over keeping the Irish border invisible, a cycle path could end up marking exactly where it is."
+    },
+    {
+      "category": "Culture",
+      "country": "United Kingdom",
+      "date": "2026-12-18",
+      "headline": "Bold Slasher hit his head on a pub beam mid-fight, and the audience thought it was part of the mummers' play",
+      "id": "abingdon-mummers-bold-slasher",
+      "lat": 51.62,
+      "lon": -1.32,
+      "missed": "The longer run raised more than £800 for the Rowan Trust, which helps local people facing isolation and poor mental health, so a medieval custom is propping up a modern service.",
+      "nation": "England",
+      "obscurity": 5,
+      "place": "Steventon, Oxfordshire",
+      "region": "Europe",
+      "source": "Oxford Mail (via Yahoo News UK)",
+      "summary": "The Abingdon Mummers were performing at the North Star in Steventon when the actor playing Bold Slasher struck a low beam during a fight scene and fell. He recovered and the play went on. The troupe toured more pubs and villages than usual this December, with one evening alone collecting over £300.",
+      "url": "https://uk.news.yahoo.com/actors-perform-ancient-play-town-200000675.html",
+      "why": "Mumming is thought to be at least 700 years old, and it still depends on cramped old pubs, with all the hazards those bring."
+    },
+    {
+      "category": "Places",
+      "country": "United Kingdom",
+      "date": "2026-12-18",
+      "headline": "Bournemouth wants up to nine million tonnes of Isle of Wight seabed to top up the mainland's beaches",
+      "id": "poole-bay-dredging-isle-of-wight",
+      "lat": 50.66,
+      "lon": -1.6,
+      "missed": "The public consultation closes on Christmas Eve, and one objector has complained about the timing; the beach plan it feeds is meant to protect the coast for about 100 years.",
+      "nation": "England",
+      "obscurity": 5,
+      "place": "Off the west Isle of Wight",
+      "region": "Europe",
+      "source": "OnTheWight",
+      "summary": "Bournemouth, Christchurch and Poole Council has asked for a 15-year licence to dredge sand and shingle off the island's west coast, starting with Poole Bay. An island councillor who fishes the area for bass is formally objecting, citing ray and bass spawning and nursery grounds; coastal engineers say the effect would be minor and temporary.",
+      "url": "https://onthewight.com/dredging-off-west-isle-of-wight-mainland-council-seeks-15-year-licence/",
+      "why": "Holding one stretch of coast in place means taking material from somewhere else, and here the somewhere else has its own councillors and fishing boats."
+    },
+    {
+      "category": "History",
+      "country": "United Kingdom",
+      "date": "2026-12-19",
+      "headline": "A Welsh WI branch that owns its own 1832 cottage is to record 110 years of village women's lives",
+      "id": "llanafan-wi-cottage-archive",
+      "lat": 52.33,
+      "lon": -3.9,
+      "missed": "The branch nearly sold up: Cambrian News reported last year that it was down to three ageing members until a 100th birthday party in 2018 helped to bring in 17 more.",
+      "nation": "Wales",
+      "obscurity": 4,
+      "place": "Llanafan, Ceredigion",
+      "region": "Europe",
+      "source": "Nation.Cymru",
+      "summary": "Llanafan Women's Institute, founded in 1917, still meets every other Thursday in Bronheulog, a single-storey listed cottage that the seventh Earl of Lisburne handed over to the women in 1956. A £10,680 National Lottery Heritage Fund grant will pay to digitise its minute books, letters and photographs and to interview older residents before an exhibition in June 2027.",
+      "url": "https://nation.cymru/news/the-welsh-village-where-women-have-gathered-in-the-same-cottage-for-more-than-a-century",
+      "why": "Minute books kept by ordinary women are among the few continuous records of rural Welsh life, and many are still in private hands."
+    },
+    {
+      "category": "People",
+      "country": "United Kingdom",
+      "date": "2026-12-17",
+      "headline": "Refused leave to turn a shut pub into a home, a family says four years of living there makes it one",
+      "id": "herbrandston-pub-four-years-home",
+      "lat": 51.72,
+      "lon": -5.09,
+      "missed": "The Tenby Observer reported a paper trap: the owner bought the pub already shut in March 2020, so had no trading accounts with which to show it was unviable.",
+      "nation": "Wales",
+      "obscurity": 4,
+      "place": "Herbrandston, Pembrokeshire",
+      "region": "Europe",
+      "source": "WalesOnline (via Yahoo News UK)",
+      "summary": "A family who moved into the former Taberna Inn in February 2022 were refused planning permission to convert it in 2025 and lost their appeal. They have now asked the national park authority for a certificate of lawfulness, arguing that more than four years' continuous use as a home settles the matter. The community council had opposed losing the pub.",
+      "url": "https://uk.news.yahoo.com/family-lived-welsh-pub-without-203933896.html",
+      "why": "Planning law can reward simply staying put, and with Wales down from about 2,720 pubs and bars to 2,035 since 2010, others will be watching."
+    },
+    {
+      "category": "Culture",
+      "country": "United Kingdom",
+      "date": "2026-12-18",
+      "headline": "Shetland's craft makers will have to pass a quality check after AI designs turned up at the Christmas fair",
+      "id": "shetland-craft-ai-quality-check",
+      "lat": 60.15,
+      "lon": -1.16,
+      "missed": "The islands' main arts body went the other way: earlier this year Shetland Arts drew criticism for a policy letting staff use AI in creative content with prior approval.",
+      "nation": "Scotland",
+      "obscurity": 5,
+      "place": "Lerwick, Shetland",
+      "region": "Europe",
+      "source": "The Shetland Times",
+      "summary": "The Shetland Arts and Crafts Association will assess everyone who sells at its events, committee members included, against the same criteria, sent out in advance. AI-generated designs on stalls at November's fair in the Clickimin set off an online backlash and several resignations. The new committee says technology may help a maker but must not do the creative work.",
+      "url": "https://www.shetlandtimes.co.uk/lifestyle/worth-protecting-crafters-to-face-new-criteria-after-ai-452915/",
+      "why": "A volunteer committee in Lerwick is writing the kind of rule on AI and handmade goods that much bigger marketplaces still struggle to define."
+    },
+    {
+      "category": "Mishaps",
+      "country": "United Kingdom",
+      "date": "2026-12-19",
+      "headline": "A Cromarty pub's 18 plastic windows could cost its owners £50,000 or even a jail term",
+      "id": "cromarty-pub-windows-notice",
+      "lat": 57.68,
+      "lon": -4.03,
+      "missed": "The enforcement notice arrived within a week of the windows going in, and the deadline for the owners' appeal to Scottish ministers is today, 21 December.",
+      "nation": "Scotland",
+      "obscurity": 3,
+      "place": "Cromarty, Black Isle",
+      "region": "Europe",
+      "source": "Press and Journal",
+      "summary": "The owners of the early 18th-century Fishertown Inn swapped rotting wooden windows for uPVC without the consent a listed building in a conservation area needs. Highland Council has given them 90 days to put wooden sashes back. They say timber was quoted at £80,000 to £100,000, against £14,000 for plastic; the council would not comment on a live case.",
+      "url": "https://www.pressandjournal.co.uk/fp/news/7178342/cromarty-fishertown-inn-windows-petition/",
+      "why": "It puts a price on heritage rules: saving the look of one small pub costs roughly six times as much as keeping its customers warm."
+    }
+  ],
+  "track": {
+    "avgLeadDays": null,
+    "flagged": 8,
+    "mainstream": 0,
+    "promoted": [],
+    "since": "2026-12-06"
+  }
+}
