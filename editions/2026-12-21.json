@@ -852,8 +852,28 @@
       }
     ]
   },
-  "generatedAt": "2026-12-21T02:26:00Z",
+  "generatedAt": "2026-12-21T06:17:00Z",
   "headlines": [
+    {
+      "category": "Conflict",
+      "country": "Iran",
+      "coveredBy": [
+        "AFP",
+        "Reuters",
+        "Al Jazeera"
+      ],
+      "date": "2026-12-21",
+      "headline": "Two more ships set ablaze in Hormuz as weekend tanker attacks push Brent crude above $90",
+      "id": "rubio-iran-hormuz-80",
+      "lat": 26.57,
+      "lon": 56.25,
+      "missed": "Iran, itself a major oil producer, has ordered government offices to close on Tuesday to save fuel while US forces keep up their blockade of its ports.",
+      "place": "Strait of Hormuz",
+      "region": "Middle East",
+      "source": "AFP (via Prothom Alo)",
+      "summary": "The UK's maritime agency UKMTO says unknown projectiles hit a bulk carrier and a tanker late on Sunday, starting fires on both but causing no reported casualties. Brent traded near $90.50 a barrel on Monday after rising about 6% last week, while talks to end the nine-month war between the US and Iran remain stalled.",
+      "url": "https://en.prothomalo.com/international/middle-east/bfz509ryqo"
+    },
     {
       "category": "Conflict",
       "country": "Ukraine",
@@ -876,43 +896,23 @@
     },
     {
       "category": "Conflict",
-      "country": "Iran",
+      "country": "Saudi Arabia",
       "coveredBy": [
-        "Al Jazeera",
-        "AFP",
-        "Reuters"
-      ],
-      "date": "2026-12-20",
-      "headline": "More ships burn in Hormuz as Rubio says the US is no closer to ending the Iran war",
-      "id": "rubio-iran-hormuz-80",
-      "lat": 35.69,
-      "lon": 51.39,
-      "missed": "An AFP review of about 200 attacks on vessels since February found no report of a ship hitting a naval mine, though the Revolutionary Guards blamed mines more than 40 times in three months.",
-      "place": "Strait of Hormuz and Tehran",
-      "region": "Middle East",
-      "source": "Al Jazeera",
-      "summary": "Iranian forces say two more tankers hit mines and caught fire on Sunday, after four on Saturday, and the UK's maritime agency UKMTO says a projectile set a bulk carrier alight in the strait. Marco Rubio says Hormuz energy flows are back to 80%, while Iran's foreign minister Abbas Araghchi says Iranians will not kneel to US sanctions.",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes"
-    },
-    {
-      "category": "Conflict",
-      "country": "Yemen",
-      "coveredBy": [
-        "AP",
         "Reuters",
+        "AP",
         "Al Jazeera"
       ],
-      "date": "2026-12-20",
-      "headline": "Strikes on Sanaa kill at least seven as Houthis threaten every Saudi Red Sea port",
+      "date": "2026-12-21",
+      "headline": "Houthis hit a pier at Saudi Arabia's Jazan industrial port after threatening its Red Sea harbours",
       "id": "houthi-saudi-exchange-strikes",
-      "lat": 15.35,
-      "lon": 44.21,
-      "missed": "The coalition did not report any strikes on Sanaa, and another toll from the Houthi health ministry, carried by its Saba agency, put the dead at 10 with 33 wounded.",
-      "place": "Sanaa",
+      "lat": 17.27,
+      "lon": 42.35,
+      "missed": "Jazan's power supply is being hit too: a Houthi attack on Friday set a transformer alight at an electricity station, briefly cutting supply, days after a projectile struck a generating plant in the province.",
+      "place": "Jazan",
       "region": "Middle East",
-      "source": "AP and Reuters (via ABC News)",
-      "summary": "The Houthi-run health ministry blamed Saudi Arabia for air strikes on Yemen's capital that killed seven people on Saturday, while the Saudi-led coalition said it intercepted a cruise missile fired towards Riyadh. The exchange followed coalition action at the Houthi-held port of Ras Isa, after which the group told workers and shipping firms to leave Saudi Red Sea ports.",
-      "url": "https://www.abc.net.au/news/2026-12-20/houthis-and-saudis-exchange-strikes-in-yemen-conflict/107520660"
+      "source": "Reuters (via Business Recorder)",
+      "summary": "The Saudi-led coalition reported the attack early on Monday, without giving details of damage or casualties, and said strikes on civilian sites would be answered. The port serves an industrial city with a 400,000-barrel-a-day refinery, and the attack follows air strikes on Sanaa on Saturday that the Houthis blamed on Saudi Arabia and said killed at least seven.",
+      "url": "https://brecorder.com/news/40454584/saudi-led-coalition-says-houthis-attack-pier-at-jazan-city-industrial-port"
     },
     {
       "calledIt": {
@@ -939,24 +939,43 @@
       "url": "https://uk.news.yahoo.com/chile-suspends-anglo-american-copper-213000508.html"
     },
     {
-      "category": "Disaster",
-      "country": "India",
+      "category": "Politics",
+      "country": "Bangladesh",
       "coveredBy": [
-        "Al Jazeera",
         "Reuters",
-        "AFP"
+        "AP",
+        "Al Jazeera"
+      ],
+      "date": "2026-12-21",
+      "headline": "Bangladesh gives border-force army officers arrest powers as toll from Hasina clashes reaches nine",
+      "id": "bangladesh-hasina-clashes",
+      "lat": 23.01,
+      "lon": 89.83,
+      "missed": "Near Benapole, border guards have planted bamboo poles in open fields along a 72 km stretch of the Indian frontier to stop helicopters landing there without permission.",
+      "place": "Gopalganj and Madaripur",
+      "region": "Asia",
+      "source": "Reuters (via Business Recorder)",
+      "summary": "Army officers of captain rank and above serving with the border guard can now disperse gatherings and detain people nationwide until 19 June, under an order issued on Sunday. Police and hospital officials say at least nine people died and nearly 100 were hurt on Saturday when security forces confronted supporters of Sheikh Hasina, who says she will return from India by 31 December.",
+      "url": "https://www.brecorder.com/news/40454590/bangladesh-tightens-security-ahead-of-hasinas-possible-return"
+    },
+    {
+      "category": "Conflict",
+      "country": "Lebanon",
+      "coveredBy": [
+        "Reuters",
+        "AP"
       ],
       "date": "2026-12-20",
-      "headline": "India tells families of missing miners to expect the worst as West Bengal blast toll reaches 50",
-      "id": "india-chinakuri-mine-blast",
-      "lat": 23.69,
-      "lon": 86.86,
-      "missed": "A union letter dated 11 December, two days before the blast, warned the state mine owner and regulators about unreported accidents and unapproved mining, and a union federation says the owner did not act.",
-      "place": "Chinakuri, near Asansol",
-      "region": "Asia",
-      "source": "Al Jazeera",
-      "summary": "Army divers have joined the search of the flooded Chinakuri No. 3 coal mine, where an explosion on 13 December, probably caused by methane, trapped about 60 workers and left eight still missing. If none survives it would be India's deadliest coal mine accident since 1995, and police have arrested six people linked to the private operator.",
-      "url": "https://aljazeera.com/news/2026/12/20/indian-mine-blast-death-toll-rises-to-50-as-rescue-enters-final-phase"
+      "headline": "Gunfire kills two after Hezbollah's biggest rally yet against Lebanon's government",
+      "id": "beirut-hezbollah-rally-shooting",
+      "lat": 33.88,
+      "lon": 35.5,
+      "missed": "Sunday was the campaign's 20th day, and its road blockades have disrupted state institutions and slowed business just as Lebanon's holiday season begins.",
+      "place": "Beirut",
+      "region": "Middle East",
+      "source": "AP and Reuters (via ABC News)",
+      "summary": "A man and a woman were killed and others wounded as crowds left Sunday's rally in Beirut, and the army says it has arrested the gunman. The protests began after ministers sent a case over a seized Hezbollah explosives shipment to a national security court; Prime Minister Nawaf Salam has ordered a swift judicial inquiry.",
+      "url": "https://www.abc.net.au/news/2026-12-20/anti-government-hezbollah-rallies-erupt-beirut-lebanon/107522090"
     },
     {
       "category": "Politics",
@@ -979,44 +998,23 @@
       "url": "https://www.aljazeera.com/news/2026/12/19/un-to-appoint-caretaker-leader-after-failing-to-pick-new-secretary-general"
     },
     {
-      "category": "Politics",
-      "country": "Bangladesh",
+      "category": "Technology",
+      "country": "United States",
       "coveredBy": [
-        "Al Jazeera",
-        "AP",
+        "Bloomberg",
         "Reuters"
       ],
-      "date": "2026-12-19",
-      "headline": "Seven killed as Bangladeshi forces fire on Hasina supporters blocking highways over her planned return",
-      "id": "bangladesh-hasina-clashes",
-      "lat": 23.01,
-      "lon": 89.83,
-      "missed": "India has tightened security along the Bangladesh border for fear of further unrest, while still reviewing Dhaka's request to extradite Hasina through legal channels.",
-      "place": "Gopalganj and Madaripur",
-      "region": "Asia",
-      "source": "Al Jazeera",
-      "summary": "Security forces fired on Awami League supporters blocking highways in Gopalganj, Sheikh Hasina's ancestral home, and neighbouring Madaripur, killing at least seven and injuring more than 60. Hasina, sentenced to death in absentia over the 2024 crackdown, says she will return from India by 31 December.",
-      "url": "https://www.aljazeera.com/news/2026/12/19/seven-killed-as-hasinas-supporters-clash-with-bangladeshi-security-forces"
-    },
-    {
-      "category": "Politics",
-      "country": "Israel",
-      "coveredBy": [
-        "Al Jazeera",
-        "AP",
-        "AFP"
-      ],
       "date": "2026-12-20",
-      "headline": "Netanyahu urges on Israel's biggest protest yet against Eisenkot's days-old government",
-      "id": "israel-protest-eisenkot",
-      "lat": 32.07,
-      "lon": 34.79,
-      "missed": "Arab motorists and passers-by were assaulted at recent rallies; Arab parties backed Eisenkot in the confidence vote but are not in his coalition.",
-      "place": "Tel Aviv",
-      "region": "Middle East",
-      "source": "Al Jazeera",
-      "summary": "Thousands rallied in Tel Aviv against Prime Minister Gadi Eisenkot, who took office on 10 December, blocking the main highway and lighting bonfires. Police used a water cannon and stun grenades and reported 45 arrests and 43 injured officers, while Benjamin Netanyahu addressed the crowd by livestream and called another rally for next Saturday.",
-      "url": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government"
+      "headline": "US Senate unanimously backs tighter AI chip controls on China, with a House vote due on Monday",
+      "id": "us-senate-ai-chip-controls",
+      "lat": 38.89,
+      "lon": -77.01,
+      "missed": "The bill expressly rules out 'kill switches' that would disable diverted chips, and it leaves India outside the targeted group of countries while still subjecting it to anti-diversion safeguards.",
+      "place": "Washington, DC",
+      "region": "Americas",
+      "source": "Bloomberg (via The Spokesman-Review)",
+      "summary": "The package would limit China's access to advanced AI chips, have the Commerce Department require tracking of those shipped abroad and restrict chipmaking tools sold by firms such as ASML and Tokyo Electron. It needs a two-thirds majority in the House under a fast-track process, after an earlier version stalled inside the annual defence bill.",
+      "url": "https://www.spokesman.com/stories/2026/dec/20/ai-chip-export-controls-pass-us-senate-in-measure-/"
     }
   ],
   "note": "Called it: Chile's Los Bronces copper mine, on our watchlist since 18 December, is now world news. Elsewhere, old ways hold up well: a coconut-shell salt pot, birch-bark letters and a Dutch bell-player allowed back up his tower.",
