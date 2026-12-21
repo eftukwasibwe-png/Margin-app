@@ -264,6 +264,41 @@
       "url": "https://islandsbusiness.com/pacnews/pacnews-three-16-december-2026/",
       "watchFor": "The Sugar Research Institute's February 2027 survey, or any official forecast of a smaller 2027 cane crush.",
       "why": "The Fiji Sugar Corporation has already warned 2027 could be among the hardest years on record; if the damage cannot be reversed, an El Niño drought could become an export and rural-income shock."
+    },
+    {
+      "bigScore": 1,
+      "category": "Health",
+      "country": "Germany",
+      "date": "2026-12-18",
+      "firstFlagged": "2026-12-21",
+      "headline": "Hamburg cluster is the first documented community spread of mpox clade Ia outside Africa, WHO says",
+      "id": "hamburg-mpox-clade-ia",
+      "lat": 53.55,
+      "lon": 9.99,
+      "missed": "WHO calls it the first European mpox outbreak likely spread through heterosexual contact, and the EU's disease agency notes that data on how well vaccines work against this specific strain are lacking.",
+      "momentum": [
+        {
+          "date": "2026-11-26",
+          "text": "Germany publishes details of the five cases in its epidemiological bulletin"
+        },
+        {
+          "date": "2026-12-01",
+          "text": "EU disease agency: five closely related cases, none new since 5 November; risk very low"
+        },
+        {
+          "date": "2026-12-18",
+          "text": "WHO: first documented community transmission of clade Ia outside Africa; source unknown"
+        }
+      ],
+      "obscurity": 3,
+      "place": "Hamburg",
+      "region": "Europe",
+      "signal": "medium",
+      "source": "WHO Disease Outbreak News",
+      "summary": "The World Health Organization says five linked mpox clade Ia infections in Hamburg and Schleswig-Holstein form the largest reported cluster of this strain outside Africa. Symptoms began between 18 and 27 October, all five people had recovered by 20 November, and no further cases had been found by 16 December. The source of infection is unknown.",
+      "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON633",
+      "watchFor": "Any new clade Ia case in Germany or a neighbouring country with no travel link to Africa.",
+      "why": "If undetected chains exist, a strain previously seen outside Africa only in isolated cases could start to spread locally in Europe. For now the signs are reassuring: the EU's disease agency rates the overall risk as very low."
     }
   ],
   "date": "2026-12-21",
@@ -861,27 +896,28 @@
       }
     ]
   },
-  "generatedAt": "2026-12-21T12:22:00Z",
+  "generatedAt": "2026-12-21T18:18:00Z",
   "headlines": [
     {
       "category": "Conflict",
       "country": "Iran",
       "coveredBy": [
+        "BBC",
         "AFP",
         "Reuters",
         "Al Jazeera"
       ],
       "date": "2026-12-21",
-      "headline": "Two more ships set ablaze in Hormuz, sending Brent crude briefly above $90 a barrel",
+      "headline": "Hormuz logs its worst week for ship attacks since the Iran war began, with 13 vessels hit",
       "id": "rubio-iran-hormuz-80",
       "lat": 26.57,
       "lon": 56.25,
       "missed": "Iran will shut government offices nationwide on Tuesday, its third such closure this month, because daily gas supply is running 130 million cubic metres short and 11 provinces are at risk.",
       "place": "Strait of Hormuz",
       "region": "Middle East",
-      "source": "AFP (via Prothom Alo)",
-      "summary": "The UK's maritime agency UKMTO says projectiles hit a bulk carrier and a tanker late on Sunday, starting fires but causing no reported casualties, while the Saudi-led coalition accused the Houthis of striking a pier at Jazan's port. Brent touched $90.84 a barrel on Monday before slipping back to about $89.76, after gaining roughly 6% last week.",
-      "url": "https://en.prothomalo.com/international/middle-east/bfz509ryqo"
+      "source": "BBC (via Yahoo News)",
+      "summary": "BBC Verify counted at least 13 ships, mostly oil tankers, attacked in and around the strait between 14 and 20 December, the most in any seven days since February. A tanker and a bulk carrier caught fire after being struck on Sunday, and Brent crude touched $90.84 a barrel early on Monday before easing.",
+      "url": "https://www.yahoo.com/news/world/articles/hormuz-ship-attacks-reach-weekly-140214373.html"
     },
     {
       "category": "Conflict",
@@ -906,25 +942,23 @@
       "url": "https://ca.news.yahoo.com/rail-traffic-resumes-crimeas-kerch-115408632.html"
     },
     {
-      "category": "Politics",
-      "country": "Cuba",
+      "category": "Conflict",
+      "country": "Sudan",
       "coveredBy": [
-        "Guardian",
-        "CNN",
         "Al Jazeera",
-        "NYT"
+        "AFP"
       ],
       "date": "2026-12-21",
-      "headline": "Fears of a US attack on Cuba grow as troops train at Guantánamo and sanctions widen",
-      "id": "cuba-us-attack-fears",
-      "lat": 23.13,
-      "lon": -82.38,
-      "missed": "Cuba's 2027 plan ranks defence above restoring electricity and producing food, and sets aside about $140m for centrally financed food imports against more than $1.5bn needed.",
-      "place": "Havana",
-      "region": "Americas",
-      "source": "The Guardian (via AOL)",
-      "summary": "Hundreds of US troops, including marines, have been sent to Guantánamo Bay for what the Pentagon calls routine training, and on Friday Washington placed sanctions on five people and 11 entities in Cuba. President Miguel Díaz-Canel told parliament on Saturday that Cuba was ready to resist any attack but open to serious talks.",
-      "url": "https://www.aol.co.uk/articles/escalating-us-threats-against-cuba-100031000.html"
+      "headline": "Drones hit a market and a football pitch by a Sudanese displacement camp, killing at least 43",
+      "id": "nyala-drone-strikes",
+      "lat": 12.05,
+      "lon": 24.88,
+      "missed": "Nyala's markets have been struck at least four times since mid-October; after one attack in the Domaya district, the city's teaching hospital received 36 bodies and treated more than 100 wounded.",
+      "place": "Dereig camp, Nyala",
+      "region": "Africa",
+      "source": "Al Jazeera",
+      "summary": "Doctors Without Borders says ten children were among the dead and more than 150 people were wounded in Saturday's strikes in Nyala, the South Darfur capital held by the paramilitary Rapid Support Forces. The rights group Emergency Lawyers blames Sudan's army, while neither the medical charity nor the UN has said who was responsible.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/sudan-drone-attack-kills-more-than-40-civilians-says-msf"
     },
     {
       "calledIt": {
@@ -952,6 +986,46 @@
     },
     {
       "category": "Politics",
+      "country": "Cuba",
+      "coveredBy": [
+        "Guardian",
+        "CNN",
+        "Al Jazeera",
+        "NYT"
+      ],
+      "date": "2026-12-21",
+      "headline": "Fears of a US attack on Cuba grow as troops train at Guantánamo and sanctions widen",
+      "id": "cuba-us-attack-fears",
+      "lat": 23.13,
+      "lon": -82.38,
+      "missed": "Cuba's 2027 plan ranks defence above restoring electricity and producing food, and sets aside about $140m for centrally financed food imports against more than $1.5bn needed.",
+      "place": "Havana",
+      "region": "Americas",
+      "source": "The Guardian (via AOL)",
+      "summary": "Hundreds of US troops, including marines, have been sent to Guantánamo Bay for what the Pentagon calls routine training, and on Friday Washington placed sanctions on five people and 11 entities in Cuba. President Miguel Díaz-Canel told parliament on Saturday that Cuba was ready to resist any attack but open to serious talks.",
+      "url": "https://www.aol.co.uk/articles/escalating-us-threats-against-cuba-100031000.html"
+    },
+    {
+      "category": "Technology",
+      "country": "United States",
+      "coveredBy": [
+        "Reuters",
+        "Bloomberg"
+      ],
+      "date": "2026-12-21",
+      "headline": "US House set for a Monday vote on sweeping AI chip curbs on China after unanimous Senate backing",
+      "id": "us-senate-ai-chip-controls",
+      "lat": 38.89,
+      "lon": -77.01,
+      "missed": "The bill expressly rules out 'kill switches' that would disable diverted chips, and it leaves India outside the targeted group of countries while still subjecting it to anti-diversion safeguards.",
+      "place": "Washington, DC",
+      "region": "Americas",
+      "source": "Reuters (via WHBL)",
+      "summary": "The vote, scheduled for about 4pm in Washington (9pm GMT), needs a two-thirds majority under a fast-track process. The package would give Congress a say over advanced chip exports, make firms track their chips to curb smuggling and press allies to restrict more sales of chipmaking tools to China, including machines from the Dutch firm ASML.",
+      "url": "https://whbl.com/2026/12/21/us-house-to-vote-on-sweeping-chips-export-control-legislation/"
+    },
+    {
+      "category": "Politics",
       "country": "Bangladesh",
       "coveredBy": [
         "Reuters",
@@ -971,26 +1045,6 @@
       "url": "https://www.brecorder.com/news/40454590/bangladesh-tightens-security-ahead-of-hasinas-possible-return"
     },
     {
-      "category": "Conflict",
-      "country": "Lebanon",
-      "coveredBy": [
-        "Reuters",
-        "AP",
-        "Guardian"
-      ],
-      "date": "2026-12-20",
-      "headline": "Gunfire kills two after Hezbollah's biggest rally yet against Lebanon's government",
-      "id": "beirut-hezbollah-rally-shooting",
-      "lat": 33.88,
-      "lon": 35.5,
-      "missed": "Sunday was the campaign's 20th day, and its road blockades have disrupted state institutions and slowed business just as Lebanon's holiday season begins.",
-      "place": "Beirut",
-      "region": "Middle East",
-      "source": "AP and Reuters (via ABC News)",
-      "summary": "A man and a woman were killed and others wounded as crowds left Sunday's rally in Beirut, and the army says it has arrested the gunman. The protests began after ministers sent a case over a seized Hezbollah explosives shipment to a national security court; Prime Minister Nawaf Salam has ordered a swift judicial inquiry.",
-      "url": "https://www.abc.net.au/news/2026-12-20/anti-government-hezbollah-rallies-erupt-beirut-lebanon/107522090"
-    },
-    {
       "category": "Politics",
       "country": "United States",
       "coveredBy": [
@@ -1003,34 +1057,15 @@
       "id": "un-caretaker-pollard",
       "lat": 40.75,
       "lon": -73.97,
-      "missed": "Pollard, a trained accountant, would start with only two months and could make neither appointments nor diplomatic initiatives, just as big donors impose severe budget cuts.",
+      "missed": "The draft says the stopgap post would not make Pollard a candidate for the permanent job, for which her own country, Guyana, has put forward someone else, Carolyn Rodrigues-Birkett.",
       "place": "New York",
       "region": "Americas",
       "source": "Al Jazeera",
-      "summary": "Diplomats say the council will meet on Monday to try to formalise Guyana's Catherine Pollard as interim head when António Guterres's term ends on 31 December. None of seven candidates won the backing of all five veto powers, although Costa Rica's Rebeca Grynspan led almost every informal poll.",
+      "summary": "A draft resolution would put Guyana's Catherine Pollard in charge from 1 January to 28 February, once António Guterres's term ends on 31 December, and the General Assembly would have to approve it. None of seven candidates won the backing of all five veto powers, although Costa Rica's Rebeca Grynspan led almost every informal poll.",
       "url": "https://www.aljazeera.com/news/2026/12/19/un-to-appoint-caretaker-leader-after-failing-to-pick-new-secretary-general"
-    },
-    {
-      "category": "Technology",
-      "country": "United States",
-      "coveredBy": [
-        "Bloomberg",
-        "Reuters"
-      ],
-      "date": "2026-12-20",
-      "headline": "US Senate unanimously backs tighter AI chip controls on China, with a House vote due on Monday",
-      "id": "us-senate-ai-chip-controls",
-      "lat": 38.89,
-      "lon": -77.01,
-      "missed": "The bill expressly rules out 'kill switches' that would disable diverted chips, and it leaves India outside the targeted group of countries while still subjecting it to anti-diversion safeguards.",
-      "place": "Washington, DC",
-      "region": "Americas",
-      "source": "Bloomberg (via The Spokesman-Review)",
-      "summary": "The package would limit China's access to advanced AI chips, have the Commerce Department require tracking of those shipped abroad and restrict chipmaking tools sold by firms such as ASML and Tokyo Electron. It needs a two-thirds majority in the House under a fast-track process, after an earlier version stalled inside the annual defence bill.",
-      "url": "https://www.spokesman.com/stories/2026/dec/20/ai-chip-export-controls-pass-us-senate-in-measure-/"
     }
   ],
-  "note": "Called it: Chile's Los Bronces copper mine, on our watchlist since 18 December, is now world news. Elsewhere, old ways hold up well: a coconut-shell salt pot, birch-bark letters and a Dutch bell-player allowed back up his tower.",
+  "note": "An Amazon cassava field gives up bowls that sound like rain, an 80-year-old grandmother from a Namaqualand village leads an Oscar contender, and Shetland turns Spam into charity. Called it: Chile's Los Bronces mine is now world news.",
   "stories": [
     {
       "category": "Science",
@@ -1202,11 +1237,79 @@
       "summary": "A drone documenting a temple dig at Sarmizegetusa on 25 August caught outlines of unknown Roman buildings, because plants above buried walls dry out faster. A magnetic survey two days later confirmed many of them, and an October LiDAR survey found more beyond the eastern walls.",
       "url": "https://arkeonews.net/drought-reveals-hidden-roman-buildings-beyond-the-walls-of-dacias-capital/",
       "why": "Drought is ruinous for crops and superb for archaeology: the fields briefly printed a city plan nobody had seen."
+    },
+    {
+      "category": "History",
+      "country": "Brazil",
+      "date": "2026-12-21",
+      "headline": "Bowls with hollow rims that sound like rain when turned came out of an Amazon cassava field",
+      "id": "amazon-rain-sound-bowls",
+      "lat": -2.01,
+      "lon": -54.07,
+      "missed": "The ancient layers lie only 10 to 20 cm down on shallow shale, local paper O Impacto reports, so different periods are hard to separate and may already be mixed.",
+      "obscurity": 4,
+      "place": "Monte Alegre, Pará",
+      "region": "Americas",
+      "source": "Arkeonews",
+      "summary": "Farmer Jairo Mota da Silva was pulling up cassava in Monte Alegre when he spotted a piece of pottery shaped like a frog. Digs on his land have since produced hundreds of fragments, including modelled human faces and dishes whose hollow rims make a rain-like sound when rotated. Archaeologists provisionally place them between 1000 and 1600 CE, though nothing has been scientifically dated yet.",
+      "url": "https://arkeonews.net/ancient-vessels-with-human-faces-and-the-sound-of-rain-discovered-in-the-brazilian-amazon/",
+      "why": "Nobody yet knows what the sounding dishes were for, and a style once thought confined to the Guianas and Amapá keeps turning up far beyond them, perhaps carried by trade or by women potters who moved."
+    },
+    {
+      "category": "Culture",
+      "country": "South Africa",
+      "date": "2026-12-21",
+      "headline": "After a local grandmother of 80 led an Oscar contender, her Namaqualand village got its own arts week",
+      "id": "kharkams-grandmother-oscar-village",
+      "lat": -30.37,
+      "lon": 17.88,
+      "missed": "Behind the Oscar buzz is a village short of water: in October 2022, residents had tap water on only three days, and a municipal truck filled four tanks once a week.",
+      "obscurity": 4,
+      "place": "Kharkams, Northern Cape",
+      "region": "Africa",
+      "source": "IOL",
+      "summary": "Kharkams, a mountain village of 1,439 people at the 2011 census, has hosted its first Kraal Curation, a week of film, dance and a pop-up museum made from family shoeboxes in two classrooms. Its founder, Jason Jacobs, co-directed South Africa's Oscar entry here with non-professional actors, casting his grandmother Hettie Farmer as a goat herder caught in a reparations scam.",
+      "url": "https://iol.co.za/news/2026-12-21-art-proves-a-drawcard-for-the-namaqualand-village-of-kharkams/",
+      "why": "Jacobs wants to build a mountain festival modelled on the Venice Biennale, and the film, shot in five days, has already won Rotterdam's top prize, the Tiger Award."
+    },
+    {
+      "category": "Animals",
+      "country": "Australia",
+      "date": "2026-12-18",
+      "headline": "Vets thought a car had hit the python. The X-ray showed a whole 3 kg wallaby joey inside her",
+      "id": "straddie-python-wallaby-joey",
+      "lat": -27.5,
+      "lon": 153.43,
+      "missed": "Cars and dogs are the bigger danger on the island: the clinic says they cause most wildlife injuries, and a chased wallaby can die of stress without ever being caught.",
+      "obscurity": 3,
+      "place": "North Stradbroke Island, Queensland",
+      "region": "Oceania",
+      "source": "ABC News (Embedded Stories)",
+      "summary": "A 10 kg carpet python arrived at North Stradbroke Island's only vet clinic with serious mouth injuries, and staff first suspected a road accident. An X-ray found no obvious fractures but did reveal a 3 kg wallaby joey, swallowed whole. The vets think the meal itself did the damage, and she is recovering from mouth surgery at a vet's home.",
+      "url": "https://www.abc.net.au/news/2026-12-18/straddie-vet-clinic-treats-pets-pythons-and-wildlife/107446404",
+      "why": "The meal weighed nearly a third as much as the snake, a rare look at what happens when a predator's famously stretchy jaws meet their limit."
+    },
+    {
+      "category": "People",
+      "country": "United Kingdom",
+      "date": "2026-12-18",
+      "headline": "A Shetland party built entirely around tinned Spam has raised £8,445 for Women's Aid",
+      "id": "shetland-spam-party",
+      "lat": 60.15,
+      "lon": -1.14,
+      "missed": "Only Shetland News appears to have reported this. It says the late keeper of the Vidlin Shop used to put tins of Spam aside for her.",
+      "obscurity": 5,
+      "place": "Shetland",
+      "region": "Europe",
+      "source": "Shetland News",
+      "summary": "Jenny Peterson's annual Spam party serves Spam soup, kebabs, quiche and cheese twirls, with a raffle of local gifts as the main draw. It began in 2019 after a friend sent her a link about Spam appreciation week, and the first one made £400. This year's, on 5 December, brought in £2,400.",
+      "url": "https://www.shetnews.co.uk/2026/12/18/spam-serves-unlikely-fundraising-hero/",
+      "why": "The joke has a serious purpose: Peterson is repaying the charity that helped her rebuild her life after a difficult marriage, and the takings are now six times what they were at the start."
     }
   ],
   "track": {
     "avgLeadDays": 3,
-    "flagged": 12,
+    "flagged": 13,
     "mainstream": 1,
     "promoted": [
       {
