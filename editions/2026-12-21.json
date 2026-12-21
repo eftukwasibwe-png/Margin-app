@@ -861,7 +861,7 @@
       }
     ]
   },
-  "generatedAt": "2026-12-21T06:17:00Z",
+  "generatedAt": "2026-12-21T12:22:00Z",
   "headlines": [
     {
       "category": "Conflict",
@@ -872,56 +872,59 @@
         "Al Jazeera"
       ],
       "date": "2026-12-21",
-      "headline": "Two more ships set ablaze in Hormuz as weekend tanker attacks push Brent crude above $90",
+      "headline": "Two more ships set ablaze in Hormuz, sending Brent crude briefly above $90 a barrel",
       "id": "rubio-iran-hormuz-80",
       "lat": 26.57,
       "lon": 56.25,
-      "missed": "Iran, itself a major oil producer, has ordered government offices to close on Tuesday to save fuel while US forces keep up their blockade of its ports.",
+      "missed": "Iran will shut government offices nationwide on Tuesday, its third such closure this month, because daily gas supply is running 130 million cubic metres short and 11 provinces are at risk.",
       "place": "Strait of Hormuz",
       "region": "Middle East",
       "source": "AFP (via Prothom Alo)",
-      "summary": "The UK's maritime agency UKMTO says unknown projectiles hit a bulk carrier and a tanker late on Sunday, starting fires on both but causing no reported casualties. Brent traded near $90.50 a barrel on Monday after rising about 6% last week, while talks to end the nine-month war between the US and Iran remain stalled.",
+      "summary": "The UK's maritime agency UKMTO says projectiles hit a bulk carrier and a tanker late on Sunday, starting fires but causing no reported casualties, while the Saudi-led coalition accused the Houthis of striking a pier at Jazan's port. Brent touched $90.84 a barrel on Monday before slipping back to about $89.76, after gaining roughly 6% last week.",
       "url": "https://en.prothomalo.com/international/middle-east/bfz509ryqo"
     },
     {
       "category": "Conflict",
       "country": "Ukraine",
       "coveredBy": [
-        "Reuters",
-        "Al Jazeera",
-        "AFP"
-      ],
-      "date": "2026-12-20",
-      "headline": "Kyiv says more than 20 strikes on the Crimean Bridge's railway have halted all transport across it",
-      "id": "crimean-bridge-rail-halted",
-      "lat": 45.31,
-      "lon": 36.51,
-      "missed": "Local monitoring channels also reported a possible hit on Kerch's TES-Terminal-1 oil terminal, already struck twice in June, while the Kremlin insists alternative fuel and goods routes to Crimea still work.",
-      "place": "Kerch Bridge, Crimea",
-      "region": "Europe",
-      "source": "Reuters (via GMA News)",
-      "summary": "Ukraine's General Staff said on 20 December that a multi-stage operation had damaged an arch, a support pillar, a structural joint and tracks on the rail section, weeks after strikes destroyed the road section. Russian authorities suspended trains for inspections, and occupation officials claimed more than 200 drones and missiles were aimed at the bridge.",
-      "url": "https://www.gmanetwork.com/news/topstories/world/1013235/new-ukrainian-strikes-fully-halt-transport-across-crimean-bridge-kyiv-says/story/"
-    },
-    {
-      "category": "Conflict",
-      "country": "Saudi Arabia",
-      "coveredBy": [
-        "Reuters",
         "AP",
+        "Reuters",
+        "AFP",
+        "Bloomberg",
         "Al Jazeera"
       ],
       "date": "2026-12-21",
-      "headline": "Houthis hit a pier at Saudi Arabia's Jazan industrial port after threatening its Red Sea harbours",
-      "id": "houthi-saudi-exchange-strikes",
-      "lat": 17.27,
-      "lon": 42.35,
-      "missed": "Jazan's power supply is being hit too: a Houthi attack on Friday set a transformer alight at an electricity station, briefly cutting supply, days after a projectile struck a generating plant in the province.",
-      "place": "Jazan",
-      "region": "Middle East",
-      "source": "Reuters (via Business Recorder)",
-      "summary": "The Saudi-led coalition reported the attack early on Monday, without giving details of damage or casualties, and said strikes on civilian sites would be answered. The port serves an industrial city with a 400,000-barrel-a-day refinery, and the attack follows air strikes on Sanaa on Saturday that the Houthis blamed on Saudi Arabia and said killed at least seven.",
-      "url": "https://brecorder.com/news/40454584/saudi-led-coalition-says-houthis-attack-pier-at-jazan-city-industrial-port"
+      "headline": "Some trains cross the Crimean Bridge again a day after Ukraine's mass drone and rocket strike",
+      "id": "crimean-bridge-rail-halted",
+      "lat": 45.31,
+      "lon": 36.51,
+      "missed": "Long-distance rail passengers are still being moved by ferry, and no cars or lorries can cross because strikes in November brought down the main road span.",
+      "place": "Kerch Bridge, Crimea",
+      "region": "Europe",
+      "source": "AP (via Yahoo News Canada)",
+      "summary": "Russian-installed officials say commuter services resumed on Monday after Ukraine fired more than 200 drones and rockets at the bridge on Sunday, its second attack in three days. Kyiv says it hit the structure more than 20 times and damaged the rail section's arch, days before a three-day Christmas ceasefire is due to begin on 24 December.",
+      "url": "https://ca.news.yahoo.com/rail-traffic-resumes-crimeas-kerch-115408632.html"
+    },
+    {
+      "category": "Politics",
+      "country": "Cuba",
+      "coveredBy": [
+        "Guardian",
+        "CNN",
+        "Al Jazeera",
+        "NYT"
+      ],
+      "date": "2026-12-21",
+      "headline": "Fears of a US attack on Cuba grow as troops train at Guantánamo and sanctions widen",
+      "id": "cuba-us-attack-fears",
+      "lat": 23.13,
+      "lon": -82.38,
+      "missed": "Cuba's 2027 plan ranks defence above restoring electricity and producing food, and sets aside about $140m for centrally financed food imports against more than $1.5bn needed.",
+      "place": "Havana",
+      "region": "Americas",
+      "source": "The Guardian (via AOL)",
+      "summary": "Hundreds of US troops, including marines, have been sent to Guantánamo Bay for what the Pentagon calls routine training, and on Friday Washington placed sanctions on five people and 11 entities in Cuba. President Miguel Díaz-Canel told parliament on Saturday that Cuba was ready to resist any attack but open to serious talks.",
+      "url": "https://www.aol.co.uk/articles/escalating-us-threats-against-cuba-100031000.html"
     },
     {
       "calledIt": {
@@ -972,7 +975,8 @@
       "country": "Lebanon",
       "coveredBy": [
         "Reuters",
-        "AP"
+        "AP",
+        "Guardian"
       ],
       "date": "2026-12-20",
       "headline": "Gunfire kills two after Hezbollah's biggest rally yet against Lebanon's government",
