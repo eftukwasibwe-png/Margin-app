@@ -1,11 +1,12 @@
 {
   "editions": [
     {
-      "date": "2026-12-21",
-      "count": 10,
       "bubbling": 7,
-      "lead": "The coconut-shell salt pot vanishing from Sri Lankan kitchens cut microplastics in salt by about 73%",
+      "count": 10,
+      "date": "2026-12-21",
+      "degrees": "2026-12-21T02:33:14Z",
       "headlines": 8,
+      "lead": "The coconut-shell salt pot vanishing from Sri Lankan kitchens cut microplastics in salt by about 73%",
       "updated": "2026-12-21T02:26:00Z"
     },
     {
@@ -158,5 +159,5 @@
       "lead": "An entire island in Kiribati was told to pack up within 24 hours"
     }
   ],
-  "updated": "2026-12-21T02:25:39Z"
+  "updated": "2026-12-21T02:33:33Z"
 }

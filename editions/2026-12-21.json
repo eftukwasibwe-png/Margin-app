@@ -267,6 +267,591 @@
     }
   ],
   "date": "2026-12-21",
+  "degrees": {
+    "anchors": [
+      {
+        "id": "ug-bonds",
+        "kind": "money",
+        "label": "Uganda bonds"
+      },
+      {
+        "id": "commute",
+        "kind": "place",
+        "label": "Commute"
+      },
+      {
+        "id": "work",
+        "kind": "work",
+        "label": "Work"
+      },
+      {
+        "id": "my-weekly-shop",
+        "kind": "money",
+        "label": "My weekly shop"
+      }
+    ],
+    "anchorsAt": "2026-12-08T00:02:41.034Z",
+    "basedOn": {
+      "ug": "2026-12-17T05:41:00Z",
+      "uk": "2026-12-21T02:20:59Z",
+      "world": "2026-12-21T02:26:00Z"
+    },
+    "generatedAt": "2026-12-21T02:33:14Z",
+    "quiet": [],
+    "v": 2,
+    "week": {
+      "byAnchor": {
+        "commute": {
+          "cost": 0,
+          "favour": 0,
+          "watch": 1
+        },
+        "my-weekly-shop": {
+          "cost": 9,
+          "favour": 2,
+          "watch": 9
+        },
+        "ug-bonds": {
+          "cost": 0,
+          "favour": 0,
+          "watch": 13
+        },
+        "work": {
+          "cost": 0,
+          "favour": 0,
+          "watch": 19
+        }
+      },
+      "days": 6,
+      "line": "Over 6 days the weekly shop drew the most routes, with 9 likely costs and 2 in shoppers' favour; work and Uganda bonds had only routes to watch."
+    },
+    "you": [
+      {
+        "anchor": "my-weekly-shop",
+        "category": "Society",
+        "ed": "uk",
+        "headline": "Private parking firms must now give drivers grace periods and cap charges at £100 across Britain",
+        "id": "private-parking-code-in-force",
+        "impact": {
+          "dir": "favour",
+          "horizon": "now",
+          "size": "small",
+          "sure": 3,
+          "tag": "Parking",
+          "text": "Shoppers who drive are less likely to be charged for a short overstay",
+          "when": "from 21 December"
+        },
+        "place": "Great Britain",
+        "route": [
+          {
+            "node": "The story: new private parking code",
+            "source": "PA Media (via The Irish News)",
+            "str": "s",
+            "type": "LAW",
+            "url": "https://www.irishnews.com/news/uk/landmark-day-as-drivers-given-more-protection-from-parking-firms-O2YACY7LXRIYBCMPMDWSUWZTI4/",
+            "verb": "sets fairer rules for",
+            "why": "From 21 December drivers get at least 10 minutes to leave, and charges for slips like a mistyped plate are cut to £20 on appeal."
+          },
+          {
+            "node": "Private supermarket car parks",
+            "source": "Yahoo News UK",
+            "str": "s",
+            "type": "MONEY",
+            "url": "https://uk.news.yahoo.com/asda-morrisons-tesco-sainsburys-parking-131118918.html",
+            "verb": "makes fines less likely on",
+            "weak": true,
+            "why": "The code covers firms that run supermarket car parks, where most stores set a maximum stay and can charge for overstaying."
+          }
+        ],
+        "sec": "head",
+        "short": "Parking code",
+        "source": "PA Media (via The Irish News)",
+        "url": "https://www.irishnews.com/news/uk/landmark-day-as-drivers-given-more-protection-from-parking-firms-O2YACY7LXRIYBCMPMDWSUWZTI4/"
+      },
+      {
+        "anchor": "my-weekly-shop",
+        "category": "Conflict",
+        "ed": "world",
+        "headline": "More ships burn in Hormuz as Rubio says the US is no closer to ending the Iran war",
+        "id": "rubio-iran-hormuz-80",
+        "impact": {
+          "dir": "watch",
+          "horizon": "weeks",
+          "size": "small",
+          "sure": 2,
+          "tag": "Fuel",
+          "text": "Hoped-for fuel price falls that help food costs may stall",
+          "when": "next few weeks"
+        },
+        "place": "Strait of Hormuz and Tehran",
+        "route": [
+          {
+            "node": "The story: tankers attacked near Hormuz",
+            "source": "The Nation Thailand",
+            "str": "s",
+            "type": "SUPPLY",
+            "url": "https://www.nationthailand.com/news/world/40074861",
+            "verb": "pushes up",
+            "why": "Iran widened tanker attacks at the weekend; Brent opened Monday near $90.60, after a 6.2% gain last week."
+          },
+          {
+            "node": "Brent crude price",
+            "source": "Nation.Cymru",
+            "str": "s",
+            "type": "MONEY",
+            "url": "https://nation.cymru/news/festive-getaway-boost-as-petrol-prices-sink-to-nine-month-low",
+            "verb": "sets the price of",
+            "why": "UK diesel averaged 183p a litre on 14 December; the RAC expected it to drop towards 175p, before the latest oil rise."
+          },
+          {
+            "node": "UK diesel prices",
+            "str": "l",
+            "type": "SUPPLY",
+            "verb": "adds to the cost of",
+            "weak": true,
+            "why": "Diesel moves food from farms to shops, so fuel that stops getting cheaper can slow any easing in grocery prices."
+          }
+        ],
+        "sec": "head",
+        "short": "Hormuz attacks",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes"
+      },
+      {
+        "anchor": "ug-bonds",
+        "category": "Conflict",
+        "ed": "world",
+        "headline": "More ships burn in Hormuz as Rubio says the US is no closer to ending the Iran war",
+        "id": "rubio-iran-hormuz-80",
+        "impact": {
+          "dir": "watch",
+          "horizon": "months",
+          "size": "small",
+          "sure": 2,
+          "tag": "Real yield",
+          "text": "Real returns on Uganda bonds may stay squeezed if oil keeps rising",
+          "when": "coming months"
+        },
+        "place": "Strait of Hormuz and Tehran",
+        "route": [
+          {
+            "node": "The story: tankers attacked near Hormuz",
+            "source": "The Nation Thailand",
+            "str": "s",
+            "type": "SUPPLY",
+            "url": "https://www.nationthailand.com/news/world/40074861",
+            "verb": "pushes up",
+            "why": "Iran widened tanker attacks at the weekend; Brent opened Monday near $90.60, after a 6.2% gain last week."
+          },
+          {
+            "node": "Brent crude price",
+            "str": "l",
+            "type": "MONEY",
+            "verb": "feeds into",
+            "weak": true,
+            "why": "Uganda relies on imported fuel, so dearer crude can reach its pump prices and fares within weeks."
+          },
+          {
+            "node": "Uganda's 7.2% inflation",
+            "source": "The Observer (Uganda)",
+            "str": "s",
+            "type": "MONEY",
+            "url": "https://observer.ug/news/ugandans-should-brace-for-tough-festive-season/",
+            "verb": "cuts the real return on",
+            "why": "Annual inflation hit 7.2% in November, up from 5.8% in October, with petrol up from UGX 5,000 in February to 7,000."
+          }
+        ],
+        "sec": "head",
+        "short": "Hormuz attacks",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes"
+      },
+      {
+        "anchor": "ug-bonds",
+        "category": "Economy",
+        "ed": "world",
+        "headline": "Nine days before EU deforestation rules bite, only about 40% of Uganda's coffee farms are mapped",
+        "id": "uganda-coffee-eudr",
+        "impact": {
+          "dir": "watch",
+          "horizon": "months",
+          "size": "small",
+          "sure": 1,
+          "tag": "Shilling",
+          "text": "Coffee hold-ups could move the shilling, and with it the value of Uganda bonds abroad",
+          "when": "1-3 months"
+        },
+        "place": "Kampala",
+        "route": [
+          {
+            "node": "The story: EU coffee rules from 30 Dec",
+            "source": "Nile Post",
+            "str": "s",
+            "type": "LAW",
+            "url": "https://nilepost.co.ug/news/395412/tayebwa-urges-mps-to-prepare-farmers-for-eu-anti-deforestation-rules",
+            "verb": "could hold up",
+            "why": "From 30 December coffee sold into the EU must be traceable, but only about 1.65m of some 4m Ugandan farms are mapped."
+          },
+          {
+            "node": "Uganda's coffee sales to Europe",
+            "source": "Uganda coffee export report, Feb 2026",
+            "str": "s",
+            "type": "MONEY",
+            "url": "https://ugandacoffee.go.ug/sites/default/files/2026-03/05-February%202026%20Report%20pptx.pdf",
+            "verb": "bring dollars that support",
+            "why": "Europe took 58% of Uganda's coffee exports in February 2026, with Italy the largest buyer at about 29%."
+          },
+          {
+            "node": "The Uganda shilling",
+            "str": "l",
+            "type": "MONEY",
+            "verb": "sets the overseas value of",
+            "weak": true,
+            "why": "If coffee dollars slow, the shilling could weaken, which changes what shilling bonds are worth in other currencies."
+          }
+        ],
+        "sec": "bub",
+        "short": "EU coffee rules",
+        "source": "Nile Post",
+        "url": "https://nilepost.co.ug/news/395412/tayebwa-urges-mps-to-prepare-farmers-for-eu-anti-deforestation-rules"
+      },
+      {
+        "anchor": "commute",
+        "category": "Politics",
+        "ed": "uk",
+        "headline": "Burnham promises police surges and graffiti-scrubbing offenders in an anti-social behaviour crackdown",
+        "id": "burnham-asb-surge-policing",
+        "impact": {
+          "dir": "watch",
+          "horizon": "years",
+          "size": "small",
+          "sure": 2,
+          "tag": "Face scans",
+          "text": "Commuters could pass more face-scanning cameras at stations",
+          "when": "1-2 years"
+        },
+        "place": "England and Wales",
+        "route": [
+          {
+            "node": "The story: police surge and transport plan",
+            "source": "Sky News (via Yahoo News UK)",
+            "str": "s",
+            "type": "LAW",
+            "url": "https://uk.news.yahoo.com/andy-burnham-announces-extra-police-023000357.html",
+            "verb": "could widen the use of",
+            "why": "The plan includes facial recognition on some public transport and travel bans for passengers who threaten others."
+          },
+          {
+            "node": "Live face scans at stations",
+            "source": "British Transport Police",
+            "str": "s",
+            "type": "TECH",
+            "url": "https://www.btp.police.uk/news/btp/news/england/btp-expands-live-facial-recognition-lfr-trial-into-london-underground-stations/",
+            "verb": "can add police checks to",
+            "weak": true,
+            "why": "British Transport Police took its trial into Underground stations in August; people can use other routes to avoid the scans."
+          }
+        ],
+        "sec": "head",
+        "short": "Transport policing",
+        "source": "Sky News (via Yahoo News UK)",
+        "url": "https://uk.news.yahoo.com/andy-burnham-announces-extra-police-023000357.html"
+      },
+      {
+        "anchor": "work",
+        "category": "Politics",
+        "ed": "uk",
+        "headline": "Burnham promises police surges and graffiti-scrubbing offenders in an anti-social behaviour crackdown",
+        "id": "burnham-asb-surge-policing",
+        "impact": {
+          "dir": "watch",
+          "horizon": "year",
+          "size": "noticeable",
+          "sure": 3,
+          "tag": "New law",
+          "text": "Police face scans could get their own statute and regulator",
+          "when": "2027"
+        },
+        "place": "England and Wales",
+        "route": [
+          {
+            "node": "The story: police surge and transport plan",
+            "source": "Sky News (via Yahoo News UK)",
+            "str": "s",
+            "type": "LAW",
+            "url": "https://uk.news.yahoo.com/andy-burnham-announces-extra-police-023000357.html",
+            "verb": "could widen the use of",
+            "why": "The plan includes facial recognition on some public transport and travel bans for passengers who threaten others."
+          },
+          {
+            "node": "Police live facial recognition",
+            "source": "Computer Weekly",
+            "str": "s",
+            "type": "LAW",
+            "url": "https://www.computerweekly.com/news/366645018/Met-pushes-ahead-with-major-facial-recognition-expansion",
+            "verb": "is due new law that shapes",
+            "weak": true,
+            "why": "No specific law governs it now; ministers have promised a framework and regulator in the Police Reform Bill."
+          }
+        ],
+        "sec": "head",
+        "short": "Face-scan law",
+        "source": "Sky News (via Yahoo News UK)",
+        "url": "https://uk.news.yahoo.com/andy-burnham-announces-extra-police-023000357.html"
+      },
+      {
+        "anchor": "work",
+        "category": "Politics",
+        "ed": "uk",
+        "headline": "Burnham plays down his Palace row over the Lords as Labour and Tory peers line up against abolition",
+        "id": "burnham-king-lords-briefings",
+        "impact": {
+          "dir": "watch",
+          "horizon": "years",
+          "size": "noticeable",
+          "sure": 3,
+          "tag": "Lords bill",
+          "text": "A bill to replace the Lords could come this Parliament",
+          "when": "before 2029"
+        },
+        "place": "Westminster, London",
+        "route": [
+          {
+            "node": "The story: Burnham presses on over the Lords",
+            "source": "Al Jazeera",
+            "str": "s",
+            "type": "LAW",
+            "url": "https://www.aljazeera.com/news/2026/12/17/uks-burnham-announces-plan-to-replace-house-of-lords-with-elected-senate",
+            "verb": "sets up a fight over",
+            "why": "The government says it will legislate this Parliament to replace the Lords with a smaller Senate; the palace has raised practicalities."
+          },
+          {
+            "node": "A bill to replace the Lords with a Senate",
+            "str": "l",
+            "type": "LAW",
+            "verb": "brings new work to",
+            "weak": true,
+            "why": "Abolishing a chamber of Parliament would need a major constitutional bill, which can bring drafting, advice and challenge."
+          }
+        ],
+        "sec": "head",
+        "short": "Lords reform",
+        "source": "ITV News",
+        "url": "https://www.itv.com/news/2026-12-20/tories-and-reform-pressure-government-over-unauthorised-briefings-against-king"
+      },
+      {
+        "anchor": "work",
+        "category": "Economy",
+        "ed": "uk",
+        "headline": "Burnham says Britain may need millions more council homes as his £60bn fund borrows from carbon capture",
+        "id": "burnham-council-houses-60bn",
+        "impact": {
+          "dir": "watch",
+          "horizon": "year",
+          "size": "noticeable",
+          "sure": 3,
+          "tag": "New law",
+          "text": "Fast-track compulsory purchase law could arrive next year",
+          "when": "2027"
+        },
+        "place": "Southall, west London",
+        "route": [
+          {
+            "node": "The story: £60bn council homes push",
+            "source": "GOV.UK",
+            "str": "s",
+            "type": "LAW",
+            "url": "https://www.gov.uk/government/news/pms-10-year-plan-for-britain-to-set-out-major-change-in-housing-policy-starting-with-neglected-homes-to-be-handed-back-to-communities",
+            "verb": "comes with a bill to",
+            "why": "Legislation next year would fast-track compulsory purchase of poor private rentals and cut landlords' compensation."
+          },
+          {
+            "node": "Fast-track compulsory purchase law",
+            "str": "l",
+            "type": "LAW",
+            "verb": "can bring challenges to",
+            "weak": true,
+            "why": "Taking homes faster and paying less compensation touches property rights, which often draws judicial review."
+          }
+        ],
+        "sec": "head",
+        "short": "Council homes",
+        "source": "PA Media (via The Irish News)",
+        "url": "https://www.irishnews.com/news/uk/burnham-says-country-may-need-millions-more-council-houses-NZ7XD4WAH5MFBJ5KWOI3DCA764/"
+      },
+      {
+        "anchor": "work",
+        "category": "Politics",
+        "ed": "uk",
+        "headline": "Stormont ministers refuse London's demand to raise £600m, as the NIO threatens to take revenue powers itself",
+        "id": "stormont-budget-stalemate",
+        "impact": {
+          "dir": "watch",
+          "horizon": "months",
+          "size": "small",
+          "sure": 2,
+          "tag": "Devolution",
+          "text": "Devolution questions may follow if London takes NI revenue powers",
+          "when": "early 2027"
+        },
+        "place": "Stormont, Belfast",
+        "route": [
+          {
+            "node": "The story: Stormont's £600m budget standoff",
+            "source": "The Irish Times",
+            "str": "s",
+            "type": "LAW",
+            "url": "https://irishtimes.com/ireland/2026/12/09/stalemate-over-stormonts-budget-continues-despite-updated-uk-government-offer",
+            "verb": "could bring new law on",
+            "why": "Ministers rejected London's terms, and an NIO paper said the government may take powers to raise the money itself."
+          },
+          {
+            "node": "Westminster powers over NI revenue",
+            "str": "l",
+            "type": "LAW",
+            "verb": "raises questions for",
+            "weak": true,
+            "why": "Taking revenue powers from a devolved government would likely need legislation and could invite legal challenge."
+          }
+        ],
+        "sec": "bub",
+        "short": "Stormont budget",
+        "source": "PA Media (via KentOnline)",
+        "url": "https://www.kentonline.co.uk/news/national/no-let-up-in-budget-impasse-following-stormont-executive-meeting-175709/"
+      },
+      {
+        "anchor": "my-weekly-shop",
+        "category": "Economy",
+        "ed": "uk",
+        "headline": "Shetland fishermen press the fisheries minister for fuel aid as subsidised EU boats fish the same waters",
+        "id": "fishing-fleet-fuel-aid",
+        "impact": {
+          "dir": "cost",
+          "horizon": "months",
+          "size": "small",
+          "sure": 2,
+          "tag": "Fish",
+          "text": "Fish such as cod and haddock may stay pricier in shops",
+          "when": "next few months"
+        },
+        "place": "Lerwick, Shetland",
+        "route": [
+          {
+            "node": "The story: Shetland boats seek fuel aid",
+            "source": "The Shetland Times",
+            "str": "s",
+            "type": "SUPPLY",
+            "url": "https://www.shetlandtimes.co.uk/news/foreign-rivals-gain-upper-hand-on-fuel-aid-as-shetland-fishe-452303/",
+            "verb": "shows soaring costs for",
+            "why": "Shetland fishermen say fuel prices have more than doubled since January, up to 40% of a trip's cost for some boats."
+          },
+          {
+            "node": "UK fishing boats' fuel bills",
+            "source": "Caithness Business",
+            "str": "s",
+            "type": "MONEY",
+            "url": "https://caithness-business.co.uk/article/31244",
+            "verb": "can raise fish prices in",
+            "weak": true,
+            "why": "Dearer fuel means fewer trips and smaller landings, and shops often pass the cost on; cod and haddock have got dearer."
+          }
+        ],
+        "sec": "bub",
+        "short": "Fishing fuel",
+        "source": "The Shetland Times",
+        "url": "https://www.shetlandtimes.co.uk/news/foreign-rivals-gain-upper-hand-on-fuel-aid-as-shetland-fishe-452303/"
+      },
+      {
+        "anchor": "ug-bonds",
+        "category": "Economy",
+        "ed": "ug",
+        "headline": "Cane growers in Buganda and Busoga halt deliveries to mills, demanding UGX 170,000 a tonne",
+        "id": "sugarcane-supply-halt",
+        "impact": {
+          "dir": "watch",
+          "horizon": "months",
+          "size": "small",
+          "sure": 1,
+          "tag": "Inflation",
+          "text": "Uganda bonds could earn less in real terms if food prices keep rising",
+          "when": "next few months"
+        },
+        "place": "Busoga and Buganda cane belt",
+        "route": [
+          {
+            "node": "The story: cane growers halt deliveries",
+            "source": "Uganda Broadcasting Corporation",
+            "str": "s",
+            "type": "SUPPLY",
+            "url": "https://ubc.go.ug/2026/12/05/sugarcane-growers-vow-to-continue-protest-over-low-prices",
+            "verb": "could raise the price of",
+            "why": "Growers halted cane deliveries, demanding at least UGX 170,000 a tonne, and in early December vowed to carry on."
+          },
+          {
+            "node": "Sugar in Ugandan shops",
+            "str": "l",
+            "type": "MONEY",
+            "verb": "adds to",
+            "weak": true,
+            "why": "Food is a big part of what Ugandans buy, so a sugar price rise could add a little to inflation."
+          },
+          {
+            "node": "Uganda's 7.2% inflation",
+            "source": "Daily Monitor",
+            "str": "s",
+            "type": "MONEY",
+            "url": "https://www.monitor.co.ug/uganda/news/national/high-food-prices-and-transport-charges-push-up-uganda-s-inflation-to-7-2-per-cent-5690896",
+            "verb": "cuts the real return on",
+            "why": "High food prices and transport costs pushed Uganda's annual inflation to 7.2% in the year to November, up from 5.8%."
+          }
+        ],
+        "sec": "bub",
+        "short": "Cane halt",
+        "source": "Uganda Broadcasting Corporation",
+        "url": "https://ubc.go.ug/2026/12/05/sugarcane-growers-vow-to-continue-protest-over-low-prices"
+      },
+      {
+        "anchor": "ug-bonds",
+        "category": "Economy",
+        "ed": "ug",
+        "headline": "Cabinet proposes a smaller UGX 79.22 trillion budget for 2027/28 as the framework paper goes to Parliament",
+        "id": "budget-2027-28-framework",
+        "impact": {
+          "dir": "watch",
+          "horizon": "year",
+          "size": "small",
+          "sure": 1,
+          "tag": "Yields",
+          "text": "Less government borrowing from July 2027 could soften Uganda bond yields",
+          "when": "from July 2027"
+        },
+        "place": "Uganda-wide",
+        "route": [
+          {
+            "node": "The story: smaller 2027/28 budget",
+            "source": "The Rio Times",
+            "str": "s",
+            "type": "MONEY",
+            "url": "https://www.riotimesonline.com/uganda-proposes-us-18-9-billion-budget-for-2027-28/",
+            "verb": "plans less borrowing for",
+            "why": "Cabinet cut the budget 6.1% to UGX 79.22tn, citing lower borrowing needs and a plan to fund more from tax revenue."
+          },
+          {
+            "node": "Uganda's Treasury bond auctions",
+            "str": "l",
+            "type": "MONEY",
+            "verb": "can shape yields on",
+            "weak": true,
+            "why": "If government borrows less at home, bond auctions can shrink, which often eases the yields on offer."
+          }
+        ],
+        "sec": "head",
+        "short": "Smaller budget",
+        "source": "Nile Post",
+        "url": "https://nilepost.co.ug/news/394952/government-proposes-shs79-trillion-budget-for-2027-28"
+      }
+    ]
+  },
   "generatedAt": "2026-12-21T02:26:00Z",
   "headlines": [
     {
