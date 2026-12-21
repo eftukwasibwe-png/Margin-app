@@ -292,11 +292,11 @@
     ],
     "anchorsAt": "2026-12-08T00:02:41.034Z",
     "basedOn": {
-      "ug": "2026-12-17T05:41:00Z",
+      "ug": "2026-12-21T05:37:00Z",
       "uk": "2026-12-21T02:20:59Z",
-      "world": "2026-12-21T02:26:00Z"
+      "world": "2026-12-21T06:17:00Z"
     },
-    "generatedAt": "2026-12-21T02:33:14Z",
+    "generatedAt": "2026-12-21T06:53:13Z",
     "quiet": [],
     "v": 2,
     "week": {
@@ -372,7 +372,7 @@
         "anchor": "my-weekly-shop",
         "category": "Conflict",
         "ed": "world",
-        "headline": "More ships burn in Hormuz as Rubio says the US is no closer to ending the Iran war",
+        "headline": "Two more ships set ablaze in Hormuz as weekend tanker attacks push Brent crude above $90",
         "id": "rubio-iran-hormuz-80",
         "impact": {
           "dir": "watch",
@@ -383,16 +383,16 @@
           "text": "Hoped-for fuel price falls that help food costs may stall",
           "when": "next few weeks"
         },
-        "place": "Strait of Hormuz and Tehran",
+        "place": "Strait of Hormuz",
         "route": [
           {
-            "node": "The story: tankers attacked near Hormuz",
-            "source": "The Nation Thailand",
+            "node": "The story: two more ships ablaze in Hormuz",
+            "source": "3News",
             "str": "s",
             "type": "SUPPLY",
-            "url": "https://www.nationthailand.com/news/world/40074861",
+            "url": "https://3news.com/news/world/hormuz-ships-hit-oil-prices",
             "verb": "pushes up",
-            "why": "Iran widened tanker attacks at the weekend; Brent opened Monday near $90.60, after a 6.2% gain last week."
+            "why": "Projectiles set two more ships on fire late on Sunday; Brent traded near $90.50 on Monday after rising 6% last week."
           },
           {
             "node": "Brent crude price",
@@ -414,14 +414,14 @@
         ],
         "sec": "head",
         "short": "Hormuz attacks",
-        "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes"
+        "source": "AFP (via Prothom Alo)",
+        "url": "https://en.prothomalo.com/international/middle-east/bfz509ryqo"
       },
       {
         "anchor": "ug-bonds",
         "category": "Conflict",
         "ed": "world",
-        "headline": "More ships burn in Hormuz as Rubio says the US is no closer to ending the Iran war",
+        "headline": "Two more ships set ablaze in Hormuz as weekend tanker attacks push Brent crude above $90",
         "id": "rubio-iran-hormuz-80",
         "impact": {
           "dir": "watch",
@@ -432,16 +432,16 @@
           "text": "Real returns on Uganda bonds may stay squeezed if oil keeps rising",
           "when": "coming months"
         },
-        "place": "Strait of Hormuz and Tehran",
+        "place": "Strait of Hormuz",
         "route": [
           {
-            "node": "The story: tankers attacked near Hormuz",
-            "source": "The Nation Thailand",
+            "node": "The story: two more ships ablaze in Hormuz",
+            "source": "3News",
             "str": "s",
             "type": "SUPPLY",
-            "url": "https://www.nationthailand.com/news/world/40074861",
+            "url": "https://3news.com/news/world/hormuz-ships-hit-oil-prices",
             "verb": "pushes up",
-            "why": "Iran widened tanker attacks at the weekend; Brent opened Monday near $90.60, after a 6.2% gain last week."
+            "why": "Projectiles set two more ships on fire late on Sunday; Brent traded near $90.50 on Monday after rising 6% last week."
           },
           {
             "node": "Brent crude price",
@@ -463,8 +463,8 @@
         ],
         "sec": "head",
         "short": "Hormuz attacks",
-        "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes"
+        "source": "AFP (via Prothom Alo)",
+        "url": "https://en.prothomalo.com/international/middle-east/bfz509ryqo"
       },
       {
         "anchor": "ug-bonds",
@@ -765,90 +765,99 @@
         "anchor": "ug-bonds",
         "category": "Economy",
         "ed": "ug",
-        "headline": "Cane growers in Buganda and Busoga halt deliveries to mills, demanding UGX 170,000 a tonne",
-        "id": "sugarcane-supply-halt",
+        "headline": "Parliament's deputy speaker tells MPs to ready coffee farmers as EU deforestation rules start on 30 December",
+        "id": "eudr-coffee-mps-warned",
         "impact": {
           "dir": "watch",
           "horizon": "months",
           "size": "small",
           "sure": 1,
-          "tag": "Inflation",
-          "text": "Uganda bonds could earn less in real terms if food prices keep rising",
-          "when": "next few months"
-        },
-        "place": "Busoga and Buganda cane belt",
-        "route": [
-          {
-            "node": "The story: cane growers halt deliveries",
-            "source": "Uganda Broadcasting Corporation",
-            "str": "s",
-            "type": "SUPPLY",
-            "url": "https://ubc.go.ug/2026/12/05/sugarcane-growers-vow-to-continue-protest-over-low-prices",
-            "verb": "could raise the price of",
-            "why": "Growers halted cane deliveries, demanding at least UGX 170,000 a tonne, and in early December vowed to carry on."
-          },
-          {
-            "node": "Sugar in Ugandan shops",
-            "str": "l",
-            "type": "MONEY",
-            "verb": "adds to",
-            "weak": true,
-            "why": "Food is a big part of what Ugandans buy, so a sugar price rise could add a little to inflation."
-          },
-          {
-            "node": "Uganda's 7.2% inflation",
-            "source": "Daily Monitor",
-            "str": "s",
-            "type": "MONEY",
-            "url": "https://www.monitor.co.ug/uganda/news/national/high-food-prices-and-transport-charges-push-up-uganda-s-inflation-to-7-2-per-cent-5690896",
-            "verb": "cuts the real return on",
-            "why": "High food prices and transport costs pushed Uganda's annual inflation to 7.2% in the year to November, up from 5.8%."
-          }
-        ],
-        "sec": "bub",
-        "short": "Cane halt",
-        "source": "Uganda Broadcasting Corporation",
-        "url": "https://ubc.go.ug/2026/12/05/sugarcane-growers-vow-to-continue-protest-over-low-prices"
-      },
-      {
-        "anchor": "ug-bonds",
-        "category": "Economy",
-        "ed": "ug",
-        "headline": "Cabinet proposes a smaller UGX 79.22 trillion budget for 2027/28 as the framework paper goes to Parliament",
-        "id": "budget-2027-28-framework",
-        "impact": {
-          "dir": "watch",
-          "horizon": "year",
-          "size": "small",
-          "sure": 1,
-          "tag": "Yields",
-          "text": "Less government borrowing from July 2027 could soften Uganda bond yields",
-          "when": "from July 2027"
+          "tag": "Shilling",
+          "text": "Coffee hold-ups could move the shilling, and with it the value of Uganda bonds abroad",
+          "when": "1-3 months"
         },
         "place": "Uganda-wide",
         "route": [
           {
-            "node": "The story: smaller 2027/28 budget",
-            "source": "The Rio Times",
+            "node": "The story: EU coffee rules from 30 Dec",
+            "source": "New Vision",
             "str": "s",
-            "type": "MONEY",
-            "url": "https://www.riotimesonline.com/uganda-proposes-us-18-9-billion-budget-for-2027-28/",
-            "verb": "plans less borrowing for",
-            "why": "Cabinet cut the budget 6.1% to UGX 79.22tn, citing lower borrowing needs and a plan to fund more from tax revenue."
+            "type": "LAW",
+            "url": "https://www.newvision.co.ug/category/news/tayebwa-rallies-mps-to-sensitise-farmers-on-e-NV_245950_122026",
+            "verb": "could hold up",
+            "why": "Coffee sold to larger EU firms must be traceable to the farm from 30 December; about 1.9m of a planned 4m farmers are registered."
           },
           {
-            "node": "Uganda's Treasury bond auctions",
+            "node": "Uganda's coffee sales to Europe",
+            "source": "Red Pepper",
+            "str": "s",
+            "type": "MONEY",
+            "url": "https://redpepper.co.ug/eu-coffee-exports-tayebwa-rallies-mps-to-save-ugandan-farmers-from-deforestation-rules/153809/",
+            "verb": "bring dollars that support",
+            "why": "More than 60% of Uganda's coffee exports go to Europe, so delays there would reach a major source of export earnings."
+          },
+          {
+            "node": "The Uganda shilling",
             "str": "l",
             "type": "MONEY",
-            "verb": "can shape yields on",
+            "verb": "sets the overseas value of",
             "weak": true,
-            "why": "If government borrows less at home, bond auctions can shrink, which often eases the yields on offer."
+            "why": "If coffee dollars slow, the shilling could weaken, which changes what shilling bonds are worth in other currencies."
           }
         ],
         "sec": "head",
-        "short": "Smaller budget",
-        "source": "Nile Post",
-        "url": "https://nilepost.co.ug/news/394952/government-proposes-shs79-trillion-budget-for-2027-28"
+        "short": "EU coffee rules",
+        "source": "New Vision",
+        "url": "https://www.newvision.co.ug/category/news/tayebwa-rallies-mps-to-sensitise-farmers-on-e-NV_245950_122026"
+      },
+      {
+        "anchor": "ug-bonds",
+        "category": "Science",
+        "ed": "ug",
+        "headline": "Northern farmers considered suing Uganda's weather forecasters over El Niño rains they say never came",
+        "id": "farmers-sue-forecasters",
+        "impact": {
+          "dir": "watch",
+          "horizon": "months",
+          "size": "small",
+          "sure": 1,
+          "tag": "Real yield",
+          "text": "Uganda bonds could earn less in real terms if food prices stay high",
+          "when": "next few months"
+        },
+        "place": "Northern Uganda",
+        "route": [
+          {
+            "node": "The story: northern crops fail in dry spell",
+            "source": "New Vision",
+            "str": "s",
+            "type": "CLIMATE",
+            "url": "https://www.newvision.co.ug/category/news/where-are-el-nino-rains-NV_246077_122026",
+            "verb": "can mean smaller",
+            "why": "A seed association leader says northern farmers planted for rains forecast from September, then watched their crops fail."
+          },
+          {
+            "node": "Food harvests in northern Uganda",
+            "str": "l",
+            "type": "SUPPLY",
+            "verb": "can add to",
+            "weak": true,
+            "why": "Smaller harvests often leave staple foods scarcer and dearer for months."
+          },
+          {
+            "node": "Uganda's 7.2% inflation",
+            "source": "Nile Post",
+            "str": "s",
+            "type": "MONEY",
+            "url": "https://nilepost.co.ug/businesses/391903/ugandas-inflation-hits-7-2-in-november-as-food-and-fuel-prices-surge",
+            "verb": "cuts the real return on",
+            "why": "Food crop prices rose 17.5% in the year to November, helping to lift overall inflation to 7.2% from 5.8% in October."
+          }
+        ],
+        "sec": "margin",
+        "short": "Missing rains",
+        "source": "New Vision",
+        "url": "https://www.newvision.co.ug/category/news/where-are-el-nino-rains-NV_246077_122026"
       }
     ]
   },
