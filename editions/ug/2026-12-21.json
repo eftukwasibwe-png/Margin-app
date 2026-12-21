@@ -1,0 +1,477 @@
+{
+ "bubbling": [
+  {
+   "bigScore": 2,
+   "category": "Economy",
+   "country": "Uganda",
+   "date": "2026-12-18",
+   "firstFlagged": "2026-12-17",
+   "headline": "Egyptian contractor returns to Kigezi's stalled tourism roads just as its UGX 16.8bn advance is recovered",
+   "id": "kabale-bunyonyi-road-refund",
+   "lat": -1.25,
+   "lon": 29.99,
+   "missed": "Nile Post found the Works ministry's own spokesman unaware that the contractor had returned, while Samcrete says it has begun legal proceedings against the government but would prefer to settle.",
+   "momentum": [
+    {
+     "date": "2026-04-30",
+     "text": "Works at 2.13% against a planned 37.15%"
+    },
+    {
+     "date": "2026-07-08",
+     "text": "Works minister tells Parliament that contract termination has begun"
+    },
+    {
+     "date": "2026-12-15",
+     "text": "Samcrete equipment seen back on site near Lake Bunyonyi"
+    },
+    {
+     "date": "2026-12-16",
+     "text": "IG announces full refund of the advance to the Consolidated Fund"
+    },
+    {
+     "date": "2026-12-17",
+     "text": "Government response to Parliament says work has resumed on both roads"
+    }
+   ],
+   "nation": "Western",
+   "obscurity": 4,
+   "place": "Kabale and Kisoro",
+   "region": "Africa",
+   "signal": "medium",
+   "source": "Daily Express",
+   "summary": "The Inspectorate of Government says Samcrete has refunded the full UGX 16.8 billion advance on the UGX 112 billion Kabale-Lake Bunyonyi and Kisoro-Mgahinga roads, which stood at 2.13% complete in April. Yet its machines were back near Lake Bunyonyi on 15 December, and a government response to Parliament on 17 December said work had resumed.",
+   "url": "https://dailyexpress.co.ug/2026/12/18/ig-recovers-shs16-8-billion-samcrete-kigezi-roads/",
+   "watchFor": "The Works ministry cashing the performance security by 22 December, a court case or settlement with Samcrete, or a formal decision to terminate the contract.",
+   "why": "If the performance security is cashed by the 22 December deadline while the contractor is back at work, government must decide whether to keep or replace the firm on two of the south-west's main tourism routes."
+  },
+  {
+   "bigScore": 3,
+   "category": "Technology",
+   "country": "Uganda",
+   "date": "2026-12-11",
+   "firstFlagged": "2026-12-08",
+   "headline": "Wi-Fi hotspot amnesty ends with no extension, and telecoms are told to cut off unregistered sellers",
+   "id": "wifi-hotspot-amnesty",
+   "lat": 0.35,
+   "lon": 32.58,
+   "missed": "Campus Bee reports the switch-off is likely to hit thousands of university students in hostels, who rely on hotspot vouchers selling 24 hours of internet for as little as UGX 1,000.",
+   "momentum": [
+    {
+     "date": "2026-10-01",
+     "text": "Hotspot operators petition the Speaker over arrests and equipment seizures"
+    },
+    {
+     "date": "2026-10-20",
+     "text": "Parliament takes up the operators' petition"
+    },
+    {
+     "date": "2026-12-07",
+     "text": "ICT committee: about 1,500 of ~4,000 operators agree to register; amnesty to 12 Dec"
+    },
+    {
+     "date": "2026-12-09",
+     "text": "Parliament adopts committee report on regularising hotspot operators"
+    },
+    {
+     "date": "2026-12-11",
+     "text": "UCC: no more extensions; telecoms told to cut off unregistered hotspots"
+    }
+   ],
+   "nation": "Uganda-wide",
+   "obscurity": 3,
+   "place": "Uganda-wide",
+   "region": "Africa",
+   "signal": "high",
+   "source": "UG Standard",
+   "summary": "The Uganda Communications Commission says there will be no further extensions after the amnesty ended on Saturday 12 December: telecoms and internet providers must cut off hotspots without signed agency agreements, file agent registers by 14 December and face compliance checks from 16 December. UCC has asked the police and army chiefs to support enforcement; KACITA counts more than 4,000 unlicensed sellers.",
+   "url": "https://www.ugstandard.com/ucc-tells-telecoms-to-cut-off-unregistered-wi-fi-hotspots-after-saturday-deadline/",
+   "watchFor": "Hotspots switched off or equipment seized after the 16 December compliance checks, or MPs or KACITA challenging the enforcement.",
+   "why": "Cheap hotspot Wi-Fi is how many low-income Ugandans get online, so enforcement after the amnesty could cut access in neighbourhoods nationwide and test a disputed UGX 148 billion lost-tax claim."
+  },
+  {
+   "bigScore": 2,
+   "category": "Economy",
+   "country": "Uganda",
+   "date": "2026-12-13",
+   "firstFlagged": "2026-12-09",
+   "headline": "Airtel's Quick Loan outage reaches 12 days, locking out even borrowers who say they have repaid",
+   "id": "airtel-quick-loan-outage",
+   "lat": 0.35,
+   "lon": 32.58,
+   "missed": "Business Times Uganda points out that Finance Minister Henry Musasizi criticised debt-trapping digital credit on 4 December, as government reportedly weighs tighter oversight of digital lenders.",
+   "momentum": [
+    {
+     "date": "2026-12-07",
+     "text": "Airtel acknowledges a Quick Loan 'service disruption' on social media"
+    },
+    {
+     "date": "2026-12-08",
+     "text": "Airtel PR blames a system upgrade and reconciliation; no restoration date"
+    },
+    {
+     "date": "2026-12-13",
+     "text": "Outage put at 12 days; still no firm restoration date"
+    }
+   ],
+   "nation": "Uganda-wide",
+   "obscurity": 3,
+   "place": "Uganda-wide",
+   "region": "Africa",
+   "signal": "medium",
+   "source": "Business Times Uganda",
+   "summary": "Airtel Money's Quick Loan, underwritten by Housing Finance Bank, had been down for 12 days by 13 December, Business Times Uganda reported, with some customers who say they cleared earlier loans still refused credit. Airtel says the service was switched off for a system upgrade and reconciliation that has taken longer than expected, and has given no firm date for its return.",
+   "url": "https://businesstimesug.com/please-bring-it-back-airtel-customers-beg-as-quick-loan-outage-hits-12-days/",
+   "watchFor": "A restoration date or cause from Airtel, new digital-lending rules, or Bank of Uganda, UCC or MPs commenting on the outage.",
+   "why": "Mobile-money credit is now a daily lifeline for millions, and the Prime Minister raised concerns about mobile-money borrowing in Parliament in November, so a lengthy outage could draw in MPs or regulators."
+  },
+  {
+   "bigScore": 2,
+   "category": "Society",
+   "country": "Uganda",
+   "date": "2026-12-19",
+   "firstFlagged": "2026-12-21",
+   "headline": "In Zombo, dead pensioners' grants sit unclaimed in the bank while the living wait for a promised lower age",
+   "id": "sage-unclaimed-zombo",
+   "lat": 2.51,
+   "lon": 30.91,
+   "missed": "Census figures cited by Nile Post show Zombo has 18,563 people aged 60 or over but only 3,288 aged 80 or over; our search found no other outlet reporting the unclaimed money.",
+   "momentum": [
+    {
+     "date": "2026-09-30",
+     "text": "Minister: cut in SAGE age to 65 is stalled by a UGX 252bn funding gap"
+    },
+    {
+     "date": "2026-12-19",
+     "text": "SAGE officer reveals about UGX 375m unclaimed for Zombo's deceased beneficiaries"
+    }
+   ],
+   "nation": "Northern",
+   "obscurity": 4,
+   "place": "Zombo",
+   "region": "Africa",
+   "signal": "medium",
+   "source": "Nile Post",
+   "summary": "An officer for SAGE, the state grant for older people, says about UGX 375 million owed to deceased beneficiaries in Zombo is unclaimed at Centenary Bank, and the total could near UGX 1 billion, because paperwork is delayed, especially by parish chiefs. Older residents there also want the age for the state grant cut from 80 to 60.",
+   "url": "https://nilepost.co.ug/news/395830/zombo-elders-want-sage-eligibility-age-reduced-from-80-to-60",
+   "watchFor": "Figures for unclaimed SAGE money from other districts, action against parish chiefs, or funding for the lower qualifying age in the 2027/28 budget.",
+   "why": "If the same paperwork problem exists in other districts, families nationwide could be owed grant money, adding pressure over a cut in the qualifying age to 65 that Cabinet approved but did not fund."
+  },
+  {
+   "bigScore": 2,
+   "category": "Environment",
+   "country": "Uganda",
+   "date": "2026-12-20",
+   "firstFlagged": "2026-12-21",
+   "headline": "Boundary pillars go up along four rivers in oil-rich Buliisa, and farmers who stay put face eviction",
+   "id": "buliisa-river-boundaries",
+   "lat": 2.2,
+   "lon": 31.5,
+   "missed": "Local station Biiso FM reported the scale beforehand: 1,075 concrete pillars along about 104 km, with the Petroleum Authority among the listed partners.",
+   "momentum": [
+    {
+     "date": "2026-12-09",
+     "text": "Ministry and Nature Uganda begin meetings with Buliisa leaders"
+    },
+    {
+     "date": "2026-12-18",
+     "text": "First boundary pillars installed at River Waiga, Ngwedo"
+    },
+    {
+     "date": "2026-12-20",
+     "text": "District commissioner's warning of evictions reported nationally by New Vision"
+    }
+   ],
+   "nation": "Western",
+   "obscurity": 4,
+   "place": "Ngwedo, Buliisa",
+   "region": "Africa",
+   "signal": "medium",
+   "source": "New Vision",
+   "summary": "The water ministry began marking buffer zones on the Avogera, Waiga, Kibambura and Kasinyi rivers on 18 December, blaming riverside farming, brickmaking and building for silting them up. Buliisa's resident district commissioner says encroachers who do not leave voluntarily will be evicted.",
+   "url": "https://www.newvision.co.ug/category/agriculture/govt-embarks-on-demarcation-of-four-rivers-in-NV_246075_122026",
+   "watchFor": "The first evictions or arrests over uprooted pillars, compensation or alternative-livelihood demands, or the exercise moving to other districts.",
+   "why": "Officials say the exercise is national and follows a presidential directive, so how Buliisa handles farmers who lose riverside land could set the pattern for lakes, rivers and wetlands elsewhere."
+  }
+ ],
+ "date": "2026-12-21",
+ "generatedAt": "2026-12-21T05:37:00Z",
+ "headlines": [
+  {
+   "category": "Politics",
+   "country": "Uganda",
+   "coveredBy": [
+    "New Vision",
+    "Nile Post",
+    "Daily Monitor",
+    "ChimpReports"
+   ],
+   "date": "2026-12-21",
+   "headline": "Muntu's brother sues the government and army chief, asking the High Court to order his release",
+   "id": "muntu-habeas-corpus",
+   "lat": 0.32,
+   "lon": 32.58,
+   "missed": "Human Rights Watch says lawyer Praise Aloikin has also been missing since 25 November, and that another critic, Sam Mugumya, was held for 449 days before being charged at the court martial.",
+   "nation": "Central",
+   "place": "Kampala",
+   "region": "Africa",
+   "source": "New Vision",
+   "summary": "Herbert Nuwagaba has filed for a writ of habeas corpus over opposition leader Mugisha Muntu, naming the government, the police chief, the army chief and the military intelligence director. He says Muntu was taken from a Kampala hotel on 15 December and not brought to court within 48 hours; the defence ministry says he will face the General Court Martial.",
+   "url": "https://www.newvision.co.ug/category/news/govt-igp-sued-over-gen-muntu-arrest-NV_246104_122026"
+  },
+  {
+   "category": "Politics",
+   "country": "Uganda",
+   "coveredBy": [
+    "Nile Post",
+    "ChimpReports",
+    "New Vision"
+   ],
+   "date": "2026-12-21",
+   "headline": "At least 51 Kitgum district officials are suspended as a minister's anti-corruption tour moves through Acholi",
+   "id": "kitgum-51-interdicted",
+   "lat": 3.28,
+   "lon": 32.89,
+   "missed": "A health worker allegedly signed out medicines for an 'Orom Commando Tactical Health Centre II'; asked to lead the minister there, he said he did not know the way, New Vision reports.",
+   "nation": "Northern",
+   "place": "Kitgum",
+   "region": "Africa",
+   "source": "Nile Post",
+   "summary": "Local Government Minister Balaam Barugahara's visit on 19 December ended with at least 51 Kitgum officials interdicted while the State House Anti-Corruption Unit investigates. The complaints include short-paid Parish Development Model grants, diverted goats and a district gate said to have cost more than UGX 44 million; the allegations have not been tested in court.",
+   "url": "https://nilepost.co.ug/news/396071/minister-balaam-orders-interdiction-of-51-kitgum-district-over-corruption"
+  },
+  {
+   "calledIt": {
+    "flagged": "2026-12-10",
+    "headline": "With three weeks to EU deforestation rules, only about 40% of Uganda's coffee farms have been mapped",
+    "id": "eudr-coffee-countdown"
+   },
+   "category": "Economy",
+   "country": "Uganda",
+   "coveredBy": [
+    "New Vision",
+    "Nile Post"
+   ],
+   "date": "2026-12-17",
+   "headline": "Parliament's deputy speaker tells MPs to ready coffee farmers as EU deforestation rules start on 30 December",
+   "id": "eudr-coffee-mps-warned",
+   "lat": 0.35,
+   "lon": 32.58,
+   "missed": "The ministry does not expect to reach its target of 4 million registered farmers until June 2027, so on its own figures fewer than half will be registered when the first deadline arrives.",
+   "nation": "Uganda-wide",
+   "place": "Uganda-wide",
+   "region": "Africa",
+   "source": "New Vision",
+   "summary": "Thomas Tayebwa told MPs that coffee and cocoa must be deforestation-free and traceable to the farm once the EU rules begin on 30 December for large and medium-sized operators, with most smaller ones following on 30 June 2027. More than 60% of Uganda's coffee exports go to Europe, and the agriculture ministry has registered over 1.9 million farmers.",
+   "url": "https://www.newvision.co.ug/category/news/tayebwa-rallies-mps-to-sensitise-farmers-on-e-NV_245950_122026"
+  },
+  {
+   "category": "Politics",
+   "country": "Uganda",
+   "coveredBy": [
+    "Nile Post",
+    "NTV Uganda",
+    "ChimpReports"
+   ],
+   "date": "2026-12-18",
+   "headline": "Linda Alinda Ikanza wins the Uganda Law Society presidency with about 58% of the vote",
+   "id": "uls-ikanza-elected",
+   "lat": 0.06,
+   "lon": 32.46,
+   "missed": "Nile Post says the 30 spoilt ballots apparently had Ssemakadde's name written on them; Daily Express notes the Northern and Western council seats are vacant because no candidate survived the court ruling.",
+   "nation": "Central",
+   "place": "Entebbe",
+   "region": "Africa",
+   "source": "Nile Post",
+   "summary": "Ikanza took 1,276 votes in tentative results from the 18 December poll in Entebbe, well ahead of Ahmed Kalule Mukasa on 367. She succeeds Isaac Ssemakadde, whose nomination the High Court nullified, and has said helping him return from exile is among her first priorities.",
+   "url": "https://nilepost.co.ug/news/395768/breaking-linda-alinda-ikanza-elected-law-society-president"
+  },
+  {
+   "category": "Society",
+   "country": "Uganda",
+   "coveredBy": [
+    "The Observer",
+    "Uganda Radio Network"
+   ],
+   "date": "2026-12-19",
+   "headline": "Army commander in Gulu says soldiers will kill, not arrest, suspected street gang members",
+   "id": "gulu-gangs-army-warning",
+   "lat": 2.78,
+   "lon": 32.3,
+   "missed": "A deputy city commissioner blamed gaps in youth justice, saying some young suspects come straight back from remand homes and that almost 90% of gang members have been arrested more than once.",
+   "nation": "Northern",
+   "place": "Gulu City",
+   "region": "Africa",
+   "source": "The Observer",
+   "summary": "Maj Gen Wilberforce Sserunkuma Karate, who commands the UPDF's 4th Infantry Division, told an end-of-year event that repeated arrests had failed to stop the gangs known as Aguu. The Observer notes that the constitution protects the right to life and the presumption of innocence; at least 27 suspects were arrested in the city last week.",
+   "url": "https://observer.ug/news/army-commander-karate-vows-to-kill-gulu-street-gang-suspects/"
+  },
+  {
+   "category": "Economy",
+   "country": "Uganda",
+   "coveredBy": [
+    "Nile Post",
+    "New Vision",
+    "Daily Monitor",
+    "ChimpReports"
+   ],
+   "date": "2026-12-20",
+   "headline": "Museveni promises free coffee and fruit seedlings from new centres on government land",
+   "id": "museveni-free-seedlings",
+   "lat": 2.25,
+   "lon": 33.25,
+   "missed": "At the host minister's family home, her father named poor access to water as the main farming problem; the four-acre model itself dates back to the ruling party's 1996 manifesto.",
+   "nation": "Northern",
+   "place": "Alebtong",
+   "region": "Africa",
+   "source": "Nile Post",
+   "summary": "Speaking in Alebtong on 19 December, the president said state seedling centres would start with coffee and fruit and add other crops later. He urged Lango households to adopt the four-acre farming model and said people who repay government loans well could eventually borrow UGX 4 million instead of UGX 1 million.",
+   "url": "https://nilepost.co.ug/news/395957/museveni-announces-free-coffee-fruit-seedlings-for-farmers"
+  },
+  {
+   "category": "Health",
+   "country": "Uganda",
+   "coveredBy": [
+    "The Observer",
+    "New Vision",
+    "Uganda Radio Network"
+   ],
+   "date": "2026-12-18",
+   "headline": "Nearly one in four packaged foods in Ugandan shops shows signs of industrial trans fats, study finds",
+   "id": "trans-fats-packaged-food",
+   "lat": 0.35,
+   "lon": 32.58,
+   "missed": "Cheeses had the highest share of products with trans-fat indicators, at up to 80.4%, and imports from South Asia were twice as likely as East African products to contain them.",
+   "nation": "Uganda-wide",
+   "place": "Uganda-wide",
+   "region": "Africa",
+   "source": "The Observer",
+   "summary": "Researchers from the health ministry, Makerere and Kyambogo checked the ingredients of 2,320 products across 21 locations and found only 13.3% declared their trans-fat content. The ministry is drafting rules to cap industrial trans fats at 2 g per 100 g of total fat, but has given no date.",
+   "url": "https://observer.ug/business/one-in-4-packaged-foods-in-ugandan-supermarkets-have-harmful-fats-study/"
+  }
+ ],
+ "note": "Muntu's detention reaches the High Court, and our coffee-deadline watch item goes national. Further out: farmers who weighed suing the weather forecasters, chimpanzees in a culture minister's cocoa, and a professorship nine years in the making.",
+ "stories": [
+  {
+   "category": "Science",
+   "country": "Uganda",
+   "date": "2026-12-21",
+   "headline": "Northern farmers considered suing Uganda's weather forecasters over El Niño rains they say never came",
+   "id": "farmers-sue-forecasters",
+   "lat": 2.25,
+   "lead": true,
+   "lon": 32.9,
+   "missed": "In November Napak MP Faith Nakut told Parliament she had checked the forecast with an official before urging constituents on radio to plant again; officials reportedly admitted using obsolete equipment.",
+   "nation": "Northern",
+   "obscurity": 4,
+   "place": "Northern Uganda",
+   "region": "Africa",
+   "source": "New Vision",
+   "summary": "Walter Ali of the National Coffee and Cocoa Seed Association says farmers in the north put significant money into planting after being told to expect rain in September, then watched crops fail, and weighed taking the meteorological department to court. In October forecasters said their seasonal outlook still held and that a late start had been anticipated.",
+   "url": "https://www.newvision.co.ug/category/news/where-are-el-nino-rains-NV_246077_122026",
+   "why": "When a forecast decides whether a family sows its last seed, being wrong starts to look like a question of who pays."
+  },
+  {
+   "category": "Animals",
+   "country": "Uganda",
+   "date": "2026-12-15",
+   "headline": "Three chimpanzees move into a cultural minister's cocoa farm and keep him from his harvest for days",
+   "id": "chimps-culture-minister-cocoa",
+   "lat": 1.76,
+   "lon": 31.42,
+   "missed": "Only Biiso FM appears to have reported this visit; the sub-county chairperson told the station it is not the first time chimpanzees have strayed into Biiso's villages.",
+   "nation": "Western",
+   "obscurity": 5,
+   "place": "Biiso, Buliisa",
+   "region": "Africa",
+   "source": "Biiso FM",
+   "summary": "Bahikya Muheesi, culture minister of the Bugungu Cultural Institution, says two chimpanzees and a youngster spent nearly ten days in his plantations, damaging cocoa, jackfruit and pawpaw and sheltering in his musizi trees. He says wildlife and forestry authorities did not respond and he may seek legal advice; the wildlife warden could not be reached.",
+   "url": "https://biisofm.com/2026/12/15/buliisa-farmer-raises-concern-over-uwa-nfa-inaction-as-three-chimpanzees-destroy-his-crops/",
+   "why": "It is a gentle-sounding version of a hard problem: who answers the phone when protected animals settle on someone's farm."
+  },
+  {
+   "category": "Culture",
+   "country": "Uganda",
+   "date": "2026-12-20",
+   "headline": "Archbishop asks Ugandans to plant a tree at every baptism and wedding, and a fruit tree for every pregnancy",
+   "id": "tree-for-every-baptism",
+   "lat": 0.78,
+   "lon": 33.47,
+   "missed": "He was there to lay the foundation stone of a health centre with 25 maternity beds; residents have sometimes travelled 34 km to Iganga Hospital for care.",
+   "nation": "Eastern",
+   "obscurity": 4,
+   "place": "Kabuli, Iganga",
+   "region": "Africa",
+   "source": "New Vision",
+   "summary": "Church of Uganda Archbishop Stephen Kazimba told residents of Iganga to mark life's milestones with trees, suggesting that women plant fruit trees when they conceive or give birth so their children will have food. The Church aims to plant 15 million trees for the 150th anniversary of the first missionaries' arrival.",
+   "url": "https://www.newvision.co.ug/category/news/make-tree-planting-part-of-lifes-milestones-k-NV_246074_122026",
+   "why": "It ties a national tree target to ceremonies families already hold, so an orchard could grow up alongside the child it was planted for."
+  },
+  {
+   "category": "Mishaps",
+   "country": "Uganda",
+   "date": "2026-12-17",
+   "headline": "Pay for five kilos of meat, get three: Ibanda's councillors want the butchers' scales investigated",
+   "id": "ibanda-five-kilos-three",
+   "lat": -0.13,
+   "lon": 30.5,
+   "missed": "The day before, the national standards bureau warned manufacturers about underweight goods, having seized about 79 tonnes of short-weight cement in downtown Kampala in September.",
+   "nation": "Western",
+   "obscurity": 4,
+   "place": "Ibanda",
+   "region": "Africa",
+   "source": "Nile Post",
+   "summary": "Councillors in Ibanda Municipality say some butchers may be using inaccurate or rigged scales, in a town where a kilo of meat costs UGX 18,000 to 20,000. The resident district commissioner says he has heard similar complaints about maize flour and beans; no butcher has been named and no inspection results have been published.",
+   "url": "https://nilepost.co.ug/news/395635/ibanda-councillors-call-for-probe-into-meat-weighing-fraud",
+   "why": "A dishonest scale works as a hidden price rise, and shoppers have few ways to prove it."
+  },
+  {
+   "category": "People",
+   "country": "Uganda",
+   "date": "2026-12-19",
+   "headline": "Suspended twice and elected head of the staff union, a Makerere academic becomes professor after nine years",
+   "id": "ssempebwa-nine-year-professor",
+   "lat": 0.33,
+   "lon": 32.57,
+   "missed": "He says the fault is systemic: committees add requirements found in no policy, treat publications from the same publisher differently, and leave staff waiting for senior colleagues to retire, resign or die.",
+   "nation": "Central",
+   "obscurity": 4,
+   "place": "Makerere, Kampala",
+   "region": "Africa",
+   "source": "Nile Post",
+   "summary": "Dr Jude Ssempebwa applied for promotion in July 2017 and was confirmed as a full professor on 16 December 2026. Along the way he was interdicted in 2023 and 2025, won a staff tribunal case that awarded him UGX 120 million in damages, and was elected chair of the academic staff association.",
+   "url": "https://nilepost.co.ug/news/395886/makereres-ssempebwa-questions-promotion-system-after-winning-9-year-battle-for-professorship",
+   "why": "The university's own tribunal found in 2024 that he had already qualified by July 2017, so the delay outlasted the argument by years."
+  },
+  {
+   "category": "History",
+   "country": "Uganda",
+   "date": "2026-12-18",
+   "headline": "The man who pitched phone money transfers to MTN Uganda in 2003 loses his 16-year copyright fight",
+   "id": "okidi-mtn-tele-banking",
+   "lat": 0.32,
+   "lon": 32.58,
+   "missed": "The judge did find that Okidi's unregistered diagrams and written descriptions could be protected by copyright, but not the underlying idea of sending money by phone.",
+   "nation": "Central",
+   "obscurity": 3,
+   "place": "Kampala",
+   "region": "Africa",
+   "source": "The Observer",
+   "summary": "Richard Okidi said his 'Tele-Banking' proposal, delivered to MTN in March 2003, was the basis for its airtime-sharing service in 2004 and Mobile Money in 2009. The High Court dismissed his suit on 10 December, finding no evidence of copying; MTN said its sister company had used the airtime service since 2002 and that another firm built the money platform.",
+   "url": "https://observer.ug/technology/innovator-loses-16-year-mobile-money-copyright-battle-against-mtn/",
+   "why": "It is a costly lesson for inventors: a pitch document protects the wording and the drawings, not the idea that might change a country."
+  }
+ ],
+ "track": {
+  "avgLeadDays": 7,
+  "flagged": 10,
+  "mainstream": 1,
+  "promoted": [
+   {
+    "date": "2026-12-17",
+    "flagged": "2026-12-10",
+    "id": "eudr-coffee-countdown"
+   }
+  ],
+  "since": "2026-12-08"
+ }
+}
