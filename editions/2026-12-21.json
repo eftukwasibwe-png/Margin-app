@@ -1,0 +1,624 @@
+{
+  "bubbling": [
+    {
+      "bigScore": 4,
+      "category": "Economy",
+      "country": "Uganda",
+      "date": "2026-12-17",
+      "firstFlagged": "2026-12-16",
+      "headline": "Nine days before EU deforestation rules bite, only about 40% of Uganda's coffee farms are mapped",
+      "id": "uganda-coffee-eudr",
+      "lat": 0.35,
+      "lon": 32.58,
+      "missed": "A coffee agency official concedes non-compliant exporters may have to seek other markets, and campaigners question how farmers' personal data gathered for registration will be protected.",
+      "momentum": [
+        {
+          "date": "2026-09-14",
+          "text": "Roadshow told 1.6m of 2.8m coffee farms mapped as of March; EU rules from 30 Dec"
+        },
+        {
+          "date": "2026-12-09",
+          "text": "Ministry: 1.65m of about 4m farms mapped, 40% of target; second phase deployed"
+        },
+        {
+          "date": "2026-12-17",
+          "text": "Deputy Speaker urges MPs to prepare farmers; ministry says $1.47bn a year at risk"
+        }
+      ],
+      "obscurity": 4,
+      "place": "Kampala",
+      "region": "Africa",
+      "signal": "high",
+      "source": "Nile Post",
+      "summary": "The EU Deforestation Regulation applies to large and medium operators from 30 December, requiring coffee to be traceable to the plot where it was grown. Deputy Speaker Thomas Tayebwa has urged MPs to make preparing farmers an immediate priority, as the agriculture ministry warns over $1.47bn a year in coffee earnings could be at risk; about 1.65 million of an estimated four million farms are mapped.",
+      "url": "https://nilepost.co.ug/news/395412/tayebwa-urges-mps-to-prepare-farmers-for-eu-anti-deforestation-rules",
+      "watchFor": "Whether EU importers begin turning away Ugandan coffee lots once the rules apply to large and medium operators on 30 December.",
+      "why": "Uganda supplies about 9% of the coffee entering the EU and Europe takes most of its exports, so hold-ups at EU borders could hit the country's biggest export and the smallholders who grow about 80% of it."
+    },
+    {
+      "bigScore": 3,
+      "category": "Health",
+      "country": "Nauru",
+      "date": "2026-12-15",
+      "firstFlagged": "2026-12-06",
+      "headline": "Nauru orders HIV tests for everyone arriving from Fiji, citing Fiji's national HIV emergency",
+      "id": "nauru-hiv-tests-fiji",
+      "lat": -0.55,
+      "lon": 166.92,
+      "missed": "Fiji recorded 2,016 new HIV diagnoses in 2025, twelve times its 2010 figure, and Nauru's rule covers every traveller from Fiji aged 13 and over, not only adults.",
+      "momentum": [
+        {
+          "date": "2026-12-05",
+          "text": "Nauru gazettes HIV-test rule for arrivals from Fiji; AFP picks it up"
+        },
+        {
+          "date": "2026-12-09",
+          "text": "Samoa's health ministry weighed airport HIV tests; Attorney General says law doesn't allow it"
+        },
+        {
+          "date": "2026-12-09",
+          "text": "Fiji Medical Association condemns the order, citing the International Health Regulations"
+        },
+        {
+          "date": "2026-12-09",
+          "text": "Fiji PM Rabuka calls Nauru's order a sovereign matter, despite doctors' calls to act"
+        },
+        {
+          "date": "2026-12-14",
+          "text": "PACNEWS: Pacific HIV infections up 65% since 2010; French Polynesia at highest since 1987"
+        },
+        {
+          "date": "2026-12-15",
+          "text": "Pacific health expert questions the rule; results must be emailed to a Gmail address"
+        }
+      ],
+      "obscurity": 3,
+      "place": "Yaren",
+      "region": "Oceania",
+      "signal": "high",
+      "source": "PACNEWS (Islands Business)",
+      "summary": "Nauru's public health order, in force since 1 December, requires every arrival from Fiji aged 13 and over to show a recent HIV test or be tested on arrival. Samoa's health ministry also weighed airport HIV tests before its Attorney General found the law does not allow them, and regional reporting now puts new Pacific HIV infections up 65% since 2010, with French Polynesia at its highest annual total since 1987.",
+      "url": "https://islandsbusiness.com/pacnews/pacnews-two-15-december-2026/",
+      "watchFor": "Whether Samoa or another Pacific state changes its law to copy Nauru, or Nauru amends its rule after Fiji's protest and the WHO-UNAIDS criticism.",
+      "why": "A second Pacific government weighing origin-based HIV screening suggests Nauru's rule could spread; if it does, Fiji's epidemic could become a regional travel and diplomatic issue and dent its role as the Pacific's hub."
+    },
+    {
+      "bigScore": 2,
+      "category": "Economy",
+      "country": "Kyrgyzstan",
+      "date": "2026-12-18",
+      "firstFlagged": "2026-12-05",
+      "headline": "Kyrgyzstan's central bank sells $265m, its most this year, taking 2026's som defence to $3.12bn",
+      "id": "kyrgyz-som-interventions",
+      "lat": 42.87,
+      "lon": 74.59,
+      "missed": "All 17 of this year's interventions were dollar sales, about $618m of them in December alone, yet the bank gives no reason beyond smoothing sharp swings.",
+      "momentum": [
+        {
+          "date": "2026-12-02",
+          "text": "National Bank sells $218m, one of its largest interventions of the year"
+        },
+        {
+          "date": "2026-12-03",
+          "text": "Data show reserves fell about $200m in October; 2026 sales near $2.5bn"
+        },
+        {
+          "date": "2026-12-10",
+          "text": "Som holds at 87.45 per dollar; 2026 sales total about $2.72bn, with no purchases"
+        },
+        {
+          "date": "2026-12-15",
+          "text": "16th intervention: $135m sold; 2026 total $2.85bn, 3.35 times 2025's"
+        },
+        {
+          "date": "2026-12-18",
+          "text": "17th intervention: $264.9m sold, the year's largest; 2026 total reaches $3.12bn"
+        }
+      ],
+      "obscurity": 4,
+      "place": "Bishkek",
+      "region": "Asia",
+      "signal": "high",
+      "source": "Banks.kg",
+      "summary": "Kyrgyzstan's National Bank sold $264.9m on 18 December, its 17th and largest intervention of the year, only three days after selling $135m. Dollar sales for 2026 now total about $3.12bn with no purchases, more than 3.6 times the $853m sold in all of 2025.",
+      "url": "https://banks.kg/news/nbkr-fx-intervention-18-december-2026",
+      "watchFor": "Further large National Bank dollar sales in December, or a sharp fall in the som.",
+      "why": "Selling on this scale steadily drains reserves; if the pressure behind it persists, it could end in a sharper adjustment of the som, which would ripple through a small, import-dependent economy."
+    },
+    {
+      "bigScore": 2,
+      "category": "Environment",
+      "country": "Canada",
+      "date": "2026-12-11",
+      "firstFlagged": "2026-12-15",
+      "headline": "Northwest Territories files a formal dispute with Alberta over releasing oil sands water into the Athabasca",
+      "id": "nwt-alberta-tailings-dispute",
+      "lat": 57,
+      "lon": -111.47,
+      "missed": "The head of Canada's Impact Assessment Agency acknowledged 'potential adverse effects' and noted treat and release is not currently legal under federal law, yet still declined a federal review.",
+      "momentum": [
+        {
+          "date": "2026-12-02",
+          "text": "N.W.T. asks Ottawa for a full federal impact assessment of Suncor's release plant"
+        },
+        {
+          "date": "2026-12-11",
+          "text": "N.W.T. files formal dispute with Alberta under the bilateral water agreement"
+        }
+      ],
+      "obscurity": 4,
+      "place": "Athabasca River, north of Fort McMurray",
+      "region": "Americas",
+      "signal": "medium",
+      "source": "Cabin Radio",
+      "summary": "Environment minister Jay Macdonald has started a formal dispute under the territory's bilateral water agreement with Alberta, saying Alberta failed to consult early on its 'treat and release' rules and on Suncor's planned plant to discharge treated oil sands process water into the Athabasca River. Canada's Impact Assessment Agency has declined to require a federal assessment of the plant, while Ottawa drafts Fisheries Act regulations that could make such releases legal.",
+      "url": "https://cabinradio.ca/326641/news/environment/land-water/nwt-initiates-formal-dispute-with-alberta-over-tailings-release-plan/",
+      "watchFor": "Ottawa's draft Fisheries Act regulations on treat and release, and whether Alberta answers the dispute through the Bilateral Management Committee.",
+      "why": "If Ottawa's new regulations allow it, this would be the first legal release of oil sands process water into a river that flows into the Mackenzie system, setting a precedent for the industry's vast tailings ponds and testing Treaty 8 rights downstream."
+    },
+    {
+      "bigScore": 2,
+      "category": "Environment",
+      "country": "Papua New Guinea",
+      "date": "2026-12-14",
+      "firstFlagged": "2026-12-14",
+      "headline": "Port Moresby's main water dam may not hit bottom until late 2027, Water PNG warns",
+      "id": "png-port-moresby-dam-water",
+      "lat": -9.44,
+      "lon": 147.18,
+      "missed": "PNG Power says that during cuts it will protect feeders serving customers who pay about K1 million or more a month, because their bills fund diesel for smaller towns.",
+      "momentum": [
+        {
+          "date": "2026-06-29",
+          "text": "PNG Power starts Port Moresby load-shedding as El Niño lowers Sirinumu Dam"
+        },
+        {
+          "date": "2026-12-11",
+          "text": "Water PNG chief says Sirinumu Dam may bottom out around end of November 2027"
+        },
+        {
+          "date": "2026-12-12",
+          "text": "RNZ Pacific reports the capital's water crisis could last to the next dry season"
+        },
+        {
+          "date": "2026-12-14",
+          "text": "PNG Power: Sirinumu at 32.18%; turbines may shut at 20% to save drinking water"
+        }
+      ],
+      "obscurity": 4,
+      "place": "Port Moresby",
+      "region": "Oceania",
+      "signal": "medium",
+      "source": "The National",
+      "summary": "Sirinumu Dam, which supplies Port Moresby's drinking water and hydro power, stood at 32.18% on 14 December, and PNG Power says it may shut all its turbines there at 20% to keep the water for drinking. Water PNG's chief has warned the dam may not bottom out until late 2027, with extreme rationing possible.",
+      "url": "https://www.thenational.com.pg/sirinumu-dam-turbines-face-shutdown-if-water-hits-20pc/",
+      "watchFor": "Whether the dam falls to 20%, when PNG Power says it may shut the Sirinumu turbines, or formal water rationing is announced.",
+      "why": "If the dam runs critically low, Papua New Guinea's capital could face extreme rationing, disease from poor sanitation and business closures, a slow-building emergency with clear political fallout."
+    },
+    {
+      "bigScore": 2,
+      "category": "Environment",
+      "country": "Chile",
+      "date": "2026-12-14",
+      "firstFlagged": "2026-12-07",
+      "headline": "Rare-earth exploration claims now cover 132,600 hectares of south-central Chile as firms plan 2027 builds",
+      "id": "chile-rare-earth-claims",
+      "lat": -36.13,
+      "lon": -72.79,
+      "missed": "Penco's mayor says the 153-hectare mine would sit about 3 km from the town square, and its concentrate would go mainly to the United States, not China.",
+      "momentum": [
+        {
+          "date": "2026-12-04",
+          "text": "Mongabay: 422 active rare-earth claims cover 132,600 ha across four regions"
+        },
+        {
+          "date": "2026-12-06",
+          "text": "Ministers uphold Penco mine permit; mayor pledges support for court appeals"
+        },
+        {
+          "date": "2026-12-14",
+          "text": "Aclara now targets end-2027 construction at Penco; NeoRe plans 10-15 modules from 2027"
+        }
+      ],
+      "obscurity": 4,
+      "place": "Cobquecura, Ñuble",
+      "region": "Americas",
+      "signal": "medium",
+      "source": "Bio Bio Noticias",
+      "summary": "Mongabay counts 422 active rare-earth exploration applications across Maule, Ñuble, Biobío and La Araucanía, covering about 132,600 hectares, and on 30 November ministers upheld the permit for Aclara's mine at Penco. Aclara now says construction will start at the end of 2027, while NeoRe plans 10 to 15 extraction modules in Biobío from January 2027, with concession applications from Penco to Cobquecura.",
+      "url": "https://biobionoticias.cl/2026/12/14/cchc-concepcion-articula-trabajo-publico-y-privado-para-impulsar-la-nueva-industria-minera-de-tierras-raras/36411",
+      "watchFor": "Appeals to the environmental court in Valdivia against the Penco mine, and the decision on NeoRe's Cobquecura concessions.",
+      "why": "Chile signed a critical-minerals declaration with the US in March, so these clay deposits could become a test case for building non-Chinese rare-earth supply; with local opposition and court fights already under way, it could turn into a national political and environmental battle."
+    },
+    {
+      "bigScore": 1,
+      "category": "Economy",
+      "country": "Fiji",
+      "date": "2026-12-16",
+      "firstFlagged": "2026-12-18",
+      "headline": "Drought damage to Fiji's sugar cane is turning irreversible on 65% of surveyed farms",
+      "id": "fiji-cane-drought-damage",
+      "lat": -17.62,
+      "lon": 177.45,
+      "missed": "More than half of newly surveyed growers had applied no fertiliser and 59% had done no weed control while waiting for rain; the institute's next survey is due in February.",
+      "momentum": [
+        {
+          "date": "2026-11-07",
+          "text": "FSC chief warns 2027 losses could exceed past droughts that cut cane output by up to 36%"
+        },
+        {
+          "date": "2026-12-16",
+          "text": "SRIF survey: irreversible leaf drying on 65% of revisited farms, up from 18%"
+        },
+        {
+          "date": "2026-12-19",
+          "text": "Fiji extends drought state of disaster 30 days; 29 of 44 monitored water sources critical"
+        }
+      ],
+      "obscurity": 5,
+      "place": "Western Viti Levu cane belt",
+      "region": "Oceania",
+      "signal": "medium",
+      "source": "The Fiji Times via PACNEWS (Islands Business)",
+      "summary": "A Sugar Research Institute of Fiji survey on 1-2 December across all eight cane districts found leaf drying that does not recover after rain on 65% of revisited farms, up from 18% in October. Average soil moisture on those farms fell from 21.5% to 11.8%, and shoots grew about 6 cm a month against an expected 32 cm.",
+      "url": "https://islandsbusiness.com/pacnews/pacnews-three-16-december-2026/",
+      "watchFor": "The Sugar Research Institute's February 2027 survey, or any official forecast of a smaller 2027 cane crush.",
+      "why": "The Fiji Sugar Corporation has already warned 2027 could be among the hardest years on record; if the damage cannot be reversed, an El Niño drought could become an export and rural-income shock."
+    }
+  ],
+  "date": "2026-12-21",
+  "generatedAt": "2026-12-21T02:26:00Z",
+  "headlines": [
+    {
+      "category": "Conflict",
+      "country": "Ukraine",
+      "coveredBy": [
+        "Reuters",
+        "Al Jazeera",
+        "AFP"
+      ],
+      "date": "2026-12-20",
+      "headline": "Kyiv says more than 20 strikes on the Crimean Bridge's railway have halted all transport across it",
+      "id": "crimean-bridge-rail-halted",
+      "lat": 45.31,
+      "lon": 36.51,
+      "missed": "Local monitoring channels also reported a possible hit on Kerch's TES-Terminal-1 oil terminal, already struck twice in June, while the Kremlin insists alternative fuel and goods routes to Crimea still work.",
+      "place": "Kerch Bridge, Crimea",
+      "region": "Europe",
+      "source": "Reuters (via GMA News)",
+      "summary": "Ukraine's General Staff said on 20 December that a multi-stage operation had damaged an arch, a support pillar, a structural joint and tracks on the rail section, weeks after strikes destroyed the road section. Russian authorities suspended trains for inspections, and occupation officials claimed more than 200 drones and missiles were aimed at the bridge.",
+      "url": "https://www.gmanetwork.com/news/topstories/world/1013235/new-ukrainian-strikes-fully-halt-transport-across-crimean-bridge-kyiv-says/story/"
+    },
+    {
+      "category": "Conflict",
+      "country": "Iran",
+      "coveredBy": [
+        "Al Jazeera",
+        "AFP",
+        "Reuters"
+      ],
+      "date": "2026-12-20",
+      "headline": "More ships burn in Hormuz as Rubio says the US is no closer to ending the Iran war",
+      "id": "rubio-iran-hormuz-80",
+      "lat": 35.69,
+      "lon": 51.39,
+      "missed": "An AFP review of about 200 attacks on vessels since February found no report of a ship hitting a naval mine, though the Revolutionary Guards blamed mines more than 40 times in three months.",
+      "place": "Strait of Hormuz and Tehran",
+      "region": "Middle East",
+      "source": "Al Jazeera",
+      "summary": "Iranian forces say two more tankers hit mines and caught fire on Sunday, after four on Saturday, and the UK's maritime agency UKMTO says a projectile set a bulk carrier alight in the strait. Marco Rubio says Hormuz energy flows are back to 80%, while Iran's foreign minister Abbas Araghchi says Iranians will not kneel to US sanctions.",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes"
+    },
+    {
+      "category": "Conflict",
+      "country": "Yemen",
+      "coveredBy": [
+        "AP",
+        "Reuters",
+        "Al Jazeera"
+      ],
+      "date": "2026-12-20",
+      "headline": "Strikes on Sanaa kill at least seven as Houthis threaten every Saudi Red Sea port",
+      "id": "houthi-saudi-exchange-strikes",
+      "lat": 15.35,
+      "lon": 44.21,
+      "missed": "The coalition did not report any strikes on Sanaa, and another toll from the Houthi health ministry, carried by its Saba agency, put the dead at 10 with 33 wounded.",
+      "place": "Sanaa",
+      "region": "Middle East",
+      "source": "AP and Reuters (via ABC News)",
+      "summary": "The Houthi-run health ministry blamed Saudi Arabia for air strikes on Yemen's capital that killed seven people on Saturday, while the Saudi-led coalition said it intercepted a cruise missile fired towards Riyadh. The exchange followed coalition action at the Houthi-held port of Ras Isa, after which the group told workers and shipping firms to leave Saudi Red Sea ports.",
+      "url": "https://www.abc.net.au/news/2026-12-20/houthis-and-saudis-exchange-strikes-in-yemen-conflict/107520660"
+    },
+    {
+      "calledIt": {
+        "flagged": "2026-12-18",
+        "headline": "Chile suspends Anglo American's Los Bronces copper mine for 10 days after a third spill near Santiago",
+        "id": "chile-los-bronces-spill"
+      },
+      "category": "Economy",
+      "country": "Chile",
+      "coveredBy": [
+        "Reuters",
+        "AFP"
+      ],
+      "date": "2026-12-19",
+      "headline": "Chile halts Anglo American's Los Bronces copper mine for 10 days over spills into Santiago's river",
+      "id": "los-bronces-suspended-anglo",
+      "lat": -33.15,
+      "lon": -70.28,
+      "missed": "Los Bronces' manager admits the company has not yet contained the discharge, and announced another release of untreated water after the neutralisation system suffered a mechanical failure.",
+      "place": "Los Bronces, Lo Barnechea",
+      "region": "Americas",
+      "source": "Deutsche Welle with AFP and Reuters (via Yahoo News UK)",
+      "summary": "An environmental court cleared the regulator to stop the mine, about 65 km from Santiago, after discharges reached a tributary of the Mapocho River and six water treatment plants temporarily suspended work over excess manganese. Anglo American faces three charges, fines of up to $13.8m and a criminal investigation; officials say the capital's drinking water is safe.",
+      "url": "https://uk.news.yahoo.com/chile-suspends-anglo-american-copper-213000508.html"
+    },
+    {
+      "category": "Disaster",
+      "country": "India",
+      "coveredBy": [
+        "Al Jazeera",
+        "Reuters",
+        "AFP"
+      ],
+      "date": "2026-12-20",
+      "headline": "India tells families of missing miners to expect the worst as West Bengal blast toll reaches 50",
+      "id": "india-chinakuri-mine-blast",
+      "lat": 23.69,
+      "lon": 86.86,
+      "missed": "A union letter dated 11 December, two days before the blast, warned the state mine owner and regulators about unreported accidents and unapproved mining, and a union federation says the owner did not act.",
+      "place": "Chinakuri, near Asansol",
+      "region": "Asia",
+      "source": "Al Jazeera",
+      "summary": "Army divers have joined the search of the flooded Chinakuri No. 3 coal mine, where an explosion on 13 December, probably caused by methane, trapped about 60 workers and left eight still missing. If none survives it would be India's deadliest coal mine accident since 1995, and police have arrested six people linked to the private operator.",
+      "url": "https://aljazeera.com/news/2026/12/20/indian-mine-blast-death-toll-rises-to-50-as-rescue-enters-final-phase"
+    },
+    {
+      "category": "Politics",
+      "country": "United States",
+      "coveredBy": [
+        "Al Jazeera",
+        "Reuters",
+        "AP"
+      ],
+      "date": "2026-12-19",
+      "headline": "UN Security Council to name a caretaker chief after 11 failed votes, a first since 1961",
+      "id": "un-caretaker-pollard",
+      "lat": 40.75,
+      "lon": -73.97,
+      "missed": "Pollard, a trained accountant, would start with only two months and could make neither appointments nor diplomatic initiatives, just as big donors impose severe budget cuts.",
+      "place": "New York",
+      "region": "Americas",
+      "source": "Al Jazeera",
+      "summary": "Diplomats say the council will meet on Monday to try to formalise Guyana's Catherine Pollard as interim head when António Guterres's term ends on 31 December. None of seven candidates won the backing of all five veto powers, although Costa Rica's Rebeca Grynspan led almost every informal poll.",
+      "url": "https://www.aljazeera.com/news/2026/12/19/un-to-appoint-caretaker-leader-after-failing-to-pick-new-secretary-general"
+    },
+    {
+      "category": "Politics",
+      "country": "Bangladesh",
+      "coveredBy": [
+        "Al Jazeera",
+        "AP",
+        "Reuters"
+      ],
+      "date": "2026-12-19",
+      "headline": "Seven killed as Bangladeshi forces fire on Hasina supporters blocking highways over her planned return",
+      "id": "bangladesh-hasina-clashes",
+      "lat": 23.01,
+      "lon": 89.83,
+      "missed": "India has tightened security along the Bangladesh border for fear of further unrest, while still reviewing Dhaka's request to extradite Hasina through legal channels.",
+      "place": "Gopalganj and Madaripur",
+      "region": "Asia",
+      "source": "Al Jazeera",
+      "summary": "Security forces fired on Awami League supporters blocking highways in Gopalganj, Sheikh Hasina's ancestral home, and neighbouring Madaripur, killing at least seven and injuring more than 60. Hasina, sentenced to death in absentia over the 2024 crackdown, says she will return from India by 31 December.",
+      "url": "https://www.aljazeera.com/news/2026/12/19/seven-killed-as-hasinas-supporters-clash-with-bangladeshi-security-forces"
+    },
+    {
+      "category": "Politics",
+      "country": "Israel",
+      "coveredBy": [
+        "Al Jazeera",
+        "AP",
+        "AFP"
+      ],
+      "date": "2026-12-20",
+      "headline": "Netanyahu urges on Israel's biggest protest yet against Eisenkot's days-old government",
+      "id": "israel-protest-eisenkot",
+      "lat": 32.07,
+      "lon": 34.79,
+      "missed": "Arab motorists and passers-by were assaulted at recent rallies; Arab parties backed Eisenkot in the confidence vote but are not in his coalition.",
+      "place": "Tel Aviv",
+      "region": "Middle East",
+      "source": "Al Jazeera",
+      "summary": "Thousands rallied in Tel Aviv against Prime Minister Gadi Eisenkot, who took office on 10 December, blocking the main highway and lighting bonfires. Police used a water cannon and stun grenades and reported 45 arrests and 43 injured officers, while Benjamin Netanyahu addressed the crowd by livestream and called another rally for next Saturday.",
+      "url": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government"
+    }
+  ],
+  "note": "Called it: Chile's Los Bronces copper mine, on our watchlist since 18 December, is now world news. Elsewhere, old ways hold up well: a coconut-shell salt pot, birch-bark letters and a Dutch bell-player allowed back up his tower.",
+  "stories": [
+    {
+      "category": "Science",
+      "country": "Sri Lanka",
+      "date": "2026-12-18",
+      "headline": "The coconut-shell salt pot vanishing from Sri Lankan kitchens cut microplastics in salt by about 73%",
+      "id": "sri-lanka-salt-pot-microplastics",
+      "lat": 7.25,
+      "lead": true,
+      "lon": 80.6,
+      "missed": "The team is not telling cooks to switch yet: chemical leaching, iodine loss and food safety in the pots are all still untested.",
+      "obscurity": 4,
+      "place": "Peradeniya",
+      "region": "Asia",
+      "source": "Mongabay",
+      "summary": "University of Peradeniya researchers kept food-grade salt for three months in traditional coconut-shell pots, called lunu polkatta, and in glass. Microplastic particles fell by about 73% in the shell pots but showed no comparable change in glass, with larger particles collecting in an outer crust of salt that nobody eats.",
+      "url": "https://news.mongabay.com/2026/12/a-traditional-sri-lankan-salt-pot-may-hold-clues-to-reducing-microplastics-study-reveals/",
+      "why": "A kitchen habit older than plastic turns out to be oddly good at dealing with plastic, and nobody can yet say how it works."
+    },
+    {
+      "category": "Mishaps",
+      "country": "Taiwan",
+      "date": "2026-12-20",
+      "headline": "Taiwan returned a seized dredger's 300 tonnes of sand to the seabed, then sold the ship at auction",
+      "id": "taiwan-dredger-hua-yi-9",
+      "lat": 22.81,
+      "lon": 120.21,
+      "missed": "Chinese dredger incursions on the Taiwan Bank fell from nearly 4,000 before the confiscation to seven in 2023, and no illegal dredging has been recorded there since 2024.",
+      "obscurity": 4,
+      "place": "Singda Harbour, Kaohsiung",
+      "region": "Asia",
+      "source": "Taipei Times",
+      "summary": "Taiwan's coast guard has handed over the Hua Yi No. 9, a 126-metre Chinese sand dredger seized in April 2022, to a buyer who paid NT$7.28m, about US$220,000. Prosecutors had its cargo put back where it was dug, but a court first overturned the confiscation because the crew did not own the ship.",
+      "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/20/2003869784",
+      "why": "It took a change in the law and a retrial to keep one boat, while the stolen sand simply went home."
+    },
+    {
+      "category": "Culture",
+      "country": "Netherlands",
+      "date": "2026-12-17",
+      "headline": "A Dutch city's bell-player may climb back up his tower for carols, if safety observers sit through them",
+      "id": "sint-jan-carillon-christmas-test",
+      "lat": 51.69,
+      "lon": 5.31,
+      "missed": "From January he may never climb alone: a companion with a first-aid and fire-safety certificate must come too, for a musician who gave about 120 concerts a year.",
+      "obscurity": 5,
+      "place": "'s-Hertogenbosch",
+      "region": "Europe",
+      "source": "Omroep Brabant",
+      "summary": "City carillonneur Joost van Balkom has been locked out of the Sint-Jan tower since 14 September over unsafe working conditions. On 24 December he may play carols for an hour as a test case, with observers who must stay up there with him.",
+      "url": "https://www.omroepbrabant.nl/nieuws/6039665/kerstliederen-gaan-klinken-stadsbeiaardier-mag-toren-sint-jan-weer-in",
+      "why": "A centuries-old sort of job has met modern risk assessment: he says the city treats even a one-in-a-million chance as too much."
+    },
+    {
+      "category": "People",
+      "country": "Canada",
+      "date": "2026-12-16",
+      "headline": "An Arctic hamlet's 329 voters never got a presidential ballot, and the runner-up learned it from the news",
+      "id": "sanirajak-missing-ballots",
+      "lat": 68.78,
+      "lon": -81.23,
+      "missed": "Advance voters on 7 December had also received no presidential ballot, a week before election day, yet the returning officer says she learned of the error only at 11pm on the night.",
+      "obscurity": 5,
+      "place": "Sanirajak, Nunavut",
+      "region": "Americas",
+      "source": "Nunatsiaq News",
+      "summary": "An administrative error kept voters in Sanirajak from choosing the Qikiqtani Inuit Association's president in Monday's election. The returning officer ruled out a new poll because the winner's margin was 409, so 329 extra votes could not have changed the result; runner-up Natsiq Kango wants Sanirajak to vote again.",
+      "url": "https://nunatsiaq.com/stories/article/administrative-error-deprives-hundreds-the-chance-to-vote-for-qia-president/",
+      "why": "The arithmetic is sound and the principle is not: a whole community was told its votes would not have changed anything."
+    },
+    {
+      "category": "History",
+      "country": "Russia",
+      "date": "2026-12-18",
+      "headline": "A scrap of 12th-century birch bark may mention 700 grivnas, up to 140 kg of silver",
+      "id": "novgorod-birch-bark-700-grivnas",
+      "lat": 58.52,
+      "lon": 31.27,
+      "missed": "The same batch contains the first mention of kholops, a prince's bonded servants, ever found on birch bark: one would be sent to collect an unpaid debt.",
+      "obscurity": 4,
+      "place": "Veliky Novgorod",
+      "region": "Europe",
+      "source": "Arkeonews",
+      "summary": "Letter 1243, among 12 newly read birch-bark texts from Veliky Novgorod, appears to name 700 grivnas, which would be the largest sum yet found on the medieval notes. In another, a woman called Loposhina, with about five grivnas of her own, asks a man to leave the household to her brother and move in with her.",
+      "url": "https://arkeonews.net/800-year-old-letter-reveals-what-could-be-the-largest-sum-of-money-ever-recorded-on-medieval-birch-bark/",
+      "why": "Birch bark was the text message of medieval Novgorod, so one scrap holds a fortune and the next a domestic negotiation."
+    },
+    {
+      "category": "Animals",
+      "country": "Madagascar",
+      "date": "2026-12-18",
+      "headline": "An Indian tycoon's son's animal centre has a 10-year deal to help bring seized wildlife home to Madagascar",
+      "id": "vantara-madagascar-deal",
+      "lat": -18.88,
+      "lon": 47.51,
+      "missed": "Vantara already keeps Madagascan animals in India, and the ministry's director general did not say whether the deal covers sending those back.",
+      "obscurity": 4,
+      "place": "Antananarivo",
+      "region": "Africa",
+      "source": "Mongabay",
+      "summary": "Madagascar's environment ministry signed the agreement on 24 November with a centre overseen by Vantara, founded by Anant Ambani. It covers a national rescue centre, training and the return of trafficked animals, starting with those seized in Zanzibar and the Philippines.",
+      "url": "https://news.mongabay.com/2026/12/vantaras-10-year-conservation-deal-with-madagascar-draws-scrutiny/",
+      "why": "One of the world's richest families is becoming a power in wildlife rescue, in a country where over 95% of lemur species are threatened."
+    },
+    {
+      "category": "Science",
+      "country": "Estonia",
+      "date": "2026-12-14",
+      "headline": "An Estonian scanner searches parcels with particles from space, but needs an hour for each one",
+      "id": "estonia-cosmic-ray-parcel-scanner",
+      "lat": 59.44,
+      "lon": 24.75,
+      "missed": "Officials from Estonia, Finland, Latvia and Greece have tried it, and the firm is exploring a particle accelerator that might one day cut scans to about 10 seconds.",
+      "obscurity": 4,
+      "place": "Tallinn",
+      "region": "Europe",
+      "source": "ERR News",
+      "summary": "GScan's trailer-mounted CosmoPort tracks muons, particles created by cosmic radiation, as they scatter through unopened packages, building a 3D image without X-rays. A trial at the Port of Tallinn took an hour per scan against about a minute for X-ray, because roughly one muon a minute crosses an area the size of a fingernail.",
+      "url": "https://news.err.ee/1610223808/estonian-company-using-cosmic-radiation-to-find-illegal-items-and-substances-in-packages",
+      "why": "The radiation is free, harmless and passes through dense metal; the catch is waiting for the universe to send enough of it."
+    },
+    {
+      "category": "History",
+      "country": "Oman",
+      "date": "2026-12-17",
+      "headline": "People with Nile Valley stone tools settled Oman 100,000 years ago, then vanished as the rains failed",
+      "id": "oman-dhofar-nubian-tools",
+      "lat": 17.6,
+      "lon": 54,
+      "missed": "Nobody knows how many people there were or what they ate, because no bone or plant remains survived; the team is only starting to model the population's size.",
+      "obscurity": 3,
+      "place": "Nejd plateau, Dhofar",
+      "region": "Middle East",
+      "source": "The National",
+      "summary": "Researchers have mapped more than 250 sites in southern Oman with Nubian Levallois stone tools, a technique that developed in the Nile Valley. Undisturbed layers at three excavated workshops date to between 95,000 and 110,000 years ago, when the desert was grassland.",
+      "url": "https://www.thenationalnews.com/news/gulf/2026/12/17/stone-tools-reveal-pioneer-humans-left-africa-for-oman-100000-years-ago/",
+      "why": "A whole population has been identified without a single bone, purely from the way its people struck flint."
+    },
+    {
+      "category": "Animals",
+      "country": "Brazil",
+      "date": "2026-12-14",
+      "headline": "Rope bridges are going up in a Brazilian beach town so endangered sloths stay off deadly power lines",
+      "id": "bahia-maned-sloths-power-lines",
+      "lat": -12.58,
+      "lon": -38.01,
+      "missed": "In April a court ordered the utility, Neoenergia Coelba, to plan grid changes and pay R$61,529 a month into a rights fund; it has appealed, and prosecutors say electrocutions continued.",
+      "obscurity": 4,
+      "place": "Praia do Forte, Bahia",
+      "region": "Americas",
+      "source": "Mongabay",
+      "summary": "Northern maned sloths around the resort of Praia do Forte are being electrocuted as housing breaks up their Atlantic Forest. More than 500 people from 14 communities have logged 1,324 sightings and incidents, and 30 rope bridges with cameras are up, with 200 more planned for 2027.",
+      "url": "https://news.mongabay.com/2026/12/endangered-sloths-are-being-electrocuted-in-a-brazilian-beach-town/",
+      "why": "Hundreds of residents are tracking one of the world's slowest animals while the electricity company fights the case in court."
+    },
+    {
+      "category": "Places",
+      "country": "Romania",
+      "date": "2026-12-19",
+      "headline": "A dry summer drew a lost Roman quarter in the grass outside Dacia's capital, and a routine drone saw it",
+      "id": "sarmizegetusa-drought-roman-quarter",
+      "lat": 45.51,
+      "lon": 22.79,
+      "missed": "The buildings outside the wall share the alignment of the streets inside, suggesting planned growth beyond the defences; only digging can show what they were.",
+      "obscurity": 4,
+      "place": "Sarmizegetusa, Hunedoara",
+      "region": "Europe",
+      "source": "Arkeonews",
+      "summary": "A drone documenting a temple dig at Sarmizegetusa on 25 August caught outlines of unknown Roman buildings, because plants above buried walls dry out faster. A magnetic survey two days later confirmed many of them, and an October LiDAR survey found more beyond the eastern walls.",
+      "url": "https://arkeonews.net/drought-reveals-hidden-roman-buildings-beyond-the-walls-of-dacias-capital/",
+      "why": "Drought is ruinous for crops and superb for archaeology: the fields briefly printed a city plan nobody had seen."
+    }
+  ],
+  "track": {
+    "avgLeadDays": 3,
+    "flagged": 12,
+    "mainstream": 1,
+    "promoted": [
+      {
+        "date": "2026-12-21",
+        "flagged": "2026-12-18",
+        "id": "chile-los-bronces-spill"
+      }
+    ],
+    "since": "2026-12-06"
+  }
+}
