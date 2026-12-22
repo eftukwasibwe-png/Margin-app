@@ -611,7 +611,7 @@
       }
     ]
   },
-  "generatedAt": "2026-12-22T12:15:26Z",
+  "generatedAt": "2026-12-22T18:15:00Z",
   "headlines": [
     {
       "category": "Conflict",
@@ -629,8 +629,28 @@
       "place": "Strait of Hormuz",
       "region": "Middle East",
       "source": "Al Jazeera",
-      "summary": "Projectiles set a bulk carrier and a tanker ablaze in the Strait of Hormuz, another tanker was hit about 15 km north of Sohar in Oman on Monday, and a drone struck a tanker in Iraqi waters on Sunday. The Revolutionary Guards say they hit a Patriot air-defence site at Kuwait's Ali al-Salem air base; Kuwait said its air defences were intercepting missiles and drones and reported no damage.",
+      "summary": "Projectiles set a bulk carrier and a tanker ablaze in the Strait of Hormuz and another tanker was hit about 15 km north of Sohar in Oman, after a drone struck a tanker in Iraqi waters on Sunday. The Revolutionary Guards say missiles hit a Patriot site at Kuwait's Ali al-Salem air base in retaliation for a failed US attack on Jask; Kuwait, attacked for the fourth time since mid-November, reported interceptions but no damage.",
       "url": "https://www.aljazeera.com/news/2026/12/22/irans-irgc-says-it-hits-us-patriot-missile-site-at-kuwait-military"
+    },
+    {
+      "category": "Disaster",
+      "country": "South Sudan",
+      "coveredBy": [
+        "Al Jazeera",
+        "AP",
+        "Reuters"
+      ],
+      "date": "2026-12-22",
+      "headline": "Famine is imminent in three opposition-held counties of South Sudan's Jonglei state, experts warn",
+      "id": "south-sudan-famine-jonglei",
+      "lat": 8.25,
+      "lon": 32,
+      "missed": "None of the five counties flagged for famine risk had confirmed lean-season aid, the International Rescue Committee says, while South Sudan's 2026 aid plan was only just over 40% funded.",
+      "place": "Nyirol, Uror and Akobo West, Jonglei",
+      "region": "Africa",
+      "source": "Al Jazeera",
+      "summary": "The Famine Review Committee linked to the UN-backed IPC hunger monitor expects famine in Nyirol, Uror and Akobo West counties before the end of March, after fighting since January displaced about 465,000 people and killed more than 1,000. Some families are already living on wild fruit and water lilies, and a confirmed famine would be South Sudan's third since independence in 2011.",
+      "url": "https://www.aljazeera.com/news/2026/12/22/famine-to-hit-several-areas-of-south-sudan-imminently-experts-warn"
     },
     {
       "category": "Conflict",
@@ -692,24 +712,6 @@
     },
     {
       "category": "Politics",
-      "country": "Malaysia",
-      "coveredBy": [
-        "Al Jazeera"
-      ],
-      "date": "2026-12-21",
-      "headline": "Barisan Nasional quits Malaysia's unity government, leaving Anwar with a slim majority",
-      "id": "malaysia-bn-quits-anwar",
-      "lat": 3.14,
-      "lon": 101.69,
-      "missed": "Without BN's 30 MPs, Anwar's survival now rests on the 23 MPs of Sarawak's GPS, and he falls short of the 148 needed for constitutional amendments, Malaysiakini reports.",
-      "place": "Kuala Lumpur",
-      "region": "Asia",
-      "source": "Al Jazeera",
-      "summary": "The coalition led by Ahmad Zahid Hamidi said it had lost confidence in Prime Minister Anwar Ibrahim and that all its ministers and deputies would resign. Anwar insists he still commands a comfortable majority and has named Mohamed Khaled Nordin as deputy prime minister.",
-      "url": "https://www.aljazeera.com/news/2026/12/21/key-political-coalition-pulls-support-for-malaysia-pm-anwar-ibrahim"
-    },
-    {
-      "category": "Politics",
       "country": "Lebanon",
       "coveredBy": [
         "Reuters"
@@ -727,22 +729,22 @@
       "url": "https://www.yahoo.com/news/world/articles/lebanese-judge-issues-arrest-warrants-104454865.html"
     },
     {
-      "category": "Climate",
-      "country": "Ecuador",
+      "category": "Politics",
+      "country": "Malaysia",
       "coveredBy": [
         "Al Jazeera"
       ],
       "date": "2026-12-21",
-      "headline": "Ecuador declares a nationwide emergency as El Niño floods bury Manabí towns in mud",
-      "id": "ecuador-el-nino-floods-19",
-      "lat": -0.6,
-      "lon": -80.41,
-      "missed": "The floods are only the latest blow: the national risk agency says violent weather has killed at least 85 people across Ecuador since late August.",
-      "place": "San Vicente, Manabí",
-      "region": "Americas",
+      "headline": "Barisan Nasional quits Malaysia's unity government, leaving Anwar with a slim majority",
+      "id": "malaysia-bn-quits-anwar",
+      "lat": 3.14,
+      "lon": 101.69,
+      "missed": "Without BN's 30 MPs, Anwar's survival now rests on the 23 MPs of Sarawak's GPS, and he falls short of the 148 needed for constitutional amendments, Malaysiakini reports.",
+      "place": "Kuala Lumpur",
+      "region": "Asia",
       "source": "Al Jazeera",
-      "summary": "Floods linked to a powerful El Niño have killed 19 people, with San Vicente and Manta buried under mud and debris after 14 hours of rain on Friday. The military airlifted 55 people from San Vicente, and the EU has pledged about $1.3 million.",
-      "url": "https://www.aljazeera.com/news/2026/12/21/death-toll-rises-to-19-in-ecuador-floods-linked-to-el-nino"
+      "summary": "The coalition led by Ahmad Zahid Hamidi said it had lost confidence in Prime Minister Anwar Ibrahim and that all its ministers and deputies would resign. Anwar insists he still commands a comfortable majority and has named Mohamed Khaled Nordin as deputy prime minister.",
+      "url": "https://www.aljazeera.com/news/2026/12/21/key-political-coalition-pulls-support-for-malaysia-pm-anwar-ibrahim"
     },
     {
       "category": "Technology",
@@ -763,7 +765,7 @@
       "url": "https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal"
     }
   ],
-  "note": "Lost things resurface: a century-missing gravestone in a Romanian hospital garden, Iberian letters on a Toulouse sheep bone, and transformers for a dark Arctic hamlet that came up short. Uganda's coffee meets its EU deadline in eight days.",
+  "note": "Small finds, big signals: a Mapuche woman buried 500 years ago with her palín stick beside a new Valdivia bridge, and a blackout cutting off an Iranian general mid-speech. Uganda's coffee meets its EU deadline in eight days.",
   "stories": [
     {
       "category": "History",
@@ -901,6 +903,40 @@
       "summary": "Kenya Wildlife Service marked 80 years since Proclamation No. 48 created Kenya's first national park, also East Africa's first, on 16 December 1946. Its 117 sq km of Athi Plains savanna hold lions, giraffes, zebras, buffaloes and rhinos beside a capital city, which KWS calls \"the world's only wildlife capital\".",
       "url": "https://www.the-star.co.ke/news/2026-12-16-nairobi-national-park-marks-80-years-of-wildlife-conservation",
       "why": "Few capitals can say big cats and rhinos have shared their savanna with commuters for 80 years."
+    },
+    {
+      "category": "History",
+      "country": "Chile",
+      "date": "2026-12-15",
+      "headline": "A Mapuche woman buried 500 years ago with her palín stick turned up beside a new Valdivia bridge",
+      "id": "valdivia-mapuche-palin-grave",
+      "lat": -39.81,
+      "lon": -73.25,
+      "missed": "The bones were so fragile they crumbled on contact; tests on the vessels' contents and her teeth are still pending, and the Coliñir community has asked to rebury her on Isla Teja.",
+      "obscurity": 4,
+      "place": "Isla Teja, Valdivia",
+      "region": "Americas",
+      "source": "Diario Paillaco",
+      "summary": "Archaeologists clearing the way for Valdivia's new Cochrane bridge found the grave of a woman aged about 30 to 35 on Isla Teja, on the last day of a two-month rescue dig. She lay on her side facing the river with a huiño, the curved stick used in the Mapuche game palín, three ceramic vessels and a bronze ring; the local Coliñir community believes she was a palife, a player.",
+      "url": "https://www.diariopaillaco.cl/noticia/actualidad/2026/12/de-joven-mujer-palife-seria-la-tumba-hallada-en-obras-de-acceso-al-puente-cochrane-evaluaran-el-reentierro-de-los-restos",
+      "why": "Grave goods usually speak of status or trade; here the object chosen to bury with a woman 500 years ago was a sports stick."
+    },
+    {
+      "category": "Mishaps",
+      "country": "Iran",
+      "date": "2026-12-21",
+      "headline": "The lights went out on an Iranian general mid-speech, just as he recalled facing down the superpowers",
+      "id": "iran-general-speech-blackout",
+      "lat": 35.69,
+      "lon": 51.39,
+      "missed": "In November President Masoud Pezeshkian was himself filmed working in a dimly lit office in a winter jacket, as scheduled power cuts spread through Iran's energy crisis.",
+      "obscurity": 3,
+      "place": "Tehran",
+      "region": "Middle East",
+      "source": "The National",
+      "summary": "Maj Gen Mostafa Izadi, deputy commander-in-chief of the Revolutionary Guards, was telling a Basij event in Tehran how Iran had stood against the superpowers of East and West in the 1980-88 war when a power failure cut the feed and the room went dark. When the footage resumed he was standing beside the podium; there was no sign the outage was deliberate.",
+      "url": "https://www.thenationalnews.com/news/gulf/2026/12/21/lights-go-out-on-iran-general-as-he-speaks-of-confronting-superpowers/",
+      "why": "Iran's energy crisis, with scheduled power cuts, has reached even the stages where its commanders project strength."
     }
   ],
   "track": {
