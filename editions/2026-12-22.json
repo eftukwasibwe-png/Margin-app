@@ -611,7 +611,7 @@
       }
     ]
   },
-  "generatedAt": "2026-12-22T06:16:04Z",
+  "generatedAt": "2026-12-22T12:15:26Z",
   "headlines": [
     {
       "category": "Conflict",
@@ -621,7 +621,7 @@
         "AFP"
       ],
       "date": "2026-12-22",
-      "headline": "More ships burn in Hormuz as Iran's Revolutionary Guards also claim a strike on a Kuwaiti air base",
+      "headline": "Iran's Revolutionary Guards claim a strike on a US Patriot site in Kuwait as more tankers are hit",
       "id": "hormuz-two-more-ships-hit",
       "lat": 26.57,
       "lon": 56.25,
@@ -629,26 +629,27 @@
       "place": "Strait of Hormuz",
       "region": "Middle East",
       "source": "Al Jazeera",
-      "summary": "A tanker and a bulk carrier were hit by projectiles on Sunday, after Iran's Revolutionary Guards reported four ships struck on Saturday and at least eight on Thursday. The Guards now also claim an attack on a Patriot air-defence system at Kuwait's Ali al-Salem air base, while US Central Command says 174 vessels have been redirected under its blockade.",
-      "url": "https://www.yahoo.com/news/world/articles/two-more-ships-attacked-hormuz-083750767.html"
+      "summary": "Projectiles set a bulk carrier and a tanker ablaze in the Strait of Hormuz, another tanker was hit about 15 km north of Sohar in Oman on Monday, and a drone struck a tanker in Iraqi waters on Sunday. The Revolutionary Guards say they hit a Patriot air-defence site at Kuwait's Ali al-Salem air base; Kuwait said its air defences were intercepting missiles and drones and reported no damage.",
+      "url": "https://www.aljazeera.com/news/2026/12/22/irans-irgc-says-it-hits-us-patriot-missile-site-at-kuwait-military"
     },
     {
-      "category": "Politics",
-      "country": "Lebanon",
+      "category": "Conflict",
+      "country": "Iraq",
       "coveredBy": [
-        "Reuters"
+        "Al Jazeera",
+        "AP"
       ],
       "date": "2026-12-21",
-      "headline": "Lebanese judge indicts ex-officials and orders arrests over the 2020 Beirut port blast",
-      "id": "beirut-port-blast-indictment",
-      "lat": 33.9,
-      "lon": 35.52,
-      "missed": "Former ministers Ali Hassan Khalil and Ghazi Zeaiter, now MPs, were not summoned, and earlier arrest warrants against them have never been executed, Arab News reports.",
-      "place": "Beirut",
+      "headline": "Iran blames the US for a drone strike in southern Iraq that killed three Iranians and an Iraqi",
+      "id": "iraq-drone-strike-iranians",
+      "lat": 31.5,
+      "lon": 46,
+      "missed": "The strike lands as Zaidi's government, which has repeatedly delayed disarming the militias, now to 30 June 2027, is locked in a standoff with Kataeb Hezbollah over the Euphrates town of Jurf al-Sakhar.",
+      "place": "Baghdad-Basra highway, southern Iraq",
       "region": "Middle East",
-      "source": "Reuters",
-      "summary": "Judge Tarek Bitar issued the indictment on Monday with arrest warrants for at least 10 former senior officials, including ex-prime minister Hassan Diab; former army chief Jean Kahwaji and seven other ex-security officials were detained at the Justice Palace. Bitar called the blast, which killed more than 220 people, an accumulation of mistakes rather than a conspiracy, and sent ex-president Michel Aoun's file to parliament.",
-      "url": "https://www.yahoo.com/news/world/articles/lebanese-judge-issues-arrest-warrants-104454865.html"
+      "source": "Al Jazeera",
+      "summary": "A drone hit a vehicle on the highway between Baghdad and Basra on Monday, killing four people; Arabic media reported a senior Kataeb Hezbollah commander was among them, alongside Revolutionary Guard members. Iran's foreign ministry blamed the US and its security chief Mohsen Rezaei vowed revenge, while Prime Minister Ali al-Zaidi's office called the strike a flagrant violation and ordered an investigation.",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike"
     },
     {
       "category": "Politics",
@@ -671,6 +672,25 @@
       "url": "https://www.aljazeera.com/news/2026/12/22/un-security-council-recommends-catherine-pollard-as-interim-chief"
     },
     {
+      "category": "Health",
+      "country": "China",
+      "coveredBy": [
+        "Al Jazeera",
+        "Reuters"
+      ],
+      "date": "2026-12-22",
+      "headline": "China reports its first MERS cases since 2015: three in Urumqi, with no travel or camel contact",
+      "id": "china-mers-urumqi",
+      "lat": 43.83,
+      "lon": 87.62,
+      "missed": "Of the 124 close contacts traced, 81 are health workers, and the cases surfaced only because hospitals ran metagenomic sequencing on respiratory samples, the WHO's outbreak notice says.",
+      "place": "Urumqi, Xinjiang",
+      "region": "Asia",
+      "source": "Al Jazeera",
+      "summary": "China notified the WHO on 18 December of three laboratory-confirmed MERS cases in Urumqi, including a woman in her 70s who died on 2 December; none had travelled or reported contact with camels or other patients. One virus is about 99.87% similar to camel strains from Kazakhstan, and the WHO advises against travel or trade restrictions on China.",
+      "url": "https://www.aljazeera.com/news/2026/12/22/mers-cases-confirmed-in-china-heres-what-you-need-to-know"
+    },
+    {
       "category": "Politics",
       "country": "Malaysia",
       "coveredBy": [
@@ -689,59 +709,22 @@
       "url": "https://www.aljazeera.com/news/2026/12/21/key-political-coalition-pulls-support-for-malaysia-pm-anwar-ibrahim"
     },
     {
-      "category": "Technology",
-      "country": "United States",
-      "coveredBy": [
-        "Al Jazeera"
-      ],
-      "date": "2026-12-21",
-      "headline": "Congress sends AI chip export curbs to Trump after a 331-0 House vote, amid an Nvidia scandal",
-      "id": "us-chip-export-bills-trump",
-      "lat": 38.89,
-      "lon": -77.01,
-      "missed": "The Chip Security Act would require exported chips to carry location verification or other tracking, so regulators can check they have not been diverted.",
-      "place": "Washington, DC",
-      "region": "Americas",
-      "source": "Al Jazeera",
-      "summary": "After the Senate passed three export-control bills without objection, the House approved the package unanimously on Monday, setting tiers that cover Nvidia's Blackwell and older H200 chips. The votes follow hearings into how Nvidia's advanced chips reached China despite restrictions.",
-      "url": "https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal"
-    },
-    {
       "category": "Politics",
-      "country": "Cuba",
+      "country": "Lebanon",
       "coveredBy": [
-        "Al Jazeera"
-      ],
-      "date": "2026-12-20",
-      "headline": "Cuba says it is ready to talk to Washington as reports of a Guantánamo troop build-up grow",
-      "id": "cuba-ready-for-dialogue",
-      "lat": 23.11,
-      "lon": -82.37,
-      "missed": "The ambassador made the offer in a Fox News appearance, and called reports that Cuban leaders were planning to go into exile untrue.",
-      "place": "Havana",
-      "region": "Americas",
-      "source": "Al Jazeera",
-      "summary": "Cuba's UN ambassador said the island is open to dialogue to avoid a military confrontation, a day after President Díaz-Canel warned an invasion would bring \"hell on earth\". The Pentagon did not deny reports of more troops at Guantánamo Bay.",
-      "url": "https://www.aljazeera.com/news/2026/12/20/cuba-ready-for-dialogue-ambassador-to-un-says"
-    },
-    {
-      "category": "Disaster",
-      "country": "India",
-      "coveredBy": [
-        "Al Jazeera",
         "Reuters"
       ],
-      "date": "2026-12-20",
-      "headline": "Toll from West Bengal coal mine blast reaches 50 as families are told to assume the missing are dead",
-      "id": "asansol-mine-blast-50",
-      "lat": 23.68,
-      "lon": 86.98,
-      "missed": "The same mine lost 175 miners in a 1958 explosion, and it is run under a revenue-sharing deal with a private firm, reviving calls to end private involvement in coal mining.",
-      "place": "Asansol, West Bengal",
-      "region": "Asia",
-      "source": "Al Jazeera",
-      "summary": "A likely methane explosion on 13 December trapped about 60 workers in the Chinakuri No 3 mine; army divers have joined recovery teams. It could become India's deadliest coal mine accident since 1995.",
-      "url": "https://www.aljazeera.com/news/2026/12/20/indian-mine-blast-death-toll-rises-to-50-as-rescue-enters-final-phase"
+      "date": "2026-12-21",
+      "headline": "Lebanese judge indicts ex-officials and orders arrests over the 2020 Beirut port blast",
+      "id": "beirut-port-blast-indictment",
+      "lat": 33.9,
+      "lon": 35.52,
+      "missed": "Former ministers Ali Hassan Khalil and Ghazi Zeaiter, now MPs, were not summoned, and earlier arrest warrants against them have never been executed, Arab News reports.",
+      "place": "Beirut",
+      "region": "Middle East",
+      "source": "Reuters",
+      "summary": "Judge Tarek Bitar issued the indictment on Monday with arrest warrants for at least 10 former senior officials, including ex-prime minister Hassan Diab; former army chief Jean Kahwaji and seven other ex-security officials were detained at the Justice Palace. Bitar called the blast, which killed more than 220 people, an accumulation of mistakes rather than a conspiracy, and sent ex-president Michel Aoun's file to parliament.",
+      "url": "https://www.yahoo.com/news/world/articles/lebanese-judge-issues-arrest-warrants-104454865.html"
     },
     {
       "category": "Climate",
@@ -760,6 +743,24 @@
       "source": "Al Jazeera",
       "summary": "Floods linked to a powerful El Niño have killed 19 people, with San Vicente and Manta buried under mud and debris after 14 hours of rain on Friday. The military airlifted 55 people from San Vicente, and the EU has pledged about $1.3 million.",
       "url": "https://www.aljazeera.com/news/2026/12/21/death-toll-rises-to-19-in-ecuador-floods-linked-to-el-nino"
+    },
+    {
+      "category": "Technology",
+      "country": "United States",
+      "coveredBy": [
+        "Al Jazeera"
+      ],
+      "date": "2026-12-21",
+      "headline": "Congress sends AI chip export curbs to Trump after a 331-0 House vote, amid an Nvidia scandal",
+      "id": "us-chip-export-bills-trump",
+      "lat": 38.89,
+      "lon": -77.01,
+      "missed": "The Chip Security Act would require exported chips to carry location verification or other tracking, so regulators can check they have not been diverted.",
+      "place": "Washington, DC",
+      "region": "Americas",
+      "source": "Al Jazeera",
+      "summary": "After the Senate passed three export-control bills without objection, the House approved the package unanimously on Monday, setting tiers that cover Nvidia's Blackwell and older H200 chips. The votes follow hearings into how Nvidia's advanced chips reached China despite restrictions.",
+      "url": "https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal"
     }
   ],
   "note": "Lost things resurface: a century-missing gravestone in a Romanian hospital garden, Iberian letters on a Toulouse sheep bone, and transformers for a dark Arctic hamlet that came up short. Uganda's coffee meets its EU deadline in eight days.",
