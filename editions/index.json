@@ -2,6 +2,14 @@
   "editions": [
     {
       "bubbling": 7,
+      "count": 8,
+      "date": "2026-12-22",
+      "headlines": 8,
+      "lead": "A Roman-era Aramaic gravestone lost for a century turned up in a hospital garden near Constanța",
+      "updated": "2026-12-22T06:16:04Z"
+    },
+    {
+      "bubbling": 7,
       "count": 10,
       "date": "2026-12-21",
       "degrees": "2026-12-21T06:53:13Z",
@@ -159,5 +167,5 @@
       "lead": "An entire island in Kiribati was told to pack up within 24 hours"
     }
   ],
-  "updated": "2026-12-21T18:17:02Z"
+  "updated": "2026-12-22T06:16:46Z"
 }
