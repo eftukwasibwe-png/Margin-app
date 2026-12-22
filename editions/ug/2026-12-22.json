@@ -1,0 +1,325 @@
+{
+  "bubbling": [
+    {
+      "bigScore": 2,
+      "category": "Economy",
+      "country": "Uganda",
+      "date": "2026-12-18",
+      "firstFlagged": "2026-12-17",
+      "headline": "Egyptian contractor returns to Kigezi's stalled tourism roads just as its UGX 16.8bn advance is recovered",
+      "id": "kabale-bunyonyi-road-refund",
+      "lat": -1.25,
+      "lon": 29.99,
+      "missed": "Nile Post found the Works ministry's own spokesman unaware that the contractor had returned, while Samcrete says it has begun legal proceedings against the government but would prefer to settle.",
+      "momentum": [
+        {
+          "date": "2026-04-30",
+          "text": "Works at 2.13% against a planned 37.15%"
+        },
+        {
+          "date": "2026-07-08",
+          "text": "Works minister tells Parliament that contract termination has begun"
+        },
+        {
+          "date": "2026-12-15",
+          "text": "Samcrete equipment seen back on site near Lake Bunyonyi"
+        },
+        {
+          "date": "2026-12-16",
+          "text": "IG announces full refund of the advance to the Consolidated Fund"
+        },
+        {
+          "date": "2026-12-17",
+          "text": "Government response to Parliament says work has resumed on both roads"
+        }
+      ],
+      "nation": "Western",
+      "obscurity": 4,
+      "place": "Kabale and Kisoro",
+      "region": "Africa",
+      "signal": "medium",
+      "source": "Daily Express",
+      "summary": "The Inspectorate of Government says Samcrete has refunded the full UGX 16.8 billion advance on the UGX 112 billion Kabale-Lake Bunyonyi and Kisoro-Mgahinga roads, which stood at 2.13% complete in April. Yet its machines were back near Lake Bunyonyi on 15 December, and a government response to Parliament on 17 December said work had resumed.",
+      "url": "https://dailyexpress.co.ug/2026/12/18/ig-recovers-shs16-8-billion-samcrete-kigezi-roads/",
+      "watchFor": "The Works ministry cashing the performance security by 22 December, a court case or settlement with Samcrete, or a formal decision to terminate the contract.",
+      "why": "If the performance security is cashed by the 22 December deadline while the contractor is back at work, government must decide whether to keep or replace the firm on two of the south-west's main tourism routes."
+    },
+    {
+      "bigScore": 2,
+      "category": "Economy",
+      "country": "Uganda",
+      "date": "2026-12-13",
+      "firstFlagged": "2026-12-09",
+      "headline": "Airtel's Quick Loan outage reaches 12 days, locking out even borrowers who say they have repaid",
+      "id": "airtel-quick-loan-outage",
+      "lat": 0.35,
+      "lon": 32.58,
+      "missed": "Business Times Uganda points out that Finance Minister Henry Musasizi criticised debt-trapping digital credit on 4 December, as government reportedly weighs tighter oversight of digital lenders.",
+      "momentum": [
+        {
+          "date": "2026-12-07",
+          "text": "Airtel acknowledges a Quick Loan 'service disruption' on social media"
+        },
+        {
+          "date": "2026-12-08",
+          "text": "Airtel PR blames a system upgrade and reconciliation; no restoration date"
+        },
+        {
+          "date": "2026-12-13",
+          "text": "Outage put at 12 days; still no firm restoration date"
+        }
+      ],
+      "nation": "Uganda-wide",
+      "obscurity": 3,
+      "place": "Uganda-wide",
+      "region": "Africa",
+      "signal": "medium",
+      "source": "Business Times Uganda",
+      "summary": "Airtel Money's Quick Loan, underwritten by Housing Finance Bank, had been down for 12 days by 13 December, Business Times Uganda reported, with some customers who say they cleared earlier loans still refused credit. Airtel says the service was switched off for a system upgrade and reconciliation that has taken longer than expected, and has given no firm date for its return.",
+      "url": "https://businesstimesug.com/please-bring-it-back-airtel-customers-beg-as-quick-loan-outage-hits-12-days/",
+      "watchFor": "A restoration date or cause from Airtel, new digital-lending rules, or Bank of Uganda, UCC or MPs commenting on the outage.",
+      "why": "Mobile-money credit is now a daily lifeline for millions, and the Prime Minister raised concerns about mobile-money borrowing in Parliament in November, so a lengthy outage could draw in MPs or regulators."
+    },
+    {
+      "bigScore": 2,
+      "category": "Society",
+      "country": "Uganda",
+      "date": "2026-12-19",
+      "firstFlagged": "2026-12-21",
+      "headline": "In Zombo, dead pensioners' grants sit unclaimed in the bank while the living wait for a promised lower age",
+      "id": "sage-unclaimed-zombo",
+      "lat": 2.51,
+      "lon": 30.91,
+      "missed": "Census figures cited by Nile Post show Zombo has 18,563 people aged 60 or over but only 3,288 aged 80 or over; our search found no other outlet reporting the unclaimed money.",
+      "momentum": [
+        {
+          "date": "2026-09-30",
+          "text": "Minister: cut in SAGE age to 65 is stalled by a UGX 252bn funding gap"
+        },
+        {
+          "date": "2026-12-19",
+          "text": "SAGE officer reveals about UGX 375m unclaimed for Zombo's deceased beneficiaries"
+        }
+      ],
+      "nation": "Northern",
+      "obscurity": 4,
+      "place": "Zombo",
+      "region": "Africa",
+      "signal": "medium",
+      "source": "Nile Post",
+      "summary": "An officer for SAGE, the state grant for older people, says about UGX 375 million owed to deceased beneficiaries in Zombo is unclaimed at Centenary Bank, and the total could near UGX 1 billion, because paperwork is delayed, especially by parish chiefs. Older residents there also want the age for the state grant cut from 80 to 60.",
+      "url": "https://nilepost.co.ug/news/395830/zombo-elders-want-sage-eligibility-age-reduced-from-80-to-60",
+      "watchFor": "Figures for unclaimed SAGE money from other districts, action against parish chiefs, or funding for the lower qualifying age in the 2027/28 budget.",
+      "why": "If the same paperwork problem exists in other districts, families nationwide could be owed grant money, adding pressure over a cut in the qualifying age to 65 that Cabinet approved but did not fund."
+    },
+    {
+      "bigScore": 2,
+      "category": "Environment",
+      "country": "Uganda",
+      "date": "2026-12-20",
+      "firstFlagged": "2026-12-21",
+      "headline": "Boundary pillars go up along four rivers in oil-rich Buliisa, and farmers who stay put face eviction",
+      "id": "buliisa-river-boundaries",
+      "lat": 2.2,
+      "lon": 31.5,
+      "missed": "Local station Biiso FM reported the scale beforehand: 1,075 concrete pillars along about 104 km, with the Petroleum Authority among the listed partners.",
+      "momentum": [
+        {
+          "date": "2026-12-09",
+          "text": "Ministry and Nature Uganda begin meetings with Buliisa leaders"
+        },
+        {
+          "date": "2026-12-18",
+          "text": "First boundary pillars installed at River Waiga, Ngwedo"
+        },
+        {
+          "date": "2026-12-20",
+          "text": "District commissioner's warning of evictions reported nationally by New Vision"
+        }
+      ],
+      "nation": "Western",
+      "obscurity": 4,
+      "place": "Ngwedo, Buliisa",
+      "region": "Africa",
+      "signal": "medium",
+      "source": "New Vision",
+      "summary": "The water ministry began marking buffer zones on the Avogera, Waiga, Kibambura and Kasinyi rivers on 18 December, blaming riverside farming, brickmaking and building for silting them up. Buliisa's resident district commissioner says encroachers who do not leave voluntarily will be evicted.",
+      "url": "https://www.newvision.co.ug/category/agriculture/govt-embarks-on-demarcation-of-four-rivers-in-NV_246075_122026",
+      "watchFor": "The first evictions or arrests over uprooted pillars, compensation or alternative-livelihood demands, or the exercise moving to other districts.",
+      "why": "Officials say the exercise is national and follows a presidential directive, so how Buliisa handles farmers who lose riverside land could set the pattern for lakes, rivers and wetlands elsewhere."
+    }
+  ],
+  "date": "2026-12-22",
+  "generatedAt": "2026-12-22T05:44:47Z",
+  "headlines": [
+    {
+      "category": "Politics",
+      "country": "Uganda",
+      "coveredBy": [
+        "Daily Monitor",
+        "New Vision",
+        "NTV Uganda",
+        "ChimpReports"
+      ],
+      "date": "2026-12-21",
+      "headline": "Law Society joins Muntu's family in a habeas corpus bid, with a High Court hearing set for 23 December",
+      "id": "muntu-habeas-corpus-hearing",
+      "lat": 0.35,
+      "lon": 32.58,
+      "missed": "Radio Pacis reports the Law Society also wants access for Muntu's personal doctor, and relies on Article 23(9), under which habeas corpus can never be suspended.",
+      "nation": "Central",
+      "place": "Kampala",
+      "region": "Africa",
+      "source": "Daily Monitor",
+      "summary": "Muntu's brother Herbert Nuwagaba Muntu and the Uganda Law Society have asked the High Court's Civil Division for a writ of habeas corpus, naming the Attorney General, the Chief of Defence Forces, the police chief and the Directorate of Intelligence and Security. The army says the retired major general, held since last week, will face the General Court Martial, while his ANT party denies rumours that he has been released.",
+      "url": "https://www.monitor.co.ug/uganda/news/national/family-petitions-court-for-muntu-s-release-after-incommunicado-arrest-11255200"
+    },
+    {
+      "category": "Politics",
+      "country": "Uganda",
+      "coveredBy": [
+        "New Vision",
+        "Nile Post"
+      ],
+      "date": "2026-12-21",
+      "headline": "Minister's anti-corruption tour of Acholi ends in Agago with 32 officials recommended for interdiction",
+      "id": "balaam-agago-interdictions",
+      "lat": 2.76,
+      "lon": 33.3,
+      "missed": "Beyond the suspensions, the Agago meeting heard that Layita Health Centre III's unfinished outpatient block was commissioned anyway, and that Omia Pachwa seed school's construction has stalled for about nine months.",
+      "nation": "Northern",
+      "place": "Patongo, Agago",
+      "region": "Africa",
+      "source": "New Vision",
+      "summary": "At a public meeting in Patongo on 20 December, Minister Balaam Barugahara recommended interdicting 32 Agago district officials pending investigation into alleged Parish Development Model and cattle-restocking irregularities, sale of jobs and redirected pension payments. Agago was the last stop of an Acholi tour that earlier targeted 51 officials in Kitgum and 37 in Lamwo.",
+      "url": "https://www.newvision.co.ug/category/news/over-30-agago-officials-for-interdiction-as-b-NV_246127_122026"
+    },
+    {
+      "category": "Society",
+      "country": "Uganda",
+      "coveredBy": [
+        "New Vision"
+      ],
+      "date": "2026-12-21",
+      "headline": "Museveni pardons 29 petty offenders as Uganda's prisons hold almost four times their capacity",
+      "id": "museveni-pardons-29",
+      "lat": 0.35,
+      "lon": 32.58,
+      "missed": "Nearly half of Uganda's prisoners, 45.8%, are on remand awaiting trial rather than convicted, so pardons like this one cannot reach them.",
+      "nation": "Uganda-wide",
+      "place": "Uganda-wide",
+      "region": "Africa",
+      "source": "New Vision",
+      "summary": "Uganda Prisons Service spokesperson Frank Baine said on 21 December that all 29 had been freed under an instrument of pardon dated 28 November, issued on the advice of the Advisory Committee on the Prerogative of Mercy. Prisons held 88,294 inmates this month against a capacity of 23,672.",
+      "url": "https://www.newvision.co.ug/category/news/president-museveni-pardons-29-convicted-petty-NV_246123_122026"
+    },
+    {
+      "category": "Society",
+      "country": "Uganda",
+      "coveredBy": [
+        "New Vision"
+      ],
+      "date": "2026-12-21",
+      "headline": "Lawyer Edwin Karugire is elected unopposed to chair Makerere University's council until 2030",
+      "id": "makerere-council-karugire",
+      "lat": 0.33,
+      "lon": 32.57,
+      "missed": "Daily Express notes that Karugire is President Museveni's son-in-law, a detail New Vision's report left out; the two outlets also give different council sizes, 21 and 24 members.",
+      "nation": "Central",
+      "place": "Makerere, Kampala",
+      "region": "Africa",
+      "source": "New Vision",
+      "summary": "Corporate lawyer Edwin Karugire of K&K Advocates was elected unopposed on 21 December at the first sitting of Makerere's new council, with lawyer Irene Rusoke as his deputy; both are government appointees. The council is the university's supreme governing body and serves a four-year term.",
+      "url": "https://www.newvision.co.ug/category/news/lawyer-karugire-elected-unopposed-as-new-make-NV_246153_122026"
+    }
+  ],
+  "note": "Muntu's habeas corpus hearing is due on Wednesday. In the margins, an MP's burial truck in Pallisa and Katakwi's borrowers pawning ID cards show the festive season's cost in the east.",
+  "stories": [
+    {
+      "category": "People",
+      "country": "Uganda",
+      "date": "2026-12-21",
+      "headline": "An MP's truck carries 100 mourners to a burial on UGX 300,000 of fuel, and UGX 200,000 goes missing",
+      "id": "pallisa-burial-truck",
+      "lat": 1.15,
+      "lead": true,
+      "lon": 33.71,
+      "missed": "Residents say that before the truck, hiring transport for the 25 km from Gogonyo to Kameke could cost UGX 400,000; the MP now wants fuel printouts posted publicly.",
+      "nation": "Eastern",
+      "obscurity": 5,
+      "place": "Pallisa",
+      "region": "Africa",
+      "source": "Daily Express",
+      "summary": "Pallisa Woman MP Catherine Achola bought a community truck to carry residents to burials, prayers, weddings and family visits, with users meant to pay only for fuel, calculated by her office. At the burial of a 90-year-old woman she said middlemen were charging UGX 5,000 a head, so 100 mourners paid UGX 500,000 for a trip whose fuel cost UGX 300,000.",
+      "url": "https://dailyexpress.co.ug/2026/12/21/mp-achola-warns-against-middlemen-exploiting-pallisa-community-truck-users/",
+      "why": "It shows how quickly an MP's goodwill gift can become a small business for whoever controls the bookings."
+    },
+    {
+      "category": "People",
+      "country": "Uganda",
+      "date": "2026-12-21",
+      "headline": "Katakwi summons every moneylender in the district as festive borrowers hand over their national ID cards",
+      "id": "katakwi-festive-lenders-ids",
+      "lat": 1.89,
+      "lon": 33.97,
+      "missed": "The same weekend, Pallisa's MP urged families not to spend school-fee savings on Christmas: two eastern leaders warning about the January money squeeze.",
+      "nation": "Eastern",
+      "obscurity": 4,
+      "place": "Katakwi",
+      "region": "Africa",
+      "source": "New Vision",
+      "summary": "Katakwi's district council has resolved to summon all moneylenders operating there, who must prove at the commercial office that they qualify to lend and present their policies. LC5 chairperson Geoffrey Omolo warned that high interest and daily repayments could force some borrowers to flee their homes, and urged residents not to surrender their ID cards.",
+      "url": "https://www.newvision.co.ug/category/news/katakwi-moves-to-rein-in-exploitative-festive-NV_246144_122026",
+      "why": "A district council taking on informal lenders is a small, local test of a problem most of rural Uganda faces every January."
+    },
+    {
+      "category": "Culture",
+      "country": "Uganda",
+      "date": "2026-12-21",
+      "headline": "A protest cartoon about disturbing an oppressor's peace reappears on ministry feeds promoting AFCON 2027",
+      "id": "spire-cartoon-afcon",
+      "lat": 0.35,
+      "lon": 32.58,
+      "missed": "The National Identification and Registration Authority posted the same edited version, so two government bodies used it; Spire complained they did not even ask.",
+      "nation": "Central",
+      "obscurity": 3,
+      "place": "Kampala",
+      "region": "Africa",
+      "source": "Nile Post",
+      "summary": "Cartoonist Jimmy Spire Ssentongo's drawing of a man holding a placard reading \"Disturbing the Peace of an Oppressor is a Moral Duty\" was posted by the Ministry of Education and Sports with the placard changed to \"Uganda is ready for AFCON 2027\" and the man's clothes altered. Spire says the agencies could have commissioned work or bought the rights, and tagged a lawyer.",
+      "url": "https://nilepost.co.ug/news/396061/spire-accuses-government-agencies-of-copyright-infringement-over-afcon-cartoon",
+      "why": "It is a rare copyright complaint against the state by one of its sharpest critics, whose message was swapped for the government's own."
+    },
+    {
+      "category": "People",
+      "country": "Uganda",
+      "date": "2026-12-21",
+      "headline": "Born in Kigezi in 1936 to a South African miner, State House's secretary for the elderly turns 90",
+      "id": "bezuidenhout-90",
+      "lat": 0.32,
+      "lon": 32.58,
+      "missed": "Coverage focused on the papal honour; the substance is her foundation's planned home in Mukono for over-65s abandoned by family, backed by a UGX 200 million presidential pledge.",
+      "nation": "Central",
+      "obscurity": 4,
+      "place": "Kampala",
+      "region": "Africa",
+      "source": "New Vision",
+      "summary": "Juliana Bezuidenhout, the President's private secretary for elderly affairs, celebrated her 90th birthday at a Kampala hotel with a Mass, a framed portrait of the Pope bearing his birthday wishes, and the launch of her memoir, The Promise. The daughter of a South African miner and a Mukiga woman, she qualified as a teacher in 1959, spent 35 years in education and led the Uganda Girl Guides for nine years.",
+      "url": "https://www.newvision.co.ug/category/news/pope-honours-presidents-aide-with-special-90t-NV_246122_122026",
+      "why": "Her nine decades run from colonial Kigezi through schools and the Girl Guides to a State House post for people her own age."
+    }
+  ],
+  "track": {
+    "avgLeadDays": 7,
+    "flagged": 10,
+    "mainstream": 1,
+    "promoted": [
+      {
+        "date": "2026-12-17",
+        "flagged": "2026-12-10",
+        "id": "eudr-coffee-countdown"
+      }
+    ],
+    "since": "2026-12-08"
+  }
+}
