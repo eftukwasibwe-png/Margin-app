@@ -271,6 +271,346 @@
     }
   ],
   "date": "2026-12-22",
+  "degrees": {
+    "anchors": [
+      {
+        "id": "ug-bonds",
+        "kind": "money",
+        "label": "Uganda bonds"
+      },
+      {
+        "id": "commute",
+        "kind": "place",
+        "label": "Commute"
+      },
+      {
+        "id": "work",
+        "kind": "work",
+        "label": "Work"
+      },
+      {
+        "id": "my-weekly-shop",
+        "kind": "money",
+        "label": "My weekly shop"
+      }
+    ],
+    "anchorsAt": "2026-12-08T00:02:41.034Z",
+    "basedOn": {
+      "ug": "2026-12-22T05:44:47Z",
+      "uk": "2026-12-22T05:39:29Z",
+      "world": "2026-12-22T06:16:04Z"
+    },
+    "generatedAt": "2026-12-22T06:55:11Z",
+    "quiet": [
+      "commute"
+    ],
+    "v": 2,
+    "week": {
+      "byAnchor": {
+        "commute": {
+          "cost": 0,
+          "favour": 0,
+          "watch": 1
+        },
+        "my-weekly-shop": {
+          "cost": 9,
+          "favour": 2,
+          "watch": 10
+        },
+        "ug-bonds": {
+          "cost": 0,
+          "favour": 0,
+          "watch": 14
+        },
+        "work": {
+          "cost": 0,
+          "favour": 0,
+          "watch": 17
+        }
+      },
+      "days": 6,
+      "line": "Over 6 days the weekly shop drew the most routes, often pointing to higher prices; work and Uganda bonds had only routes to watch."
+    },
+    "you": [
+      {
+        "anchor": "my-weekly-shop",
+        "category": "Conflict",
+        "ed": "world",
+        "headline": "More ships burn in Hormuz as Iran's Revolutionary Guards also claim a strike on a Kuwaiti air base",
+        "id": "hormuz-two-more-ships-hit",
+        "impact": {
+          "dir": "watch",
+          "horizon": "weeks",
+          "size": "small",
+          "sure": 2,
+          "tag": "Fuel",
+          "text": "UK food prices may ease more slowly if diesel stops falling",
+          "when": "next few weeks"
+        },
+        "place": "Strait of Hormuz",
+        "route": [
+          {
+            "node": "The story: more ships hit in Hormuz",
+            "source": "Al Jazeera",
+            "str": "s",
+            "type": "SUPPLY",
+            "url": "https://www.yahoo.com/news/world/articles/two-more-ships-attacked-hormuz-083750767.html",
+            "verb": "keeps up the price of",
+            "why": "A tanker and a bulk carrier were hit on Sunday, and Hormuz crude flows are down to about 60% of pre-war levels."
+          },
+          {
+            "node": "UK wholesale petrol and diesel",
+            "source": "PetrolPrices.co.uk",
+            "str": "s",
+            "type": "MONEY",
+            "url": "https://petrolprices.co.uk/christmas-getaway-fuel-prices-record-fall-slowing-december-2026.php",
+            "verb": "can slow falls in",
+            "why": "The AA says wholesale fuel costs have turned up, pointing to pump prices levelling off; diesel averaged 180.1p on 22 December."
+          },
+          {
+            "node": "UK diesel prices",
+            "str": "l",
+            "type": "SUPPLY",
+            "verb": "adds to the cost of",
+            "weak": true,
+            "why": "Diesel moves food from farms to shops, so fuel that stops getting cheaper can slow any easing in grocery prices."
+          }
+        ],
+        "sec": "head",
+        "short": "Hormuz attacks",
+        "source": "Al Jazeera",
+        "url": "https://www.yahoo.com/news/world/articles/two-more-ships-attacked-hormuz-083750767.html"
+      },
+      {
+        "anchor": "ug-bonds",
+        "category": "Conflict",
+        "ed": "world",
+        "headline": "More ships burn in Hormuz as Iran's Revolutionary Guards also claim a strike on a Kuwaiti air base",
+        "id": "hormuz-two-more-ships-hit",
+        "impact": {
+          "dir": "watch",
+          "horizon": "months",
+          "size": "small",
+          "sure": 2,
+          "tag": "Real yield",
+          "text": "Real returns on Uganda shilling bonds may stay squeezed while fuel is dear",
+          "when": "coming months"
+        },
+        "place": "Strait of Hormuz",
+        "route": [
+          {
+            "node": "The story: more ships hit in Hormuz",
+            "source": "Al Jazeera",
+            "str": "s",
+            "type": "SUPPLY",
+            "url": "https://www.yahoo.com/news/world/articles/two-more-ships-attacked-hormuz-083750767.html",
+            "verb": "keeps up the price of",
+            "why": "A tanker and a bulk carrier were hit on Sunday, and Hormuz crude flows are down to about 60% of pre-war levels."
+          },
+          {
+            "node": "World crude oil prices",
+            "source": "The Rio Times",
+            "str": "s",
+            "type": "MONEY",
+            "url": "https://www.riotimesonline.com/uganda-inflation-november-2026/",
+            "verb": "feeds into",
+            "why": "Uganda imports its fuel, so dearer crude passes into pump prices; petrol was 37.7% and diesel 54.1% dearer in November."
+          },
+          {
+            "node": "Uganda's 7.2% inflation",
+            "source": "The Rio Times",
+            "str": "s",
+            "type": "MONEY",
+            "url": "https://www.riotimesonline.com/uganda-inflation-november-2026/",
+            "verb": "erodes the real return on",
+            "why": "Inflation rose to 7.2% in November from 5.8% in October; the faster prices rise, the less a fixed bond coupon buys."
+          }
+        ],
+        "sec": "head",
+        "short": "Hormuz attacks",
+        "source": "Al Jazeera",
+        "url": "https://www.yahoo.com/news/world/articles/two-more-ships-attacked-hormuz-083750767.html"
+      },
+      {
+        "anchor": "ug-bonds",
+        "category": "Economy",
+        "ed": "world",
+        "headline": "Eight days before EU deforestation rules bite, only about 40% of Uganda's coffee farms are mapped",
+        "id": "uganda-coffee-eudr",
+        "impact": {
+          "dir": "watch",
+          "horizon": "months",
+          "size": "small",
+          "sure": 1,
+          "tag": "Shilling",
+          "text": "Coffee hold-ups could shift the value of Uganda shilling bonds in pounds",
+          "when": "1-3 months"
+        },
+        "place": "Kampala",
+        "route": [
+          {
+            "node": "The story: EU coffee rules from 30 Dec",
+            "source": "Nile Post",
+            "str": "s",
+            "type": "LAW",
+            "url": "https://nilepost.co.ug/news/395412/tayebwa-urges-mps-to-prepare-farmers-for-eu-anti-deforestation-rules",
+            "verb": "could hold up",
+            "why": "From 30 December coffee sold into the EU must be traceable to its plot, but only about 1.65m of some 4m farms are mapped."
+          },
+          {
+            "node": "Uganda's coffee sales to Europe",
+            "source": "Nile Post",
+            "str": "s",
+            "type": "MONEY",
+            "url": "https://nilepost.co.ug/news/395412/tayebwa-urges-mps-to-prepare-farmers-for-eu-anti-deforestation-rules",
+            "verb": "bring dollars that support",
+            "why": "Europe takes most of Uganda's coffee, and the agriculture ministry says over $1.47bn a year in earnings could be at risk."
+          },
+          {
+            "node": "The Uganda shilling",
+            "str": "l",
+            "type": "MONEY",
+            "verb": "sets the overseas value of",
+            "weak": true,
+            "why": "If coffee dollars slow, the shilling could weaken, which changes the value of shilling bonds in other currencies."
+          }
+        ],
+        "sec": "bub",
+        "short": "EU coffee rules",
+        "source": "Nile Post",
+        "url": "https://nilepost.co.ug/news/395412/tayebwa-urges-mps-to-prepare-farmers-for-eu-anti-deforestation-rules"
+      },
+      {
+        "anchor": "work",
+        "category": "Politics",
+        "ed": "uk",
+        "headline": "Burnham orders an inquiry into government briefings against the King over his Lords abolition plan",
+        "id": "burnham-king-briefings-inquiry",
+        "impact": {
+          "dir": "watch",
+          "horizon": "years",
+          "size": "noticeable",
+          "sure": 3,
+          "tag": "Lords bill",
+          "text": "Public lawyers could face a major constitutional bill to replace the Lords",
+          "when": "1-3 years"
+        },
+        "place": "Westminster, London",
+        "route": [
+          {
+            "node": "The story: Burnham presses on over the Lords",
+            "source": "PA Media (via Newark Advertiser)",
+            "str": "s",
+            "type": "LAW",
+            "url": "https://www.newarkadvertiser.co.uk/national/andy-burnham-pledges-to-take-action-against-those-briefing-against-the-king-175798/",
+            "verb": "keeps alive the plan for",
+            "why": "Amid a row with the Palace, No 10 says it will still replace the Lords with a Senate, and ceremonies would survive abolition."
+          },
+          {
+            "node": "A bill to replace the Lords with a Senate",
+            "str": "l",
+            "type": "LAW",
+            "verb": "brings new work to",
+            "weak": true,
+            "why": "Abolishing a chamber of Parliament would need a major constitutional bill, which can bring drafting, advice and challenge."
+          }
+        ],
+        "sec": "head",
+        "short": "Lords reform",
+        "source": "PA Media (via Newark Advertiser)",
+        "url": "https://www.newarkadvertiser.co.uk/national/andy-burnham-pledges-to-take-action-against-those-briefing-against-the-king-175798/"
+      },
+      {
+        "anchor": "my-weekly-shop",
+        "category": "Economy",
+        "ed": "uk",
+        "headline": "Shetland fishermen press the fisheries minister for fuel aid as subsidised EU boats fish the same waters",
+        "id": "fishing-fleet-fuel-aid",
+        "impact": {
+          "dir": "cost",
+          "horizon": "months",
+          "size": "small",
+          "sure": 2,
+          "tag": "Fish",
+          "text": "UK fish prices may stay high while boats' fuel bills are high",
+          "when": "next few months"
+        },
+        "place": "Lerwick, Shetland",
+        "route": [
+          {
+            "node": "The story: Shetland boats seek fuel aid",
+            "source": "The Shetland Times",
+            "str": "s",
+            "type": "SUPPLY",
+            "url": "https://www.shetlandtimes.co.uk/news/foreign-rivals-gain-upper-hand-on-fuel-aid-as-shetland-fishe-452303/",
+            "verb": "raises the cost of",
+            "why": "Shetland fishermen say fuel has more than doubled since January and now makes up to 40% of a trip's cost for some boats."
+          },
+          {
+            "node": "Fish landed by UK boats",
+            "str": "l",
+            "type": "MONEY",
+            "verb": "can push up prices in",
+            "weak": true,
+            "why": "Dearer fuel can mean fewer trips and smaller landings, and shops often pass higher costs on to shoppers."
+          }
+        ],
+        "sec": "bub",
+        "short": "Fishing fuel",
+        "source": "The Shetland Times",
+        "url": "https://www.shetlandtimes.co.uk/news/foreign-rivals-gain-upper-hand-on-fuel-aid-as-shetland-fishe-452303/"
+      },
+      {
+        "anchor": "my-weekly-shop",
+        "category": "Health",
+        "ed": "uk",
+        "headline": "Records show drug-resistant salmonella found again and again in Moy Park's Northern Ireland supply chain",
+        "id": "moy-park-salmonella-records",
+        "impact": {
+          "dir": "watch",
+          "horizon": "months",
+          "size": "small",
+          "sure": 1,
+          "tag": "Chicken",
+          "text": "Checks on UK supermarket chicken could tighten; any price effect likely small",
+          "when": "2027"
+        },
+        "place": "Randalstown, County Antrim",
+        "route": [
+          {
+            "node": "The story: superbug salmonella at Moy Park",
+            "source": "News Letter",
+            "str": "s",
+            "type": "LAW",
+            "url": "https://www.newsletter.co.uk/business/superbug-salmonella-found-in-moy-park-supply-chain-9509758",
+            "verb": "puts pressure on",
+            "why": "Records show drug-resistant salmonella repeatedly found in Moy Park's NI supply chain; the firm says it is fully compliant."
+          },
+          {
+            "node": "NI salmonella rules for poultry",
+            "str": "l",
+            "type": "LAW",
+            "verb": "could tighten checks on",
+            "weak": true,
+            "why": "Only two strains trigger full controls in NI; if regulators widen that, more flocks could be tested or cleared."
+          },
+          {
+            "node": "Moy Park, a big supermarket supplier",
+            "source": "Food Manufacture",
+            "str": "s",
+            "type": "SUPPLY",
+            "url": "https://www.foodmanufacture.co.uk/Article/2026/12/17/salmonella-superbug-uncovered-in-moy-park-supply-chain/",
+            "verb": "supplies chicken for",
+            "why": "Moy Park, one of the UK's largest poultry producers, supplies major retailers including Tesco and Waitrose."
+          }
+        ],
+        "sec": "bub",
+        "short": "Chicken safety",
+        "source": "News Letter",
+        "url": "https://www.newsletter.co.uk/business/superbug-salmonella-found-in-moy-park-supply-chain-9509758"
+      }
+    ]
+  },
   "generatedAt": "2026-12-22T06:16:04Z",
   "headlines": [
     {
