@@ -695,8 +695,28 @@
       }
     ]
   },
-  "generatedAt": "2026-12-23T06:16:00Z",
+  "generatedAt": "2026-12-23T12:16:00Z",
   "headlines": [
+    {
+      "category": "Conflict",
+      "country": "Ukraine",
+      "coveredBy": [
+        "Al Jazeera",
+        "Reuters",
+        "AFP"
+      ],
+      "date": "2026-12-23",
+      "headline": "Russian strikes kill at least 14 across Ukraine hours before the first US-brokered holiday truce",
+      "id": "ukraine-strikes-before-christmas-truce",
+      "lat": 47.84,
+      "lon": 35.14,
+      "missed": "A Red Cross building was among those damaged in Zaporizhzhia, where Zelenskyy says Russia is destroying the Dnipro bridges to split the city in two.",
+      "place": "Zaporizhzhia",
+      "region": "Europe",
+      "source": "Al Jazeera",
+      "summary": "Local officials say nine people died in Zaporizhzhia, two in Kyiv, where a school was hit, and three in Dnipropetrovsk region, after Zelenskyy said Russia fired about 30 ballistic missiles overnight and more cruise missiles on Wednesday. The first of three truces agreed after Trump's separate calls with Zelenskyy and Putin is due to begin at 21:01 GMT and last three days.",
+      "url": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire"
+    },
     {
       "category": "Conflict",
       "country": "Iran",
@@ -712,28 +732,8 @@
       "place": "Strait of Hormuz",
       "region": "Middle East",
       "source": "Al Jazeera",
-      "summary": "The Revolutionary Guards say four Iranians died in Monday's drone strike on a highway in southern Iraq and promise the US a \"decisive and harsh response\". Iran's navy says another tanker caught fire after hitting a mine east of the Strait of Hormuz, while US Central Command says it disabled a ship trying to break its blockade in the Gulf of Oman.",
+      "summary": "The Revolutionary Guards say four Iranians died in Monday's drone strike in southern Iraq and promise the US a \"decisive and harsh response\", while Iran's navy says another tanker caught fire after hitting a mine east of the Strait of Hormuz. US forces say they disabled a ship trying to break their blockade, and a Qatari LNG carrier was damaged by an unidentified object in the Gulf, though its crew are safe.",
       "url": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response"
-    },
-    {
-      "category": "Conflict",
-      "country": "Ukraine",
-      "coveredBy": [
-        "Al Jazeera",
-        "Reuters",
-        "AFP"
-      ],
-      "date": "2026-12-23",
-      "headline": "Russian strikes kill at least 12 across Ukraine ahead of the first US-brokered holiday truce",
-      "id": "ukraine-strikes-before-christmas-truce",
-      "lat": 47.84,
-      "lon": 35.14,
-      "missed": "A Red Cross building was among those damaged in Zaporizhzhia, where Zelenskyy says Russia is destroying the Dnipro bridges to split the city in two.",
-      "place": "Zaporizhzhia",
-      "region": "Europe",
-      "source": "Al Jazeera",
-      "summary": "Missile and drone attacks killed seven people in Zaporizhzhia, two in Kyiv and three in Dnipropetrovsk region, and cut power, heating and water in parts of the capital, Reuters reports. They came after Trump's separate calls with Zelenskyy and Putin produced three holiday ceasefires, the first due to begin at 21:01 GMT on Wednesday and last three days.",
-      "url": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire"
     },
     {
       "category": "Politics",
@@ -741,7 +741,8 @@
       "coveredBy": [
         "Al Jazeera",
         "CNN",
-        "Reuters"
+        "Reuters",
+        "NYT"
       ],
       "date": "2026-12-23",
       "headline": "Trump tells Israel's new PM Eisenkot there is no immediate plan on Iran, but backs him on Hamas",
@@ -752,7 +753,7 @@
       "place": "Palm Beach, Florida",
       "region": "Americas",
       "source": "Al Jazeera",
-      "summary": "At their first meeting, at Mar-a-Lago, Trump said there was \"no immediate plan\" for action on Iran and that he would support Israel resuming its war on Hamas if the group does not disarm. Gadi Eisenkot, a former army chief, took office on 10 December after the Knesset approved his minority government by 58 votes to 50.",
+      "summary": "At their first meeting, at Mar-a-Lago, Trump said there was \"no immediate plan\" for action on Iran, despite Benjamin Netanyahu's calls for military action, and that he would support Israel resuming its war on Hamas if the group does not disarm. Gadi Eisenkot, a former army chief, took office on 10 December after the Knesset approved his minority government by 58 votes to 50.",
       "url": "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran"
     },
     {
@@ -796,6 +797,26 @@
       "url": "https://www.aljazeera.com/news/2026/12/23/lebanons-ex-pm-among-more-than-50-accused-of-murder-over-beirut-blast"
     },
     {
+      "category": "Society",
+      "country": "United States",
+      "coveredBy": [
+        "Al Jazeera",
+        "AP",
+        "Reuters"
+      ],
+      "date": "2026-12-23",
+      "headline": "Clint Eastwood, twice an Oscar-winning director and once mayor of Carmel, dies at 96",
+      "id": "clint-eastwood-dies",
+      "lat": 36.56,
+      "lon": -121.92,
+      "missed": "He had already stepped away from film: his son Kyle told France Info in June that his father had retired, leaving Juror #2 (2024) as his last picture.",
+      "place": "Carmel, California",
+      "region": "Americas",
+      "source": "Al Jazeera",
+      "summary": "A family spokesperson said Eastwood died peacefully of natural causes at his ranch in Carmel on Tuesday, after more than 100 films over seven decades. Unforgiven and Million Dollar Baby each won him best picture and best director, and he became a star in westerns and as Dirty Harry's Harry Callahan.",
+      "url": "https://www.aljazeera.com/news/2026/12/23/clint-eastwood-oscar-winning-hollywood-director-dies-aged-96"
+    },
+    {
       "category": "Health",
       "country": "China",
       "coveredBy": [
@@ -813,24 +834,6 @@
       "source": "Al Jazeera",
       "summary": "China notified the WHO on 18 December of three laboratory-confirmed MERS cases in Urumqi, including a woman in her 70s who died on 2 December; none had travelled or reported contact with camels or other patients. One virus is about 99.87% similar to camel strains from Kazakhstan, and the WHO advises against travel or trade restrictions on China.",
       "url": "https://www.aljazeera.com/news/2026/12/22/mers-cases-confirmed-in-china-heres-what-you-need-to-know"
-    },
-    {
-      "category": "Politics",
-      "country": "Malaysia",
-      "coveredBy": [
-        "Al Jazeera"
-      ],
-      "date": "2026-12-21",
-      "headline": "Barisan Nasional quits Malaysia's unity government, leaving Anwar with a slim majority",
-      "id": "malaysia-bn-quits-anwar",
-      "lat": 3.14,
-      "lon": 101.69,
-      "missed": "Without BN's 30 MPs, Anwar's survival now rests on the 23 MPs of Sarawak's GPS, and he falls short of the 148 needed for constitutional amendments, Malaysiakini reports.",
-      "place": "Kuala Lumpur",
-      "region": "Asia",
-      "source": "Al Jazeera",
-      "summary": "The coalition led by Ahmad Zahid Hamidi said it had lost confidence in Prime Minister Anwar Ibrahim and that all its ministers and deputies would resign. Anwar insists he still commands a comfortable majority and has named Mohamed Khaled Nordin as deputy prime minister.",
-      "url": "https://www.aljazeera.com/news/2026/12/21/key-political-coalition-pulls-support-for-malaysia-pm-anwar-ibrahim"
     }
   ],
   "note": "Okinawa's lost newspapers survived because botanists dried plants in them, and an Argentine moth unseen since 1911 surfaced on a phone. Uganda's coffee faces EU deforestation rules in seven days.",
