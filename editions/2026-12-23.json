@@ -1,0 +1,552 @@
+{
+  "bubbling": [
+    {
+      "bigScore": 4,
+      "category": "Economy",
+      "country": "Uganda",
+      "date": "2026-12-17",
+      "firstFlagged": "2026-12-16",
+      "headline": "Days before EU deforestation rules bite, only about 40% of Uganda's coffee farms are mapped",
+      "id": "uganda-coffee-eudr",
+      "lat": 0.35,
+      "lon": 32.58,
+      "missed": "A coffee agency official concedes non-compliant exporters may have to seek other markets, and campaigners question how farmers' personal data gathered for registration will be protected.",
+      "momentum": [
+        {
+          "date": "2026-09-14",
+          "text": "Roadshow told 1.6m of 2.8m coffee farms mapped as of March; EU rules from 30 Dec"
+        },
+        {
+          "date": "2026-12-09",
+          "text": "Ministry: 1.65m of about 4m farms mapped, 40% of target; second phase deployed"
+        },
+        {
+          "date": "2026-12-17",
+          "text": "Deputy Speaker urges MPs to prepare farmers; ministry says $1.47bn a year at risk"
+        }
+      ],
+      "obscurity": 4,
+      "place": "Kampala",
+      "region": "Africa",
+      "signal": "high",
+      "source": "Nile Post",
+      "summary": "The EU Deforestation Regulation applies to large and medium operators from 30 December, requiring coffee to be traceable to the plot where it was grown. Deputy Speaker Thomas Tayebwa has urged MPs to make preparing farmers an immediate priority, as the agriculture ministry warns over $1.47bn a year in coffee earnings could be at risk; about 1.65 million of an estimated four million farms are mapped.",
+      "url": "https://nilepost.co.ug/news/395412/tayebwa-urges-mps-to-prepare-farmers-for-eu-anti-deforestation-rules",
+      "watchFor": "Whether EU importers begin turning away Ugandan coffee lots once the rules apply to large and medium operators on 30 December.",
+      "why": "Uganda supplies about 9% of the coffee entering the EU and Europe takes most of its exports, so hold-ups at EU borders could hit the country's biggest export and the smallholders who grow about 80% of it."
+    },
+    {
+      "bigScore": 3,
+      "category": "Health",
+      "country": "Nauru",
+      "date": "2026-12-15",
+      "firstFlagged": "2026-12-06",
+      "headline": "Nauru orders HIV tests for everyone arriving from Fiji, citing Fiji's national HIV emergency",
+      "id": "nauru-hiv-tests-fiji",
+      "lat": -0.55,
+      "lon": 166.92,
+      "missed": "Fiji recorded 2,016 new HIV diagnoses in 2025, twelve times its 2010 figure, and Nauru's rule covers every traveller from Fiji aged 13 and over, not only adults.",
+      "momentum": [
+        {
+          "date": "2026-12-05",
+          "text": "Nauru gazettes HIV-test rule for arrivals from Fiji; AFP picks it up"
+        },
+        {
+          "date": "2026-12-09",
+          "text": "Samoa's health ministry weighed airport HIV tests; Attorney General says law doesn't allow it"
+        },
+        {
+          "date": "2026-12-09",
+          "text": "Fiji Medical Association condemns the order, citing the International Health Regulations"
+        },
+        {
+          "date": "2026-12-09",
+          "text": "Fiji PM Rabuka calls Nauru's order a sovereign matter, despite doctors' calls to act"
+        },
+        {
+          "date": "2026-12-14",
+          "text": "PACNEWS: Pacific HIV infections up 65% since 2010; French Polynesia at highest since 1987"
+        },
+        {
+          "date": "2026-12-15",
+          "text": "Pacific health expert questions the rule; results must be emailed to a Gmail address"
+        }
+      ],
+      "obscurity": 3,
+      "place": "Yaren",
+      "region": "Oceania",
+      "signal": "high",
+      "source": "PACNEWS (Islands Business)",
+      "summary": "Nauru's public health order, in force since 1 December, requires every arrival from Fiji aged 13 and over to show a recent HIV test or be tested on arrival. Samoa's health ministry also weighed airport HIV tests before its Attorney General found the law does not allow them, and regional reporting now puts new Pacific HIV infections up 65% since 2010, with French Polynesia at its highest annual total since 1987.",
+      "url": "https://islandsbusiness.com/pacnews/pacnews-two-15-december-2026/",
+      "watchFor": "Whether Samoa or another Pacific state changes its law to copy Nauru, or Nauru amends its rule after Fiji's protest and the WHO-UNAIDS criticism.",
+      "why": "A second Pacific government weighing origin-based HIV screening suggests Nauru's rule could spread; if it does, Fiji's epidemic could become a regional travel and diplomatic issue and dent its role as the Pacific's hub."
+    },
+    {
+      "bigScore": 2,
+      "category": "Economy",
+      "country": "Kyrgyzstan",
+      "date": "2026-12-18",
+      "firstFlagged": "2026-12-05",
+      "headline": "Kyrgyzstan's central bank sells $265m, its most this year, taking 2026's som defence to $3.12bn",
+      "id": "kyrgyz-som-interventions",
+      "lat": 42.87,
+      "lon": 74.59,
+      "missed": "All 17 of this year's interventions were dollar sales, about $618m of them in December alone, yet the bank gives no reason beyond smoothing sharp swings.",
+      "momentum": [
+        {
+          "date": "2026-12-02",
+          "text": "National Bank sells $218m, one of its largest interventions of the year"
+        },
+        {
+          "date": "2026-12-03",
+          "text": "Data show reserves fell about $200m in October; 2026 sales near $2.5bn"
+        },
+        {
+          "date": "2026-12-10",
+          "text": "Som holds at 87.45 per dollar; 2026 sales total about $2.72bn, with no purchases"
+        },
+        {
+          "date": "2026-12-15",
+          "text": "16th intervention: $135m sold; 2026 total $2.85bn, 3.35 times 2025's"
+        },
+        {
+          "date": "2026-12-18",
+          "text": "17th intervention: $264.9m sold, the year's largest; 2026 total reaches $3.12bn"
+        }
+      ],
+      "obscurity": 4,
+      "place": "Bishkek",
+      "region": "Asia",
+      "signal": "high",
+      "source": "Banks.kg",
+      "summary": "Kyrgyzstan's National Bank sold $264.9m on 18 December, its 17th and largest intervention of the year, only three days after selling $135m. Dollar sales for 2026 now total about $3.12bn with no purchases, more than 3.6 times the $853m sold in all of 2025.",
+      "url": "https://banks.kg/news/nbkr-fx-intervention-18-december-2026",
+      "watchFor": "Further large National Bank dollar sales in December, or a sharp fall in the som.",
+      "why": "Selling on this scale steadily drains reserves; if the pressure behind it persists, it could end in a sharper adjustment of the som, which would ripple through a small, import-dependent economy."
+    },
+    {
+      "bigScore": 2,
+      "category": "Environment",
+      "country": "Papua New Guinea",
+      "date": "2026-12-14",
+      "firstFlagged": "2026-12-14",
+      "headline": "Port Moresby's main water dam may not hit bottom until late 2027, Water PNG warns",
+      "id": "png-port-moresby-dam-water",
+      "lat": -9.44,
+      "lon": 147.18,
+      "missed": "PNG Power says that during cuts it will protect feeders serving customers who pay about K1 million or more a month, because their bills fund diesel for smaller towns.",
+      "momentum": [
+        {
+          "date": "2026-06-29",
+          "text": "PNG Power starts Port Moresby load-shedding as El Niño lowers Sirinumu Dam"
+        },
+        {
+          "date": "2026-12-11",
+          "text": "Water PNG chief says Sirinumu Dam may bottom out around end of November 2027"
+        },
+        {
+          "date": "2026-12-12",
+          "text": "RNZ Pacific reports the capital's water crisis could last to the next dry season"
+        },
+        {
+          "date": "2026-12-14",
+          "text": "PNG Power: Sirinumu at 32.18%; turbines may shut at 20% to save drinking water"
+        }
+      ],
+      "obscurity": 4,
+      "place": "Port Moresby",
+      "region": "Oceania",
+      "signal": "medium",
+      "source": "The National",
+      "summary": "Sirinumu Dam, which supplies Port Moresby's drinking water and hydro power, stood at 32.18% on 14 December, and PNG Power says it may shut all its turbines there at 20% to keep the water for drinking. Water PNG's chief has warned the dam may not bottom out until late 2027, with extreme rationing possible.",
+      "url": "https://www.thenational.com.pg/sirinumu-dam-turbines-face-shutdown-if-water-hits-20pc/",
+      "watchFor": "Whether the dam falls to 20%, when PNG Power says it may shut the Sirinumu turbines, or formal water rationing is announced.",
+      "why": "If the dam runs critically low, Papua New Guinea's capital could face extreme rationing, disease from poor sanitation and business closures, a slow-building emergency with clear political fallout."
+    },
+    {
+      "bigScore": 2,
+      "category": "Environment",
+      "country": "Chile",
+      "date": "2026-12-14",
+      "firstFlagged": "2026-12-07",
+      "headline": "Rare-earth exploration claims now cover 132,600 hectares of south-central Chile as firms plan 2027 builds",
+      "id": "chile-rare-earth-claims",
+      "lat": -36.13,
+      "lon": -72.79,
+      "missed": "Penco's mayor says the 153-hectare mine would sit about 3 km from the town square, and its concentrate would go mainly to the United States, not China.",
+      "momentum": [
+        {
+          "date": "2026-12-04",
+          "text": "Mongabay: 422 active rare-earth claims cover 132,600 ha across four regions"
+        },
+        {
+          "date": "2026-12-06",
+          "text": "Ministers uphold Penco mine permit; mayor pledges support for court appeals"
+        },
+        {
+          "date": "2026-12-14",
+          "text": "Aclara now targets end-2027 construction at Penco; NeoRe plans 10-15 modules from 2027"
+        }
+      ],
+      "obscurity": 4,
+      "place": "Cobquecura, Ñuble",
+      "region": "Americas",
+      "signal": "medium",
+      "source": "Bio Bio Noticias",
+      "summary": "Mongabay counts 422 active rare-earth exploration applications across Maule, Ñuble, Biobío and La Araucanía, covering about 132,600 hectares, and on 30 November ministers upheld the permit for Aclara's mine at Penco. Aclara now says construction will start at the end of 2027, while NeoRe plans 10 to 15 extraction modules in Biobío from January 2027, with concession applications from Penco to Cobquecura.",
+      "url": "https://biobionoticias.cl/2026/12/14/cchc-concepcion-articula-trabajo-publico-y-privado-para-impulsar-la-nueva-industria-minera-de-tierras-raras/36411",
+      "watchFor": "Appeals to the environmental court in Valdivia against the Penco mine, and the decision on NeoRe's Cobquecura concessions.",
+      "why": "Chile signed a critical-minerals declaration with the US in March, so these clay deposits could become a test case for building non-Chinese rare-earth supply; with local opposition and court fights already under way, it could turn into a national political and environmental battle."
+    },
+    {
+      "bigScore": 1,
+      "category": "Economy",
+      "country": "Fiji",
+      "date": "2026-12-23",
+      "firstFlagged": "2026-12-18",
+      "headline": "Drought damage to Fiji's sugar cane is turning irreversible on 65% of surveyed farms",
+      "id": "fiji-cane-drought-damage",
+      "lat": -17.62,
+      "lon": 177.45,
+      "missed": "More than half of newly surveyed growers had applied no fertiliser and 59% had done no weed control while waiting for rain; the institute's next survey is due in February.",
+      "momentum": [
+        {
+          "date": "2026-11-07",
+          "text": "FSC chief warns 2027 losses could exceed past droughts that cut cane output by up to 36%"
+        },
+        {
+          "date": "2026-12-16",
+          "text": "SRIF survey: irreversible leaf drying on 65% of revisited farms, up from 18%"
+        },
+        {
+          "date": "2026-12-19",
+          "text": "Fiji extends drought state of disaster 30 days; 29 of 44 monitored water sources critical"
+        },
+        {
+          "date": "2026-12-23",
+          "text": "Fiji Met: strong-to-very-strong El Niño near record levels could peak in January"
+        }
+      ],
+      "obscurity": 5,
+      "place": "Western Viti Levu cane belt",
+      "region": "Oceania",
+      "signal": "medium",
+      "source": "The Fiji Times via PACNEWS (Islands Business)",
+      "summary": "A Sugar Research Institute of Fiji survey on 1-2 December across all eight cane districts found leaf drying that does not recover after rain on 65% of revisited farms, up from 18% in October. Average soil moisture on those farms fell from 21.5% to 11.8%, and shoots grew about 6 cm a month against an expected 32 cm. The Fiji Meteorological Service now says a strong-to-very-strong El Niño, near record levels, could peak in January.",
+      "url": "https://islandsbusiness.com/pacnews/pacnews-three-23-december-2026/",
+      "watchFor": "The Sugar Research Institute's February 2027 survey, or any official forecast of a smaller 2027 cane crush.",
+      "why": "The Fiji Sugar Corporation has already warned 2027 could be among the hardest years on record; if the damage cannot be reversed, an El Niño drought could become an export and rural-income shock."
+    },
+    {
+      "bigScore": 1,
+      "category": "Health",
+      "country": "Germany",
+      "date": "2026-12-18",
+      "firstFlagged": "2026-12-21",
+      "headline": "Hamburg cluster is the first documented community spread of mpox clade Ia outside Africa, WHO says",
+      "id": "hamburg-mpox-clade-ia",
+      "lat": 53.55,
+      "lon": 9.99,
+      "missed": "WHO calls it the first European mpox outbreak likely spread through heterosexual contact, and the EU's disease agency notes that data on how well vaccines work against this specific strain are lacking.",
+      "momentum": [
+        {
+          "date": "2026-11-26",
+          "text": "Germany publishes details of the five cases in its epidemiological bulletin"
+        },
+        {
+          "date": "2026-12-01",
+          "text": "EU disease agency: five closely related cases, none new since 5 November; risk very low"
+        },
+        {
+          "date": "2026-12-18",
+          "text": "WHO: first documented community transmission of clade Ia outside Africa; source unknown"
+        }
+      ],
+      "obscurity": 3,
+      "place": "Hamburg",
+      "region": "Europe",
+      "signal": "medium",
+      "source": "WHO Disease Outbreak News",
+      "summary": "The World Health Organization says five linked mpox clade Ia infections in Hamburg and Schleswig-Holstein form the largest reported cluster of this strain outside Africa. Symptoms began between 18 and 27 October, all five people had recovered by 20 November, and no further cases had been found by 16 December. The source of infection is unknown.",
+      "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON633",
+      "watchFor": "Any new clade Ia case in Germany or a neighbouring country with no travel link to Africa.",
+      "why": "If undetected chains exist, a strain previously seen outside Africa only in isolated cases could start to spread locally in Europe. For now the signs are reassuring: the EU's disease agency rates the overall risk as very low."
+    }
+  ],
+  "date": "2026-12-23",
+  "generatedAt": "2026-12-23T06:16:00Z",
+  "headlines": [
+    {
+      "category": "Conflict",
+      "country": "Iran",
+      "coveredBy": [
+        "Al Jazeera"
+      ],
+      "date": "2026-12-23",
+      "headline": "Iran's Revolutionary Guards vow to hit back at the US as a third tanker in a week strikes a mine near Hormuz",
+      "id": "iran-irgc-vows-response-mines",
+      "lat": 26.57,
+      "lon": 56.25,
+      "missed": "Iran's navy says one stricken tanker had switched off its navigation systems inside a zone Tehran has declared off limits, and none of the navy's mine claims has been independently verified.",
+      "place": "Strait of Hormuz",
+      "region": "Middle East",
+      "source": "Al Jazeera",
+      "summary": "The Revolutionary Guards say four Iranians died in Monday's drone strike on a highway in southern Iraq and promise the US a \"decisive and harsh response\". Iran's navy says another tanker caught fire after hitting a mine east of the Strait of Hormuz, while US Central Command says it disabled a ship trying to break its blockade in the Gulf of Oman.",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response"
+    },
+    {
+      "category": "Conflict",
+      "country": "Ukraine",
+      "coveredBy": [
+        "Al Jazeera",
+        "Reuters",
+        "AFP"
+      ],
+      "date": "2026-12-23",
+      "headline": "Russian strikes kill at least 12 across Ukraine ahead of the first US-brokered holiday truce",
+      "id": "ukraine-strikes-before-christmas-truce",
+      "lat": 47.84,
+      "lon": 35.14,
+      "missed": "A Red Cross building was among those damaged in Zaporizhzhia, where Zelenskyy says Russia is destroying the Dnipro bridges to split the city in two.",
+      "place": "Zaporizhzhia",
+      "region": "Europe",
+      "source": "Al Jazeera",
+      "summary": "Missile and drone attacks killed seven people in Zaporizhzhia, two in Kyiv and three in Dnipropetrovsk region, and cut power, heating and water in parts of the capital, Reuters reports. They came after Trump's separate calls with Zelenskyy and Putin produced three holiday ceasefires, the first due to begin at 21:01 GMT on Wednesday and last three days.",
+      "url": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire"
+    },
+    {
+      "category": "Politics",
+      "country": "United States",
+      "coveredBy": [
+        "Al Jazeera",
+        "CNN",
+        "Reuters"
+      ],
+      "date": "2026-12-23",
+      "headline": "Trump tells Israel's new PM Eisenkot there is no immediate plan on Iran, but backs him on Hamas",
+      "id": "trump-eisenkot-mar-a-lago",
+      "lat": 26.68,
+      "lon": -80.04,
+      "missed": "Israel Hayom reports the Board of Peace is already working with Egypt to train Palestinian security forces for Gaza, with Israel's Shin Bet vetting the candidates.",
+      "place": "Palm Beach, Florida",
+      "region": "Americas",
+      "source": "Al Jazeera",
+      "summary": "At their first meeting, at Mar-a-Lago, Trump said there was \"no immediate plan\" for action on Iran and that he would support Israel resuming its war on Hamas if the group does not disarm. Gadi Eisenkot, a former army chief, took office on 10 December after the Knesset approved his minority government by 58 votes to 50.",
+      "url": "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran"
+    },
+    {
+      "category": "Disaster",
+      "country": "South Sudan",
+      "coveredBy": [
+        "Al Jazeera",
+        "AP",
+        "Reuters"
+      ],
+      "date": "2026-12-22",
+      "headline": "Famine is imminent in three opposition-held counties of South Sudan's Jonglei state, experts warn",
+      "id": "south-sudan-famine-jonglei",
+      "lat": 8.25,
+      "lon": 32,
+      "missed": "None of the five counties flagged for famine risk had confirmed lean-season aid, the International Rescue Committee says, while South Sudan's 2026 aid plan was only just over 40% funded.",
+      "place": "Nyirol, Uror and Akobo West, Jonglei",
+      "region": "Africa",
+      "source": "Al Jazeera",
+      "summary": "The Famine Review Committee linked to the UN-backed IPC hunger monitor expects famine in Nyirol, Uror and Akobo West counties before the end of March, after fighting since January displaced about 465,000 people and killed more than 1,000. Some families are already living on wild fruit and water lilies, and a confirmed famine would be South Sudan's third since independence in 2011.",
+      "url": "https://www.aljazeera.com/news/2026/12/22/famine-to-hit-several-areas-of-south-sudan-imminently-experts-warn"
+    },
+    {
+      "category": "Politics",
+      "country": "Lebanon",
+      "coveredBy": [
+        "Al Jazeera",
+        "Reuters",
+        "AFP"
+      ],
+      "date": "2026-12-23",
+      "headline": "Ex-PM Hassan Diab among more than 50 former officials accused of murder over the Beirut port blast",
+      "id": "beirut-port-blast-indictment",
+      "lat": 33.9,
+      "lon": 35.52,
+      "missed": "Former ministers Ali Hassan Khalil and Ghazi Zeaiter, now MPs, were not summoned, and earlier arrest warrants against them have never been executed, Arab News reports.",
+      "place": "Beirut",
+      "region": "Middle East",
+      "source": "Al Jazeera",
+      "summary": "Judge Tarek Bitar's 1,600-page indictment accuses former officials, including ex-prime minister Hassan Diab and ex-army chief Jean Kahwaji, over the 2,750 tonnes of badly stored ammonium nitrate that exploded in 2020, killing more than 220 people. Because several accused still have immunity, parliament must decide on a special court; ex-president Michel Aoun called the ruling a cover-up.",
+      "url": "https://www.aljazeera.com/news/2026/12/23/lebanons-ex-pm-among-more-than-50-accused-of-murder-over-beirut-blast"
+    },
+    {
+      "category": "Health",
+      "country": "China",
+      "coveredBy": [
+        "Al Jazeera",
+        "Reuters"
+      ],
+      "date": "2026-12-22",
+      "headline": "China reports its first MERS cases since 2015: three in Urumqi, with no travel or camel contact",
+      "id": "china-mers-urumqi",
+      "lat": 43.83,
+      "lon": 87.62,
+      "missed": "Of the 124 close contacts traced, 81 are health workers, and the cases surfaced only because hospitals ran metagenomic sequencing on respiratory samples, the WHO's outbreak notice says.",
+      "place": "Urumqi, Xinjiang",
+      "region": "Asia",
+      "source": "Al Jazeera",
+      "summary": "China notified the WHO on 18 December of three laboratory-confirmed MERS cases in Urumqi, including a woman in her 70s who died on 2 December; none had travelled or reported contact with camels or other patients. One virus is about 99.87% similar to camel strains from Kazakhstan, and the WHO advises against travel or trade restrictions on China.",
+      "url": "https://www.aljazeera.com/news/2026/12/22/mers-cases-confirmed-in-china-heres-what-you-need-to-know"
+    },
+    {
+      "category": "Politics",
+      "country": "Malaysia",
+      "coveredBy": [
+        "Al Jazeera"
+      ],
+      "date": "2026-12-21",
+      "headline": "Barisan Nasional quits Malaysia's unity government, leaving Anwar with a slim majority",
+      "id": "malaysia-bn-quits-anwar",
+      "lat": 3.14,
+      "lon": 101.69,
+      "missed": "Without BN's 30 MPs, Anwar's survival now rests on the 23 MPs of Sarawak's GPS, and he falls short of the 148 needed for constitutional amendments, Malaysiakini reports.",
+      "place": "Kuala Lumpur",
+      "region": "Asia",
+      "source": "Al Jazeera",
+      "summary": "The coalition led by Ahmad Zahid Hamidi said it had lost confidence in Prime Minister Anwar Ibrahim and that all its ministers and deputies would resign. Anwar insists he still commands a comfortable majority and has named Mohamed Khaled Nordin as deputy prime minister.",
+      "url": "https://www.aljazeera.com/news/2026/12/21/key-political-coalition-pulls-support-for-malaysia-pm-anwar-ibrahim"
+    }
+  ],
+  "note": "Okinawa's lost newspapers survived because botanists dried plants in them, and an Argentine moth unseen since 1911 surfaced on a phone. Uganda's coffee faces EU deforestation rules in seven days.",
+  "stories": [
+    {
+      "category": "History",
+      "country": "Japan",
+      "date": "2026-12-18",
+      "headline": "Okinawan newspapers over 120 years old survived in Hokkaido because botanists pressed plants in them",
+      "id": "okinawa-newspapers-plant-presses",
+      "lat": 43.07,
+      "lead": true,
+      "lon": 141.34,
+      "missed": "It is not a one-off: Okinawa's education board earlier found 63 pages of 1900-1922 Okinawan newspapers wrapping plant specimens at the Makino Botanical Garden in Kochi.",
+      "obscurity": 4,
+      "place": "Sapporo, Hokkaido",
+      "region": "Asia",
+      "source": "Ryukyu Shimpo",
+      "summary": "Pages from 60 days of prewar issues of the Okinawa Shimbun and the Ryukyu Shimpo have been found wrapping plant specimens at Hokkaido University's museum, far from the islands where they were printed. Hokkaido University and Okinawa's board of education announced the find on 17 December.",
+      "url": "https://ryukyushimpo.jp/national/entry-5642752.html",
+      "why": "Much of Okinawa's written record was lost in the war, so the most reliable archive turned out to be a botanist's drying papers at the other end of Japan."
+    },
+    {
+      "category": "Animals",
+      "country": "Argentina",
+      "date": "2026-12-17",
+      "headline": "A moth unrecorded since its 1911 description turned up in a young naturalist's phone photo in Catamarca",
+      "id": "catamarca-moth-1911",
+      "lat": -27.58,
+      "lon": -66.32,
+      "missed": "The find came through iNaturalist; until that photo the species existed for science only in a 1911 description of specimens its author already called very rare.",
+      "obscurity": 5,
+      "place": "Andalgalá, Catamarca",
+      "region": "Americas",
+      "source": "El Ancasti",
+      "summary": "Genaro Mazzucco photographed a live Melittia arcangelii on 10 December in Andalgalá department and posted it to the citizen-science app iNaturalist. A Conicet researcher at Buenos Aires' natural history museum identified it, noting no new records since naturalist Eugenio Giacomelli described the species from neighbouring La Rioja in 1911.",
+      "url": "https://www.elancasti.com.ar/informacion-general/un-joven-redescubrio-una-mariposa-que-no-se-registraba-argentina-1911-n628205",
+      "why": "A species missing from science for 115 years was found not by an expedition but by someone uploading a snapshot."
+    },
+    {
+      "category": "Animals",
+      "country": "Jersey",
+      "date": "2026-12-22",
+      "headline": "An American bittern blown across the Atlantic is the Channel Islands' first since one was shot in 1870",
+      "id": "jersey-american-bittern",
+      "lat": 49.21,
+      "lon": -2.13,
+      "missed": "Britain has logged only about 40 American bitterns since 1804 and France just one, so Jersey's bird is rare even by the standards of transatlantic vagrants.",
+      "obscurity": 4,
+      "place": "Le Bouillon Farm, Jersey",
+      "region": "Europe",
+      "source": "Jersey Evening Post",
+      "summary": "The heron, which normally winters around the Gulf of Mexico, has been feeding along a stream at Le Bouillon Farm, drawing birdwatchers from across the island. Jersey Birding thinks recent storms carried it over the ocean; the only earlier Channel Islands record was a bird shot in Guernsey in 1870.",
+      "url": "https://jerseyeveningpost.com/news/2026/12/22/rare-american-bittern-spotted-in-jersey-for-the-first-time/",
+      "why": "It took an Atlantic storm to put a Gulf of Mexico marsh bird in a Jersey farm stream, and the last time one reached these islands, it was shot."
+    },
+    {
+      "category": "Science",
+      "country": "South Korea",
+      "date": "2026-12-22",
+      "headline": "Golf-ball hail fell on Jeju in December, from a kind of storm forecasters had never seen there",
+      "id": "jeju-december-thunderstorm-hail",
+      "lat": 33.28,
+      "lon": 126.72,
+      "missed": "Seven of Jeju's eight hail events since 2017 were small graupel from cold air; this was the first observed case of hail grown in strong thunderstorm updrafts, and forecasters are still studying it.",
+      "obscurity": 3,
+      "place": "Seogwipo, Jeju",
+      "region": "Asia",
+      "source": "Seoul Economic Daily",
+      "summary": "Hailstones 3 to 5 cm across shattered car windows and hit golfers around Seogwipo on 6 December, on a day when temperatures reached 22 to 24°C. About 3,000 hectares of winter radish and 2,450 hectares of tangerines were affected, and the province has set aside 6.36 billion won in aid.",
+      "url": "https://en.sedaily.com/society/2026/12/22/hail-the-size-of-baseballs-shatters-windshields-devastates",
+      "why": "Warm, humid air rising over Mount Halla produced summer-style storm hail in midwinter, the kind of oddity that becomes a pattern in a warming climate."
+    },
+    {
+      "category": "People",
+      "country": "Spain",
+      "date": "2026-12-22",
+      "headline": "A man phoned his distant hometown for lottery tickets, and his village of 703 people won €12 million",
+      "id": "montalbo-gordo-phone-order",
+      "lat": 39.88,
+      "lon": -2.67,
+      "missed": "The 30 tenth-shares made up three complete series of the winning number, and some recipients had played the same ending in earlier draws, his wife told Cadena SER's Cuenca programme.",
+      "obscurity": 3,
+      "place": "Montalbo, Cuenca",
+      "region": "Europe",
+      "source": "El Español",
+      "summary": "Pedro, who lives in Montalbo but grew up in Aranda de Duero, orders tickets from his old hometown every year and shared them round the village. This year's 30 tenth-shares carried 11076, the Christmas lottery's top prize, worth about €12 million before tax; he realised at the doctor's surgery with his daughter.",
+      "url": "https://www.elespanol.com/sociedad/20261222/pueblo-solo-habitantes-tocado-gordo-navidad-millones-euros-decimos/1003744503683_0.html",
+      "why": "Spain's El Gordo spreads wealth through tiny networks of family habit, and a single phone call can turn a village of 700 into one of the year's richest."
+    },
+    {
+      "category": "Culture",
+      "country": "Papua New Guinea",
+      "date": "2026-12-23",
+      "headline": "Bougainville wants legal protection for the Upe, the sacred headdress that appears on its flag",
+      "id": "bougainville-upe-heritage-law",
+      "lat": -6,
+      "lon": 155.3,
+      "missed": "The push comes as Bougainville's leaders reaffirm their roadmap to independence from Papua New Guinea, turning a cultural object into part of nation-building.",
+      "obscurity": 5,
+      "place": "Central Bougainville",
+      "region": "Oceania",
+      "source": "Autonomous Bougainville Government via PACNEWS (Islands Business)",
+      "summary": "The first Rotokas Cultural Festival and Upe Symposium discussed how to protect the Upe in law. Regional member Peter Tsiamalili Jr received a paper proposing a Heritage Authority Bill, a Heritage Protection Bill and a Heritage Protection Regulation, and the flag's designer, Merilyn Havini, took part.",
+      "url": "https://islandsbusiness.com/pacnews/pacnews-three-23-december-2026/",
+      "why": "A region preparing for independence is deciding that its national symbol should not be free for anyone to copy or sell."
+    },
+    {
+      "category": "Science",
+      "country": "Japan",
+      "date": "2026-12-22",
+      "headline": "Kanazawa saw its first snow 28 days later than normal, tying the latest first snowfall on record",
+      "id": "kanazawa-latest-first-snow",
+      "lat": 36.56,
+      "lon": 136.66,
+      "missed": "It caps an unusually warm start to East Asia's winter: Jeju in South Korea set a December daily high of 24.1°C on 3 December.",
+      "obscurity": 4,
+      "place": "Kanazawa, Ishikawa",
+      "region": "Asia",
+      "source": "NHK",
+      "summary": "Cold air from a winter pressure pattern finally brought Kanazawa its first snowfall on 22 December. That is 28 days later than normal and ties 2004, among other years, as the latest first snow observed in the city.",
+      "url": "https://news.web.nhk/newsweb/na/nd-20261222de95492",
+      "why": "On the Sea of Japan coast, where winters are built around heavy snow, a first flake nearly a month late is a small, measurable sign of a shifting season."
+    }
+  ],
+  "track": {
+    "avgLeadDays": 3,
+    "flagged": 13,
+    "mainstream": 1,
+    "promoted": [
+      {
+        "date": "2026-12-21",
+        "flagged": "2026-12-18",
+        "id": "chile-los-bronces-spill"
+      }
+    ],
+    "since": "2026-12-06"
+  }
+}
