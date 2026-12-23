@@ -1,0 +1,359 @@
+{
+  "bubbling": [
+    {
+      "bigScore": 2,
+      "category": "Economy",
+      "country": "Uganda",
+      "date": "2026-12-18",
+      "firstFlagged": "2026-12-17",
+      "headline": "Egyptian contractor returns to Kigezi's stalled tourism roads just as its UGX 16.8bn advance is recovered",
+      "id": "kabale-bunyonyi-road-refund",
+      "lat": -1.25,
+      "lon": 29.99,
+      "missed": "Nile Post found the Works ministry's own spokesman unaware that the contractor had returned, while Samcrete says it has begun legal proceedings against the government but would prefer to settle.",
+      "momentum": [
+        {
+          "date": "2026-04-30",
+          "text": "Works at 2.13% against a planned 37.15%"
+        },
+        {
+          "date": "2026-07-08",
+          "text": "Works minister tells Parliament that contract termination has begun"
+        },
+        {
+          "date": "2026-12-15",
+          "text": "Samcrete equipment seen back on site near Lake Bunyonyi"
+        },
+        {
+          "date": "2026-12-16",
+          "text": "IG announces full refund of the advance to the Consolidated Fund"
+        },
+        {
+          "date": "2026-12-17",
+          "text": "Government response to Parliament says work has resumed on both roads"
+        }
+      ],
+      "nation": "Western",
+      "obscurity": 4,
+      "place": "Kabale and Kisoro",
+      "region": "Africa",
+      "signal": "medium",
+      "source": "Daily Express",
+      "summary": "The Inspectorate of Government says Samcrete has refunded the full UGX 16.8 billion advance on the UGX 112 billion Kabale-Lake Bunyonyi and Kisoro-Mgahinga roads, which stood at 2.13% complete in April. Yet its machines were back near Lake Bunyonyi on 15 December, and a government response to Parliament on 17 December said work had resumed.",
+      "url": "https://dailyexpress.co.ug/2026/12/18/ig-recovers-shs16-8-billion-samcrete-kigezi-roads/",
+      "watchFor": "The Works ministry cashing the performance security by 22 December, a court case or settlement with Samcrete, or a formal decision to terminate the contract.",
+      "why": "If the performance security is cashed by the 22 December deadline while the contractor is back at work, government must decide whether to keep or replace the firm on two of the south-west's main tourism routes."
+    },
+    {
+      "bigScore": 2,
+      "category": "Economy",
+      "country": "Uganda",
+      "date": "2026-12-13",
+      "firstFlagged": "2026-12-09",
+      "headline": "Airtel's Quick Loan outage reaches 12 days, locking out even borrowers who say they have repaid",
+      "id": "airtel-quick-loan-outage",
+      "lat": 0.35,
+      "lon": 32.58,
+      "missed": "Business Times Uganda points out that Finance Minister Henry Musasizi criticised debt-trapping digital credit on 4 December, as government reportedly weighs tighter oversight of digital lenders.",
+      "momentum": [
+        {
+          "date": "2026-12-07",
+          "text": "Airtel acknowledges a Quick Loan 'service disruption' on social media"
+        },
+        {
+          "date": "2026-12-08",
+          "text": "Airtel PR blames a system upgrade and reconciliation; no restoration date"
+        },
+        {
+          "date": "2026-12-13",
+          "text": "Outage put at 12 days; still no firm restoration date"
+        }
+      ],
+      "nation": "Uganda-wide",
+      "obscurity": 3,
+      "place": "Uganda-wide",
+      "region": "Africa",
+      "signal": "medium",
+      "source": "Business Times Uganda",
+      "summary": "Airtel Money's Quick Loan, underwritten by Housing Finance Bank, had been down for 12 days by 13 December, Business Times Uganda reported, with some customers who say they cleared earlier loans still refused credit. Airtel says the service was switched off for a system upgrade and reconciliation that has taken longer than expected, and has given no firm date for its return.",
+      "url": "https://businesstimesug.com/please-bring-it-back-airtel-customers-beg-as-quick-loan-outage-hits-12-days/",
+      "watchFor": "A restoration date or cause from Airtel, new digital-lending rules, or Bank of Uganda, UCC or MPs commenting on the outage.",
+      "why": "Mobile-money credit is now a daily lifeline for millions, and the Prime Minister raised concerns about mobile-money borrowing in Parliament in November, so a lengthy outage could draw in MPs or regulators."
+    },
+    {
+      "bigScore": 2,
+      "category": "Society",
+      "country": "Uganda",
+      "date": "2026-12-19",
+      "firstFlagged": "2026-12-21",
+      "headline": "In Zombo, dead pensioners' grants sit unclaimed in the bank while the living wait for a promised lower age",
+      "id": "sage-unclaimed-zombo",
+      "lat": 2.51,
+      "lon": 30.91,
+      "missed": "Census figures cited by Nile Post show Zombo has 18,563 people aged 60 or over but only 3,288 aged 80 or over; our search found no other outlet reporting the unclaimed money.",
+      "momentum": [
+        {
+          "date": "2026-09-30",
+          "text": "Minister: cut in SAGE age to 65 is stalled by a UGX 252bn funding gap"
+        },
+        {
+          "date": "2026-12-19",
+          "text": "SAGE officer reveals about UGX 375m unclaimed for Zombo's deceased beneficiaries"
+        }
+      ],
+      "nation": "Northern",
+      "obscurity": 4,
+      "place": "Zombo",
+      "region": "Africa",
+      "signal": "medium",
+      "source": "Nile Post",
+      "summary": "An officer for SAGE, the state grant for older people, says about UGX 375 million owed to deceased beneficiaries in Zombo is unclaimed at Centenary Bank, and the total could near UGX 1 billion, because paperwork is delayed, especially by parish chiefs. Older residents there also want the age for the state grant cut from 80 to 60.",
+      "url": "https://nilepost.co.ug/news/395830/zombo-elders-want-sage-eligibility-age-reduced-from-80-to-60",
+      "watchFor": "Figures for unclaimed SAGE money from other districts, action against parish chiefs, or funding for the lower qualifying age in the 2027/28 budget.",
+      "why": "If the same paperwork problem exists in other districts, families nationwide could be owed grant money, adding pressure over a cut in the qualifying age to 65 that Cabinet approved but did not fund."
+    },
+    {
+      "bigScore": 2,
+      "category": "Environment",
+      "country": "Uganda",
+      "date": "2026-12-20",
+      "firstFlagged": "2026-12-21",
+      "headline": "Boundary pillars go up along four rivers in oil-rich Buliisa, and farmers who stay put face eviction",
+      "id": "buliisa-river-boundaries",
+      "lat": 2.2,
+      "lon": 31.5,
+      "missed": "Local station Biiso FM reported the scale beforehand: 1,075 concrete pillars along about 104 km, with the Petroleum Authority among the listed partners.",
+      "momentum": [
+        {
+          "date": "2026-12-09",
+          "text": "Ministry and Nature Uganda begin meetings with Buliisa leaders"
+        },
+        {
+          "date": "2026-12-18",
+          "text": "First boundary pillars installed at River Waiga, Ngwedo"
+        },
+        {
+          "date": "2026-12-20",
+          "text": "District commissioner's warning of evictions reported nationally by New Vision"
+        }
+      ],
+      "nation": "Western",
+      "obscurity": 4,
+      "place": "Ngwedo, Buliisa",
+      "region": "Africa",
+      "signal": "medium",
+      "source": "New Vision",
+      "summary": "The water ministry began marking buffer zones on the Avogera, Waiga, Kibambura and Kasinyi rivers on 18 December, blaming riverside farming, brickmaking and building for silting them up. Buliisa's resident district commissioner says encroachers who do not leave voluntarily will be evicted.",
+      "url": "https://www.newvision.co.ug/category/agriculture/govt-embarks-on-demarcation-of-four-rivers-in-NV_246075_122026",
+      "watchFor": "The first evictions or arrests over uprooted pillars, compensation or alternative-livelihood demands, or the exercise moving to other districts.",
+      "why": "Officials say the exercise is national and follows a presidential directive, so how Buliisa handles farmers who lose riverside land could set the pattern for lakes, rivers and wetlands elsewhere."
+    },
+    {
+      "bigScore": 1,
+      "category": "Society",
+      "country": "Uganda",
+      "date": "2026-12-13",
+      "firstFlagged": "2026-12-23",
+      "headline": "Kasese flood families at Muhokya camp say food aid stopped in June as a UGX 1.2bn resettlement stalls",
+      "id": "kasese-muhokya-camp",
+      "lat": 0.11,
+      "lon": 30.12,
+      "missed": "A camp leader also alleges that some host-community members exploit girls with offers of food, a protection concern the national outlets have not followed up.",
+      "momentum": [
+        {
+          "date": "2026-12-13",
+          "text": "Camp leader says last OPM food came in June; RDC says the matter will be addressed"
+        }
+      ],
+      "nation": "Western",
+      "obscurity": 4,
+      "place": "Muhokya, Kasese",
+      "region": "Africa",
+      "signal": "low",
+      "source": "Nile Post",
+      "summary": "Families displaced by floods and other disasters at Muhokya transit camp in Kasese say their last food from the Office of the Prime Minister came in June, and that overcrowding and poor shelter expose children to malaria and dysentery. Government reportedly bought land at Bwenanule for UGX 1.2 billion, but a camp leader questions whether existing settlers and ownership there were assessed.",
+      "url": "https://nilepost.co.ug/news/394610/kasese-muhokya-flood-victims-face-hunger-disease-risks-as-resettlement-stalls",
+      "watchFor": "An Office of the Prime Minister food delivery or relocation date for Bwenanule, a question in Parliament, or new flooding at the camp.",
+      "why": "Kasese floods repeatedly, so a stalled resettlement that leaves families without food could draw scrutiny of the Prime Minister's office and its disaster response."
+    }
+  ],
+  "date": "2026-12-23",
+  "generatedAt": "2026-12-23T05:34:35Z",
+  "headlines": [
+    {
+      "category": "Politics",
+      "country": "Uganda",
+      "coveredBy": [
+        "New Vision",
+        "NTV Uganda",
+        "Daily Monitor",
+        "ChimpReports"
+      ],
+      "date": "2026-12-22",
+      "headline": "High Court hears the Law Society's habeas corpus bid for detained ANT leader Mugisha Muntu today",
+      "id": "muntu-habeas-corpus-hearing",
+      "lat": 0.31,
+      "lon": 32.58,
+      "missed": "Daily Express notes the case could also test whether military courts may try a retired officer, after the Supreme Court's January 2025 Kabaziguruka ruling and the UPDF Amendment Act 2025.",
+      "nation": "Central",
+      "place": "Kampala",
+      "region": "Africa",
+      "source": "New Vision",
+      "summary": "The High Court's Civil Division is due to hear the Uganda Law Society's application at 9am on 23 December, asking that retired Maj Gen Mugisha Muntu be produced in court and his place of detention disclosed. The army says it holds him for trial before the General Court Martial but has named no specific offence, and his brother filed a separate application on 21 December.",
+      "url": "https://www.newvision.co.ug/category/news/govt-igp-sued-over-gen-muntu-arrest-NV_246104_122026"
+    },
+    {
+      "category": "Economy",
+      "country": "Uganda",
+      "coveredBy": [
+        "NTV Uganda",
+        "ChimpReports"
+      ],
+      "date": "2026-12-22",
+      "headline": "Kampala traders report slow Christmas sales as inflation reaches 7.2% and the shilling weakens",
+      "id": "christmas-cost-squeeze",
+      "lat": 0.35,
+      "lon": 32.58,
+      "missed": "Bus operators have raised fares on several routes by UGX 10,000-20,000, about a month after the previous increase, just as families travel upcountry for Christmas.",
+      "nation": "Uganda-wide",
+      "place": "Uganda-wide",
+      "region": "Africa",
+      "source": "NTV Uganda",
+      "summary": "Households are cutting festive spending to cover essentials, NTV reports, with Kampala sellers of clothing and shoes hit hardest. Annual inflation rose to 7.2% in November from 5.8% in October, and the shilling has slipped to UGX 4,330-4,366 per US dollar as Middle East conflict pushes up fuel and import costs.",
+      "url": "https://ntv.co.ug/news/an-expensive-christmas-households-tighten-belts-as-christmas-sales-slow"
+    },
+    {
+      "category": "Climate",
+      "country": "Uganda",
+      "coveredBy": [
+        "Nile Post",
+        "The Independent"
+      ],
+      "date": "2026-12-22",
+      "headline": "Church charity puts UGX 3.34bn into Karamoja food relief as Moroto officials describe an unusually harsh year",
+      "id": "karamoja-hunger-relief",
+      "lat": 2.53,
+      "lon": 34.66,
+      "missed": "The Kotido pastor coordinating deliveries told Nile Post that handouts are no lasting answer and that Karamoja needs government investment in water so it can grow its own food.",
+      "nation": "Northern",
+      "place": "Moroto and Kotido",
+      "region": "Africa",
+      "source": "Nile Post",
+      "summary": "Compassion International Uganda says its response targets at least 11,000 vulnerable households in Karamoja after prolonged dry weather and poor harvests, with food delivered through church partners in districts including Moroto and Kotido. Moroto's deputy resident district commissioner said the region had not seen such a climate before.",
+      "url": "https://nilepost.co.ug/news/396411/compassion-injects-shs3-billion-into-karamoja-food-relief-ahead-of-christmas"
+    },
+    {
+      "category": "Politics",
+      "country": "Uganda",
+      "coveredBy": [
+        "The Observer",
+        "NTV Uganda",
+        "Uganda Radio Network"
+      ],
+      "date": "2026-12-21",
+      "headline": "Court martial adjourns Sam Mugumya's treachery case to February after prison fails to produce him",
+      "id": "mugumya-remanded-february",
+      "lat": 0.28,
+      "lon": 32.59,
+      "missed": "A prison hospital report dated 18 December, cited by The Observer, says Mugumya weighs 50 kg, is underweight and cannot walk without support.",
+      "nation": "Central",
+      "place": "Makindye, Kampala",
+      "region": "Africa",
+      "source": "The Observer",
+      "summary": "The General Court Martial in Makindye put off the case against Mugumya, 48, and two soldiers accused of collaborating with the ADF rebels until 16 February 2027, after Luzira's Murchison Bay prison failed to bring him to court. The defence objected, arguing that the state must account for a man in its custody.",
+      "url": "https://observer.ug/news/mugumya-further-remanded-till-feb-2027/"
+    },
+    {
+      "category": "Politics",
+      "country": "Uganda",
+      "coveredBy": [
+        "Nile Post",
+        "The Observer",
+        "Uganda Radio Network"
+      ],
+      "date": "2026-12-22",
+      "headline": "Courts uphold the wins of Mukono's Betty Nambooze and Mawogola's Dez Byuma as two election petitions fail",
+      "id": "petitions-nambooze-namugga",
+      "lat": 0.35,
+      "lon": 32.76,
+      "missed": "Kania found the Electoral Commission broke the Constitution by ignoring Namugga's complaint about partisan presiding officers and struck out four polling stations, yet awarded no costs against her.",
+      "nation": "Central",
+      "place": "Mukono and Ssembabule",
+      "region": "Africa",
+      "source": "Nile Post",
+      "summary": "Justice Godfrey Himbaza in Mukono dismissed Sarah Nabatanzi's bribery and intimidation petition against Betty Nambooze on 22 December, finding the evidence insufficient. In Masaka, Justice Rosette Comfort Kania upheld Dez Byuma Oswald's victory over former NUP MP Gorreth Namugga in Mawogola County.",
+      "url": "https://nilepost.co.ug/news/396419/court-dismisses-nabatanzis-petition-against-nambooze"
+    }
+  ],
+  "note": "Muntu's habeas corpus bid is heard this morning. Away from Kampala, Karamoja's hunger and a stalled Kasese flood camp show the season's strain; the Margin is short today, led by a Mabira bat named after a Makerere curator.",
+  "stories": [
+    {
+      "category": "Science",
+      "country": "Uganda",
+      "date": "2026-12-16",
+      "headline": "A Mabira bat named for a Makerere curator is among Uganda's 143 new species, as are fungi that live on flies",
+      "id": "wwf-143-species-kityo-bat",
+      "lat": 0.4,
+      "lead": true,
+      "lon": 33.01,
+      "missed": "Uganda's 143 finds trail Tanzania's 506 and Kenya's 328 in WWF's regional tally, and WWF warns that naming new species will not by itself protect them.",
+      "nation": "Central",
+      "obscurity": 4,
+      "place": "Mabira Forest",
+      "region": "Africa",
+      "source": "The Observer",
+      "summary": "A WWF report counts 143 species newly documented in Uganda between 2015 and 2025, out of 940 across six East African countries. They include Kityo's serotine bat from Mabira Forest, named after Makerere zoology curator Robert Kityo, a mountain house snake, and two microscopic fungi found only on Uganda's stalk-eyed flies.",
+      "url": "https://observer.ug/news/uganda-discovers-143-new-animal-species/",
+      "why": "A decade of discoveries shows how much of Uganda's wildlife is still being named, right down to fungi that live on a single kind of fly."
+    },
+    {
+      "category": "Places",
+      "country": "Uganda",
+      "date": "2026-12-21",
+      "headline": "Tanzania gives Uganda two locomotives, but cargo between the two still crosses Lake Victoria by ferry",
+      "id": "tanzania-locomotives-lake-ferry",
+      "lat": 0.29,
+      "lon": 32.65,
+      "missed": "The lake route carries little: a 2021 corridor report counted 38,808 tonnes, and in 2019 the wagon ferries MV Umoja and MV Kaawa made only 49 return trips.",
+      "nation": "Central",
+      "obscurity": 4,
+      "place": "Port Bell, Kampala",
+      "region": "Africa",
+      "source": "The Observer (Uganda Radio Network)",
+      "summary": "Tanzania handed Uganda Railways Corporation two 2,000-horsepower diesel-electric metre-gauge locomotives in Mwanza on 19 December, each able to haul 20 wagons. With no continuous rail line across the land border, goods go by rail from Dar es Salaam to Mwanza, by wagon ferry to Port Bell, then on to Kampala.",
+      "url": "https://observer.ug/business/tanzania-donates-two-locomotive-engines-to-uganda-railways/",
+      "why": "A gift of engines shows that two neighbouring rail networks still meet only across open water."
+    },
+    {
+      "category": "People",
+      "country": "Uganda",
+      "date": "2026-12-16",
+      "headline": "Gulu University's new anti-cheating cameras will also check whether lecturers turn up to teach",
+      "id": "gulu-university-cctv-lecturers",
+      "lat": 2.78,
+      "lon": 32.3,
+      "missed": "Openjuru told Uganda Radio Network that most malpractice cases happen in coursework rather than in exams, and that students caught are sometimes dismissed or made to retake.",
+      "nation": "Northern",
+      "obscurity": 4,
+      "place": "Gulu",
+      "region": "Africa",
+      "source": "The Observer (Uganda Radio Network)",
+      "summary": "Gulu University has put CCTV cameras in selected lecture rooms in its largest faculties, as close to 6,000 students sat end-of-semester exams. Vice chancellor George Openjuru says students have been caught writing on their thighs and desks, and smartwatches are now banned from exam rooms.",
+      "url": "https://observer.ug/education/gulu-university-installs-cctv-cameras-to-curb-exam-cheating/",
+      "why": "A university openly using cameras to watch its own lecturers' attendance, as well as its students, is a rare public admission."
+    }
+  ],
+  "track": {
+    "avgLeadDays": 7,
+    "flagged": 11,
+    "mainstream": 1,
+    "promoted": [
+      {
+        "date": "2026-12-17",
+        "flagged": "2026-12-10",
+        "id": "eudr-coffee-countdown"
+      }
+    ],
+    "since": "2026-12-08"
+  }
+}
