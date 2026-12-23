@@ -272,6 +272,37 @@
       "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON633",
       "watchFor": "Any new clade Ia case in Germany or a neighbouring country with no travel link to Africa.",
       "why": "If undetected chains exist, a strain previously seen outside Africa only in isolated cases could start to spread locally in Europe. For now the signs are reassuring: the EU's disease agency rates the overall risk as very low."
+    },
+    {
+      "bigScore": 1,
+      "category": "Environment",
+      "country": "Kenya",
+      "date": "2026-12-21",
+      "firstFlagged": "2026-12-23",
+      "headline": "Lake Victoria villagers take Kenya's first nuclear plant to a UK watchdog, targeting a British investor in KenGen",
+      "id": "kenya-nuclear-lake-victoria",
+      "lat": -0.07,
+      "lon": 34.08,
+      "missed": "Campaigners are using a British investment trust's £5.44m KenGen stake to put a Kenyan state project before a UK watchdog; neither KenGen nor Utilico has publicly responded.",
+      "momentum": [
+        {
+          "date": "2026-09-07",
+          "text": "Kisumu Environment and Land Court certifies petition to halt plant steps as urgent"
+        },
+        {
+          "date": "2026-12-21",
+          "text": "Communities' complaint to UK OECD contact point targets KenGen investor Utilico"
+        }
+      ],
+      "obscurity": 4,
+      "place": "Lenya, Siaya County",
+      "region": "Africa",
+      "signal": "low",
+      "source": "Mongabay",
+      "summary": "Communities near the planned 2,000 MW plant on Lake Victoria have complained to the UK's OECD National Contact Point about Utilico Emerging Markets Trust, which holds £5.44m in the state power firm KenGen. A Kisumu court is already hearing a petition to halt construction steps, and a separate case at the East African Court of Justice is due to be mentioned in January.",
+      "url": "https://news.mongabay.com/short-article/2026/12/kenyan-communities-take-nuclear-power-plant-concerns-to-uk-based-accountability-body/",
+      "watchFor": "The East African Court of Justice hearing in January 2027, or any ruling by the Kisumu court to pause the project.",
+      "why": "Legal challenges in three forums could delay Kenya's first nuclear plant, and a ruling on a site beside a lake shared by Kenya, Uganda and Tanzania could set a regional precedent."
     }
   ],
   "date": "2026-12-23",
@@ -695,7 +726,7 @@
       }
     ]
   },
-  "generatedAt": "2026-12-23T12:16:00Z",
+  "generatedAt": "2026-12-23T18:16:00Z",
   "headlines": [
     {
       "category": "Conflict",
@@ -734,6 +765,25 @@
       "source": "Al Jazeera",
       "summary": "The Revolutionary Guards say four Iranians died in Monday's drone strike in southern Iraq and promise the US a \"decisive and harsh response\", while Iran's navy says another tanker caught fire after hitting a mine east of the Strait of Hormuz. US forces say they disabled a ship trying to break their blockade, and a Qatari LNG carrier was damaged by an unidentified object in the Gulf, though its crew are safe.",
       "url": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response"
+    },
+    {
+      "category": "Conflict",
+      "country": "Cuba",
+      "coveredBy": [
+        "NYT",
+        "CNN"
+      ],
+      "date": "2026-12-22",
+      "headline": "US steps up planning for possible strikes on Cuba's drones as Marines and special forces head to Guantánamo",
+      "id": "us-cuba-strike-planning",
+      "lat": 19.9,
+      "lon": -75.15,
+      "missed": "About 3,000 US personnel are already at Guantánamo, which tested counter-drone defences in November, and the claim that Cuba holds 300-plus Russian and Iranian drones has never been independently confirmed.",
+      "place": "Guantánamo Bay",
+      "region": "Americas",
+      "source": "New York Times (via The Philadelphia Inquirer)",
+      "summary": "The New York Times reports the Trump administration is accelerating plans for possible military or covert strikes on Cuba, including on drones it reportedly obtained from Russia and Iran, as hundreds of Marines and special forces head to Guantánamo Bay for a month-long exercise. Trump told Politico there was no immediate need for action, while Cuba says it has reinforced defence zones and readied reservists and militia.",
+      "url": "https://www.inquirer.com/news/nation-world/us-military-plan-strike-cuba-raid-castro-drones-troops-guantanamo-20261222.html"
     },
     {
       "category": "Politics",
@@ -797,6 +847,25 @@
       "url": "https://www.aljazeera.com/news/2026/12/23/lebanons-ex-pm-among-more-than-50-accused-of-murder-over-beirut-blast"
     },
     {
+      "category": "Health",
+      "country": "China",
+      "coveredBy": [
+        "Al Jazeera",
+        "Reuters"
+      ],
+      "date": "2026-12-22",
+      "headline": "China reports its first MERS cases since 2015: three in Urumqi, with no travel or camel contact",
+      "id": "china-mers-urumqi",
+      "lat": 43.83,
+      "lon": 87.62,
+      "missed": "Of the 124 close contacts traced, 81 are health workers, and the cases surfaced only because hospitals ran metagenomic sequencing on respiratory samples, the WHO's outbreak notice says.",
+      "place": "Urumqi, Xinjiang",
+      "region": "Asia",
+      "source": "Al Jazeera",
+      "summary": "China notified the WHO on 18 December of three laboratory-confirmed MERS cases in Urumqi, including a woman in her 70s who died on 2 December; none had travelled or reported contact with camels or other patients. One virus is about 99.87% similar to camel strains from Kazakhstan, and the WHO advises against travel or trade restrictions on China.",
+      "url": "https://www.aljazeera.com/news/2026/12/22/mers-cases-confirmed-in-china-heres-what-you-need-to-know"
+    },
+    {
       "category": "Society",
       "country": "United States",
       "coveredBy": [
@@ -815,28 +884,9 @@
       "source": "Al Jazeera",
       "summary": "A family spokesperson said Eastwood died peacefully of natural causes at his ranch in Carmel on Tuesday, after more than 100 films over seven decades. Unforgiven and Million Dollar Baby each won him best picture and best director, and he became a star in westerns and as Dirty Harry's Harry Callahan.",
       "url": "https://www.aljazeera.com/news/2026/12/23/clint-eastwood-oscar-winning-hollywood-director-dies-aged-96"
-    },
-    {
-      "category": "Health",
-      "country": "China",
-      "coveredBy": [
-        "Al Jazeera",
-        "Reuters"
-      ],
-      "date": "2026-12-22",
-      "headline": "China reports its first MERS cases since 2015: three in Urumqi, with no travel or camel contact",
-      "id": "china-mers-urumqi",
-      "lat": 43.83,
-      "lon": 87.62,
-      "missed": "Of the 124 close contacts traced, 81 are health workers, and the cases surfaced only because hospitals ran metagenomic sequencing on respiratory samples, the WHO's outbreak notice says.",
-      "place": "Urumqi, Xinjiang",
-      "region": "Asia",
-      "source": "Al Jazeera",
-      "summary": "China notified the WHO on 18 December of three laboratory-confirmed MERS cases in Urumqi, including a woman in her 70s who died on 2 December; none had travelled or reported contact with camels or other patients. One virus is about 99.87% similar to camel strains from Kazakhstan, and the WHO advises against travel or trade restrictions on China.",
-      "url": "https://www.aljazeera.com/news/2026/12/22/mers-cases-confirmed-in-china-heres-what-you-need-to-know"
     }
   ],
-  "note": "Okinawa's lost newspapers survived because botanists dried plants in them, and an Argentine moth unseen since 1911 surfaced on a phone. Uganda's coffee faces EU deforestation rules in seven days.",
+  "note": "Kenya's Maasai trade a lion hunt for javelins, and Uganda's new species include fungi that live only on stalk-eyed flies. Uganda's coffee meets EU deforestation rules in a week.",
   "stories": [
     {
       "category": "History",
@@ -957,11 +1007,45 @@
       "summary": "Cold air from a winter pressure pattern finally brought Kanazawa its first snowfall on 22 December. That is 28 days later than normal and ties 2004, among other years, as the latest first snow observed in the city.",
       "url": "https://news.web.nhk/newsweb/na/nd-20261222de95492",
       "why": "On the Sea of Japan coast, where winters are built around heavy snow, a first flake nearly a month late is a small, measurable sign of a shifting season."
+    },
+    {
+      "category": "Culture",
+      "country": "Kenya",
+      "date": "2026-12-22",
+      "headline": "Maasai warriors-to-be swap killing a lion for javelin and club-throwing, and the winners take home a bull",
+      "id": "maasai-olympics-kimana",
+      "lat": -2.81,
+      "lon": 37.53,
+      "missed": "The backdrop is a shrinking lion count: Kenya's 2025 wildlife census found 2,512 lions, down from 2,589 in 2021, with up to 168 living in Amboseli.",
+      "obscurity": 4,
+      "place": "Kimana, Amboseli",
+      "region": "Africa",
+      "source": "Mongabay",
+      "summary": "At least 140 young men competed at the seventh Maasai Olympics in Kimana, below Kilimanjaro, after pledging to protect lions rather than kill one, the traditional rite of passage to manhood. Events ran from Maasai high jump and rungu-club throwing to 5,000 m races, with medals, cash and a breeding bull for winners.",
+      "url": "https://news.mongabay.com/short-article/2026/12/young-maasai-warriors-swap-lion-killing-for-olympic-sports-to-test-prowess/",
+      "why": "A coming-of-age ritual is being rewired rather than banned: elders agreed in 2012 to let sport stand in for the hunt, keeping the prestige while sparing the predator."
+    },
+    {
+      "category": "Science",
+      "country": "Uganda",
+      "date": "2026-12-16",
+      "headline": "Two new fungi grow only on Uganda's stalk-eyed flies, among 143 new species found in the country in a decade",
+      "id": "uganda-stalk-eyed-fly-fungi",
+      "lat": 0.4,
+      "lon": 32.95,
+      "missed": "The report notes that local communities often already knew these animals, and warns many live in small habitats squeezed by farming, mining and deforestation.",
+      "obscurity": 4,
+      "place": "Mabira Forest and nationwide",
+      "region": "Africa",
+      "source": "The Observer (Uganda)",
+      "summary": "A WWF report counts 940 species newly described across six East African countries between 2015 and 2025, 143 of them in Uganda. They include two microscopic fungi known only from flies whose eyes sit on stalks, a Mabira Forest bat named after a Makerere museum curator, and a mountain house snake told apart by DNA.",
+      "url": "https://observer.ug/news/uganda-discovers-143-new-animal-species/",
+      "why": "Most of the decade's finds were invertebrates, 607 of the 940, a reminder of how much of Africa's life is still unnamed at the smallest scales."
     }
   ],
   "track": {
     "avgLeadDays": 3,
-    "flagged": 13,
+    "flagged": 14,
     "mainstream": 1,
     "promoted": [
       {
