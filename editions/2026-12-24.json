@@ -744,7 +744,7 @@
       }
     ]
   },
-  "generatedAt": "2026-12-24T06:10:51Z",
+  "generatedAt": "2026-12-24T12:16:16Z",
   "headlines": [
     {
       "category": "Conflict",
@@ -754,15 +754,15 @@
         "Reuters"
       ],
       "date": "2026-12-24",
-      "headline": "Drones hit three tankers off Basra as Iran says four more struck mines in the Strait of Hormuz",
+      "headline": "Iran steps up Gulf shipping attacks as LNG carriers are hit near Fujairah and drones strike ships off Basra",
       "id": "gulf-tanker-war-basra-hormuz",
       "lat": 26.57,
       "lon": 56.25,
-      "missed": "Basra's provincial council says its own inquiry found the drones did not take off from Iraqi soil, and oil supplies about 90% of Iraq's government revenue.",
+      "missed": "Hormuz crossings had already fallen 41.4% to 126 in the week before these attacks, Kpler and MarineTraffic data show, and Iraq's own inquiry says the Basra drones did not launch from its soil.",
       "place": "Strait of Hormuz",
       "region": "Middle East",
       "source": "Al Jazeera",
-      "summary": "Iran says at least four oil tankers hit sea mines and caught fire crossing the Strait of Hormuz on Wednesday, while drones struck three more, including the Floria and MT Wildebeest, near Iraq's Basra oil terminal. A security source said Iraq could not export oil that day, though its oil ministry insists shipments continued, and Baghdad is sending Badr Organisation chief Hadi al-Amiri to Tehran to ask why.",
+      "summary": "The LNG carrier GasLog Greece caught fire after a projectile hit it near Fujairah and Qatar's Al Shamal was damaged, after Iraq said drones struck three vessels south of Basra on Wednesday; Iran's Revolutionary Guard now claims three more tankers hit mines near Hormuz on Thursday. The US military says it disabled the Panama-flagged Ken G in the Gulf of Oman for repeatedly trying to evade its blockade of Iranian ports.",
       "url": "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports"
     },
     {
@@ -773,17 +773,17 @@
         "Reuters",
         "AFP"
       ],
-      "date": "2026-12-23",
-      "headline": "Ukraine's first three-day holiday truce begins after Russia fires about 30 ballistic missiles",
+      "date": "2026-12-24",
+      "headline": "Ukraine's 48-hour Christmas truce begins with isolated strikes after a Russian barrage kills at least 20",
       "id": "ukraine-christmas-truce-begins",
       "lat": 50.45,
       "lon": 30.52,
-      "missed": "Zelenskyy says 700 more Ukrainians are due home from Russian captivity soon, after over 2,000 prisoners were swapped this month, one of the few concrete results of US-led talks.",
+      "missed": "Kramatorsk spent the truce's first day without power, water or gas after a Russian strike on its infrastructure, and Zelenskyy says another 700 Ukrainian prisoners are due home soon after this month's record swap.",
       "place": "Kyiv",
       "region": "Europe",
       "source": "Al Jazeera",
-      "summary": "At least 14 people were killed in Zaporizhzhia, Kyiv and Dnipropetrovsk region hours before the first of three three-day ceasefires began at 21:01 GMT on Wednesday, with both sides warning they would answer any violation. Further pauses cover New Year and Orthodox Christmas on 6-8 January, after Trump's separate calls with Zelenskyy and Putin.",
-      "url": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire"
+      "summary": "Russia fired more than 80 missiles and over 200 drones before the US-brokered pause took effect late on Wednesday, killing at least 20 people and leaving more than 330,000 people in Kyiv without power. Moscow claims 346 Ukrainian violations on the first day, while Ukrainian monitors report isolated drone strikes but no massed assaults; further 48-hour pauses cover New Year and Orthodox Christmas, ending on 8 January.",
+      "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-ceasefire-begins-history-suggests-these-deals-rarely-hold"
     },
     {
       "category": "Economy",
@@ -811,16 +811,16 @@
         "Al Jazeera",
         "AP"
       ],
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "headline": "El Niño floods and landslides kill more than 100 across Peru, Paraguay and Bolivia before Christmas",
       "id": "south-america-el-nino-floods",
       "lat": -25.26,
       "lon": -57.58,
-      "missed": "Peru has declared a power-grid emergency from 1 January lasting four to five months, and 34 gold miners remain trapped in a flooded mine at Sorata, Bolivia.",
+      "missed": "Peru has declared an electricity-grid emergency, officials expect damage worth about 1.5% of GDP in 2027, and Lima has issued dengue warnings as standing water spreads.",
       "place": "Asunción",
       "region": "Americas",
       "source": "Al Jazeera",
-      "summary": "A Puno landslide killed at least 54 in Peru with 60 missing, after another in Huancavelica killed 25; Paraguay counts at least 25 dead and over 200,000 people forced from home or facing evacuation. Paraguay has declared a 120-day nationwide climate catastrophe.",
+      "summary": "A Puno landslide has killed at least 54 people in Peru with 60 missing, after another in Huancavelica killed 25, and in Bolivia 34 miners are trapped in a flooded gold mine near Sorata. Paraguay has declared a 120-day nationwide climate catastrophe with more than 200,000 people displaced or facing evacuation, and the Paraguay River at Asunción is forecast to pass its 1983 record of 9.01 m in early January.",
       "url": "https://www.aljazeera.com/news/2026/12/23/record-el-nino-unleashes-deadly-south-american-floods-ahead-of-holidays"
     },
     {
@@ -841,42 +841,6 @@
       "source": "Al Jazeera",
       "summary": "The Umno-led Barisan Nasional withdrew its support and said its ministers would resign, accusing Anwar of trying to replace its leader Ahmad Zahid Hamidi as deputy prime minister. Anwar insists he still commands a majority, though no longer two-thirds, and has named Umno's Mohamed Khaled Nordin deputy prime minister and taken the home affairs ministry himself.",
       "url": "https://www.aljazeera.com/news/2026/12/21/key-political-coalition-pulls-support-for-malaysia-pm-anwar-ibrahim"
-    },
-    {
-      "category": "Conflict",
-      "country": "Afghanistan",
-      "coveredBy": [
-        "Al Jazeera"
-      ],
-      "date": "2026-12-23",
-      "headline": "Pakistani air strikes on Afghanistan's Paktika kill at least eight civilians, the UN says",
-      "id": "pakistan-strikes-paktika",
-      "lat": 32.73,
-      "lon": 69.33,
-      "missed": "Islamabad ties the raids to a 4 December attack on the Reko Diq copper-gold mine that killed eight, and the border has been largely closed for more than a year.",
-      "place": "Barmal, Paktika",
-      "region": "Asia",
-      "source": "Al Jazeera",
-      "summary": "Pakistan says overnight strikes on two sites in Barmal district killed 19 fighters; the Taliban say 12 died, mostly women and children, and the UN mission counts at least eight civilians dead and 19 wounded. It is the latest of repeated cross-border raids in recent months.",
-      "url": "https://www.aljazeera.com/news/2026/12/23/afghan-taliban-says-12-killed-in-pakistani-air-strike"
-    },
-    {
-      "category": "Politics",
-      "country": "Palestine",
-      "coveredBy": [
-        "Al Jazeera"
-      ],
-      "date": "2026-12-23",
-      "headline": "An international stabilisation force will deploy in Gaza by February, a Board of Peace adviser says",
-      "id": "gaza-stabilisation-force-february",
-      "lat": 31.5,
-      "lon": 34.47,
-      "missed": "Only Morocco, Kosovo and Albania have signed up so far, and a separate deal with Egypt will train a new Gaza civil police force to work beside the troops.",
-      "place": "Gaza City",
-      "region": "Middle East",
-      "source": "Al Jazeera",
-      "summary": "Josh Gruenbaum told Al Jazeera Arabic that deployment should start between mid-January and February, on a 60-day timeline, with any reconstruction path starting and ending with Hamas disarming. At least 1,700 Palestinians have been killed since the ceasefire began.",
-      "url": "https://www.aljazeera.com/news/2026/12/23/international-force-to-deploy-to-gaza-by-february-board-of-peace-official"
     }
   ],
   "note": "Christmas Eve finds colour and faith travelling far: Indian insect dye in an Icelandic Bible, scripture on a Fayum land deed, and a moon god laid face down in a grave. Watch Romblon's dead turtles.",
