@@ -270,16 +270,16 @@
       "why": "Legal challenges in three forums could delay Kenya's first nuclear plant, and a ruling on a site beside a lake shared by Kenya, Uganda and Tanzania could set a regional precedent."
     },
     {
-      "bigScore": 2,
+      "bigScore": 3,
       "category": "Environment",
       "country": "Philippines",
-      "date": "2026-12-22",
+      "date": "2026-12-24",
       "firstFlagged": "2026-12-24",
       "headline": "247 dead sea turtles wash up in Romblon as officials test a mining-hit river for mercury and cyanide",
       "id": "romblon-sea-turtle-deaths",
       "lat": 12.48,
       "lon": 122.51,
-      "missed": "Drift modelling of 52 turtles points to waters off Magdiwang and Burias Island, and Romblon stresses many may have died elsewhere and floated in.",
+      "missed": "The Supreme Court petition says turtles are also dying in Oriental Mindoro and Masbate, and drift modelling points to waters off Magdiwang and Burias Island rather than Romblon's own shores.",
       "momentum": [
         {
           "date": "2026-12-21",
@@ -292,16 +292,24 @@
         {
           "date": "2026-12-22",
           "text": "Drift models point to waters off Magdiwang and Burias Island, Masbate"
+        },
+        {
+          "date": "2026-12-23",
+          "text": "Teacher asks Supreme Court for writ of kalikasan and a coastal protection perimeter"
+        },
+        {
+          "date": "2026-12-24",
+          "text": "Romblon toll reaches 263 across 11 towns; cause still undetermined"
         }
       ],
       "obscurity": 3,
       "place": "Magdiwang, Sibuyan Island",
       "region": "Asia",
       "signal": "high",
-      "source": "Philippine Daily Inquirer",
-      "summary": "Romblon's provincial government counts 247 dead green, hawksbill and olive ridley turtles across 10 towns. DENR is checking whether small-scale mining on Sibuyan Island played a part; first water tests on the Nailog River were within standards, and mercury and cyanide sampling follows, with results one to two weeks later.",
-      "url": "https://newsinfo.inquirer.net/2361768/denr-traces-romblon-turtle-deaths-to-sibuyan-masbate",
-      "watchFor": "DENR's mercury and cyanide results from Sibuyan's rivers, due one to two weeks after sampling.",
+      "source": "GMA News",
+      "summary": "Romblon's provincial government counts 263 dead sea turtles across 11 towns as of 24 December, 217 of them green turtles, and the cause is still undetermined. DENR is checking whether small-scale mining on Sibuyan Island played a part, and a teacher has asked the Supreme Court for a writ of kalikasan and a protective perimeter in the affected waters.",
+      "url": "https://www.gmanetwork.com/news/topstories/regions/1013640/pawikan-death-toll-in-romblon-rises-to-263/story/",
+      "watchFor": "DENR's mercury and cyanide results from Sibuyan's rivers, or the Supreme Court's response to the writ of kalikasan petition.",
       "why": "If tests tie the deaths to mining waste or a toxin in seagrass, it could implicate mining on Sibuyan and raise food-safety questions for fishing grounds shared by Romblon and Masbate."
     }
   ],
@@ -744,7 +752,7 @@
       }
     ]
   },
-  "generatedAt": "2026-12-24T12:16:16Z",
+  "generatedAt": "2026-12-24T18:16:07Z",
   "headlines": [
     {
       "category": "Conflict",
@@ -762,7 +770,7 @@
       "place": "Strait of Hormuz",
       "region": "Middle East",
       "source": "Al Jazeera",
-      "summary": "The LNG carrier GasLog Greece caught fire after a projectile hit it near Fujairah and Qatar's Al Shamal was damaged, after Iraq said drones struck three vessels south of Basra on Wednesday; Iran's Revolutionary Guard now claims three more tankers hit mines near Hormuz on Thursday. The US military says it disabled the Panama-flagged Ken G in the Gulf of Oman for repeatedly trying to evade its blockade of Iranian ports.",
+      "summary": "The LNG carrier GasLog Greece caught fire after a projectile hit it near Fujairah and Qatar's Al Shamal was damaged, while Iraq says drones struck three vessels south of Basra and a tug attached to a tanker was hit off Oman's Shinas on Thursday. Iran's Revolutionary Guard claims three more tankers struck mines near Hormuz, and the US military says it disabled the Panama-flagged Ken G in the Gulf of Oman for trying to evade its blockade of Iranian ports.",
       "url": "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports"
     },
     {
@@ -770,20 +778,41 @@
       "country": "Ukraine",
       "coveredBy": [
         "Al Jazeera",
+        "AP",
         "Reuters",
         "AFP"
       ],
       "date": "2026-12-24",
-      "headline": "Ukraine's 48-hour Christmas truce begins with isolated strikes after a Russian barrage kills at least 20",
+      "headline": "Russia and Ukraine trade breach claims on day one of a Christmas truce, but long-range strikes pause",
       "id": "ukraine-christmas-truce-begins",
       "lat": 50.45,
       "lon": 30.52,
-      "missed": "Kramatorsk spent the truce's first day without power, water or gas after a Russian strike on its infrastructure, and Zelenskyy says another 700 Ukrainian prisoners are due home soon after this month's record swap.",
+      "missed": "Kramatorsk was left without power after a Russian strike on its infrastructure, and the truce is monitored from US European Command, with Ukrainian and Russian intelligence officials reporting in the same group several times daily.",
       "place": "Kyiv",
       "region": "Europe",
       "source": "Al Jazeera",
-      "summary": "Russia fired more than 80 missiles and over 200 drones before the US-brokered pause took effect late on Wednesday, killing at least 20 people and leaving more than 330,000 people in Kyiv without power. Moscow claims 346 Ukrainian violations on the first day, while Ukrainian monitors report isolated drone strikes but no massed assaults; further 48-hour pauses cover New Year and Orthodox Christmas, ending on 8 January.",
-      "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-ceasefire-begins-history-suggests-these-deals-rarely-hold"
+      "summary": "The US-brokered 48-hour pause began at 21:01 GMT on Wednesday after a Russian missile and drone barrage killed at least 17 people; Russia's defence ministry accuses Ukraine of 337 drone launches and 80 munitions drops since. Zelenskyy says Russian breaches were confined to frontline communities, with no missiles, long-range drones or glide bombs, and is pressing for an unbroken truce until Orthodox Christmas on 7 January.",
+      "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes"
+    },
+    {
+      "category": "Conflict",
+      "country": "Pakistan",
+      "coveredBy": [
+        "Al Jazeera",
+        "AP",
+        "AFP"
+      ],
+      "date": "2026-12-24",
+      "headline": "Suicide bomber kills at least 27 at a funeral in Pakistan's Khyber district near the Afghan border",
+      "id": "pakistan-khyber-funeral-bombing",
+      "lat": 33.91,
+      "lon": 71.46,
+      "missed": "The mourners were burying two young men shot dead by unidentified gunmen a day earlier, and a second banned group, Tehreek-e-Lashkar-e-Islam, also denied carrying out the bombing.",
+      "place": "Bara, Khyber district",
+      "region": "Asia",
+      "source": "Al Jazeera",
+      "summary": "The bomber struck as hundreds of mourners gathered for funeral prayers in the Bara area of Khyber Pakhtunkhwa on Thursday, wounding more than 50; provincial police blamed the Pakistani Taliban, who denied involvement. The attack follows Pakistani air raids on alleged Taliban hideouts in Afghanistan, and attacks in the province have risen despite the governor's rule imposed in October.",
+      "url": "https://www.aljazeera.com/news/2026/12/24/bomb-kills-at-least-10-people-at-funeral-ceremony-in-northwestern-pakistan"
     },
     {
       "category": "Economy",
@@ -820,7 +849,7 @@
       "place": "Asunción",
       "region": "Americas",
       "source": "Al Jazeera",
-      "summary": "A Puno landslide has killed at least 54 people in Peru with 60 missing, after another in Huancavelica killed 25, and in Bolivia 34 miners are trapped in a flooded gold mine near Sorata. Paraguay has declared a 120-day nationwide climate catastrophe with more than 200,000 people displaced or facing evacuation, and the Paraguay River at Asunción is forecast to pass its 1983 record of 9.01 m in early January.",
+      "summary": "A Puno landslide has killed at least 54 people in Peru with 60 missing, after another in Huancavelica killed 25, while in Bolivia 26 miners were brought out alive after nearly 44 hours in a flooded gold mine near Sorata, though one died. Paraguay has declared a 120-day nationwide climate catastrophe with more than 200,000 people displaced or facing evacuation, and the Paraguay River at Asunción is forecast to pass its 1983 record of 9.01 m in early January.",
       "url": "https://www.aljazeera.com/news/2026/12/23/record-el-nino-unleashes-deadly-south-american-floods-ahead-of-holidays"
     },
     {
@@ -843,7 +872,7 @@
       "url": "https://www.aljazeera.com/news/2026/12/21/key-political-coalition-pulls-support-for-malaysia-pm-anwar-ibrahim"
     }
   ],
-  "note": "Christmas Eve finds colour and faith travelling far: Indian insect dye in an Icelandic Bible, scripture on a Fayum land deed, and a moon god laid face down in a grave. Watch Romblon's dead turtles.",
+  "note": "Christmas Eve digs up the past in odd places: a pig-bristle brush by Frederick the Great's rooms, a drowned Silk Road town in a Kyrgyz lake, a French forge turned shrine. Romblon's turtle toll keeps climbing.",
   "stories": [
     {
       "category": "History",
@@ -981,6 +1010,57 @@
       "summary": "Primary industries officials want a bait for little corellas and other pest birds that does not yet exist in Australia, costing about A$5 million and years of testing. Cutting bird numbers to 1990s levels could add A$63 million a year to the state economy, a cost-benefit study estimates.",
       "url": "https://www.abc.net.au/news/2026-12-21/south-australia-seeks-bait-for-little-corellas-pest-birds/107507618",
       "why": "A native cockatoo has thrived so well since the 1990s that a state is now designing a humane poison just for it."
+    },
+    {
+      "category": "History",
+      "country": "Germany",
+      "date": "2026-12-20",
+      "headline": "A pig-bristle toothbrush under Potsdam's New Palace, by Frederick the Great's rooms, may have been his",
+      "id": "potsdam-frederick-toothbrush",
+      "lat": 52.4,
+      "lon": 13.01,
+      "missed": "The firmer evidence lies beside it: sediment from the nearby drain, full of fruit stones, seeds and nutshells, which the state heritage office analysed to show what was eaten near the king's rooms.",
+      "obscurity": 4,
+      "place": "New Palace, Potsdam",
+      "region": "Europe",
+      "source": "HeritageDaily",
+      "summary": "Found in 2017 beside a cellar step under the New Palace, close to Frederick II's private apartments, the 9 cm brush has a shaped bone handle and stiff pig bristles. Brandenburg's heritage office says it is probably the oldest archaeologically documented toothbrush from Berlin and Brandenburg, though nothing yet ties it directly to the king.",
+      "url": "https://www.heritagedaily.com/2026/12/250-year-old-toothbrush-may-have-belonged-to-frederick-the-great/160437",
+      "why": "A humble brush from a royal cellar catches 18th-century dental care arriving at court, where Philipp Pfaff served as the king's dentist after 1756."
+    },
+    {
+      "category": "History",
+      "country": "Kyrgyzstan",
+      "date": "2026-12-22",
+      "headline": "A drowned Silk Road settlement under a Kyrgyz mountain lake held a mercury flask and a four-holed clay tube",
+      "id": "issyk-kul-sunken-silk-road-town",
+      "lat": 42.48,
+      "lon": 76.45,
+      "missed": "No written account of the flooding has ever been found, and waves are now eroding the shoreline cemeteries and burial mounds, exposing human remains before they can be studied.",
+      "obscurity": 4,
+      "place": "Lake Issyk-Kul, near Toru-Aygyr",
+      "region": "Asia",
+      "source": "HeritageDaily",
+      "summary": "More than 40 Kyrgyz and Russian researchers have spent four seasons since 2023 mapping medieval remains under Lake Issyk-Kul, about 1,600 m up in the Tien Shan: fired-brick buildings, a bathhouse, possible furnaces, millstones and cemeteries. Finds include a small spherical vessel apparently used to carry mercury and an unexplained 30 cm ceramic tube with four openings.",
+      "url": "https://www.heritagedaily.com/2026/12/sunken-settlement-reveals-evidence-of-silk-road-trade-beneath-lake-issyk-kul/160460",
+      "why": "A working trade town, with smiths, weavers and bakers, now lies under a high mountain lake, most likely sunk by earthquakes in the 14th or 15th century."
+    },
+    {
+      "category": "History",
+      "country": "France",
+      "date": "2026-12-23",
+      "headline": "An Iron Age forge in central France became a Roman temple, and its well held eye-shaped offerings",
+      "id": "sorigny-forge-temple-eye-offerings",
+      "lat": 47.24,
+      "lon": 0.69,
+      "missed": "The finds come from rescue digging ahead of a business park, and archaeologists still cannot name the god worshipped there or say why an industrial site became sacred.",
+      "obscurity": 4,
+      "place": "Sorigny, Indre-et-Loire",
+      "region": "Europe",
+      "source": "Arkeonews",
+      "summary": "Archaeologists from Éveha digging the Isoparc business park at Sorigny found a metalworking complex dated to 100-52 BC, the last phase of the La Tène period. Around the start of the Roman imperial period a small Romano-Celtic temple was built on the same spot and used until the late 2nd century AD; a well linked to it yielded eye-shaped offerings.",
+      "url": "https://arkeonews.net/roman-temple-built-over-an-iron-age-forge-yields-mysterious-eye-shaped-offerings/",
+      "why": "A place of smoke and hammering was turned into holy ground, and the eye offerings hint that some visitors came hoping to be healed."
     }
   ],
   "track": {
