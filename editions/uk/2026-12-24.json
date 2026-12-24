@@ -1,0 +1,487 @@
+{
+  "bubbling": [
+    {
+      "bigScore": 3,
+      "category": "Economy",
+      "country": "United Kingdom",
+      "date": "2026-12-18",
+      "firstFlagged": "2026-12-06",
+      "headline": "Powell orders interim payments as retired teachers go unpaid after Tata's pension takeover",
+      "id": "teachers-pensions-tcs",
+      "lat": 51.5,
+      "lon": -0.13,
+      "missed": "Tes reports that senior Tata representatives were absent from weekly Department for Education meetings, and that some teachers who retired in September are still waiting for their pensions.",
+      "momentum": [
+        {
+          "date": "2026-11-29",
+          "text": "Retired teachers say payments stopped after the 1 November handover to TCS"
+        },
+        {
+          "date": "2026-12-07",
+          "text": "DfE calls delays 'not acceptable' and says 99.9% of payments were made"
+        },
+        {
+          "date": "2026-12-08",
+          "text": "Five education unions write to Lucy Powell; about 560 pensions still unpaid"
+        },
+        {
+          "date": "2026-12-10",
+          "text": "Schools Week: retirees, including ill-health pensioners, describe weeks without income"
+        },
+        {
+          "date": "2026-12-14",
+          "text": "Conservatives write to Powell demanding the number unpaid and the total owed"
+        },
+        {
+          "date": "2026-12-18",
+          "text": "Powell tells Parliament interim payments must be made; ministers to meet TCS bosses"
+        }
+      ],
+      "nation": "UK-wide",
+      "obscurity": 3,
+      "place": "England and Wales",
+      "region": "Europe",
+      "signal": "high",
+      "source": "Tes",
+      "summary": "Tata Consultancy Services took over the Teachers' Pension Scheme from Capita on 1 November, and unions say about 560 of 700,000 pensions are not being paid. Education Secretary Lucy Powell has told Parliament that interim payments must go to members whose benefits cannot be calculated in time, after the Conservatives accused her department of lacking grip.",
+      "url": "https://www.tes.com/magazine/news/general/tories-demand-answers-teacher-pension-chaos",
+      "watchFor": "Whether interim payments reach teachers retiring on 1 January, and what Powell says when she updates the House on TCS's performance.",
+      "why": "If retirements at New Year go unpaid across England and Wales, a contract the Department for Education owns becomes a national political problem."
+    },
+    {
+      "bigScore": 2,
+      "category": "Economy",
+      "country": "United Kingdom",
+      "date": "2026-12-22",
+      "firstFlagged": "2026-12-20",
+      "headline": "Holyrood will review island air links in the New Year while weighing a six-flight cap on islanders' discounts",
+      "id": "ads-flight-cap",
+      "lat": 58.21,
+      "lon": -6.39,
+      "missed": "Flynn's own letter confirms no island communities impact assessment has yet been done, though the cap sits in the draft budget MSPs vote on in the New Year.",
+      "momentum": [
+        {
+          "date": "2026-12-18",
+          "text": "Shetland News: proposed cap draws criticism from politicians"
+        },
+        {
+          "date": "2026-12-18",
+          "text": "SNP's Western Isles branch opposes the cap; Comhairle nan Eilean Siar also urges a rethink"
+        },
+        {
+          "date": "2026-12-21",
+          "text": "Shetland MSP Goodlad seeks exemptions; constituents say that is not enough"
+        },
+        {
+          "date": "2026-12-22",
+          "text": "Flynn confirms a New Year review of isles air links; cap 'likely' six return flights"
+        },
+        {
+          "date": "2026-12-22",
+          "text": "Loganair says it is 'concerned' and will seek a meeting with ministers over the cap"
+        },
+        {
+          "date": "2026-12-22",
+          "text": "Western Isles MSP and MP call the review 'disingenuous'; no impact assessment yet"
+        }
+      ],
+      "nation": "Scotland",
+      "obscurity": 4,
+      "place": "Stornoway, Isle of Lewis",
+      "region": "Europe",
+      "signal": "medium",
+      "source": "We Love Stornoway",
+      "summary": "Transport Secretary Stephen Flynn has written to Highlands and Islands MSPs announcing a New Year review of island air services, with the intention of capping Air Discount Scheme use at about six return flights a year to save £3m. Loganair says it is concerned and wants a meeting, and Western Isles MSP Donald MacKinnon and MP Torcuil Crichton accuse Flynn of reverse-engineering a consultation for a cut already in the draft budget.",
+      "url": "https://welovestornoway.com/index.php/articles/44801-snp-accused-of-disingenous-consultation-over-ads-flight-cuts",
+      "watchFor": "Publication of the island communities impact assessment, the remit of the New Year air services review, and whether the cap survives into the 2027/28 Scottish budget.",
+      "why": "With the islands' airline, the SNP's own island branch and MPs of several parties opposed, a cut to a lifeline subsidy could become a Scotland-wide budget row."
+    },
+    {
+      "bigScore": 2,
+      "category": "Economy",
+      "country": "United Kingdom",
+      "date": "2026-12-18",
+      "firstFlagged": "2026-12-13",
+      "headline": "Leeds and the GMB strike an outline equal pay deal, but the council still needs leave to borrow for it",
+      "id": "leeds-equal-pay-efs",
+      "lat": 53.8,
+      "lon": -1.55,
+      "missed": "At the council's executive board, a Conservative councillor asked what the contingency plan is if ministers do not approve enough borrowing; reserves alone cannot cover the claims.",
+      "momentum": [
+        {
+          "date": "2026-12-11",
+          "text": "Council report says reserves fall short; it will seek exceptional financial support"
+        },
+        {
+          "date": "2026-12-11",
+          "text": "Trade press LGC and The MJ pick up the bid; GMB puts claims in the hundreds of millions"
+        },
+        {
+          "date": "2026-12-18",
+          "text": "Council and GMB announce an agreement in principle; government decision on borrowing awaited"
+        }
+      ],
+      "nation": "England",
+      "obscurity": 3,
+      "place": "Leeds",
+      "region": "Europe",
+      "signal": "medium",
+      "source": "Leeds City Council",
+      "summary": "Leeds City Council and the GMB have reached an agreement in principle on the outstanding parts of thousands of equal pay claims, subject to approval in the council's 2027/28 budget. The council has asked the housing ministry for exceptional financial support so it can borrow to pay; neither side has published the cost, though the union has spoken of hundreds of millions of pounds.",
+      "url": "https://news.leeds.gov.uk/news/update-from-leeds-city-council-and-gmb-union-regarding-equal-pay-claims",
+      "watchFor": "The ministry's answer on exceptional financial support, the final settlement figure, and the council's 2027/28 budget vote.",
+      "why": "If ministers must let a major city council borrow to meet claims the GMB values in the hundreds of millions, equal pay could become a national council-finance story."
+    },
+    {
+      "bigScore": 2,
+      "category": "Health",
+      "country": "United Kingdom",
+      "date": "2026-12-16",
+      "firstFlagged": "2026-12-17",
+      "headline": "Records show drug-resistant salmonella found again and again in Moy Park's Northern Ireland supply chain",
+      "id": "moy-park-salmonella-records",
+      "lat": 54.75,
+      "lon": -6.32,
+      "missed": "Only enteritidis and typhimurium are fully regulated in Northern Ireland poultry; other strains, even multi-drug-resistant ones, get only 'direction and guidance', and Moy Park would not say where affected flocks went.",
+      "momentum": [
+        {
+          "date": "2026-12-16",
+          "text": "Bureau of Investigative Journalism records published; News Letter runs the findings"
+        },
+        {
+          "date": "2026-12-16",
+          "text": "DAERA does not dispute findings; Gerry Carroll MLA and FoE NI call for action"
+        }
+      ],
+      "nation": "Northern Ireland",
+      "obscurity": 4,
+      "place": "Randalstown, County Antrim",
+      "region": "Europe",
+      "signal": "medium",
+      "source": "News Letter",
+      "summary": "Government records obtained by the Bureau of Investigative Journalism show Salmonella infantis resistant to several antibiotics at County Antrim premises supplying Moy Park in 2022, and the mbandaka strain, linked to a 2021-24 European and UK outbreak, found at its Randalstown feed mill at least 15 times. Litter from infected farms was spread on land as fertiliser at least nine times between 2024 and 2026; Moy Park does not dispute the detections and says it is fully compliant.",
+      "url": "https://www.newsletter.co.uk/business/superbug-salmonella-found-in-moy-park-supply-chain-9509758",
+      "watchFor": "A statement from the Food Standards Agency or DAERA, questions at Stormont's agriculture committee, or pickup by national outlets or supermarkets.",
+      "why": "If the Food Standards Agency, supermarkets or MPs take up how lightly most salmonella strains are regulated in Northern Ireland poultry, it could become a UK-wide food-safety and antibiotic-resistance row."
+    },
+    {
+      "bigScore": 2,
+      "category": "Economy",
+      "country": "United Kingdom",
+      "date": "2026-12-10",
+      "firstFlagged": "2026-12-14",
+      "headline": "Shetland fishermen press the fisheries minister for fuel aid as subsidised EU boats fish the same waters",
+      "id": "fishing-fleet-fuel-aid",
+      "lat": 60.15,
+      "lon": -1.15,
+      "missed": "EU rules let member states compensate fleets for exceptional energy costs until the end of 2026, and those subsidised boats can fish UK waters under the access agreement.",
+      "momentum": [
+        {
+          "date": "2026-09-24",
+          "text": "Cornish Fish Producers warn red diesel above £1 a litre threatens fleet viability"
+        },
+        {
+          "date": "2026-12-10",
+          "text": "Shetland fishermen put fuel aid to fisheries minister Stephen Morgan in Lerwick"
+        },
+        {
+          "date": "2026-12-14",
+          "text": "Carmichael tells MPs Shetland and Orkney boats are spending less time at sea over diesel"
+        }
+      ],
+      "nation": "Scotland",
+      "obscurity": 4,
+      "place": "Lerwick, Shetland",
+      "region": "Europe",
+      "signal": "medium",
+      "source": "The Shetland Times",
+      "summary": "The Shetland Fishermen's Association used a visit to Lerwick by UK fisheries minister Stephen Morgan to ask for emergency fuel support comparable to what some EU fleets receive, saying prices have more than doubled since January. The National Federation of Fishermen's Organisations says fuel now makes up as much as 40% of the cost of a trip for some vessels, and Cornish producers raised the same alarm in September.",
+      "url": "https://www.shetlandtimes.co.uk/news/foreign-rivals-gain-upper-hand-on-fuel-aid-as-shetland-fishe-452303/",
+      "watchFor": "Any UK fuel support package or ministerial statement after the Lerwick visit, and whether English fleets and MPs join the call.",
+      "why": "If fleets from Cornwall to Shetland keep losing ground to subsidised EU rivals in UK waters, fuel aid could become a national fairness row over the UK-EU fishing access deal."
+    },
+    {
+      "bigScore": 2,
+      "category": "Environment",
+      "country": "United Kingdom",
+      "date": "2026-12-22",
+      "firstFlagged": "2026-12-24",
+      "headline": "Wales' biggest opencast mine owes up to £120m in restoration, but its owner wants to do £15m",
+      "id": "ffos-y-fran-restoration",
+      "lat": 51.77,
+      "lon": -3.33,
+      "missed": "A 2024 Senedd committee report described 'epic mismanagement' at the mine, and residents say coal was dug illegally for 14 months after the licence expired in September 2022.",
+      "momentum": [
+        {
+          "date": "2026-12-22",
+          "text": "Welsh Government has already called in the scheme; Nation.Cymru reveals racehorse and car spending"
+        }
+      ],
+      "nation": "Wales",
+      "obscurity": 4,
+      "place": "Ffos-y-fran, Merthyr Tydfil",
+      "region": "Europe",
+      "signal": "low",
+      "source": "Nation.Cymru",
+      "summary": "The operator of Ffos-y-fran set aside £86.4m to restore the site but says it cannot afford a job now costed at up to £120m, and has proposed a £15m scheme that the Welsh Government has called in for its planning inspectorate to decide. A Nation.Cymru investigation says the parent company has run 13 racehorses in the past year and paid nearly £50m in dividends and royalties since 2017.",
+      "url": "https://nation.cymru/news/businessman-trying-to-avoid-mine-reclamation-under-scrutiny-over-spending-on-race-horses-and-cars",
+      "watchFor": "The Planning and Environment Decisions Wales ruling on the £15m restoration plan, and any Senedd or ministerial response to the spending revelations.",
+      "why": "A ruling letting the operator walk away from most of a £120m liability would set a precedent for every coal site left to restore across Wales and beyond."
+    }
+  ],
+  "date": "2026-12-24",
+  "generatedAt": "2026-12-24T05:57:58Z",
+  "headlines": [
+    {
+      "category": "Society",
+      "country": "United Kingdom",
+      "coveredBy": [
+        "ITV News",
+        "BBC News",
+        "The Times"
+      ],
+      "date": "2026-12-23",
+      "headline": "CPS says the Joanne Young case may be 'the very start', with six more drug-rape network inquiries open",
+      "id": "joanne-young-drug-rape-networks",
+      "lat": 51.35,
+      "lon": -1.99,
+      "missed": "Wiltshire Police are still hunting a seventh man who answered Young's adverts, and have asked the public to search their Grindr histories to help identify him.",
+      "nation": "England",
+      "place": "Wiltshire",
+      "region": "Europe",
+      "source": "ITV News",
+      "summary": "The CPS's national lead for rape, Siobhan Blake, says six more online drug-rape network investigations are active after Philip Young was jailed for life and five other men were jailed for abusing his former wife. Rape Crisis England and Wales says its support lines have been inundated, and Jonathan Hall KC has called for a precautionary ban on 'rape fantasy' websites.",
+      "url": "https://itv.com/news/2026-12-23/number-of-online-drug-rape-cases-probed-so-far-might-only-be-the-very-start"
+    },
+    {
+      "category": "Society",
+      "country": "United Kingdom",
+      "coveredBy": [
+        "PA Media",
+        "ITV News"
+      ],
+      "date": "2026-12-23",
+      "headline": "Dover queues hit 90 minutes as the second-busiest Christmas getaway on record peaks",
+      "id": "christmas-getaway-dover",
+      "lat": 51.12,
+      "lon": 1.33,
+      "missed": "The Dover delay was caused by a fault in a French IT system, fixed by 10.30am, not sheer volume; Abta expects 5.5 million Britons abroad between 18 December and 4 January.",
+      "nation": "England",
+      "place": "Port of Dover, Kent",
+      "region": "Europe",
+      "source": "PA Media",
+      "summary": "The RAC expects 4.2 million leisure car trips on each of Wednesday and Christmas Eve, making this the second-busiest Christmas getaway since its records began in 2013. At Dover, ten lanes of traffic queued for ferry check-in on Wednesday morning, with waits of up to 90 minutes.",
+      "url": "https://www.irishnews.com/news/uk/long-queues-at-dover-after-french-it-system-outage-amid-christmas-getaway-rush-UVL74DFUQVLTJGZQZ4DWZ7JTP4/"
+    },
+    {
+      "category": "Climate",
+      "country": "United Kingdom",
+      "coveredBy": [
+        "ITV News",
+        "PA Media"
+      ],
+      "date": "2026-12-23",
+      "headline": "Christmas Day could near the UK's 15.6C record, with wind and heavy rain in the north and west",
+      "id": "mild-christmas-record",
+      "lat": 50.88,
+      "lon": -3.42,
+      "missed": "Western Scotland, the Lake District and North Wales get the heaviest Christmas rain, capping a year the Met Office calls virtually certain to be the UK's and Wales' warmest.",
+      "nation": "UK-wide",
+      "place": "United Kingdom",
+      "region": "Europe",
+      "source": "Met Office",
+      "summary": "The Met Office says southern England could be at 12-13C early on Christmas morning and daytime highs could approach the 15.6C record set at Killerton, Devon, in 1920, with a 70% chance of breaking the Christmas night minimum record. Gusts above 50mph are possible in exposed parts of Scotland and the Pennines before cooler, showery weather arrives from Boxing Day.",
+      "url": "https://www.metoffice.gov.uk/blog/2026/10-day-trend-very-mild-christmas-before-a-cooler-start-to-2027"
+    },
+    {
+      "category": "Politics",
+      "country": "United Kingdom",
+      "coveredBy": [
+        "PA Media"
+      ],
+      "date": "2026-12-24",
+      "headline": "Burnham gives his Christmas message from a homeless charity as his rough sleeping pledge reaches its deadline",
+      "id": "burnham-christmas-rough-sleeping",
+      "lat": 51.53,
+      "lon": -0.03,
+      "missed": "Final figures, due in January, will count offers made rather than accepted, and Crisis says some ill rough sleepers were turned away by councils as not in 'priority need'.",
+      "nation": "England",
+      "place": "East London",
+      "region": "Europe",
+      "source": "Evening Standard",
+      "summary": "Andy Burnham recorded his first Christmas message as prime minister at the east London charity Your Place rather than Downing Street, saying tackling homelessness is 'what Christmas is all about'. Almost 6,000 of the 9,369 people estimated to be sleeping rough in England in September had received at least one offer of a route off the streets by the end of November, under an £874m programme.",
+      "url": "https://uk.news.yahoo.com/andy-burnham-says-tackling-homelessness-000209900.html"
+    },
+    {
+      "calledIt": {
+        "flagged": "2026-12-06",
+        "headline": "Stormont's finance minister readies a budget paper as London's offer rises to £800m this year",
+        "id": "stormont-budget-stalemate"
+      },
+      "category": "Politics",
+      "country": "United Kingdom",
+      "coveredBy": [
+        "PA Media",
+        "ITV News",
+        "BBC News"
+      ],
+      "date": "2026-12-23",
+      "headline": "Bryant tells Stormont to sign off a multi-year budget fast after parties take London's £1.5bn",
+      "id": "stormont-budget-deal",
+      "lat": 54.6,
+      "lon": -5.83,
+      "missed": "Stormont must still find about £600m over two years itself; reports on Wednesday suggested the revenue-raising share could be as little as £175m, with the rest from efficiencies.",
+      "nation": "Northern Ireland",
+      "place": "Stormont, Belfast",
+      "region": "Europe",
+      "source": "PA Media",
+      "summary": "Northern Ireland Secretary Chris Bryant says the parties that resisted a multi-year budget have now come round, and urges quick sign-off so a stalled £500m public sector pay uplift can be paid. The £1.5bn package runs £800m this year, £500m in 2027/28 and £200m in 2028/29, and Bryant says reforming the 'dysfunctional' institutions is his next task.",
+      "url": "https://www.irishnews.com/news/northern-ireland/chris-bryant-urges-ni-parties-to-move-swiftly-to-sign-off-on-multi-year-budget-KZRB4K36HRHN3G5CUDWI64W4SY/"
+    },
+    {
+      "category": "Society",
+      "country": "United Kingdom",
+      "coveredBy": [
+        "ITV News",
+        "PA Media"
+      ],
+      "date": "2026-12-23",
+      "headline": "The King's Christmas broadcast is filmed at Highgrove for the first time, partly in its gardens",
+      "id": "kings-broadcast-highgrove",
+      "lat": 51.62,
+      "lon": -2.18,
+      "missed": "The tree in shot is decked with tinsel the King bought in nearby Tetbury decades ago, beside a bust of Marcus Aurelius on the mantelpiece.",
+      "nation": "England",
+      "place": "Highgrove, Gloucestershire",
+      "region": "Europe",
+      "source": "ITV News",
+      "summary": "King Charles recorded this year's Christmas Day broadcast in the entrance hall of Highgrove, his Gloucestershire home, the first time it has been made there, with some scenes shot in the gardens. ITN produced the message, which features the Hawkstone Farmers Choir, winners of Britain's Got Talent.",
+      "url": "https://itv.com/news/2026-12-23/kings-christmas-broadcast-filmed-at-his-highgrove-home-for-the-first-time"
+    }
+  ],
+  "note": "Christmas Eve opens with prosecutors warning the Joanne Young case may be only the start. In the margins: a demon's head in a Heathrow suitcase, a Gaelic chart-topper from Scalpay and a spaceport on a Uist farm.",
+  "stories": [
+    {
+      "category": "History",
+      "country": "United Kingdom",
+      "date": "2026-12-23",
+      "headline": "Border Force 'apprehended' Pazuzu: a 2,000-year-old demon's head was found in a Heathrow suitcase",
+      "id": "pazuzu-head-heathrow",
+      "lat": 51.47,
+      "lead": true,
+      "lon": -0.45,
+      "missed": "A second item in the same suitcase, apparently an Assyrian stone boat, turned out to be a sophisticated fake: the antiquities trade mixes looted pieces with forgeries.",
+      "nation": "England",
+      "obscurity": 3,
+      "place": "Heathrow Airport, London",
+      "region": "Europe",
+      "source": "ITV News",
+      "summary": "Officers found a 10cm, 4kg stone head of Pazuzu, the Mesopotamian 'king of the wind demons' who inspired The Exorcist, in the luggage of a passenger bound for Dubai who said it came from a market stall. British Museum experts dated it to about 800 to 500 BC and valued it at £100,000 or more.",
+      "url": "https://www.itv.com/news/2026-12-22/ancient-stone-head-of-pazuzu-demon-seized-from-suitcase-at-heathrow",
+      "why": "Even a demon from the Iron Age can end up in a holiday suitcase, and the minister's line that it had been 'apprehended' made the point memorably."
+    },
+    {
+      "category": "Culture",
+      "country": "United Kingdom",
+      "date": "2026-12-22",
+      "headline": "A Scalpay Gaelic singer tops an iTunes world chart, and one shopper bought her CD three times in a day",
+      "id": "emma-scalpay-fiuranta",
+      "lat": 57.87,
+      "lon": -6.68,
+      "missed": "Wee Studio's Keith Morrison says shops keep calling for more copies and one buyer drove from Ness, the far north of Lewis, for one; the record was part-funded by Creative Scotland.",
+      "nation": "Scotland",
+      "obscurity": 5,
+      "place": "Scalpay, Harris",
+      "region": "Europe",
+      "source": "We Love Stornoway",
+      "summary": "Emma 'Scalpay' MacLeod's debut album fiùranta, launched at Scalpay Community Centre, reached number 12 in the iTunes world albums chart, and its single topped the world singles chart, with 62,530 Spotify streams in five days. Her label says only Peat and Diesel has sold faster.",
+      "url": "https://welovestornoway.com/index.php/articles/44804-storming-sales-and-streams-for-emma-scalpays-debut-album",
+      "why": "An album sung entirely in Gaelic has island shops calling for more copies and is charting worldwide in its first week."
+    },
+    {
+      "category": "Mishaps",
+      "country": "United Kingdom",
+      "date": "2026-12-22",
+      "headline": "A year after the Llangollen Canal fell into a field, 40 million litres a day still bypass the gap",
+      "id": "llangollen-canal-breach-year",
+      "lat": 52.96,
+      "lon": -2.68,
+      "missed": "The canal also carries River Dee water from Horseshoe Falls to Hurleston Reservoir for Cheshire homes and businesses, so the breach is a water-supply job as well as a boating one.",
+      "nation": "England",
+      "obscurity": 4,
+      "place": "Whitchurch, Shropshire",
+      "region": "Europe",
+      "source": "Nation.Cymru",
+      "summary": "The embankment near Whitchurch gave way at 4.22am on 22 December 2025, swallowing two narrowboats and draining about 15 million litres into a farmer's field, from which about 1,000 stranded fish were rescued. The Canal & River Trust now blames a long-hidden leak deep under the bed and aims to reopen by Easter 2027.",
+      "url": "https://nation.cymru/news/engineers-race-to-reopen-the-llangollen-canal-a-year-after-its-dramatic-collapse",
+      "why": "A canal that looked solid for two centuries was quietly being hollowed out from beneath."
+    },
+    {
+      "category": "Science",
+      "country": "United Kingdom",
+      "date": "2026-12-20",
+      "headline": "Wales' longest drought in 20 years, 148 days long, is declared over just before Christmas",
+      "id": "wales-drought-ends",
+      "lat": 52.13,
+      "lon": -3.78,
+      "missed": "It ends as the Met Office projects Wales' warmest year on record, about 10.67C against 10.40C in 2023, while Scotland and Northern Ireland are not expected to set records.",
+      "nation": "Wales",
+      "obscurity": 3,
+      "place": "Wales",
+      "region": "Europe",
+      "source": "ITV News Wales",
+      "summary": "Natural Resources Wales says the last areas still in drought, the north-east and the Upper Severn, have moved into recovery, ending a drought declared across all of Wales in July. The year brought Wales its driest July in 190 years, its hottest summer on record and historic lows in some rivers and groundwater.",
+      "url": "https://www.itv.com/news/wales/2026-12-20/longest-drought-in-wales-for-20-years-comes-to-an-end",
+      "why": "The regulator is now telling Wales, of all places, to prepare for water being less reliably available."
+    },
+    {
+      "category": "Places",
+      "country": "United Kingdom",
+      "date": "2026-12-23",
+      "headline": "A North Uist farm spaceport has picked who will run it, but won't say who",
+      "id": "spaceport-1-preferred-bidder",
+      "lat": 57.65,
+      "lon": -7.48,
+      "missed": "The project is one of several in the £100m Islands Growth Deal, funded equally by the Scottish and UK governments, alongside Highlands and Islands Enterprise money.",
+      "nation": "Scotland",
+      "obscurity": 5,
+      "place": "Scolpaig, North Uist",
+      "region": "Europe",
+      "source": "We Love Stornoway",
+      "summary": "Comhairle nan Eilean Siar has chosen a preferred bidder to operate and develop Spaceport 1 at Scolpaig Farm, its planned site for commercial suborbital launches, but will name them only when procurement ends. A £1m tender for the final six months of infrastructure works opens in February.",
+      "url": "https://welovestornoway.com/index.php/articles/44805-spaceport-1-preferred-bidder-found",
+      "why": "An island council in the Outer Hebrides is still pressing ahead with a plan to launch rockets from a farm."
+    },
+    {
+      "category": "Places",
+      "country": "United Kingdom",
+      "date": "2026-12-23",
+      "headline": "A Regency manor near Cardigan with its own chapel and billiard room goes on sale after 30 years' restoration",
+      "id": "plas-treforgan-sale",
+      "lat": 52.07,
+      "lon": -4.63,
+      "missed": "Agents say it is one of a small group of Nash-inspired houses in Dyfed to survive largely unaltered, the result of three decades of work by its current owners.",
+      "nation": "Wales",
+      "obscurity": 5,
+      "place": "Llangoedmor, Ceredigion",
+      "region": "Europe",
+      "source": "Nation.Cymru",
+      "summary": "Plas Treforgan, built around 1832 and Grade II* listed, is on the market at offers over £1.2m with almost 9,000 sq ft of house and outbuildings and 14.6 acres of gardens, pasture and ancient woodland. Its grounds include a private chapel, a garden pavilion and two holiday cottages made from outbuildings.",
+      "url": "https://nation.cymru/news/weds-one-of-west-wales-most-important-country-houses-hits-the-market",
+      "why": "Houses of this kind and age rarely survive intact, let alone come up for sale with their chapel and stables."
+    }
+  ],
+  "track": {
+    "avgLeadDays": 16,
+    "flagged": 9,
+    "mainstream": 1,
+    "promoted": [
+      {
+        "date": "2026-12-22",
+        "flagged": "2026-12-06",
+        "id": "stormont-budget-stalemate"
+      }
+    ],
+    "since": "2026-12-06"
+  }
+}
