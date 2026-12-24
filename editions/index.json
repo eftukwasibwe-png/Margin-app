@@ -1,6 +1,14 @@
 {
   "editions": [
     {
+      "bubbling": 8,
+      "count": 8,
+      "date": "2026-12-24",
+      "headlines": 7,
+      "lead": "The pink in a medieval Icelandic Bible came from insects native to India",
+      "updated": "2026-12-24T06:10:51Z"
+    },
+    {
       "bubbling": 7,
       "count": 7,
       "date": "2026-12-23",
@@ -177,5 +185,5 @@
       "lead": "An entire island in Kiribati was told to pack up within 24 hours"
     }
   ],
-  "updated": "2026-12-23T18:16:18Z"
+  "updated": "2026-12-24T06:11:41Z"
 }

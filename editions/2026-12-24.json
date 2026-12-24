@@ -1,0 +1,597 @@
+{
+  "bubbling": [
+    {
+      "bigScore": 4,
+      "category": "Economy",
+      "country": "Uganda",
+      "date": "2026-12-17",
+      "firstFlagged": "2026-12-16",
+      "headline": "Days before EU deforestation rules bite, only about 40% of Uganda's coffee farms are mapped",
+      "id": "uganda-coffee-eudr",
+      "lat": 0.35,
+      "lon": 32.58,
+      "missed": "A coffee agency official concedes non-compliant exporters may have to seek other markets, and campaigners question how farmers' personal data gathered for registration will be protected.",
+      "momentum": [
+        {
+          "date": "2026-09-14",
+          "text": "Roadshow told 1.6m of 2.8m coffee farms mapped as of March; EU rules from 30 Dec"
+        },
+        {
+          "date": "2026-12-09",
+          "text": "Ministry: 1.65m of about 4m farms mapped, 40% of target; second phase deployed"
+        },
+        {
+          "date": "2026-12-17",
+          "text": "Deputy Speaker urges MPs to prepare farmers; ministry says $1.47bn a year at risk"
+        }
+      ],
+      "obscurity": 4,
+      "place": "Kampala",
+      "region": "Africa",
+      "signal": "high",
+      "source": "Nile Post",
+      "summary": "The EU Deforestation Regulation applies to large and medium operators from 30 December, requiring coffee to be traceable to the plot where it was grown. Deputy Speaker Thomas Tayebwa has urged MPs to make preparing farmers an immediate priority, as the agriculture ministry warns over $1.47bn a year in coffee earnings could be at risk; about 1.65 million of an estimated four million farms are mapped.",
+      "url": "https://nilepost.co.ug/news/395412/tayebwa-urges-mps-to-prepare-farmers-for-eu-anti-deforestation-rules",
+      "watchFor": "Whether EU importers begin turning away Ugandan coffee lots once the rules apply to large and medium operators on 30 December.",
+      "why": "Uganda supplies about 9% of the coffee entering the EU and Europe takes most of its exports, so hold-ups at EU borders could hit the country's biggest export and the smallholders who grow about 80% of it."
+    },
+    {
+      "bigScore": 3,
+      "category": "Health",
+      "country": "Nauru",
+      "date": "2026-12-15",
+      "firstFlagged": "2026-12-06",
+      "headline": "Nauru orders HIV tests for everyone arriving from Fiji, citing Fiji's national HIV emergency",
+      "id": "nauru-hiv-tests-fiji",
+      "lat": -0.55,
+      "lon": 166.92,
+      "missed": "Fiji recorded 2,016 new HIV diagnoses in 2025, twelve times its 2010 figure, and Nauru's rule covers every traveller from Fiji aged 13 and over, not only adults.",
+      "momentum": [
+        {
+          "date": "2026-12-05",
+          "text": "Nauru gazettes HIV-test rule for arrivals from Fiji; AFP picks it up"
+        },
+        {
+          "date": "2026-12-09",
+          "text": "Samoa's health ministry weighed airport HIV tests; Attorney General says law doesn't allow it"
+        },
+        {
+          "date": "2026-12-09",
+          "text": "Fiji Medical Association condemns the order, citing the International Health Regulations"
+        },
+        {
+          "date": "2026-12-09",
+          "text": "Fiji PM Rabuka calls Nauru's order a sovereign matter, despite doctors' calls to act"
+        },
+        {
+          "date": "2026-12-14",
+          "text": "PACNEWS: Pacific HIV infections up 65% since 2010; French Polynesia at highest since 1987"
+        },
+        {
+          "date": "2026-12-15",
+          "text": "Pacific health expert questions the rule; results must be emailed to a Gmail address"
+        }
+      ],
+      "obscurity": 3,
+      "place": "Yaren",
+      "region": "Oceania",
+      "signal": "high",
+      "source": "PACNEWS (Islands Business)",
+      "summary": "Nauru's public health order, in force since 1 December, requires every arrival from Fiji aged 13 and over to show a recent HIV test or be tested on arrival. Samoa's health ministry also weighed airport HIV tests before its Attorney General found the law does not allow them, and regional reporting now puts new Pacific HIV infections up 65% since 2010, with French Polynesia at its highest annual total since 1987.",
+      "url": "https://islandsbusiness.com/pacnews/pacnews-two-15-december-2026/",
+      "watchFor": "Whether Samoa or another Pacific state changes its law to copy Nauru, or Nauru amends its rule after Fiji's protest and the WHO-UNAIDS criticism.",
+      "why": "A second Pacific government weighing origin-based HIV screening suggests Nauru's rule could spread; if it does, Fiji's epidemic could become a regional travel and diplomatic issue and dent its role as the Pacific's hub."
+    },
+    {
+      "bigScore": 2,
+      "category": "Economy",
+      "country": "Kyrgyzstan",
+      "date": "2026-12-18",
+      "firstFlagged": "2026-12-05",
+      "headline": "Kyrgyzstan's central bank sells $265m, its most this year, taking 2026's som defence to $3.12bn",
+      "id": "kyrgyz-som-interventions",
+      "lat": 42.87,
+      "lon": 74.59,
+      "missed": "All 17 of this year's interventions were dollar sales, about $618m of them in December alone, yet the bank gives no reason beyond smoothing sharp swings.",
+      "momentum": [
+        {
+          "date": "2026-12-02",
+          "text": "National Bank sells $218m, one of its largest interventions of the year"
+        },
+        {
+          "date": "2026-12-03",
+          "text": "Data show reserves fell about $200m in October; 2026 sales near $2.5bn"
+        },
+        {
+          "date": "2026-12-10",
+          "text": "Som holds at 87.45 per dollar; 2026 sales total about $2.72bn, with no purchases"
+        },
+        {
+          "date": "2026-12-15",
+          "text": "16th intervention: $135m sold; 2026 total $2.85bn, 3.35 times 2025's"
+        },
+        {
+          "date": "2026-12-18",
+          "text": "17th intervention: $264.9m sold, the year's largest; 2026 total reaches $3.12bn"
+        }
+      ],
+      "obscurity": 4,
+      "place": "Bishkek",
+      "region": "Asia",
+      "signal": "high",
+      "source": "Banks.kg",
+      "summary": "Kyrgyzstan's National Bank sold $264.9m on 18 December, its 17th and largest intervention of the year, only three days after selling $135m. Dollar sales for 2026 now total about $3.12bn with no purchases, more than 3.6 times the $853m sold in all of 2025.",
+      "url": "https://banks.kg/news/nbkr-fx-intervention-18-december-2026",
+      "watchFor": "Further large National Bank dollar sales in December, or a sharp fall in the som.",
+      "why": "Selling on this scale steadily drains reserves; if the pressure behind it persists, it could end in a sharper adjustment of the som, which would ripple through a small, import-dependent economy."
+    },
+    {
+      "bigScore": 2,
+      "category": "Environment",
+      "country": "Papua New Guinea",
+      "date": "2026-12-14",
+      "firstFlagged": "2026-12-14",
+      "headline": "Port Moresby's main water dam may not hit bottom until late 2027, Water PNG warns",
+      "id": "png-port-moresby-dam-water",
+      "lat": -9.44,
+      "lon": 147.18,
+      "missed": "PNG Power says that during cuts it will protect feeders serving customers who pay about K1 million or more a month, because their bills fund diesel for smaller towns.",
+      "momentum": [
+        {
+          "date": "2026-06-29",
+          "text": "PNG Power starts Port Moresby load-shedding as El Niño lowers Sirinumu Dam"
+        },
+        {
+          "date": "2026-12-11",
+          "text": "Water PNG chief says Sirinumu Dam may bottom out around end of November 2027"
+        },
+        {
+          "date": "2026-12-12",
+          "text": "RNZ Pacific reports the capital's water crisis could last to the next dry season"
+        },
+        {
+          "date": "2026-12-14",
+          "text": "PNG Power: Sirinumu at 32.18%; turbines may shut at 20% to save drinking water"
+        }
+      ],
+      "obscurity": 4,
+      "place": "Port Moresby",
+      "region": "Oceania",
+      "signal": "medium",
+      "source": "The National",
+      "summary": "Sirinumu Dam, which supplies Port Moresby's drinking water and hydro power, stood at 32.18% on 14 December, and PNG Power says it may shut all its turbines there at 20% to keep the water for drinking. Water PNG's chief has warned the dam may not bottom out until late 2027, with extreme rationing possible.",
+      "url": "https://www.thenational.com.pg/sirinumu-dam-turbines-face-shutdown-if-water-hits-20pc/",
+      "watchFor": "Whether the dam falls to 20%, when PNG Power says it may shut the Sirinumu turbines, or formal water rationing is announced.",
+      "why": "If the dam runs critically low, Papua New Guinea's capital could face extreme rationing, disease from poor sanitation and business closures, a slow-building emergency with clear political fallout."
+    },
+    {
+      "bigScore": 1,
+      "category": "Economy",
+      "country": "Fiji",
+      "date": "2026-12-23",
+      "firstFlagged": "2026-12-18",
+      "headline": "Drought damage to Fiji's sugar cane is turning irreversible on 65% of surveyed farms",
+      "id": "fiji-cane-drought-damage",
+      "lat": -17.62,
+      "lon": 177.45,
+      "missed": "More than half of newly surveyed growers had applied no fertiliser and 59% had done no weed control while waiting for rain; the institute's next survey is due in February.",
+      "momentum": [
+        {
+          "date": "2026-11-07",
+          "text": "FSC chief warns 2027 losses could exceed past droughts that cut cane output by up to 36%"
+        },
+        {
+          "date": "2026-12-16",
+          "text": "SRIF survey: irreversible leaf drying on 65% of revisited farms, up from 18%"
+        },
+        {
+          "date": "2026-12-19",
+          "text": "Fiji extends drought state of disaster 30 days; 29 of 44 monitored water sources critical"
+        },
+        {
+          "date": "2026-12-23",
+          "text": "Fiji Met: strong-to-very-strong El Niño near record levels could peak in January"
+        }
+      ],
+      "obscurity": 5,
+      "place": "Western Viti Levu cane belt",
+      "region": "Oceania",
+      "signal": "medium",
+      "source": "The Fiji Times via PACNEWS (Islands Business)",
+      "summary": "A Sugar Research Institute of Fiji survey on 1-2 December across all eight cane districts found leaf drying that does not recover after rain on 65% of revisited farms, up from 18% in October. Average soil moisture on those farms fell from 21.5% to 11.8%, and shoots grew about 6 cm a month against an expected 32 cm. The Fiji Meteorological Service now says a strong-to-very-strong El Niño, near record levels, could peak in January.",
+      "url": "https://islandsbusiness.com/pacnews/pacnews-three-23-december-2026/",
+      "watchFor": "The Sugar Research Institute's February 2027 survey, or any official forecast of a smaller 2027 cane crush.",
+      "why": "The Fiji Sugar Corporation has already warned 2027 could be among the hardest years on record; if the damage cannot be reversed, an El Niño drought could become an export and rural-income shock."
+    },
+    {
+      "bigScore": 1,
+      "category": "Health",
+      "country": "Germany",
+      "date": "2026-12-18",
+      "firstFlagged": "2026-12-21",
+      "headline": "Hamburg cluster is the first documented community spread of mpox clade Ia outside Africa, WHO says",
+      "id": "hamburg-mpox-clade-ia",
+      "lat": 53.55,
+      "lon": 9.99,
+      "missed": "WHO calls it the first European mpox outbreak likely spread through heterosexual contact, and the EU's disease agency notes that data on how well vaccines work against this specific strain are lacking.",
+      "momentum": [
+        {
+          "date": "2026-11-26",
+          "text": "Germany publishes details of the five cases in its epidemiological bulletin"
+        },
+        {
+          "date": "2026-12-01",
+          "text": "EU disease agency: five closely related cases, none new since 5 November; risk very low"
+        },
+        {
+          "date": "2026-12-18",
+          "text": "WHO: first documented community transmission of clade Ia outside Africa; source unknown"
+        }
+      ],
+      "obscurity": 3,
+      "place": "Hamburg",
+      "region": "Europe",
+      "signal": "medium",
+      "source": "WHO Disease Outbreak News",
+      "summary": "The World Health Organization says five linked mpox clade Ia infections in Hamburg and Schleswig-Holstein form the largest reported cluster of this strain outside Africa. Symptoms began between 18 and 27 October, all five people had recovered by 20 November, and no further cases had been found by 16 December. The source of infection is unknown.",
+      "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON633",
+      "watchFor": "Any new clade Ia case in Germany or a neighbouring country with no travel link to Africa.",
+      "why": "If undetected chains exist, a strain previously seen outside Africa only in isolated cases could start to spread locally in Europe. For now the signs are reassuring: the EU's disease agency rates the overall risk as very low."
+    },
+    {
+      "bigScore": 1,
+      "category": "Environment",
+      "country": "Kenya",
+      "date": "2026-12-21",
+      "firstFlagged": "2026-12-23",
+      "headline": "Lake Victoria villagers take Kenya's first nuclear plant to a UK watchdog, targeting a British investor in KenGen",
+      "id": "kenya-nuclear-lake-victoria",
+      "lat": -0.07,
+      "lon": 34.08,
+      "missed": "Campaigners are using a British investment trust's £5.44m KenGen stake to put a Kenyan state project before a UK watchdog; neither KenGen nor Utilico has publicly responded.",
+      "momentum": [
+        {
+          "date": "2026-09-07",
+          "text": "Kisumu Environment and Land Court certifies petition to halt plant steps as urgent"
+        },
+        {
+          "date": "2026-12-21",
+          "text": "Communities' complaint to UK OECD contact point targets KenGen investor Utilico"
+        }
+      ],
+      "obscurity": 4,
+      "place": "Lenya, Siaya County",
+      "region": "Africa",
+      "signal": "low",
+      "source": "Mongabay",
+      "summary": "Communities near the planned 2,000 MW plant on Lake Victoria have complained to the UK's OECD National Contact Point about Utilico Emerging Markets Trust, which holds £5.44m in the state power firm KenGen. A Kisumu court is already hearing a petition to halt construction steps, and a separate case at the East African Court of Justice is due to be mentioned in January.",
+      "url": "https://news.mongabay.com/short-article/2026/12/kenyan-communities-take-nuclear-power-plant-concerns-to-uk-based-accountability-body/",
+      "watchFor": "The East African Court of Justice hearing in January 2027, or any ruling by the Kisumu court to pause the project.",
+      "why": "Legal challenges in three forums could delay Kenya's first nuclear plant, and a ruling on a site beside a lake shared by Kenya, Uganda and Tanzania could set a regional precedent."
+    },
+    {
+      "bigScore": 2,
+      "category": "Environment",
+      "country": "Philippines",
+      "date": "2026-12-22",
+      "firstFlagged": "2026-12-24",
+      "headline": "247 dead sea turtles wash up in Romblon as officials test a mining-hit river for mercury and cyanide",
+      "id": "romblon-sea-turtle-deaths",
+      "lat": 12.48,
+      "lon": 122.51,
+      "missed": "Drift modelling of 52 turtles points to waters off Magdiwang and Burias Island, and Romblon stresses many may have died elsewhere and floated in.",
+      "momentum": [
+        {
+          "date": "2026-12-21",
+          "text": "Romblon toll reaches 247 green, hawksbill and olive ridley turtles in 10 towns"
+        },
+        {
+          "date": "2026-12-22",
+          "text": "DENR probes Sibuyan pocket mining; first Nailog River tests within standards"
+        },
+        {
+          "date": "2026-12-22",
+          "text": "Drift models point to waters off Magdiwang and Burias Island, Masbate"
+        }
+      ],
+      "obscurity": 3,
+      "place": "Magdiwang, Sibuyan Island",
+      "region": "Asia",
+      "signal": "high",
+      "source": "Philippine Daily Inquirer",
+      "summary": "Romblon's provincial government counts 247 dead green, hawksbill and olive ridley turtles across 10 towns. DENR is checking whether small-scale mining on Sibuyan Island played a part; first water tests on the Nailog River were within standards, and mercury and cyanide sampling follows, with results one to two weeks later.",
+      "url": "https://newsinfo.inquirer.net/2361768/denr-traces-romblon-turtle-deaths-to-sibuyan-masbate",
+      "watchFor": "DENR's mercury and cyanide results from Sibuyan's rivers, due one to two weeks after sampling.",
+      "why": "If tests tie the deaths to mining waste or a toxin in seagrass, it could implicate mining on Sibuyan and raise food-safety questions for fishing grounds shared by Romblon and Masbate."
+    }
+  ],
+  "date": "2026-12-24",
+  "generatedAt": "2026-12-24T06:10:51Z",
+  "headlines": [
+    {
+      "category": "Conflict",
+      "country": "Iran",
+      "coveredBy": [
+        "Al Jazeera",
+        "Reuters"
+      ],
+      "date": "2026-12-24",
+      "headline": "Drones hit three tankers off Basra as Iran says four more struck mines in the Strait of Hormuz",
+      "id": "gulf-tanker-war-basra-hormuz",
+      "lat": 26.57,
+      "lon": 56.25,
+      "missed": "Basra's provincial council says its own inquiry found the drones did not take off from Iraqi soil, and oil supplies about 90% of Iraq's government revenue.",
+      "place": "Strait of Hormuz",
+      "region": "Middle East",
+      "source": "Al Jazeera",
+      "summary": "Iran says at least four oil tankers hit sea mines and caught fire crossing the Strait of Hormuz on Wednesday, while drones struck three more, including the Floria and MT Wildebeest, near Iraq's Basra oil terminal. A security source said Iraq could not export oil that day, though its oil ministry insists shipments continued, and Baghdad is sending Badr Organisation chief Hadi al-Amiri to Tehran to ask why.",
+      "url": "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports"
+    },
+    {
+      "category": "Conflict",
+      "country": "Ukraine",
+      "coveredBy": [
+        "Al Jazeera",
+        "Reuters",
+        "AFP"
+      ],
+      "date": "2026-12-23",
+      "headline": "Ukraine's first three-day holiday truce begins after Russia fires about 30 ballistic missiles",
+      "id": "ukraine-christmas-truce-begins",
+      "lat": 50.45,
+      "lon": 30.52,
+      "missed": "Zelenskyy says 700 more Ukrainians are due home from Russian captivity soon, after over 2,000 prisoners were swapped this month, one of the few concrete results of US-led talks.",
+      "place": "Kyiv",
+      "region": "Europe",
+      "source": "Al Jazeera",
+      "summary": "At least 14 people were killed in Zaporizhzhia, Kyiv and Dnipropetrovsk region hours before the first of three three-day ceasefires began at 21:01 GMT on Wednesday, with both sides warning they would answer any violation. Further pauses cover New Year and Orthodox Christmas on 6-8 January, after Trump's separate calls with Zelenskyy and Putin.",
+      "url": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire"
+    },
+    {
+      "category": "Economy",
+      "country": "United States",
+      "coveredBy": [
+        "Al Jazeera",
+        "Bloomberg"
+      ],
+      "date": "2026-12-23",
+      "headline": "US and China extend their trade truce by six months to 10 July 2027, keeping high tariffs on hold",
+      "id": "us-china-truce-extended-july",
+      "lat": 38.9,
+      "lon": -77.04,
+      "missed": "For American farmers the deal stays vague: China has agreed only to step up farm purchases, with no soybean volumes or dollar figures published.",
+      "place": "Washington, DC",
+      "region": "Americas",
+      "source": "Al Jazeera",
+      "summary": "Treasury Secretary Scott Bessent and trade representative Jamieson Greer announced the extension of the Busan agreement, which had been due to expire on 10 January; Beijing had not yet confirmed it. Under the deal the US keeps high tariffs on Chinese goods suspended, while China pauses rare-earth export controls and has pledged to buy more US farm produce.",
+      "url": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says"
+    },
+    {
+      "category": "Climate",
+      "country": "Paraguay",
+      "coveredBy": [
+        "Al Jazeera",
+        "AP"
+      ],
+      "date": "2026-12-23",
+      "headline": "El Niño floods and landslides kill more than 100 across Peru, Paraguay and Bolivia before Christmas",
+      "id": "south-america-el-nino-floods",
+      "lat": -25.26,
+      "lon": -57.58,
+      "missed": "Peru has declared a power-grid emergency from 1 January lasting four to five months, and 34 gold miners remain trapped in a flooded mine at Sorata, Bolivia.",
+      "place": "Asunción",
+      "region": "Americas",
+      "source": "Al Jazeera",
+      "summary": "A Puno landslide killed at least 54 in Peru with 60 missing, after another in Huancavelica killed 25; Paraguay counts at least 25 dead and over 200,000 people forced from home or facing evacuation. Paraguay has declared a 120-day nationwide climate catastrophe.",
+      "url": "https://www.aljazeera.com/news/2026/12/23/record-el-nino-unleashes-deadly-south-american-floods-ahead-of-holidays"
+    },
+    {
+      "category": "Politics",
+      "country": "Malaysia",
+      "coveredBy": [
+        "AP",
+        "Al Jazeera"
+      ],
+      "date": "2026-12-22",
+      "headline": "Barisan Nasional quits Anwar Ibrahim's government, leaving Malaysia's prime minister a slimmer majority",
+      "id": "malaysia-bn-quits-anwar-government",
+      "lat": 3.14,
+      "lon": 101.69,
+      "missed": "Umno's leaders say the walkout rests on repeated breaches of Articles 5 and 9 of the 2022 coalition pact, the clauses governing cabinet appointments.",
+      "place": "Kuala Lumpur",
+      "region": "Asia",
+      "source": "Al Jazeera",
+      "summary": "The Umno-led Barisan Nasional withdrew its support and said its ministers would resign, accusing Anwar of trying to replace its leader Ahmad Zahid Hamidi as deputy prime minister. Anwar insists he still commands a majority, though no longer two-thirds, and has named Umno's Mohamed Khaled Nordin deputy prime minister and taken the home affairs ministry himself.",
+      "url": "https://www.aljazeera.com/news/2026/12/21/key-political-coalition-pulls-support-for-malaysia-pm-anwar-ibrahim"
+    },
+    {
+      "category": "Conflict",
+      "country": "Afghanistan",
+      "coveredBy": [
+        "Al Jazeera"
+      ],
+      "date": "2026-12-23",
+      "headline": "Pakistani air strikes on Afghanistan's Paktika kill at least eight civilians, the UN says",
+      "id": "pakistan-strikes-paktika",
+      "lat": 32.73,
+      "lon": 69.33,
+      "missed": "Islamabad ties the raids to a 4 December attack on the Reko Diq copper-gold mine that killed eight, and the border has been largely closed for more than a year.",
+      "place": "Barmal, Paktika",
+      "region": "Asia",
+      "source": "Al Jazeera",
+      "summary": "Pakistan says overnight strikes on two sites in Barmal district killed 19 fighters; the Taliban say 12 died, mostly women and children, and the UN mission counts at least eight civilians dead and 19 wounded. It is the latest of repeated cross-border raids in recent months.",
+      "url": "https://www.aljazeera.com/news/2026/12/23/afghan-taliban-says-12-killed-in-pakistani-air-strike"
+    },
+    {
+      "category": "Politics",
+      "country": "Palestine",
+      "coveredBy": [
+        "Al Jazeera"
+      ],
+      "date": "2026-12-23",
+      "headline": "An international stabilisation force will deploy in Gaza by February, a Board of Peace adviser says",
+      "id": "gaza-stabilisation-force-february",
+      "lat": 31.5,
+      "lon": 34.47,
+      "missed": "Only Morocco, Kosovo and Albania have signed up so far, and a separate deal with Egypt will train a new Gaza civil police force to work beside the troops.",
+      "place": "Gaza City",
+      "region": "Middle East",
+      "source": "Al Jazeera",
+      "summary": "Josh Gruenbaum told Al Jazeera Arabic that deployment should start between mid-January and February, on a 60-day timeline, with any reconstruction path starting and ending with Hamas disarming. At least 1,700 Palestinians have been killed since the ceasefire began.",
+      "url": "https://www.aljazeera.com/news/2026/12/23/international-force-to-deploy-to-gaza-by-february-board-of-peace-official"
+    }
+  ],
+  "note": "Christmas Eve finds colour and faith travelling far: Indian insect dye in an Icelandic Bible, scripture on a Fayum land deed, and a moon god laid face down in a grave. Watch Romblon's dead turtles.",
+  "stories": [
+    {
+      "category": "History",
+      "country": "Iceland",
+      "date": "2026-12-22",
+      "headline": "The pink in a medieval Icelandic Bible came from insects native to India",
+      "id": "iceland-stjorn-lac-dye-india",
+      "lat": 64.15,
+      "lead": true,
+      "lon": -21.94,
+      "missed": "The dye probably came via Norway, with Bergen the likely go-between, and the same book also uses cinnabar, orpiment, azurite and gold.",
+      "obscurity": 4,
+      "place": "Reykjavík",
+      "region": "Europe",
+      "source": "Arkeonews",
+      "summary": "Chemists sampled about 0.2 micrograms of paint from Stjórn (AM 227 fol.), a 14th-century Old Norse Old Testament kept at Reykjavík's Árni Magnússon Institute, and found laccaic acids. That identifies lac dye, made from scale insects such as Kerria lacca from the Indian subcontinent, published in npj Heritage Science.",
+      "url": "https://arkeonews.net/700-year-old-norse-old-testament-manuscript-reveals-insect-dye-from-india/",
+      "why": "A speck of pink shows that a book made at the edge of the medieval world drew on trade routes reaching all the way to South Asia."
+    },
+    {
+      "category": "History",
+      "country": "Egypt",
+      "date": "2026-12-24",
+      "headline": "A new piece of the oldest Revelation manuscript was written on the back of a Roman Egyptian land deed",
+      "id": "p98-revelation-land-deed",
+      "lat": 29.31,
+      "lon": 30.84,
+      "missed": "The pair estimate a 15-20 year gap between deed and scripture, and the fragment carries textual variants in Revelation 2:2 and 2:3.",
+      "obscurity": 4,
+      "place": "Fayum (Arsinoe)",
+      "region": "Africa",
+      "source": "Arkeonews",
+      "summary": "Brigham Young University scholars Lincoln Blumell and John Gee identified a 4 x 19 cm fragment at the French Institute of Oriental Archaeology in Cairo as part of Papyrus 98, the oldest surviving copy of Revelation, including Jesus' message to Ephesus. The scribe used the blank side of a land-transfer deed from the Fayum dated to around AD 100.",
+      "url": "https://arkeonews.net/jesus-message-to-ephesus-discovered-on-the-back-of-a-roman-era-land-deed/",
+      "why": "One of Christianity's earliest copies of its strangest book survived because someone reused scrap paperwork from a property sale."
+    },
+    {
+      "category": "Animals",
+      "country": "Costa Rica",
+      "date": "2026-12-23",
+      "headline": "A red-throated pipit that breeds in the Arctic turned up in Guanacaste, a first for Costa Rica",
+      "id": "costa-rica-red-throated-pipit",
+      "lat": 10.63,
+      "lon": -85.44,
+      "missed": "Central America's only earlier record was in Guatemala's Huehuetenango highlands in April 2018; eBird has asked birders not to chase it or play calls.",
+      "obscurity": 4,
+      "place": "Las Trancas, Guanacaste",
+      "region": "Americas",
+      "source": "The Tico Times",
+      "summary": "Birdwatchers Hansell Rodrígues and Fernando Burgalin found the bird on private land at Las Trancas, and eBird Costa Rica announced the country's first documented record. The species breeds across northern Eurasia and western Alaska and normally winters in Africa and Southeast Asia.",
+      "url": "https://ticotimes.net/2026/12/23/costa-rica-red-throated-pipit-first-sighting",
+      "why": "A sparrow-sized bird wandered thousands of kilometres off its usual routes, and nobody knows how it reached Central America."
+    },
+    {
+      "category": "Animals",
+      "country": "Bangladesh",
+      "date": "2026-12-23",
+      "headline": "Doves rarely seen a decade ago are common again in 20 Bangladeshi districts after an airgun ban",
+      "id": "bangladesh-doves-airgun-ban",
+      "lat": 24.37,
+      "lon": 88.6,
+      "missed": "No formal count exists: the evidence is local testimony, while 174 airguns were seized in Sylhet in a year and doves are still sold via WhatsApp.",
+      "obscurity": 4,
+      "place": "Rajshahi Division",
+      "region": "Asia",
+      "source": "Mongabay",
+      "summary": "Bangladesh banned airguns in December 2021 to protect birds, and villagers and forest officials now report doves, mostly spotted doves, across northern and north-western districts such as Naogaon, Rajshahi and Bogura. Some farmers have switched to crops the birds do not eat.",
+      "url": "https://news.mongabay.com/2026/12/dove-population-in-bangladesh-grows-after-air-rifle-ban-but-hunting-and-conflict-continue/",
+      "why": "A single, simple law appears to have brought a bird back to a crowded farming country within five years."
+    },
+    {
+      "category": "History",
+      "country": "Turkey",
+      "date": "2026-12-24",
+      "headline": "The first known votive stele of the moon god Sin was found face down, covering a grave in Diyarbakır",
+      "id": "diyarbakir-moon-god-sin-stele",
+      "lat": 38.29,
+      "lon": 40.5,
+      "missed": "Rescue digs between 2018 and 2022 recovered it, and it is only the second known Roman-era sculpture of Sin in human form; it is now in Diyarbakır's museum.",
+      "obscurity": 4,
+      "place": "Gre Fılla, Kocaköy, Diyarbakır",
+      "region": "Middle East",
+      "source": "Arkeonews",
+      "summary": "An 89.5 cm stone from the late 2nd century AD shows the Mesopotamian moon god in a temple-like niche framed by two crescents, his face deliberately chiselled away. It was one of three slabs laid face down over a later stone grave, according to a study by Dicle University's Ahmet Emirhan Bulut in the journal Adalya.",
+      "url": "https://arkeonews.net/first-known-votive-stele-of-mesopotamias-moon-god-found-in-an-ancient-grave-in-turkiye/",
+      "why": "A god worshipped since Mesopotamian times was still honoured in Roman Anatolia, then literally turned face down by later burials."
+    },
+    {
+      "category": "Culture",
+      "country": "Mexico",
+      "date": "2026-12-20",
+      "headline": "Oaxaca grew 14 tonnes of radishes on one hectare, in three plantings, so carvers get every size",
+      "id": "oaxaca-radish-night-harvest",
+      "lat": 17.06,
+      "lon": -96.73,
+      "missed": "The crop is shared out furrow by furrow, one per gardening family, and the event now has categories for everlasting flowers and corn-husk work too.",
+      "obscurity": 4,
+      "place": "Oaxaca City",
+      "region": "Americas",
+      "source": "Quadratín Oaxaca",
+      "summary": "Gardeners' families began harvesting more than 14 tonnes of radishes at El Tequio forest park for the 129th Noche de Rábanos, carved into scenes of Oaxacan life for display in the Zócalo on 23 December. The state sowed Bartender and Champion varieties in September, October and November to vary their size.",
+      "url": "https://oaxaca.quadratin.com.mx/inician-jara-y-hortelanos-cosecha-para-la-noche-de-rabanos-en-oaxaca/",
+      "why": "A Christmas contest whose raw material is grown to order turns a humble root into a city-wide sculpture show."
+    },
+    {
+      "category": "Animals",
+      "country": "India",
+      "date": "2026-12-17",
+      "headline": "An endangered swan goose from East Asia has been documented in India for the first time, in a tiger reserve",
+      "id": "rajasthan-swan-goose-first-india",
+      "lat": 24.85,
+      "lon": 75.88,
+      "missed": "The bird was apparently seen first at Gujarat's Nalsarovar sanctuary before reaching Rajasthan, so one wanderer seems to have crossed two states.",
+      "obscurity": 4,
+      "place": "Mukundara Hills Tiger Reserve, Rajasthan",
+      "region": "Asia",
+      "source": "Asianet Newsable",
+      "summary": "Rajasthan's forest department reported the swan goose at Mukundara Hills, calling it the first documentation of the species in India. The bird, found mainly in China, Mongolia, Russia and Korea, has an estimated 36,000-43,500 mature adults and is listed as Endangered.",
+      "url": "https://newsable.asianetnews.com/india/rare-swan-goose-spotted-in-india-at-rajasthan-mukundara-hills-tiger-reserve-articleshow-76tco03",
+      "why": "A declining goose from the steppes turning up among tigers is a reminder of how far lone migrants can stray."
+    },
+    {
+      "category": "Animals",
+      "country": "Australia",
+      "date": "2026-12-21",
+      "headline": "Flocks of up to 40,000 native corellas raid grain silos, and South Australia wants a poison bait for them",
+      "id": "south-australia-corella-bait",
+      "lat": -34.93,
+      "lon": 138.6,
+      "missed": "Officials admit they have no exact population figures, so a four-day public corella count running to March will help shape the cull.",
+      "obscurity": 4,
+      "place": "South Australia",
+      "region": "Oceania",
+      "source": "ABC Rural",
+      "summary": "Primary industries officials want a bait for little corellas and other pest birds that does not yet exist in Australia, costing about A$5 million and years of testing. Cutting bird numbers to 1990s levels could add A$63 million a year to the state economy, a cost-benefit study estimates.",
+      "url": "https://www.abc.net.au/news/2026-12-21/south-australia-seeks-bait-for-little-corellas-pest-birds/107507618",
+      "why": "A native cockatoo has thrived so well since the 1990s that a state is now designing a humane poison just for it."
+    }
+  ],
+  "track": {
+    "avgLeadDays": 3,
+    "flagged": 15,
+    "mainstream": 1,
+    "promoted": [
+      {
+        "date": "2026-12-21",
+        "flagged": "2026-12-18",
+        "id": "chile-los-bronces-spill"
+      }
+    ],
+    "since": "2026-12-06"
+  }
+}
