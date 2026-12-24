@@ -1,0 +1,355 @@
+{
+  "bubbling": [
+    {
+      "bigScore": 2,
+      "category": "Economy",
+      "country": "Uganda",
+      "date": "2026-12-24",
+      "firstFlagged": "2026-12-24",
+      "headline": "Foot-and-mouth vaccination stalls in Ankole: Ntungamo reaches 5% of herds, Kazo threatens arrests",
+      "id": "ankole-fmd-vaccination-gap",
+      "lat": -0.88,
+      "lon": 30.26,
+      "missed": "Ntungamo leaders say cattle are being moved at night to Rukiga to dodge the quarantine and allege some enforcement staff are corrupt, a route by which the disease could reach Kigezi.",
+      "momentum": [
+        {
+          "date": "2026-12-21",
+          "text": "Groundbreaking for a national foot-and-mouth vaccine factory at Nakyesasa"
+        },
+        {
+          "date": "2026-12-23",
+          "text": "Ntungamo: about 5% of animals vaccinated; Ngoma raises UGX 4m of UGX 70m target"
+        },
+        {
+          "date": "2026-12-24",
+          "text": "Kazo council threatens action against farmers resisting vaccination"
+        }
+      ],
+      "nation": "Western",
+      "obscurity": 3,
+      "place": "Ntungamo and Kazo",
+      "region": "Africa",
+      "signal": "medium",
+      "source": "Nile Post",
+      "summary": "Ntungamo, under foot-and-mouth quarantine since February with livestock markets closed, has vaccinated about 32,000 of 632,000 animals, and its Ngoma sub-county has collected UGX 4 million of a UGX 70 million livestock revenue target. In neighbouring Kazo, where the disease is in nine sub-counties, the council has resolved to act against farmers who refuse to pay UGX 8,000 a cow, some of whom say vaccinated animals still died.",
+      "url": "https://nilepost.co.ug/news/396524/fmd-quarantine-leaves-ntungamo-sub-county-with-shs4m-in-livestock-revenue-against-shs70m-target",
+      "watchFor": "Arrests of farmers in Kazo, the Ntungamo vaccination drive planned for early January, the quarantine being extended, or foot-and-mouth reported in Rukiga.",
+      "why": "With markets shut across two cattle districts and vaccination far below target, a prolonged quarantine or arrests of farmers could turn a local animal-health problem into a national question over the vaccination programme."
+    },
+    {
+      "bigScore": 2,
+      "category": "Economy",
+      "country": "Uganda",
+      "date": "2026-12-18",
+      "firstFlagged": "2026-12-17",
+      "headline": "Egyptian contractor returns to Kigezi's stalled tourism roads just as its UGX 16.8bn advance is recovered",
+      "id": "kabale-bunyonyi-road-refund",
+      "lat": -1.25,
+      "lon": 29.99,
+      "missed": "Nile Post found the Works ministry's own spokesman unaware that the contractor had returned, while Samcrete says it has begun legal proceedings against the government but would prefer to settle.",
+      "momentum": [
+        {
+          "date": "2026-04-30",
+          "text": "Works at 2.13% against a planned 37.15%"
+        },
+        {
+          "date": "2026-07-08",
+          "text": "Works minister tells Parliament that contract termination has begun"
+        },
+        {
+          "date": "2026-12-15",
+          "text": "Samcrete equipment seen back on site near Lake Bunyonyi"
+        },
+        {
+          "date": "2026-12-16",
+          "text": "IG announces full refund of the advance to the Consolidated Fund"
+        },
+        {
+          "date": "2026-12-17",
+          "text": "Government response to Parliament says work has resumed on both roads"
+        }
+      ],
+      "nation": "Western",
+      "obscurity": 4,
+      "place": "Kabale and Kisoro",
+      "region": "Africa",
+      "signal": "medium",
+      "source": "Daily Express",
+      "summary": "The Inspectorate of Government says Samcrete has refunded the full UGX 16.8 billion advance on the UGX 112 billion Kabale-Lake Bunyonyi and Kisoro-Mgahinga roads, which stood at 2.13% complete in April. Yet its machines were back near Lake Bunyonyi on 15 December, and a government response to Parliament on 17 December said work had resumed.",
+      "url": "https://dailyexpress.co.ug/2026/12/18/ig-recovers-shs16-8-billion-samcrete-kigezi-roads/",
+      "watchFor": "Word on whether the performance security was cashed after the 22 December deadline, a court case or settlement with Samcrete, or a formal decision to terminate the contract.",
+      "why": "If the performance security is cashed by the 22 December deadline while the contractor is back at work, government must decide whether to keep or replace the firm on two of the south-west's main tourism routes."
+    },
+    {
+      "bigScore": 2,
+      "category": "Society",
+      "country": "Uganda",
+      "date": "2026-12-19",
+      "firstFlagged": "2026-12-21",
+      "headline": "In Zombo, dead pensioners' grants sit unclaimed in the bank while the living wait for a promised lower age",
+      "id": "sage-unclaimed-zombo",
+      "lat": 2.51,
+      "lon": 30.91,
+      "missed": "Census figures cited by Nile Post show Zombo has 18,563 people aged 60 or over but only 3,288 aged 80 or over; our search found no other outlet reporting the unclaimed money.",
+      "momentum": [
+        {
+          "date": "2026-09-30",
+          "text": "Minister: cut in SAGE age to 65 is stalled by a UGX 252bn funding gap"
+        },
+        {
+          "date": "2026-12-19",
+          "text": "SAGE officer reveals about UGX 375m unclaimed for Zombo's deceased beneficiaries"
+        }
+      ],
+      "nation": "Northern",
+      "obscurity": 4,
+      "place": "Zombo",
+      "region": "Africa",
+      "signal": "medium",
+      "source": "Nile Post",
+      "summary": "An officer for SAGE, the state grant for older people, says about UGX 375 million owed to deceased beneficiaries in Zombo is unclaimed at Centenary Bank, and the total could near UGX 1 billion, because paperwork is delayed, especially by parish chiefs. Older residents there also want the age for the state grant cut from 80 to 60.",
+      "url": "https://nilepost.co.ug/news/395830/zombo-elders-want-sage-eligibility-age-reduced-from-80-to-60",
+      "watchFor": "Figures for unclaimed SAGE money from other districts, action against parish chiefs, or funding for the lower qualifying age in the 2027/28 budget.",
+      "why": "If the same paperwork problem exists in other districts, families nationwide could be owed grant money, adding pressure over a cut in the qualifying age to 65 that Cabinet approved but did not fund."
+    },
+    {
+      "bigScore": 2,
+      "category": "Environment",
+      "country": "Uganda",
+      "date": "2026-12-20",
+      "firstFlagged": "2026-12-21",
+      "headline": "Boundary pillars go up along four rivers in oil-rich Buliisa, and farmers who stay put face eviction",
+      "id": "buliisa-river-boundaries",
+      "lat": 2.2,
+      "lon": 31.5,
+      "missed": "Local station Biiso FM reported the scale beforehand: 1,075 concrete pillars along about 104 km, with the Petroleum Authority among the listed partners.",
+      "momentum": [
+        {
+          "date": "2026-12-09",
+          "text": "Ministry and Nature Uganda begin meetings with Buliisa leaders"
+        },
+        {
+          "date": "2026-12-18",
+          "text": "First boundary pillars installed at River Waiga, Ngwedo"
+        },
+        {
+          "date": "2026-12-20",
+          "text": "District commissioner's warning of evictions reported nationally by New Vision"
+        }
+      ],
+      "nation": "Western",
+      "obscurity": 4,
+      "place": "Ngwedo, Buliisa",
+      "region": "Africa",
+      "signal": "medium",
+      "source": "New Vision",
+      "summary": "The water ministry began marking buffer zones on the Avogera, Waiga, Kibambura and Kasinyi rivers on 18 December, blaming riverside farming, brickmaking and building for silting them up. Buliisa's resident district commissioner says encroachers who do not leave voluntarily will be evicted.",
+      "url": "https://www.newvision.co.ug/category/agriculture/govt-embarks-on-demarcation-of-four-rivers-in-NV_246075_122026",
+      "watchFor": "The first evictions or arrests over uprooted pillars, compensation or alternative-livelihood demands, or the exercise moving to other districts.",
+      "why": "Officials say the exercise is national and follows a presidential directive, so how Buliisa handles farmers who lose riverside land could set the pattern for lakes, rivers and wetlands elsewhere."
+    },
+    {
+      "bigScore": 1,
+      "category": "Society",
+      "country": "Uganda",
+      "date": "2026-12-13",
+      "firstFlagged": "2026-12-23",
+      "headline": "Kasese flood families at Muhokya camp say food aid stopped in June as a UGX 1.2bn resettlement stalls",
+      "id": "kasese-muhokya-camp",
+      "lat": 0.11,
+      "lon": 30.12,
+      "missed": "A camp leader also alleges that some host-community members exploit girls with offers of food, a protection concern the national outlets have not followed up.",
+      "momentum": [
+        {
+          "date": "2026-12-13",
+          "text": "Camp leader says last OPM food came in June; RDC says the matter will be addressed"
+        }
+      ],
+      "nation": "Western",
+      "obscurity": 4,
+      "place": "Muhokya, Kasese",
+      "region": "Africa",
+      "signal": "low",
+      "source": "Nile Post",
+      "summary": "Families displaced by floods and other disasters at Muhokya transit camp in Kasese say their last food from the Office of the Prime Minister came in June, and that overcrowding and poor shelter expose children to malaria and dysentery. Government reportedly bought land at Bwenanule for UGX 1.2 billion, but a camp leader questions whether existing settlers and ownership there were assessed.",
+      "url": "https://nilepost.co.ug/news/394610/kasese-muhokya-flood-victims-face-hunger-disease-risks-as-resettlement-stalls",
+      "watchFor": "An Office of the Prime Minister food delivery or relocation date for Bwenanule, a question in Parliament, or new flooding at the camp.",
+      "why": "Kasese floods repeatedly, so a stalled resettlement that leaves families without food could draw scrutiny of the Prime Minister's office and its disaster response."
+    }
+  ],
+  "date": "2026-12-24",
+  "generatedAt": "2026-12-24T05:34:51Z",
+  "headlines": [
+    {
+      "category": "Politics",
+      "country": "Uganda",
+      "coveredBy": [
+        "New Vision",
+        "Nile Post",
+        "Daily Monitor",
+        "ChimpReports"
+      ],
+      "date": "2026-12-23",
+      "headline": "Government tells the High Court that Muntu reported to the army voluntarily and is held as a 'state guest'",
+      "id": "muntu-state-guest",
+      "lat": 0.35,
+      "lon": 32.58,
+      "missed": "The affidavit says only visitors Muntu clears with UPDF leadership may see him, and disowns Col Chris Magezi's posts on X as not an official army channel.",
+      "nation": "Central",
+      "place": "Kampala",
+      "region": "Africa",
+      "source": "New Vision",
+      "summary": "Responding to a habeas corpus application filed by six law firms on 19 December, a Defence ministry affidavit says ANT leader Mugisha Muntu offered himself to soldiers at a Kampala hotel on 15 December and has since held classified talks with army leaders. His lawyers, led by Francis Gimara, say he was taken by armed operatives and held beyond the constitutional 48-hour limit, and want him produced in court.",
+      "url": "https://www.newvision.co.ug/category/news/muntu-is-a-state-guest-says-defence-ministry-NV_246221_122026"
+    },
+    {
+      "category": "Economy",
+      "country": "Uganda",
+      "coveredBy": [
+        "Nile Post",
+        "New Vision"
+      ],
+      "date": "2026-12-24",
+      "headline": "Uganda and Egypt break ground on the country's first foot-and-mouth vaccine factory at Nakyesasa",
+      "id": "fmd-vaccine-factory",
+      "lat": 0.53,
+      "lon": 32.62,
+      "missed": "In Ntungamo, under quarantine since February, only about 32,000 of 632,000 animals have been vaccinated, roughly 5% against an 85% target, and neighbouring Kazo is threatening to arrest farmers who refuse.",
+      "nation": "Central",
+      "place": "Nakyesasa, Wakiso",
+      "region": "Africa",
+      "source": "Nile Post",
+      "summary": "Construction of a foot-and-mouth disease vaccine plant began on 21 December at the National Agricultural Research Organisation's Nakyesasa site, with Egypt supplying equipment. Uganda has about 44.5 million susceptible animals needing roughly 89 million doses a year, and farmers currently pay UGX 8,000 a dose for cattle under a cost-sharing scheme.",
+      "url": "https://nilepost.co.ug/news/396704/uganda-launches-local-foot-and-mouth-disease-vaccine-manufacturing-initiative"
+    },
+    {
+      "category": "Politics",
+      "country": "Uganda",
+      "coveredBy": [
+        "New Vision",
+        "Nile Post"
+      ],
+      "date": "2026-12-23",
+      "headline": "Tororo court unseats MP Maximus Ochai over altered tallies; Masaka judge upholds Mawogola North",
+      "id": "ochai-unseated-petitions",
+      "lat": 0.69,
+      "lon": 34.18,
+      "missed": "At two polling stations Ochai's tally jumped from 109 to 509 and 309; he is the sixth MP of this Parliament unseated, yet keeps his seat until the Court of Appeal rules.",
+      "nation": "Eastern",
+      "place": "Tororo",
+      "region": "Africa",
+      "source": "New Vision",
+      "summary": "Justice Collins Acellam found altered results from five polling stations in West Budama County North and declared Richard Othieno Okoth the winner by 1,224 votes, overturning Ochai's declared four-vote lead. In Masaka, Justice Bernard Namanya dismissed Jet Tumwebaze's petition against Mawogola North MP Godfrey Aine Kaguta, who won by 8,968 votes; Tumwebaze says he will appeal.",
+      "url": "https://www.newvision.co.ug/category/politics/tororo-court-nullifies-ochais-election-and-de-NV_246183_122026"
+    },
+    {
+      "category": "Economy",
+      "country": "Uganda",
+      "coveredBy": [
+        "Nile Post",
+        "Daily Monitor"
+      ],
+      "date": "2026-12-24",
+      "headline": "Beef reaches UGX 22,000 a kilo in Kampala markets as food-crop inflation hits 17.5% before Christmas",
+      "id": "christmas-prices-beef-diesel",
+      "lat": 0.35,
+      "lon": 32.58,
+      "missed": "Finance ministry figures put diesel at UGX 7,206 a litre in November against UGX 4,702 a year earlier, a rise of more than 50% that sits behind the dearer fares.",
+      "nation": "Uganda-wide",
+      "place": "Kampala",
+      "region": "Africa",
+      "source": "Nile Post",
+      "summary": "Traders at Kalerwe, Owino, Nakasero, Nakawa and Kireka report beef at up to UGX 22,000 a kilo against UGX 15,000 last year, and cooking oil at about UGX 10,000 a litre against UGX 7,000. Statistics bureau figures show annual inflation at 7.2% in November, with long-distance bus fares up 22.8% in a year.",
+      "url": "https://nilepost.co.ug/businesses/396645/christmas-shopping-costs-rise-as-food-and-transport-prices-bite"
+    }
+  ],
+  "note": "A Christmas Eve edition: the Muntu case moves to a 'state guest' defence, and foot-and-mouth vaccination joins the watchlist. A thinner Margin today; we would rather publish four checked stories than pad.",
+  "stories": [
+    {
+      "category": "Science",
+      "country": "Uganda",
+      "date": "2026-12-24",
+      "headline": "A UGX 182bn plant built to turn 500 tonnes of cassava a day into medicine starch is short of cassava",
+      "id": "dei-kamuli-cassava-shortage",
+      "lat": 1.02,
+      "lead": true,
+      "lon": 32.95,
+      "missed": "The shortfall comes a week after Museveni launched the company's Ugandan-made medicines, and sister drug plants were meant to rely on Namasagali's starch, glucose and maltose.",
+      "nation": "Eastern",
+      "obscurity": 3,
+      "place": "Namasagali, Kamuli",
+      "region": "Africa",
+      "source": "Nile Post",
+      "summary": "Dei BioPharma's Namasagali plant turns fresh cassava into pharmaceutical-grade starch, glucose and maltose, but dry spells have cut yields and it runs well below its 500-tonne daily capacity. It also needs about 5 megawatts, and unreliable supply means generators that cost an estimated UGX 10-15 million a day in fuel.",
+      "url": "https://nilepost.co.ug/news/396672/power-shortages-cassava-scarcity-hamper-production-at-kamuli-dei-biopharma-factory",
+      "why": "Uganda's plan to make its own medicines turns out to depend on Busoga farmers switching from sugarcane to cassava, and on the grid."
+    },
+    {
+      "category": "Culture",
+      "country": "Uganda",
+      "date": "2026-12-24",
+      "headline": "Ebola next door cancels the Faith of Unity's Christmas prayer gatherings at Kapyemi Hill",
+      "id": "bisaka-prayers-ebola-cancelled",
+      "lat": 0.93,
+      "lon": 30.83,
+      "missed": "The ministry explicitly cited the Ebola outbreak in neighbouring DR Congo and the risk of cross-border spread, so the ban also covers the movement's January gathering.",
+      "nation": "Western",
+      "obscurity": 3,
+      "place": "Kapyemi, Kagadi",
+      "region": "Africa",
+      "source": "Nile Post",
+      "summary": "The health ministry has withdrawn its public-health clearance for two gatherings of the Faith of Unity, the movement Owobusobozi Bisaka founded in 1980, set for 24-25 December and 13-14 January. Clearance was given on the understanding that only leaders would attend, but reports suggested followers from across the country were coming, making health rules impossible to enforce.",
+      "url": "https://nilepost.co.ug/news/396654/government-cancels-owobusobozi-bisakas-christmas-prayer-meetings",
+      "why": "It shows how an outbreak across the border reaches into religious life in western Uganda, even at Christmas."
+    },
+    {
+      "category": "Culture",
+      "country": "Uganda",
+      "date": "2026-12-23",
+      "headline": "Katakwi's RDC tells Teso traders to stop buying cheap Karamoja cattle, saying low prices feed the raids",
+      "id": "katakwi-cheap-karamoja-cattle",
+      "lat": 1.89,
+      "lon": 33.97,
+      "missed": "The 52 animals now held at Ngariam army detachment came back under the 2012-13 Nabilatuk resolution, a community pact requiring offenders to return extra livestock as compensation.",
+      "nation": "Eastern",
+      "obscurity": 3,
+      "place": "Katakwi",
+      "region": "Africa",
+      "source": "New Vision",
+      "summary": "At end-of-year prayers, Resident District Commissioner Stephen Ilemukorit Okure said low prices for cattle bought in Karamoja encourage raiders to steal from Teso for resale, and announced 120 extra soldiers for border sub-counties. He also alleged that about three unnamed councillors work with raiders, which a councillor rejected, demanding an investigation and an apology.",
+      "url": "https://www.newvision.co.ug/category/news/katakwi-rdc-accuses-councillors-of-aiding-kar-NV_246227_122026",
+      "why": "It is an unusual official argument that the cattle trade itself, not just the raiders, keeps the Teso-Karamoja border insecure."
+    },
+    {
+      "category": "Mishaps",
+      "country": "Uganda",
+      "date": "2026-12-23",
+      "headline": "Agago councillors halt their own council meeting until each is paid UGX 960,000 in allowances",
+      "id": "agago-council-allowances-walkout",
+      "lat": 2.98,
+      "lon": 33.33,
+      "missed": "Only Lira-based Oroma TV has reported the walkout; it did not appear on the New Vision or Nile Post latest-news pages we checked.",
+      "nation": "Northern",
+      "obscurity": 5,
+      "place": "Agago",
+      "region": "Africa",
+      "source": "Oroma TV",
+      "summary": "Led by Lapono sub-county's Obol Mathew, Agago district councillors refused to resume sitting until they receive two months' ex-gratia of UGX 500,000 plus UGX 230,000 each for an emergency council meeting and a sector meeting. The chief administrative officer promised payment by the end of the month.",
+      "url": "https://oromatv.com/article.php?slug=agago-district-council-flops-as-councillors-demand-allowances",
+      "why": "When councillors stop council business over their own pay, district decisions on services wait with them."
+    }
+  ],
+  "track": {
+    "avgLeadDays": 7,
+    "flagged": 12,
+    "mainstream": 1,
+    "promoted": [
+      {
+        "date": "2026-12-17",
+        "flagged": "2026-12-10",
+        "id": "eudr-coffee-countdown"
+      }
+    ],
+    "since": "2026-12-08"
+  }
+}
