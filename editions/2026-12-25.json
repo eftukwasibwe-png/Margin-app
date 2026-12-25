@@ -1,0 +1,649 @@
+{
+  "bubbling": [
+    {
+      "bigScore": 4,
+      "category": "Economy",
+      "country": "Uganda",
+      "date": "2026-12-17",
+      "firstFlagged": "2026-12-16",
+      "headline": "Days before EU deforestation rules bite, only about 40% of Uganda's coffee farms are mapped",
+      "id": "uganda-coffee-eudr",
+      "lat": 0.35,
+      "lon": 32.58,
+      "missed": "A coffee agency official concedes non-compliant exporters may have to seek other markets, and campaigners question how farmers' personal data gathered for registration will be protected.",
+      "momentum": [
+        {
+          "date": "2026-09-14",
+          "text": "Roadshow told 1.6m of 2.8m coffee farms mapped as of March; EU rules from 30 Dec"
+        },
+        {
+          "date": "2026-12-09",
+          "text": "Ministry: 1.65m of about 4m farms mapped, 40% of target; second phase deployed"
+        },
+        {
+          "date": "2026-12-17",
+          "text": "Deputy Speaker urges MPs to prepare farmers; ministry says $1.47bn a year at risk"
+        }
+      ],
+      "obscurity": 4,
+      "place": "Kampala",
+      "region": "Africa",
+      "signal": "high",
+      "source": "Nile Post",
+      "summary": "The EU Deforestation Regulation applies to large and medium operators from 30 December, requiring coffee to be traceable to the plot where it was grown. Deputy Speaker Thomas Tayebwa has urged MPs to make preparing farmers an immediate priority, as the agriculture ministry warns over $1.47bn a year in coffee earnings could be at risk; about 1.65 million of an estimated four million farms are mapped.",
+      "url": "https://nilepost.co.ug/news/395412/tayebwa-urges-mps-to-prepare-farmers-for-eu-anti-deforestation-rules",
+      "watchFor": "Whether EU importers begin turning away Ugandan coffee lots once the rules apply to large and medium operators on 30 December.",
+      "why": "Uganda supplies about 9% of the coffee entering the EU and Europe takes most of its exports, so hold-ups at EU borders could hit the country's biggest export and the smallholders who grow about 80% of it."
+    },
+    {
+      "bigScore": 3,
+      "category": "Environment",
+      "country": "Philippines",
+      "date": "2026-12-24",
+      "firstFlagged": "2026-12-24",
+      "headline": "247 dead sea turtles wash up in Romblon as officials test a mining-hit river for mercury and cyanide",
+      "id": "romblon-sea-turtle-deaths",
+      "lat": 12.48,
+      "lon": 122.51,
+      "missed": "The Supreme Court petition says turtles are also dying in Oriental Mindoro and Masbate, and drift modelling points to waters off Magdiwang and Burias Island rather than Romblon's own shores.",
+      "momentum": [
+        {
+          "date": "2026-12-21",
+          "text": "Romblon toll reaches 247 green, hawksbill and olive ridley turtles in 10 towns"
+        },
+        {
+          "date": "2026-12-22",
+          "text": "DENR probes Sibuyan pocket mining; first Nailog River tests within standards"
+        },
+        {
+          "date": "2026-12-22",
+          "text": "Drift models point to waters off Magdiwang and Burias Island, Masbate"
+        },
+        {
+          "date": "2026-12-23",
+          "text": "Teacher asks Supreme Court for writ of kalikasan and a coastal protection perimeter"
+        },
+        {
+          "date": "2026-12-24",
+          "text": "Romblon toll reaches 263 across 11 towns; cause still undetermined"
+        }
+      ],
+      "obscurity": 3,
+      "place": "Magdiwang, Sibuyan Island",
+      "region": "Asia",
+      "signal": "high",
+      "source": "GMA News",
+      "summary": "Romblon's provincial government counts 263 dead sea turtles across 11 towns as of 24 December, 217 of them green turtles, and the cause is still undetermined. DENR is checking whether small-scale mining on Sibuyan Island played a part, and a teacher has asked the Supreme Court for a writ of kalikasan and a protective perimeter in the affected waters.",
+      "url": "https://www.gmanetwork.com/news/topstories/regions/1013640/pawikan-death-toll-in-romblon-rises-to-263/story/",
+      "watchFor": "DENR's mercury and cyanide results from Sibuyan's rivers, or the Supreme Court's response to the writ of kalikasan petition.",
+      "why": "If tests tie the deaths to mining waste or a toxin in seagrass, it could implicate mining on Sibuyan and raise food-safety questions for fishing grounds shared by Romblon and Masbate."
+    },
+    {
+      "bigScore": 3,
+      "category": "Health",
+      "country": "Nauru",
+      "date": "2026-12-15",
+      "firstFlagged": "2026-12-06",
+      "headline": "Nauru orders HIV tests for everyone arriving from Fiji, citing Fiji's national HIV emergency",
+      "id": "nauru-hiv-tests-fiji",
+      "lat": -0.55,
+      "lon": 166.92,
+      "missed": "Fiji recorded 2,016 new HIV diagnoses in 2025, twelve times its 2010 figure, and Nauru's rule covers every traveller from Fiji aged 13 and over, not only adults.",
+      "momentum": [
+        {
+          "date": "2026-12-05",
+          "text": "Nauru gazettes HIV-test rule for arrivals from Fiji; AFP picks it up"
+        },
+        {
+          "date": "2026-12-09",
+          "text": "Samoa's health ministry weighed airport HIV tests; Attorney General says law doesn't allow it"
+        },
+        {
+          "date": "2026-12-09",
+          "text": "Fiji Medical Association condemns the order, citing the International Health Regulations"
+        },
+        {
+          "date": "2026-12-09",
+          "text": "Fiji PM Rabuka calls Nauru's order a sovereign matter, despite doctors' calls to act"
+        },
+        {
+          "date": "2026-12-14",
+          "text": "PACNEWS: Pacific HIV infections up 65% since 2010; French Polynesia at highest since 1987"
+        },
+        {
+          "date": "2026-12-15",
+          "text": "Pacific health expert questions the rule; results must be emailed to a Gmail address"
+        }
+      ],
+      "obscurity": 3,
+      "place": "Yaren",
+      "region": "Oceania",
+      "signal": "high",
+      "source": "PACNEWS (Islands Business)",
+      "summary": "Nauru's public health order, in force since 1 December, requires every arrival from Fiji aged 13 and over to show a recent HIV test or be tested on arrival. Samoa's health ministry also weighed airport HIV tests before its Attorney General found the law does not allow them, and regional reporting now puts new Pacific HIV infections up 65% since 2010, with French Polynesia at its highest annual total since 1987.",
+      "url": "https://islandsbusiness.com/pacnews/pacnews-two-15-december-2026/",
+      "watchFor": "Whether Samoa or another Pacific state changes its law to copy Nauru, or Nauru amends its rule after Fiji's protest and the WHO-UNAIDS criticism.",
+      "why": "A second Pacific government weighing origin-based HIV screening suggests Nauru's rule could spread; if it does, Fiji's epidemic could become a regional travel and diplomatic issue and dent its role as the Pacific's hub."
+    },
+    {
+      "bigScore": 2,
+      "category": "Economy",
+      "country": "Kyrgyzstan",
+      "date": "2026-12-24",
+      "firstFlagged": "2026-12-05",
+      "headline": "Kyrgyzstan's central bank sells $265m, its most this year, taking 2026's som defence to $3.12bn",
+      "id": "kyrgyz-som-interventions",
+      "lat": 42.87,
+      "lon": 74.59,
+      "missed": "All 17 of this year's interventions were dollar sales, about $618m of them in December alone, yet the bank gives no reason beyond smoothing sharp swings.",
+      "momentum": [
+        {
+          "date": "2026-12-02",
+          "text": "National Bank sells $218m, one of its largest interventions of the year"
+        },
+        {
+          "date": "2026-12-03",
+          "text": "Data show reserves fell about $200m in October; 2026 sales near $2.5bn"
+        },
+        {
+          "date": "2026-12-10",
+          "text": "Som holds at 87.45 per dollar; 2026 sales total about $2.72bn, with no purchases"
+        },
+        {
+          "date": "2026-12-15",
+          "text": "16th intervention: $135m sold; 2026 total $2.85bn, 3.35 times 2025's"
+        },
+        {
+          "date": "2026-12-18",
+          "text": "17th intervention: $264.9m sold, the year's largest; 2026 total reaches $3.12bn"
+        },
+        {
+          "date": "2026-12-24",
+          "text": "Dollar shortage reports grow; National Bank says banks hold enough cash and non-cash FX"
+        }
+      ],
+      "obscurity": 4,
+      "place": "Bishkek",
+      "region": "Asia",
+      "signal": "high",
+      "source": "Economist.kg",
+      "summary": "Reports of dollar shortages on Kyrgyzstan's domestic market are growing more frequent, prompting the National Bank to insist commercial banks hold enough cash and non-cash dollars. It has sold $617.9m since 1 December, including a record $264.9m on 18 December, taking 2026's 17 interventions, all sales, to $3.12bn.",
+      "url": "https://economist.kg/dengi/2026/12/24/natsbank-prokommentiroval-soobshcheniia-o-nekhvatke-dollarov-v-kyrgyzstane/",
+      "watchFor": "Further large dollar sales before the year ends, visible queues or rationing at exchange offices, or a sharp fall in the som.",
+      "why": "Selling on this scale steadily drains reserves; if the pressure behind it persists, it could end in a sharper adjustment of the som, which would ripple through a small, import-dependent economy."
+    },
+    {
+      "bigScore": 1,
+      "category": "Economy",
+      "country": "Fiji",
+      "date": "2026-12-23",
+      "firstFlagged": "2026-12-18",
+      "headline": "Drought damage to Fiji's sugar cane is turning irreversible on 65% of surveyed farms",
+      "id": "fiji-cane-drought-damage",
+      "lat": -17.62,
+      "lon": 177.45,
+      "missed": "More than half of newly surveyed growers had applied no fertiliser and 59% had done no weed control while waiting for rain; the institute's next survey is due in February.",
+      "momentum": [
+        {
+          "date": "2026-11-07",
+          "text": "FSC chief warns 2027 losses could exceed past droughts that cut cane output by up to 36%"
+        },
+        {
+          "date": "2026-12-16",
+          "text": "SRIF survey: irreversible leaf drying on 65% of revisited farms, up from 18%"
+        },
+        {
+          "date": "2026-12-19",
+          "text": "Fiji extends drought state of disaster 30 days; 29 of 44 monitored water sources critical"
+        },
+        {
+          "date": "2026-12-23",
+          "text": "Fiji Met: strong-to-very-strong El Niño near record levels could peak in January"
+        }
+      ],
+      "obscurity": 5,
+      "place": "Western Viti Levu cane belt",
+      "region": "Oceania",
+      "signal": "medium",
+      "source": "The Fiji Times via PACNEWS (Islands Business)",
+      "summary": "A Sugar Research Institute of Fiji survey on 1-2 December across all eight cane districts found leaf drying that does not recover after rain on 65% of revisited farms, up from 18% in October. Average soil moisture on those farms fell from 21.5% to 11.8%, and shoots grew about 6 cm a month against an expected 32 cm. The Fiji Meteorological Service now says a strong-to-very-strong El Niño, near record levels, could peak in January.",
+      "url": "https://islandsbusiness.com/pacnews/pacnews-three-23-december-2026/",
+      "watchFor": "The Sugar Research Institute's February 2027 survey, or any official forecast of a smaller 2027 cane crush.",
+      "why": "The Fiji Sugar Corporation has already warned 2027 could be among the hardest years on record; if the damage cannot be reversed, an El Niño drought could become an export and rural-income shock."
+    },
+    {
+      "bigScore": 1,
+      "category": "Health",
+      "country": "Germany",
+      "date": "2026-12-18",
+      "firstFlagged": "2026-12-21",
+      "headline": "Hamburg cluster is the first documented community spread of mpox clade Ia outside Africa, WHO says",
+      "id": "hamburg-mpox-clade-ia",
+      "lat": 53.55,
+      "lon": 9.99,
+      "missed": "WHO calls it the first European mpox outbreak likely spread through heterosexual contact, and the EU's disease agency notes that data on how well vaccines work against this specific strain are lacking.",
+      "momentum": [
+        {
+          "date": "2026-11-26",
+          "text": "Germany publishes details of the five cases in its epidemiological bulletin"
+        },
+        {
+          "date": "2026-12-01",
+          "text": "EU disease agency: five closely related cases, none new since 5 November; risk very low"
+        },
+        {
+          "date": "2026-12-18",
+          "text": "WHO: first documented community transmission of clade Ia outside Africa; source unknown"
+        }
+      ],
+      "obscurity": 3,
+      "place": "Hamburg",
+      "region": "Europe",
+      "signal": "medium",
+      "source": "WHO Disease Outbreak News",
+      "summary": "The World Health Organization says five linked mpox clade Ia infections in Hamburg and Schleswig-Holstein form the largest reported cluster of this strain outside Africa. Symptoms began between 18 and 27 October, all five people had recovered by 20 November, and no further cases had been found by 16 December. The source of infection is unknown.",
+      "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON633",
+      "watchFor": "Any new clade Ia case in Germany or a neighbouring country with no travel link to Africa.",
+      "why": "If undetected chains exist, a strain previously seen outside Africa only in isolated cases could start to spread locally in Europe. For now the signs are reassuring: the EU's disease agency rates the overall risk as very low."
+    },
+    {
+      "bigScore": 1,
+      "category": "Environment",
+      "country": "Kenya",
+      "date": "2026-12-21",
+      "firstFlagged": "2026-12-23",
+      "headline": "Lake Victoria villagers take Kenya's first nuclear plant to a UK watchdog, targeting a British investor in KenGen",
+      "id": "kenya-nuclear-lake-victoria",
+      "lat": -0.07,
+      "lon": 34.08,
+      "missed": "Campaigners are using a British investment trust's £5.44m KenGen stake to put a Kenyan state project before a UK watchdog; neither KenGen nor Utilico has publicly responded.",
+      "momentum": [
+        {
+          "date": "2026-09-07",
+          "text": "Kisumu Environment and Land Court certifies petition to halt plant steps as urgent"
+        },
+        {
+          "date": "2026-12-21",
+          "text": "Communities' complaint to UK OECD contact point targets KenGen investor Utilico"
+        }
+      ],
+      "obscurity": 4,
+      "place": "Lenya, Siaya County",
+      "region": "Africa",
+      "signal": "low",
+      "source": "Mongabay",
+      "summary": "Communities near the planned 2,000 MW plant on Lake Victoria have complained to the UK's OECD National Contact Point about Utilico Emerging Markets Trust, which holds £5.44m in the state power firm KenGen. A Kisumu court is already hearing a petition to halt construction steps, and a separate case at the East African Court of Justice is due to be mentioned in January.",
+      "url": "https://news.mongabay.com/short-article/2026/12/kenyan-communities-take-nuclear-power-plant-concerns-to-uk-based-accountability-body/",
+      "watchFor": "The East African Court of Justice hearing in January 2027, or any ruling by the Kisumu court to pause the project.",
+      "why": "Legal challenges in three forums could delay Kenya's first nuclear plant, and a ruling on a site beside a lake shared by Kenya, Uganda and Tanzania could set a regional precedent."
+    },
+    {
+      "bigScore": 2,
+      "category": "Society",
+      "country": "Russia",
+      "date": "2026-12-22",
+      "firstFlagged": "2026-12-25",
+      "headline": "An Arctic port city of 19,000 loses heat at −27C as utility failures spread across Russia",
+      "id": "russia-winter-heating-failures",
+      "lat": 69.4,
+      "lon": 86.18,
+      "missed": "Rostekhnadzor data cited by the Barents Observer say over 41 million Russians, about 35% of the population, live where heating is unreliable.",
+      "momentum": [
+        {
+          "date": "2026-12-21",
+          "text": "Deep freeze sets off heating and water failures across several Russian regions"
+        },
+        {
+          "date": "2026-12-22",
+          "text": "Dudinka declares emergency: 19,000 people without heat, power and water at about −27C"
+        },
+        {
+          "date": "2026-12-22",
+          "text": "Power back to most Dudinka homes by evening; prosecutors open a negligence case"
+        }
+      ],
+      "obscurity": 4,
+      "place": "Dudinka, Krasnoyarsk Krai",
+      "region": "Asia",
+      "signal": "medium",
+      "source": "The Barents Observer",
+      "summary": "A power-line failure left more than 120 apartment blocks and 45 social facilities in Dudinka, the Taimyr port that ships Nornickel's metals, without power, heat or water, and a local emergency was declared. Vladivostok, Blagoveshchensk and at least 13 other regions have reported heating failures in the same cold snap.",
+      "url": "https://www.thebarentsobserver.com/news/arctic-city-of-dudinka-declares-state-of-emergency/464298",
+      "watchFor": "A January cold snap that leaves a large city without heat for several days, or federal emergency measures.",
+      "why": "If January frosts deepen while networks that are up to 80% worn keep failing, outages could become a humanitarian and political problem for the Kremlin, especially as the 2027–29 budget cuts utility spending by about a third."
+    }
+  ],
+  "date": "2026-12-25",
+  "generatedAt": "2026-12-25T06:15:09Z",
+  "headlines": [
+    {
+      "category": "Conflict",
+      "country": "Iran",
+      "coveredBy": [
+        "Al Jazeera",
+        "Reuters"
+      ],
+      "date": "2026-12-25",
+      "headline": "Iran says 14 ships hit mines near Hormuz in two days, a claim Washington calls a lie",
+      "id": "hormuz-mines-claim-us-disputes",
+      "lat": 26.57,
+      "lon": 56.25,
+      "missed": "India's foreign ministry says a tanker attacked near Shinas, Oman, carried 13 Indian crew: three were injured and two are still missing.",
+      "place": "Strait of Hormuz",
+      "region": "Middle East",
+      "source": "Al Jazeera",
+      "summary": "Iran's army says two more oil tankers struck sea mines and caught fire east of the Strait of Hormuz, taking its count to 14 incidents in two days. US Treasury Secretary Scott Bessent rejects the reports and says the Revolutionary Guard is lying about vessels hitting mines.",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz"
+    },
+    {
+      "category": "Conflict",
+      "country": "Ukraine",
+      "coveredBy": [
+        "Al Jazeera",
+        "AP",
+        "Reuters",
+        "AFP"
+      ],
+      "date": "2026-12-25",
+      "headline": "Russia and Ukraine trade breach claims as a US-brokered Christmas truce holds off long-range strikes",
+      "id": "ukraine-christmas-truce-begins",
+      "lat": 50.45,
+      "lon": 30.52,
+      "missed": "Kramatorsk was left without power after a Russian strike on its infrastructure, and the truce is monitored from US European Command, with Ukrainian and Russian intelligence officials reporting in the same group several times daily.",
+      "place": "Kyiv",
+      "region": "Europe",
+      "source": "Al Jazeera",
+      "summary": "The 48-hour pause, the first of three planned holiday truces, began at 21:01 GMT on Wednesday after a Russian barrage killed at least 17 people, and each side accuses the other of frontline attacks since. Zelenskyy says Russia has held off missiles, long-range drones and glide bombs, while the Kremlin says there have been no talks on extending the truce.",
+      "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes"
+    },
+    {
+      "category": "Conflict",
+      "country": "Finland",
+      "coveredBy": [
+        "Al Jazeera",
+        "AP",
+        "Reuters",
+        "AFP"
+      ],
+      "date": "2026-12-24",
+      "headline": "Finnish jets shoot down a suspected drone from the east, likely Finland's first such shot since WWII",
+      "id": "finland-shoots-down-drone-pihtipudas",
+      "lat": 63.5,
+      "lon": 25.85,
+      "missed": "Yle reports radar saw the object cross the border at 11:18, the order to fire came at 11:43, and no public warning was issued because it avoided populated areas.",
+      "place": "Pihtipudas, Central Finland",
+      "region": "Europe",
+      "source": "Al Jazeera",
+      "summary": "F/A-18 Hornets brought down an unmanned object over Havukkamäki, about 20 km northeast of Pihtipudas, after tracking it for more than 30 minutes; officials cannot yet say if it was a drone or a missile. The defence minister calls it a suspected violation of territorial sovereignty, and the Border Guard has contacted its Russian counterpart.",
+      "url": "https://www.aljazeera.com/news/2026/12/24/finland-shoots-down-flying-object-probes-suspected-airspace-violation"
+    },
+    {
+      "category": "Conflict",
+      "country": "Pakistan",
+      "coveredBy": [
+        "Al Jazeera",
+        "AP",
+        "AFP"
+      ],
+      "date": "2026-12-24",
+      "headline": "Suicide bomber kills at least 27 at a funeral in Pakistan's Khyber district near the Afghan border",
+      "id": "pakistan-khyber-funeral-bombing",
+      "lat": 33.91,
+      "lon": 71.46,
+      "missed": "The mourners were burying two young men shot dead by unidentified gunmen a day earlier, and a second banned group, Tehreek-e-Lashkar-e-Islam, also denied carrying out the bombing.",
+      "place": "Bara, Khyber district",
+      "region": "Asia",
+      "source": "Al Jazeera",
+      "summary": "The bomber struck as hundreds of mourners gathered for funeral prayers in the Bara area of Khyber Pakhtunkhwa on Thursday, wounding more than 50; provincial police blamed the Pakistani Taliban, who denied involvement. The attack follows Pakistani air raids on alleged Taliban hideouts in Afghanistan, and attacks in the province have risen despite the governor's rule imposed in October.",
+      "url": "https://www.aljazeera.com/news/2026/12/24/bomb-kills-at-least-10-people-at-funeral-ceremony-in-northwestern-pakistan"
+    },
+    {
+      "category": "Politics",
+      "country": "Malaysia",
+      "coveredBy": [
+        "Al Jazeera",
+        "Reuters",
+        "AP"
+      ],
+      "date": "2026-12-24",
+      "headline": "Malaysia's king orders resigning Barisan Nasional ministers to stay on, but UMNO tells them to quit",
+      "id": "malaysia-king-orders-ministers-stay",
+      "lat": 3.14,
+      "lon": 101.69,
+      "missed": "The palace issued its order on Facebook, and smaller allies representing states seeking more autonomy have promised Anwar their support, which now props up his majority.",
+      "place": "Kuala Lumpur",
+      "region": "Asia",
+      "source": "Al Jazeera",
+      "summary": "Sultan Ibrahim told ministers who resigned this week to remain in office for stability until the government's term ends, after Barisan Nasional pulled out of Anwar Ibrahim's coalition. UMNO rejected the order and says any minister who defies its exit call will be expelled; Anwar says 126 of 218 MPs still back him.",
+      "url": "https://www.aljazeera.com/news/2026/12/24/malaysia-king-orders-ministers-who-resigned-to-stay-on-amid-political-row"
+    },
+    {
+      "category": "Climate",
+      "country": "Paraguay",
+      "coveredBy": [
+        "Al Jazeera",
+        "AP"
+      ],
+      "date": "2026-12-24",
+      "headline": "El Niño floods and landslides kill more than 100 across Peru, Paraguay and Bolivia before Christmas",
+      "id": "south-america-el-nino-floods",
+      "lat": -25.26,
+      "lon": -57.58,
+      "missed": "Peru has declared an electricity-grid emergency, officials expect damage worth about 1.5% of GDP in 2027, and Lima has issued dengue warnings as standing water spreads.",
+      "place": "Asunción",
+      "region": "Americas",
+      "source": "Al Jazeera",
+      "summary": "A Puno landslide has killed at least 54 people in Peru with 60 missing, after another in Huancavelica killed 25, while in Bolivia 26 miners were brought out alive after nearly 44 hours in a flooded gold mine near Sorata, though one died. Paraguay has declared a 120-day nationwide climate catastrophe with more than 200,000 people displaced or facing evacuation, and the Paraguay River at Asunción is forecast to pass its 1983 record of 9.01 m in early January.",
+      "url": "https://www.aljazeera.com/news/2026/12/23/record-el-nino-unleashes-deadly-south-american-floods-ahead-of-holidays"
+    },
+    {
+      "category": "Technology",
+      "country": "Netherlands",
+      "coveredBy": [
+        "Al Jazeera",
+        "AP",
+        "Reuters"
+      ],
+      "date": "2026-12-24",
+      "headline": "Amsterdam court orders Meta to stop selling camera smart glasses in the Netherlands",
+      "id": "dutch-court-meta-glasses-ban",
+      "lat": 52.37,
+      "lon": 4.9,
+      "missed": "Norway proposed only a temporary ban on the glasses in sensitive places such as schools, clinics and gym changing rooms, so the Dutch ruling goes much further than any neighbour.",
+      "place": "Amsterdam",
+      "region": "Europe",
+      "source": "Al Jazeera",
+      "summary": "In an interim ruling on a case brought by the Consumentenbond and two digital rights groups, the court said the glasses look like ordinary eyewear and their recording lights are inadequate, and barred Meta from using recordings of Dutch residents to train AI. Penalties of €100,000 a day, capped at €10m, start on 18 January; Meta will appeal.",
+      "url": "https://www.aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears"
+    },
+    {
+      "category": "Economy",
+      "country": "United States",
+      "coveredBy": [
+        "Al Jazeera",
+        "Bloomberg"
+      ],
+      "date": "2026-12-23",
+      "headline": "US and China extend their trade truce by six months to 10 July 2027, keeping high tariffs on hold",
+      "id": "us-china-truce-extended-july",
+      "lat": 38.9,
+      "lon": -77.04,
+      "missed": "For American farmers the deal stays vague: China has agreed only to step up farm purchases, with no soybean volumes or dollar figures published.",
+      "place": "Washington, DC",
+      "region": "Americas",
+      "source": "Al Jazeera",
+      "summary": "Treasury Secretary Scott Bessent and trade representative Jamieson Greer announced the extension of the Busan agreement, which had been due to expire on 10 January; Beijing had not yet confirmed it. Under the deal the US keeps high tariffs on Chinese goods suspended, while China pauses rare-earth export controls and has pledged to buy more US farm produce.",
+      "url": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says"
+    }
+  ],
+  "note": "A warm El Niño Christmas: Yellowknife's lake is too thin for fireworks, Fiji's cane is drying and floods are sweeping South America. Elsewhere, a volcano kept a Japanese funeral intact for 1,500 years.",
+  "stories": [
+    {
+      "category": "Places",
+      "country": "Canada",
+      "date": "2026-12-23",
+      "headline": "Yellowknife's lake ice is too thin for New Year fireworks, in a December about 8C warmer than normal",
+      "id": "yellowknife-fireworks-thin-ice",
+      "lat": 62.45,
+      "lead": true,
+      "lon": -114.38,
+      "missed": "December in Yellowknife has averaged −13.4C against a normal −21.8C, warmer than the 2015-16 and 2023-24 El Niño winters, and forecasters expect it to stay warm and dry into February.",
+      "obscurity": 5,
+      "place": "Yellowknife, Northwest Territories",
+      "region": "Americas",
+      "source": "Cabin Radio",
+      "summary": "The city launches its New Year's Eve display from frozen Frame Lake, but on 22 December the ice measured nine inches against the 15 to 16 it wants, with water pooling on top. It has postponed the show to an unchosen date in 2027, and Cabin Radio found no record of it doing so before.",
+      "url": "https://cabinradio.ca/328698/news/yellowknife/yellowknife-postponing-new-years-eve-fireworks-over-ice-conditions/",
+      "why": "In a subarctic capital, a fireworks party is one of the first public rituals to be undone by a warm winter."
+    },
+    {
+      "category": "History",
+      "country": "Japan",
+      "date": "2026-12-22",
+      "headline": "Volcanic pumice buried four 1,500-year-old tombs in Gunma with their funeral pottery still on top",
+      "id": "gunma-haruna-buried-tombs-offerings",
+      "lat": 36.49,
+      "lon": 139,
+      "missed": "Gunma Prefecture links the stacked-stone tombs to people of continental origin in an area known for horse breeding, and the pottery came from the Suemura kilns near Osaka.",
+      "obscurity": 4,
+      "place": "Shibukawa, Gunma",
+      "region": "Asia",
+      "source": "Gunma Prefecture",
+      "summary": "Digging for a pavement on National Route 17 uncovered four square mounds of stacked stone from the early 6th century, smothered by eruptions of Mount Haruna. Pottery offerings still sat on two mounds, and the chambers held human remains, a straight sword and a small knife.",
+      "url": "https://www.pref.gunma.jp/site/houdou/786929.html",
+      "why": "An eruption froze a funeral scene in place, the way Pompeii froze a town."
+    },
+    {
+      "category": "Animals",
+      "country": "United Kingdom",
+      "date": "2026-12-22",
+      "headline": "A tree-dwelling spider was seen walking underwater in a Cornish river inside its own bubble of air",
+      "id": "cornwall-spider-air-bubble",
+      "lat": 50.34,
+      "lon": -4.64,
+      "missed": "The same Wildlife Trusts review records a 'wreck' of 144 dead puffins in Cornwall, while Skomer counted a record 52,019 puffins.",
+      "obscurity": 3,
+      "place": "River Fowey, Cornwall",
+      "region": "Europe",
+      "source": "The Wildlife Trusts",
+      "summary": "A Cornwall Wildlife Trust snorkeller checking restored seagrass in June found a live lichen running spider, a near-threatened UK species, crossing submerged seaweed wrapped in air like a diving helmet. The British Arachnological Society says the behaviour has never been recorded in the species or its wider family.",
+      "url": "https://www.wildlifetrusts.org/news/scuba-diving-spider-record-breaking-puffins-and-signs-marine-recovery-wildlife-trusts-2026",
+      "why": "One chance sighting during a heatwave adds a new trick to a spider nobody expected to find below the surface."
+    },
+    {
+      "category": "History",
+      "country": "Turkey",
+      "date": "2026-12-24",
+      "headline": "Roman gravestones honouring a father and a brother lined the drain of an eight-seat public toilet",
+      "id": "neronias-gravestone-latrine-drain",
+      "lat": 37.24,
+      "lon": 36.45,
+      "missed": "The same dig found a church and a bathhouse whose mosaic names Bishop Prokopios, and the authors argue the stones were reused for convenience, not as a religious statement.",
+      "obscurity": 4,
+      "place": "Düziçi, Osmaniye",
+      "region": "Middle East",
+      "source": "Arkeonews",
+      "summary": "Rescue digs at ancient Neronias in southern Türkiye found four inscribed gravestones from the 1st and 2nd centuries AD built into a late Roman latrine's wastewater channel. One records three brothers making a monument for their father Mithridates; the toilet, about 3 by 4 metres, seated roughly eight.",
+      "url": "https://arkeonews.net/roman-gravestones-were-used-to-build-an-ancient-toilet-drain-in-turkiye/",
+      "why": "Late Roman builders treated their ancestors' memorials as handy stone."
+    },
+    {
+      "category": "History",
+      "country": "Egypt",
+      "date": "2026-12-23",
+      "headline": "X-rays show a woman's name was rubbed out and rewritten on a 2,260-year-old Egyptian police statement",
+      "id": "fayoum-papyrus-demetria-name",
+      "lat": 29.45,
+      "lon": 31.08,
+      "missed": "The statement belongs to the Zenon archive of more than 1,800 texts, and its main ink may be the oldest securely dated iron-bearing carbon ink on papyrus.",
+      "obscurity": 3,
+      "place": "Philadelphia, Fayoum",
+      "region": "Africa",
+      "source": "Euronews",
+      "summary": "Demetria's July 236 BC witness statement to a local police chief, now in Hamburg, was mapped with infrared and X-rays by University of Hamburg researchers. Her name had been erased and rewritten in a copper-richer ink, and three hands wrote the postcard-sized document.",
+      "url": "https://www.euronews.com/2026/12/23/policing-the-past-x-rays-reveal-altered-witness-statement-from-ancient-egyptian-papyrus-te",
+      "why": "Someone went back to fix a woman's name on a 2,260-year-old witness statement, and the ink still gives them away."
+    },
+    {
+      "category": "Animals",
+      "country": "Brazil",
+      "date": "2026-12-24",
+      "headline": "A 'Christmas reindeer' in a Goiás soy field was a marsh deer, a species threatened by wetland loss",
+      "id": "goias-marsh-deer-soy-field",
+      "lat": -17.81,
+      "lon": -50.17,
+      "missed": "The field borders floodplains like the deer's natural habitat, and ICMBio lists the species as vulnerable, with hunting and wetland loss its main threats.",
+      "obscurity": 4,
+      "place": "Porteirão, Goiás",
+      "region": "Americas",
+      "source": "Portal 6",
+      "summary": "Biologist Deuci Arruda filmed an antlered marsh deer standing among soybeans on 21 December, after finding its tracks while the crop was germinating. He says the deer eat young soy leaves, as well as corn, sorghum, millet and sugarcane shoots.",
+      "url": "https://portal6.com.br/2026/12/24/rena-do-papai-noel-animal-raro-e-flagrado-em-lavoura-de-soja-em-goias-na-semana-do-natal/",
+      "why": "A vulnerable wetland deer is turning up in the crops that now border its floodplains."
+    },
+    {
+      "category": "Mishaps",
+      "country": "Thailand",
+      "date": "2026-12-20",
+      "headline": "A runaway capybara outlasted drones and rescuers in northern Thailand, then walked home near midnight",
+      "id": "pai-capybara-walks-home",
+      "lat": 19.36,
+      "lon": 98.44,
+      "missed": "The rescue association's photo appeal drew over 15,000 likes and 2,100 shares within a day, yet the search was covered only by Thailand-based outlets.",
+      "obscurity": 3,
+      "place": "Pai, Mae Hong Son",
+      "region": "Asia",
+      "source": "Khaosod English",
+      "summary": "Two capybaras escaped from a home in Pai on 16 December; rescue volunteers caught one, but Nong Kapi evaded searches on land, on water and by two drones. Nearly four days later, at 23:41 on 19 December, its caretaker reported it had come back on its own.",
+      "url": "https://www.khaosodenglish.com/life/2026/12/20/missing-pai-capybara-walks-home-after-nearly-four-days/",
+      "why": "An escapee that beat a land, water and drone search simply found its own way back."
+    },
+    {
+      "category": "Animals",
+      "country": "Australia",
+      "date": "2026-12-18",
+      "headline": "Two Adelaide labradors sniff stored museum collections for carpet beetles and clothes moths",
+      "id": "adelaide-labradors-museum-pests",
+      "lat": -34.84,
+      "lon": 138.64,
+      "missed": "Boston's Museum of Fine Arts has used a pest dog since 2018, but Riley retires in 2027 with no replacement, leaving Adelaide's research-backed programme to lead the field.",
+      "obscurity": 3,
+      "place": "Walkley Heights, Adelaide",
+      "region": "Oceania",
+      "source": "The Art Newspaper",
+      "summary": "Stan and Tarlie were trained from 2023 by Adelaide University and Artlab, South Australia's conservation agency, to detect varied carpet beetles and webbing clothes moths, which damage keratin-based materials such as wool and feathers. They now work in the state's new cultural collections store, with results due in a paper in early 2027.",
+      "url": "https://theartnewspaper.com/2026/12/18/meet-the-two-labradors-sniffing-out-pests-in-adelaide-museum-collections",
+      "why": "The kind of nose that sniffs out contraband at airports now guards museum wool, fur and feathers."
+    },
+    {
+      "category": "Science",
+      "country": "Spain",
+      "date": "2026-12-23",
+      "headline": "An 8.6-metre stone bridge in a flooded Mallorca cave has scientists fighting over a 15 cm stain",
+      "id": "mallorca-submerged-cave-bridge",
+      "lat": 39.54,
+      "lon": 3.33,
+      "missed": "Neither team has directly dated the bridge's construction, while humans are now thought to have reached Mallorca around 2600–2300 BCE, near the extinction of the dwarf goat-antelope Myotragus.",
+      "obscurity": 3,
+      "place": "Cova Genovesa, Manacor",
+      "region": "Europe",
+      "source": "Arkeonews",
+      "summary": "A 2024 study read a pale band on the drowned bridge as an old water line and dated it to at least 5,600 years ago, which would push back human arrival on Mallorca. A new critique built a 3D model from 612 underwater photos, found the band's height varies by up to 39 cm, and blames sediment staining.",
+      "url": "https://arkeonews.net/mallorcas-mysterious-prehistoric-bridge-beneath-the-water-sparks-debate-over-the-islands-first-humans/",
+      "why": "The date of a whole island's first settlers hangs on whether a tidemark is really a tidemark."
+    }
+  ],
+  "track": {
+    "avgLeadDays": 3,
+    "flagged": 16,
+    "mainstream": 1,
+    "promoted": [
+      {
+        "date": "2026-12-21",
+        "flagged": "2026-12-18",
+        "id": "chile-los-bronces-spill"
+      }
+    ],
+    "since": "2026-12-06"
+  }
+}
