@@ -1,0 +1,343 @@
+{
+  "bubbling": [
+    {
+      "bigScore": 2,
+      "category": "Economy",
+      "country": "Uganda",
+      "date": "2026-12-24",
+      "firstFlagged": "2026-12-24",
+      "headline": "Foot-and-mouth vaccination stalls in Ankole: Ntungamo reaches 5% of herds, Kazo threatens arrests",
+      "id": "ankole-fmd-vaccination-gap",
+      "lat": -0.88,
+      "lon": 30.26,
+      "missed": "Ntungamo leaders say cattle are being moved at night to Rukiga to dodge the quarantine and allege some enforcement staff are corrupt, a route by which the disease could reach Kigezi.",
+      "momentum": [
+        {
+          "date": "2026-12-21",
+          "text": "Groundbreaking for a national foot-and-mouth vaccine factory at Nakyesasa"
+        },
+        {
+          "date": "2026-12-23",
+          "text": "Ntungamo: about 5% of animals vaccinated; Ngoma raises UGX 4m of UGX 70m target"
+        },
+        {
+          "date": "2026-12-24",
+          "text": "Kazo council threatens action against farmers resisting vaccination"
+        }
+      ],
+      "nation": "Western",
+      "obscurity": 3,
+      "place": "Ntungamo and Kazo",
+      "region": "Africa",
+      "signal": "medium",
+      "source": "Nile Post",
+      "summary": "Ntungamo, under foot-and-mouth quarantine since February with livestock markets closed, has vaccinated about 32,000 of 632,000 animals, and its Ngoma sub-county has collected UGX 4 million of a UGX 70 million livestock revenue target. In neighbouring Kazo, where the disease is in nine sub-counties, the council has resolved to act against farmers who refuse to pay UGX 8,000 a cow, some of whom say vaccinated animals still died.",
+      "url": "https://nilepost.co.ug/news/396524/fmd-quarantine-leaves-ntungamo-sub-county-with-shs4m-in-livestock-revenue-against-shs70m-target",
+      "watchFor": "Arrests of farmers in Kazo, the Ntungamo vaccination drive planned for early January, the quarantine being extended, or foot-and-mouth reported in Rukiga.",
+      "why": "With markets shut across two cattle districts and vaccination far below target, a prolonged quarantine or arrests of farmers could turn a local animal-health problem into a national question over the vaccination programme."
+    },
+    {
+      "bigScore": 2,
+      "category": "Environment",
+      "country": "Uganda",
+      "date": "2026-12-20",
+      "firstFlagged": "2026-12-21",
+      "headline": "Boundary pillars go up along four rivers in oil-rich Buliisa, and farmers who stay put face eviction",
+      "id": "buliisa-river-boundaries",
+      "lat": 2.2,
+      "lon": 31.5,
+      "missed": "Local station Biiso FM reported the scale beforehand: 1,075 concrete pillars along about 104 km, with the Petroleum Authority among the listed partners.",
+      "momentum": [
+        {
+          "date": "2026-12-09",
+          "text": "Ministry and Nature Uganda begin meetings with Buliisa leaders"
+        },
+        {
+          "date": "2026-12-18",
+          "text": "First boundary pillars installed at River Waiga, Ngwedo"
+        },
+        {
+          "date": "2026-12-20",
+          "text": "District commissioner's warning of evictions reported nationally by New Vision"
+        }
+      ],
+      "nation": "Western",
+      "obscurity": 4,
+      "place": "Ngwedo, Buliisa",
+      "region": "Africa",
+      "signal": "medium",
+      "source": "New Vision",
+      "summary": "The water ministry began marking buffer zones on the Avogera, Waiga, Kibambura and Kasinyi rivers on 18 December, blaming riverside farming, brickmaking and building for silting them up. Buliisa's resident district commissioner says encroachers who do not leave voluntarily will be evicted.",
+      "url": "https://www.newvision.co.ug/category/agriculture/govt-embarks-on-demarcation-of-four-rivers-in-NV_246075_122026",
+      "watchFor": "The first evictions or arrests over uprooted pillars, compensation or alternative-livelihood demands, or the exercise moving to other districts.",
+      "why": "Officials say the exercise is national and follows a presidential directive, so how Buliisa handles farmers who lose riverside land could set the pattern for lakes, rivers and wetlands elsewhere."
+    },
+    {
+      "bigScore": 1,
+      "category": "Environment",
+      "country": "Uganda",
+      "date": "2026-12-24",
+      "firstFlagged": "2026-12-25",
+      "headline": "Mature rice is slashed and burned days before harvest in a Pallisa wetland crackdown",
+      "id": "pallisa-oladot-wetland-crackdown",
+      "lat": 1.22,
+      "lon": 33.76,
+      "missed": "Farmers say they asked to harvest before the operation and were refused, and no compensation is mentioned; our search found no national outlet reporting the raid.",
+      "momentum": [
+        {
+          "date": "2026-12-18",
+          "text": "Water ministry begins marking river buffer zones in Buliisa"
+        },
+        {
+          "date": "2026-12-22",
+          "text": "Joint team destroys mature rice in Oladot wetland on the Pallisa-Kumi border"
+        },
+        {
+          "date": "2026-12-24",
+          "text": "Daily Express reports farmers' losses; no compensation mentioned"
+        }
+      ],
+      "nation": "Eastern",
+      "obscurity": 4,
+      "place": "Oladot wetland, Pallisa",
+      "region": "Africa",
+      "signal": "low",
+      "source": "Daily Express",
+      "summary": "A joint team from Pallisa district, NEMA, the environment protection police and the water ministry slashed and set fire to rice gardens in the Oladot wetland on the Pallisa-Kumi border on 22 December. One farmer says he expected about UGX 4 million from a tonne of rice; another borrowed UGX 700,000 from millers to grow hers.",
+      "url": "https://dailyexpress.co.ug/2026/12/24/pallisa-rice-farmers-count-losses-in-oladot-wetland-crackdown/",
+      "watchFor": "Similar raids in other Bukedi or Teso wetlands, a NEMA or district statement on compensation, or MPs raising the destruction in Parliament.",
+      "why": "Rice is grown widely in eastern Uganda's wetlands, so destroying standing crops without compensation could build pressure on NEMA as similar enforcement gets under way elsewhere, including along Buliisa's rivers."
+    },
+    {
+      "bigScore": 2,
+      "category": "Economy",
+      "country": "Uganda",
+      "date": "2026-12-18",
+      "firstFlagged": "2026-12-17",
+      "headline": "Egyptian contractor returns to Kigezi's stalled tourism roads just as its UGX 16.8bn advance is recovered",
+      "id": "kabale-bunyonyi-road-refund",
+      "lat": -1.25,
+      "lon": 29.99,
+      "missed": "Nile Post found the Works ministry's own spokesman unaware that the contractor had returned, while Samcrete says it has begun legal proceedings against the government but would prefer to settle.",
+      "momentum": [
+        {
+          "date": "2026-04-30",
+          "text": "Works at 2.13% against a planned 37.15%"
+        },
+        {
+          "date": "2026-07-08",
+          "text": "Works minister tells Parliament that contract termination has begun"
+        },
+        {
+          "date": "2026-12-15",
+          "text": "Samcrete equipment seen back on site near Lake Bunyonyi"
+        },
+        {
+          "date": "2026-12-16",
+          "text": "IG announces full refund of the advance to the Consolidated Fund"
+        },
+        {
+          "date": "2026-12-17",
+          "text": "Government response to Parliament says work has resumed on both roads"
+        }
+      ],
+      "nation": "Western",
+      "obscurity": 4,
+      "place": "Kabale and Kisoro",
+      "region": "Africa",
+      "signal": "medium",
+      "source": "Daily Express",
+      "summary": "The Inspectorate of Government says Samcrete has refunded the full UGX 16.8 billion advance on the UGX 112 billion Kabale-Lake Bunyonyi and Kisoro-Mgahinga roads, which stood at 2.13% complete in April. Yet its machines were back near Lake Bunyonyi on 15 December, and a government response to Parliament on 17 December said work had resumed.",
+      "url": "https://dailyexpress.co.ug/2026/12/18/ig-recovers-shs16-8-billion-samcrete-kigezi-roads/",
+      "watchFor": "Word on whether the performance security was cashed after the 22 December deadline, a court case or settlement with Samcrete, or a formal decision to terminate the contract.",
+      "why": "If the performance security is cashed by the 22 December deadline while the contractor is back at work, government must decide whether to keep or replace the firm on two of the south-west's main tourism routes."
+    },
+    {
+      "bigScore": 2,
+      "category": "Society",
+      "country": "Uganda",
+      "date": "2026-12-19",
+      "firstFlagged": "2026-12-21",
+      "headline": "In Zombo, dead pensioners' grants sit unclaimed in the bank while the living wait for a promised lower age",
+      "id": "sage-unclaimed-zombo",
+      "lat": 2.51,
+      "lon": 30.91,
+      "missed": "Census figures cited by Nile Post show Zombo has 18,563 people aged 60 or over but only 3,288 aged 80 or over; our search found no other outlet reporting the unclaimed money.",
+      "momentum": [
+        {
+          "date": "2026-09-30",
+          "text": "Minister: cut in SAGE age to 65 is stalled by a UGX 252bn funding gap"
+        },
+        {
+          "date": "2026-12-19",
+          "text": "SAGE officer reveals about UGX 375m unclaimed for Zombo's deceased beneficiaries"
+        }
+      ],
+      "nation": "Northern",
+      "obscurity": 4,
+      "place": "Zombo",
+      "region": "Africa",
+      "signal": "medium",
+      "source": "Nile Post",
+      "summary": "An officer for SAGE, the state grant for older people, says about UGX 375 million owed to deceased beneficiaries in Zombo is unclaimed at Centenary Bank, and the total could near UGX 1 billion, because paperwork is delayed, especially by parish chiefs. Older residents there also want the age for the state grant cut from 80 to 60.",
+      "url": "https://nilepost.co.ug/news/395830/zombo-elders-want-sage-eligibility-age-reduced-from-80-to-60",
+      "watchFor": "Figures for unclaimed SAGE money from other districts, action against parish chiefs, or funding for the lower qualifying age in the 2027/28 budget.",
+      "why": "If the same paperwork problem exists in other districts, families nationwide could be owed grant money, adding pressure over a cut in the qualifying age to 65 that Cabinet approved but did not fund."
+    }
+  ],
+  "date": "2026-12-25",
+  "generatedAt": "2026-12-25T05:30:00Z",
+  "headlines": [
+    {
+      "category": "Politics",
+      "country": "Uganda",
+      "coveredBy": [
+        "Nile Post",
+        "ChimpReports"
+      ],
+      "date": "2026-12-25",
+      "headline": "Mugisha Muntu is freed in the early hours of Christmas Day after about ten days in military custody",
+      "id": "muntu-released",
+      "lat": 0.32,
+      "lon": 32.58,
+      "missed": "The release came before any court ruling: Justice Collins Acellam adjourned on 23 December without deciding the habeas corpus application, leaving Muntu's 19 lawyers unsure of their next step.",
+      "nation": "Central",
+      "place": "Kampala",
+      "region": "Africa",
+      "source": "Nile Post",
+      "summary": "ANT leader Maj Gen (rtd) Gregory Mugisha Muntu, picked up at Kampala's Fairway Hotel on 15 December, was released shortly after 2am on 25 December, ANT's Winnie Kiiza confirmed. By morning the army had not said on what terms he was freed or whether it would still pursue the subversion allegations it had announced.",
+      "url": "https://nilepost.co.ug/news/396780/muntu-released-after-nine-days-in-military-custody"
+    },
+    {
+      "category": "Politics",
+      "country": "Uganda",
+      "coveredBy": [
+        "ChimpReports",
+        "Daily Monitor"
+      ],
+      "date": "2026-12-23",
+      "headline": "NRM executive reportedly backs Gen Muhoozi for the 2031 presidential flag, with Museveni staying chairman",
+      "id": "nrm-cec-muhoozi-2031",
+      "lat": 0.06,
+      "lon": 32.46,
+      "missed": "The reported nod is not a formal nomination and must still pass internal party processes; the NRM's Eastern vice chairman had earlier suggested Muhoozi first retire from the army and take a civilian post.",
+      "nation": "Central",
+      "place": "State House, Entebbe",
+      "region": "Africa",
+      "source": "Daily Express",
+      "summary": "Unnamed sources quoted first by ChimpReports say the NRM Central Executive Committee, meeting at State House Entebbe on 22 December, endorsed army chief Gen Muhoozi Kainerugaba to seek the party's 2031 presidential ticket, with Museveni remaining party chairman. The party had issued no official statement confirming the decision.",
+      "url": "https://dailyexpress.co.ug/2026/12/23/nrm-cec-gives-muhoozi-nod-for-2031-presidential-bid-museveni-stays-party-chairman/"
+    },
+    {
+      "category": "Society",
+      "country": "Uganda",
+      "coveredBy": [
+        "New Vision",
+        "Nile Post"
+      ],
+      "date": "2026-12-24",
+      "headline": "Bishops and opposition MPs use Christmas messages to speak of fear of arrest and abduction",
+      "id": "christmas-messages-arrests",
+      "lat": 0.35,
+      "lon": 32.58,
+      "missed": "NUP MPs pooled their own money for Christmas packages handed to 65 families of supporters who are imprisoned, missing or dead, and plan to reach other families by mobile money.",
+      "nation": "Uganda-wide",
+      "place": "Uganda",
+      "region": "Africa",
+      "source": "New Vision",
+      "summary": "Busoga East Bishop Suubi said Ugandans are marking the season in fear of arrest, abduction and torture, and asked leaders to show restraint, justice and accountability. In Luweero, opposition MP Denis Sekabira urged religious leaders to raise alleged abductions and detentions in their sermons, while district officials announced tighter festive security.",
+      "url": "https://www.newvision.co.ug/category/news/bishop-suubi-challenges-leaders-to-put-justic-NV_246247_122026"
+    },
+    {
+      "category": "Economy",
+      "country": "Uganda",
+      "coveredBy": [
+        "Nile Post",
+        "New Vision"
+      ],
+      "date": "2026-12-24",
+      "headline": "Uganda and Egypt break ground on the country's first foot-and-mouth vaccine factory at Nakyesasa",
+      "id": "fmd-vaccine-factory",
+      "lat": 0.53,
+      "lon": 32.62,
+      "missed": "In Ntungamo, under quarantine since February, only about 32,000 of 632,000 animals have been vaccinated, roughly 5% against an 85% target, and neighbouring Kazo is threatening to arrest farmers who refuse.",
+      "nation": "Central",
+      "place": "Nakyesasa, Wakiso",
+      "region": "Africa",
+      "source": "Nile Post",
+      "summary": "Construction of a foot-and-mouth disease vaccine plant began on 21 December at the National Agricultural Research Organisation's Nakyesasa site, with Egypt supplying equipment. Uganda has about 44.5 million susceptible animals needing roughly 89 million doses a year, and farmers currently pay UGX 8,000 a dose for cattle under a cost-sharing scheme.",
+      "url": "https://nilepost.co.ug/news/396704/uganda-launches-local-foot-and-mouth-disease-vaccine-manufacturing-initiative"
+    }
+  ],
+  "note": "A Christmas Day edition: Mugisha Muntu is freed before the court ruled, and a Pallisa wetland crackdown joins the watchlist. The Margin is short today; only three stories passed our checks.",
+  "stories": [
+    {
+      "category": "People",
+      "country": "Uganda",
+      "date": "2026-12-23",
+      "headline": "Lango students' 'virtual paddock' that alerts herders' phones wins Uganda's schools invention prize",
+      "id": "obote-college-virtual-paddock",
+      "lat": 2.27,
+      "lead": true,
+      "lon": 32.93,
+      "missed": "Of the seven finalist schools Daily Express named, five are in or near Kampala; the overall prize went to Boroboro, and officials now want intellectual-property clubs in schools.",
+      "nation": "Northern",
+      "obscurity": 4,
+      "place": "Boroboro, Lira",
+      "region": "Africa",
+      "source": "Daily Express",
+      "summary": "Students at Dr Obote College in Boroboro won overall at the WIPO K-12 awards in Kampala on 22 December with an automated system that keeps livestock inside set grazing areas and sends an alert to the farmer's phone when it detects a breach. The project, run by the Uganda Registration Services Bureau with the World Intellectual Property Organization, teaches pupils to protect their inventions.",
+      "url": "https://dailyexpress.co.ug/2026/12/23/dr-obote-college-wipo-k12-awards-virtual-paddock-system/",
+      "why": "It shows intellectual-property training reaching rural schools, where pupils are building tools for the herding economy around them."
+    },
+    {
+      "category": "Culture",
+      "country": "Uganda",
+      "date": "2026-12-22",
+      "headline": "Iganga coffee farm opens to tourists with juice in gourds and coffee's place in Basoga marriage rites",
+      "id": "iganga-coffee-agrotourism",
+      "lat": 0.61,
+      "lon": 33.47,
+      "missed": "Coffee traditionally features in Busoga marriage introductions, a link the farm plans to showcase by partnering with local artisans and storytellers on the region's heritage.",
+      "nation": "Eastern",
+      "obscurity": 5,
+      "place": "Bukyaye, Nakalama, Iganga",
+      "region": "Africa",
+      "source": "Daily Express",
+      "summary": "Emrich Agro-Ecological Farm in Bukyaye village, with about 12 of its 14 acres under coffee, has launched as what its managers call the first agro-tourism farm in Busoga. Visitors tour the plantation, taste pot-brewed coffee, watch Kisoga dances and drink juice from gourds called amabuga, with lower entry fees for Ugandans.",
+      "url": "https://dailyexpress.co.ug/2026/12/22/emrich-agro-ecological-farm-bets-on-coffee-value-addition-to-unlock-tourism-revenue-in-busoga/",
+      "why": "It tries to turn a cash crop into a visitor attraction, pitched at tourists who already come to Busoga for the Source of the Nile."
+    },
+    {
+      "category": "History",
+      "country": "Uganda",
+      "date": "2026-12-24",
+      "headline": "A Teso activist sues fugitive Joseph Kony for reparations and lists Museveni and Muhoozi as witnesses",
+      "id": "kony-civil-reparations-suit",
+      "lat": 0.31,
+      "lon": 32.58,
+      "missed": "The case groups survivors from Teso, Lango, Acholi and West Nile, including former Lwala Girls abductees, not only Acholi; being listed as a witness alleges no wrongdoing.",
+      "nation": "Central",
+      "obscurity": 4,
+      "place": "High Court, Kampala",
+      "region": "Africa",
+      "source": "Daily Express",
+      "summary": "Human rights defender Joshua Okello has filed a civil reparations case against the fugitive LRA leader in the High Court's Civil Division under the Human Rights (Enforcement) Act 2019, seeking compensation for victims of the insurgency. He names President Museveni and army chief Gen Muhoozi Kainerugaba as proposed witnesses on the LRA's command and the military campaign against it.",
+      "url": "https://dailyexpress.co.ug/2026/12/24/okello-names-museveni-muhoozi-witnesses-kony-reparations-suit/",
+      "why": "With Kony's whereabouts unknown, the court's first question is whether a warlord can be served by newspaper notice."
+    }
+  ],
+  "track": {
+    "avgLeadDays": 7,
+    "flagged": 13,
+    "mainstream": 1,
+    "promoted": [
+      {
+        "date": "2026-12-17",
+        "flagged": "2026-12-10",
+        "id": "eudr-coffee-countdown"
+      }
+    ],
+    "since": "2026-12-08"
+  }
+}
