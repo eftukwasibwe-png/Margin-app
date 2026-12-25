@@ -4,9 +4,9 @@
       "bigScore": 4,
       "category": "Economy",
       "country": "Uganda",
-      "date": "2026-12-17",
+      "date": "2026-12-23",
       "firstFlagged": "2026-12-16",
-      "headline": "Days before EU deforestation rules bite, only about 40% of Uganda's coffee farms are mapped",
+      "headline": "A week before EU deforestation rules bite, Uganda has mapped 1.75 million coffee plots of about four million",
       "id": "uganda-coffee-eudr",
       "lat": 0.35,
       "lon": 32.58,
@@ -23,16 +23,20 @@
         {
           "date": "2026-12-17",
           "text": "Deputy Speaker urges MPs to prepare farmers; ministry says $1.47bn a year at risk"
+        },
+        {
+          "date": "2026-12-23",
+          "text": "1.745m coffee plots mapped and 1.639m farmers registered; EU envoy says Uganda well placed"
         }
       ],
       "obscurity": 4,
       "place": "Kampala",
       "region": "Africa",
       "signal": "high",
-      "source": "Nile Post",
-      "summary": "The EU Deforestation Regulation applies to large and medium operators from 30 December, requiring coffee to be traceable to the plot where it was grown. Deputy Speaker Thomas Tayebwa has urged MPs to make preparing farmers an immediate priority, as the agriculture ministry warns over $1.47bn a year in coffee earnings could be at risk; about 1.65 million of an estimated four million farms are mapped.",
-      "url": "https://nilepost.co.ug/news/395412/tayebwa-urges-mps-to-prepare-farmers-for-eu-anti-deforestation-rules",
-      "watchFor": "Whether EU importers begin turning away Ugandan coffee lots once the rules apply to large and medium operators on 30 December.",
+      "source": "Uganda Broadcasting Corporation",
+      "summary": "The EU Deforestation Regulation applies to large and medium operators from 30 December, requiring coffee to be traced to the plot where it grew. Officials told a Kampala meeting on 23 December that 1.745 million plots have been mapped and 1.639 million farmers registered, against the ministry's earlier estimate of about four million farms, and more work is needed. The EU ambassador says Uganda is well placed to comply, and a €44m EU coffee programme is planned.",
+      "url": "https://ubc.go.ug/2026/12/23/uganda-on-course-to-meet-eu-coffee-export-requirements-ahead-of-december-30-deadline",
+      "watchFor": "Whether EU importers start turning away or discounting Ugandan coffee lots once the rules apply on 30 December.",
       "why": "Uganda supplies about 9% of the coffee entering the EU and Europe takes most of its exports, so hold-ups at EU borders could hit the country's biggest export and the smallholders who grow about 80% of it."
     },
     {
@@ -802,7 +806,7 @@
       }
     ]
   },
-  "generatedAt": "2026-12-25T12:14:49Z",
+  "generatedAt": "2026-12-25T18:20:00Z",
   "headlines": [
     {
       "category": "Conflict",
@@ -846,6 +850,25 @@
     },
     {
       "category": "Conflict",
+      "country": "Sudan",
+      "coveredBy": [
+        "Al Jazeera",
+        "Reuters"
+      ],
+      "date": "2026-12-25",
+      "headline": "Sudan's army says it repelled RSF fighters who crossed from Ethiopia, a day after Abiy's pledge",
+      "id": "sudan-rsf-cross-border-gallabat",
+      "lat": 12.96,
+      "lon": 36.15,
+      "missed": "Days earlier the army had sealed 265 km of the roughly 750 km frontier, and the fighting is in Gedaref, home to the fertile Al-Fashqa farmland both countries have long disputed.",
+      "place": "Gallabat, Gedaref state",
+      "region": "Africa",
+      "source": "Al Jazeera",
+      "summary": "Sudan's army says it fought off a cross-border attack on its positions near Gallabat in Gedaref state on Friday, with the attackers pulling back into Ethiopia, while the governor's office says more than 20 drones hit several locations and civilians have begun to flee. The assault came a day after Ethiopia's Abiy Ahmed pledged to stop attacks on Sudan from Ethiopian soil, and Sudan's UN envoy has requested an emergency Security Council meeting.",
+      "url": "https://www.aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia"
+    },
+    {
+      "category": "Conflict",
       "country": "Finland",
       "coveredBy": [
         "Al Jazeera",
@@ -864,6 +887,25 @@
       "source": "Al Jazeera",
       "summary": "F/A-18 Hornets brought down an unmanned object over Havukkamäki, about 20 km northeast of Pihtipudas, after tracking it for more than 30 minutes; officials cannot yet say if it was a drone or a missile. The defence minister calls it a suspected violation of territorial sovereignty, and the Border Guard has contacted its Russian counterpart.",
       "url": "https://www.aljazeera.com/news/2026/12/24/finland-shoots-down-flying-object-probes-suspected-airspace-violation"
+    },
+    {
+      "category": "Climate",
+      "country": "Paraguay",
+      "coveredBy": [
+        "Al Jazeera",
+        "AP"
+      ],
+      "date": "2026-12-24",
+      "headline": "El Niño floods and landslides kill more than 100 across Peru, Paraguay and Bolivia before Christmas",
+      "id": "south-america-el-nino-floods",
+      "lat": -25.26,
+      "lon": -57.58,
+      "missed": "Peru has declared an electricity-grid emergency, officials expect damage worth about 1.5% of GDP in 2027, and Lima has issued dengue warnings as standing water spreads.",
+      "place": "Asunción",
+      "region": "Americas",
+      "source": "Al Jazeera",
+      "summary": "A Puno landslide has killed at least 54 people in Peru with 60 missing, after another in Huancavelica killed 25, while in Bolivia 26 miners were brought out alive after nearly 44 hours in a flooded gold mine near Sorata, though one died. Paraguay has declared a 120-day nationwide climate catastrophe with more than 200,000 people displaced or facing evacuation, and the Paraguay River at Asunción is forecast to pass its 1983 record of 9.01 m in early January.",
+      "url": "https://www.aljazeera.com/news/2026/12/23/record-el-nino-unleashes-deadly-south-american-floods-ahead-of-holidays"
     },
     {
       "category": "Conflict",
@@ -906,25 +948,6 @@
       "url": "https://www.aljazeera.com/news/2026/12/24/malaysia-king-orders-ministers-who-resigned-to-stay-on-amid-political-row"
     },
     {
-      "category": "Climate",
-      "country": "Paraguay",
-      "coveredBy": [
-        "Al Jazeera",
-        "AP"
-      ],
-      "date": "2026-12-24",
-      "headline": "El Niño floods and landslides kill more than 100 across Peru, Paraguay and Bolivia before Christmas",
-      "id": "south-america-el-nino-floods",
-      "lat": -25.26,
-      "lon": -57.58,
-      "missed": "Peru has declared an electricity-grid emergency, officials expect damage worth about 1.5% of GDP in 2027, and Lima has issued dengue warnings as standing water spreads.",
-      "place": "Asunción",
-      "region": "Americas",
-      "source": "Al Jazeera",
-      "summary": "A Puno landslide has killed at least 54 people in Peru with 60 missing, after another in Huancavelica killed 25, while in Bolivia 26 miners were brought out alive after nearly 44 hours in a flooded gold mine near Sorata, though one died. Paraguay has declared a 120-day nationwide climate catastrophe with more than 200,000 people displaced or facing evacuation, and the Paraguay River at Asunción is forecast to pass its 1983 record of 9.01 m in early January.",
-      "url": "https://www.aljazeera.com/news/2026/12/23/record-el-nino-unleashes-deadly-south-american-floods-ahead-of-holidays"
-    },
-    {
       "category": "Technology",
       "country": "Netherlands",
       "coveredBy": [
@@ -943,28 +966,9 @@
       "source": "Al Jazeera",
       "summary": "In an interim ruling on a case brought by the Consumentenbond and two digital rights groups, the court said the glasses look like ordinary eyewear and their recording lights are inadequate, and barred Meta from using recordings of Dutch residents to train AI. Penalties of €100,000 a day, capped at €10m, start on 18 January; Meta will appeal.",
       "url": "https://www.aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears"
-    },
-    {
-      "category": "Economy",
-      "country": "United States",
-      "coveredBy": [
-        "Al Jazeera",
-        "Bloomberg"
-      ],
-      "date": "2026-12-23",
-      "headline": "US and China extend their trade truce by six months to 10 July 2027, keeping high tariffs on hold",
-      "id": "us-china-truce-extended-july",
-      "lat": 38.9,
-      "lon": -77.04,
-      "missed": "For American farmers the deal stays vague: China has agreed only to step up farm purchases, with no soybean volumes or dollar figures published.",
-      "place": "Washington, DC",
-      "region": "Americas",
-      "source": "Al Jazeera",
-      "summary": "Treasury Secretary Scott Bessent and trade representative Jamieson Greer announced the extension of the Busan agreement, which had been due to expire on 10 January; Beijing had not yet confirmed it. Under the deal the US keeps high tariffs on Chinese goods suspended, while China pauses rare-earth export controls and has pledged to buy more US farm produce.",
-      "url": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says"
     }
   ],
-  "note": "A warm El Niño Christmas: Yellowknife's lake is too thin for fireworks, Fiji's cane is drying and floods are sweeping South America. Elsewhere, a volcano kept a Japanese funeral intact for 1,500 years.",
+  "note": "On Christmas Day the Margin digs: Romanian wind-farm surveys find a Yamnaya burial mat, a lost Danish 'boomerang' survives in drawings, and a Phuket spider wears mud for life. Uganda's coffee deadline is five days off.",
   "stories": [
     {
       "category": "Places",
@@ -1119,6 +1123,74 @@
       "summary": "A 2024 study read a pale band on the drowned bridge as an old water line and dated it to at least 5,600 years ago, which would push back human arrival on Mallorca. A new critique built a 3D model from 612 underwater photos, found the band's height varies by up to 39 cm, and blames sediment staining.",
       "url": "https://arkeonews.net/mallorcas-mysterious-prehistoric-bridge-beneath-the-water-sparks-debate-over-the-islands-first-humans/",
       "why": "The date of a whole island's first settlers hangs on whether a tidemark is really a tidemark."
+    },
+    {
+      "category": "Animals",
+      "country": "Thailand",
+      "date": "2026-12-24",
+      "headline": "A Phuket spider coats itself in soil for life, and is named after a one-eyed Japanese mud ghost",
+      "id": "phuket-mud-coated-spider",
+      "lat": 7.88,
+      "lon": 98.39,
+      "missed": "The specimens were collected in a 2018 survey and were recognised as a new species only after micro-CT scans of their internal anatomy.",
+      "obscurity": 4,
+      "place": "Phuket",
+      "region": "Asia",
+      "source": "Mongabay",
+      "summary": "Researchers have described Cryptothele dorotabo, a leaf-litter spider from Phuket that covers almost its whole body in a thick coat of soil, which probably stays on for life. Adult females reach about 7.9 mm. Its name comes from the Dorotabō, a one-eyed mud spirit of Japanese folklore, although the spider itself has eight eyes.",
+      "url": "https://news.mongabay.com/short-article/2026/12/new-spider-species-in-thailand-camouflages-itself-with-a-thick-coat-of-soil/",
+      "why": "It is only the second Cryptothele species known from mainland Asia, the other living in south-west India, and its mud disguise makes it all but invisible on the forest floor."
+    },
+    {
+      "category": "Science",
+      "country": "Tanzania",
+      "date": "2026-12-24",
+      "headline": "A new magenta orchid grows only in waterfall spray in Tanzania's Udzungwa, about 1,000 plants in all",
+      "id": "udzungwa-waterfall-orchid",
+      "lat": -8.35,
+      "lon": 35.95,
+      "missed": "About 7,500 of the corridor's 10,000 hectares had been deforested; researchers say the orchid is not endangered only because the rewilding project is under way.",
+      "obscurity": 4,
+      "place": "Udzungwa Mountains",
+      "region": "Africa",
+      "source": "Mongabay",
+      "summary": "Botanists have named Cynorkis ronchiniana, a single-leaved orchid with magenta flowers that grows in the spray zones of waterfalls and rapids at 900-1,500 m in two valleys of the southern Udzungwa Mountains. Only about 1,000 plants are known, in a few isolated patches. It was found in 2025 by Andrea Bianchi and the late Aloyce Mwakisoma and described in Phytotaxa.",
+      "url": "https://news.mongabay.com/2026/12/magenta-orchid-discovery-highlights-rich-biodiversity-in-tanzanian-mountains/",
+      "why": "Its valleys sit in a forest corridor being replanted with more than 5 million native trees, where a small buffalo herd has reportedly crossed back into Uzungwa Scarp for the first time since the 1970s."
+    },
+    {
+      "category": "History",
+      "country": "Romania",
+      "date": "2026-12-24",
+      "headline": "Digs for a Romanian wind farm found a 5,000-year-old grave still holding the imprint of a burial mat",
+      "id": "pestera-yamnaya-mat-imprint",
+      "lat": 44.18,
+      "lon": 28.13,
+      "missed": "The graves surfaced only through compulsory surveys before turbines go up: of six sites checked over about 18 months, three held traces of ancient activity.",
+      "obscurity": 4,
+      "place": "Peștera, Constanța County",
+      "region": "Europe",
+      "source": "Arkeonews",
+      "summary": "Archaeologists from Constanța's national history museum, excavating ahead of a wind farm of about 60 turbines near Peștera, found two burial mounds and a previously unknown Bronze Age settlement. In the main grave of one Yamnaya mound, a skeleton lay on its back with raised knees, and clay by its left knee kept the impression of the plant-fibre mat that wrapped the body, though the fibres have rotted away. Two intact funerary pots will go to Sweden to find out what they held.",
+      "url": "https://arkeonews.net/rare-mat-imprint-found-in-a-5000-year-old-grave-of-the-people-who-reshaped-europe/",
+      "why": "The Yamnaya were the steppe herders who spread west around 5,000 years ago and reshaped Europe's ancestry, and a mat's ghost is a rare look at how they wrapped their dead."
+    },
+    {
+      "category": "History",
+      "country": "Denmark",
+      "date": "2026-12-24",
+      "headline": "Danish Stone Age 'fishing spear' prongs may be throwing sticks, and the key 'boomerang' is lost",
+      "id": "brabrand-throwing-sticks",
+      "lat": 56.15,
+      "lon": 10.1,
+      "missed": "The study had to rely on old drawings and one photo of the 41.5 cm maple 'Brabrand Boomerang', whose whereabouts are now unknown.",
+      "obscurity": 3,
+      "place": "Brabrand Sø, near Aarhus",
+      "region": "Europe",
+      "source": "Arkeonews",
+      "summary": "Four hazel objects from Brabrand Sø, a hunter-gatherer site west of Aarhus dug in 1903-04 and 1944-45, were long read as prongs from fish spears. A study in Antiquity by Sofie Marie Lauritsen and Felix Riede argues they lack proper barbs and tapered tips and may be throwing sticks, 33-52 cm long, made around 4350-4270 BC. The authors now want to build replicas and test how they fly.",
+      "url": "https://arkeonews.net/stone-age-fishing-tools-may-have-been-hunting-weapons/",
+      "why": "Objects that sat in collections for more than a century may turn Denmark's Ertebølle people from spear-fishers into stick-throwing hunters."
     }
   ],
   "track": {
