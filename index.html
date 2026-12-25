@@ -54,15 +54,15 @@ h2,h3{font-family:Newsreader,Georgia,serif;margin:0;line-height:1.08;text-wrap:b
 .prog{display:flex;gap:4px;margin:0 2px 12px}
 .prog i{flex:1;height:4px;border-radius:4px;background:var(--line);transition:background .25s}
 .prog i.done{background:var(--soft)}.prog i.on{background:var(--ink)}
-.deck{position:relative;width:min(100%,440px);height:min(64vh,560px);min-height:420px;margin:0 auto;perspective:1600px;touch-action:pan-y}
+.deck{position:relative;width:min(100%,440px);height:min(64vh,560px);min-height:420px;margin:0 auto;touch-action:pan-y}
 .card{position:absolute;inset:0;transition:transform .35s cubic-bezier(.2,.8,.2,1),opacity .35s}
 .card.b1{transform:translateY(12px) scale(.95) rotate(1.2deg);opacity:.95}
 .card.b2{transform:translateY(24px) scale(.90) rotate(-1.5deg);opacity:.7}
 .card.gone{pointer-events:none}
-.inner{position:absolute;inset:0;transform-style:preserve-3d;transition:transform .5s cubic-bezier(.2,.8,.2,1)}
-.card.flipped .inner{transform:rotateY(180deg)}
-.card .bk,.card.flipped .fr{pointer-events:none}.card.flipped .bk{pointer-events:auto}
-.face{position:absolute;inset:0;border-radius:18px;backface-visibility:hidden;-webkit-backface-visibility:hidden;box-shadow:var(--shadow);overflow:hidden;background:var(--paper);border:1.5px solid var(--line)}
+/* Flat at rest: only one face is ever painted. A standing 3D stack left Android Chrome with half-painted cards. */
+.inner{position:absolute;inset:0}
+.card .bk,.card.flipped .fr{visibility:hidden;pointer-events:none}.card.flipped .bk{visibility:visible;pointer-events:auto}
+.face{position:absolute;inset:0;border-radius:18px;box-shadow:var(--shadow);overflow:hidden;background:var(--paper);border:1.5px solid var(--line)}
 .sheetin{position:absolute;inset:0;border-radius:17px;background:var(--paper);display:flex;flex-direction:column;padding:22px 22px 18px;overflow:hidden}
 .fr .ftop{display:flex;justify-content:space-between;align-items:flex-start;gap:8px}
 .tag{background:var(--c);color:#fff;border-radius:999px;padding:5px 12px;font-size:13px;font-weight:700;white-space:nowrap}
@@ -78,13 +78,14 @@ h2,h3{font-family:Newsreader,Georgia,serif;margin:0;line-height:1.08;text-wrap:b
 .cmap svg{width:100%;height:100%;display:block;overflow:visible}
 .cmap .land{fill:var(--blu);fill-opacity:.1;stroke:var(--blu);stroke-opacity:.32;stroke-width:1.2px;vector-effect:non-scaling-stroke;stroke-linejoin:round}
 .cmap .dot{fill:var(--red);stroke:var(--paper);stroke-width:2.5px;vector-effect:non-scaling-stroke}
-.cmap .halo{fill:var(--red);opacity:.2;transform-box:fill-box;transform-origin:center;animation:ping 2.6s ease-out infinite}
+.cmap .halo{fill:var(--red);opacity:.2;transform-box:fill-box;transform-origin:center}
+/* Only the postcard in view pulses: each running pulse costs a phone several screen-sized layers. */
+.card.top:not(.flipped) .cmap .halo{animation:ping 2.6s ease-out infinite}
 @keyframes ping{0%{transform:scale(.5);opacity:.35}70%,100%{transform:scale(1.25);opacity:0}}
 .fbot{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:14px;font-weight:600;color:var(--soft)}
 .fbot .hint{display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
 .fbot .n{display:inline-flex;align-items:center;gap:8px;white-space:nowrap}
 .fbot svg{width:18px;height:18px}
-.bk{transform:rotateY(180deg)}
 .bk .bt{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:13px;color:var(--soft);font-weight:700}
 .sw{width:11px;height:11px;border-radius:50%;background:var(--c);display:inline-block;margin-right:6px;vertical-align:-1px}
 .letter{overflow-y:auto;flex:1;margin:10px -8px 0 0;padding-right:8px}
@@ -273,7 +274,7 @@ h2,h3{font-family:Newsreader,Georgia,serif;margin:0;line-height:1.08;text-wrap:b
 @media(max-width:520px){.story,.story.isLead .leadin{grid-template-columns:48px minmax(0,1fr);gap:4px 12px}.stamp{width:48px;height:58px}.stamp b{font-size:17px}.stamp{font-size:9px}}
 @media(max-width:380px){.brand span{font-size:17px}.pill{padding:0 10px}.fbot .hint span{display:none}}
 @media(max-height:700px){.deck{min-height:380px}.fr .ghost{display:none}.fr h2{font-size:24px}}
-@media(prefers-reduced-motion:reduce){.card,.inner,.sheet,.veil{transition:none!important}.bubSec .sec h2::before,.cmap .halo{animation:none}}
+@media(prefers-reduced-motion:reduce){.card,.inner,.sheet,.veil{transition:none!important}.bubSec .sec h2::before,.card.top .cmap .halo{animation:none!important}}
 
 /* ---------- UK page + bottom bar ---------- */
 body{padding-bottom:calc(72px + env(safe-area-inset-bottom))}
@@ -922,7 +923,16 @@ function msg(t, b){ $('#deck').innerHTML = `<div class="empty"><h2>${esc(t)}</h2
 const topCard = () => $('#deck .card.top');
 function flip(force){
   const c = topCard(); if (!c || c.classList.contains('end')) return;
-  flipped = force ?? !flipped; c.classList.toggle('flipped', flipped);
+  flipped = force ?? !flipped;
+  const want = flipped, inner = c.querySelector('.inner'), swap = () => c.classList.toggle('flipped', want);
+  const turn = (a, b, duration, easing) => inner.animate([{transform: `perspective(1600px) rotateY(${a}deg)`}, {transform: `perspective(1600px) rotateY(${b}deg)`}], {duration, easing});
+  if (reduce || !inner.animate) swap();
+  else {
+    // Turn edge-on, swap faces, turn back. No transform is left on the card afterwards.
+    inner.getAnimations().forEach(a => a.cancel());
+    const s = want ? 1 : -1;
+    turn(0, 90 * s, 170, 'ease-in').onfinish = () => { swap(); turn(-90 * s, 0, 260, 'cubic-bezier(.2,.8,.2,1)'); };
+  }
   $('#flipLbl').textContent = flipped ? 'Front of card' : 'Turn over';
 }
 function go(dir){
