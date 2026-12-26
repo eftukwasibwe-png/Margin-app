@@ -1,0 +1,362 @@
+{
+  "bubbling": [
+    {
+      "bigScore": 2,
+      "category": "Economy",
+      "country": "Uganda",
+      "date": "2026-12-24",
+      "firstFlagged": "2026-12-24",
+      "headline": "Foot-and-mouth vaccination stalls in Ankole: Ntungamo reaches 5% of herds, Kazo threatens arrests",
+      "id": "ankole-fmd-vaccination-gap",
+      "lat": -0.88,
+      "lon": 30.26,
+      "missed": "Ntungamo leaders say cattle are being moved at night to Rukiga to dodge the quarantine and allege some enforcement staff are corrupt, a route by which the disease could reach Kigezi.",
+      "momentum": [
+        {
+          "date": "2026-12-21",
+          "text": "Groundbreaking for a national foot-and-mouth vaccine factory at Nakyesasa"
+        },
+        {
+          "date": "2026-12-23",
+          "text": "Ntungamo: about 5% of animals vaccinated; Ngoma raises UGX 4m of UGX 70m target"
+        },
+        {
+          "date": "2026-12-24",
+          "text": "Kazo council threatens action against farmers resisting vaccination"
+        }
+      ],
+      "nation": "Western",
+      "obscurity": 3,
+      "place": "Ntungamo and Kazo",
+      "region": "Africa",
+      "signal": "medium",
+      "source": "Nile Post",
+      "summary": "Ntungamo, under foot-and-mouth quarantine since February with livestock markets closed, has vaccinated about 32,000 of 632,000 animals, and its Ngoma sub-county has collected UGX 4 million of a UGX 70 million livestock revenue target. In neighbouring Kazo, where the disease is in nine sub-counties, the council has resolved to act against farmers who refuse to pay UGX 8,000 a cow, some of whom say vaccinated animals still died.",
+      "url": "https://nilepost.co.ug/news/396524/fmd-quarantine-leaves-ntungamo-sub-county-with-shs4m-in-livestock-revenue-against-shs70m-target",
+      "watchFor": "Arrests of farmers in Kazo, the Ntungamo vaccination drive planned for early January, the quarantine being extended, or foot-and-mouth reported in Rukiga.",
+      "why": "With markets shut across two cattle districts and vaccination far below target, a prolonged quarantine or arrests of farmers could turn a local animal-health problem into a national question over the vaccination programme."
+    },
+    {
+      "bigScore": 2,
+      "category": "Environment",
+      "country": "Uganda",
+      "date": "2026-12-20",
+      "firstFlagged": "2026-12-21",
+      "headline": "Boundary pillars go up along four rivers in oil-rich Buliisa, and farmers who stay put face eviction",
+      "id": "buliisa-river-boundaries",
+      "lat": 2.2,
+      "lon": 31.5,
+      "missed": "Local station Biiso FM reported the scale beforehand: 1,075 concrete pillars along about 104 km, with the Petroleum Authority among the listed partners.",
+      "momentum": [
+        {
+          "date": "2026-12-09",
+          "text": "Ministry and Nature Uganda begin meetings with Buliisa leaders"
+        },
+        {
+          "date": "2026-12-18",
+          "text": "First boundary pillars installed at River Waiga, Ngwedo"
+        },
+        {
+          "date": "2026-12-20",
+          "text": "District commissioner's warning of evictions reported nationally by New Vision"
+        }
+      ],
+      "nation": "Western",
+      "obscurity": 4,
+      "place": "Ngwedo, Buliisa",
+      "region": "Africa",
+      "signal": "medium",
+      "source": "New Vision",
+      "summary": "The water ministry began marking buffer zones on the Avogera, Waiga, Kibambura and Kasinyi rivers on 18 December, blaming riverside farming, brickmaking and building for silting them up. Buliisa's resident district commissioner says encroachers who do not leave voluntarily will be evicted.",
+      "url": "https://www.newvision.co.ug/category/agriculture/govt-embarks-on-demarcation-of-four-rivers-in-NV_246075_122026",
+      "watchFor": "The first evictions or arrests over uprooted pillars, compensation or alternative-livelihood demands, or the exercise moving to other districts.",
+      "why": "Officials say the exercise is national and follows a presidential directive, so how Buliisa handles farmers who lose riverside land could set the pattern for lakes, rivers and wetlands elsewhere."
+    },
+    {
+      "bigScore": 1,
+      "category": "Environment",
+      "country": "Uganda",
+      "date": "2026-12-24",
+      "firstFlagged": "2026-12-25",
+      "headline": "Mature rice is slashed and burned days before harvest in a Pallisa wetland crackdown",
+      "id": "pallisa-oladot-wetland-crackdown",
+      "lat": 1.22,
+      "lon": 33.76,
+      "missed": "Farmers say they asked to harvest before the operation and were refused, and no compensation is mentioned; our search found no national outlet reporting the raid.",
+      "momentum": [
+        {
+          "date": "2026-12-18",
+          "text": "Water ministry begins marking river buffer zones in Buliisa"
+        },
+        {
+          "date": "2026-12-22",
+          "text": "Joint team destroys mature rice in Oladot wetland on the Pallisa-Kumi border"
+        },
+        {
+          "date": "2026-12-24",
+          "text": "Daily Express reports farmers' losses; no compensation mentioned"
+        }
+      ],
+      "nation": "Eastern",
+      "obscurity": 4,
+      "place": "Oladot wetland, Pallisa",
+      "region": "Africa",
+      "signal": "low",
+      "source": "Daily Express",
+      "summary": "A joint team from Pallisa district, NEMA, the environment protection police and the water ministry slashed and set fire to rice gardens in the Oladot wetland on the Pallisa-Kumi border on 22 December. One farmer says he expected about UGX 4 million from a tonne of rice; another borrowed UGX 700,000 from millers to grow hers.",
+      "url": "https://dailyexpress.co.ug/2026/12/24/pallisa-rice-farmers-count-losses-in-oladot-wetland-crackdown/",
+      "watchFor": "Similar raids in other Bukedi or Teso wetlands, a NEMA or district statement on compensation, or MPs raising the destruction in Parliament.",
+      "why": "Rice is grown widely in eastern Uganda's wetlands, so destroying standing crops without compensation could build pressure on NEMA as similar enforcement gets under way elsewhere, including along Buliisa's rivers."
+    },
+    {
+      "bigScore": 2,
+      "category": "Economy",
+      "country": "Uganda",
+      "date": "2026-12-18",
+      "firstFlagged": "2026-12-17",
+      "headline": "Egyptian contractor returns to Kigezi's stalled tourism roads just as its UGX 16.8bn advance is recovered",
+      "id": "kabale-bunyonyi-road-refund",
+      "lat": -1.25,
+      "lon": 29.99,
+      "missed": "Nile Post found the Works ministry's own spokesman unaware that the contractor had returned, while Samcrete says it has begun legal proceedings against the government but would prefer to settle.",
+      "momentum": [
+        {
+          "date": "2026-04-30",
+          "text": "Works at 2.13% against a planned 37.15%"
+        },
+        {
+          "date": "2026-07-08",
+          "text": "Works minister tells Parliament that contract termination has begun"
+        },
+        {
+          "date": "2026-12-15",
+          "text": "Samcrete equipment seen back on site near Lake Bunyonyi"
+        },
+        {
+          "date": "2026-12-16",
+          "text": "IG announces full refund of the advance to the Consolidated Fund"
+        },
+        {
+          "date": "2026-12-17",
+          "text": "Government response to Parliament says work has resumed on both roads"
+        }
+      ],
+      "nation": "Western",
+      "obscurity": 4,
+      "place": "Kabale and Kisoro",
+      "region": "Africa",
+      "signal": "medium",
+      "source": "Daily Express",
+      "summary": "The Inspectorate of Government says Samcrete has refunded the full UGX 16.8 billion advance on the UGX 112 billion Kabale-Lake Bunyonyi and Kisoro-Mgahinga roads, which stood at 2.13% complete in April. Yet its machines were back near Lake Bunyonyi on 15 December, and a government response to Parliament on 17 December said work had resumed.",
+      "url": "https://dailyexpress.co.ug/2026/12/18/ig-recovers-shs16-8-billion-samcrete-kigezi-roads/",
+      "watchFor": "Word on whether the performance security was cashed after the 22 December deadline, a court case or settlement with Samcrete, or a formal decision to terminate the contract.",
+      "why": "If the performance security is cashed by the 22 December deadline while the contractor is back at work, government must decide whether to keep or replace the firm on two of the south-west's main tourism routes."
+    },
+    {
+      "bigScore": 2,
+      "category": "Society",
+      "country": "Uganda",
+      "date": "2026-12-19",
+      "firstFlagged": "2026-12-21",
+      "headline": "In Zombo, dead pensioners' grants sit unclaimed in the bank while the living wait for a promised lower age",
+      "id": "sage-unclaimed-zombo",
+      "lat": 2.51,
+      "lon": 30.91,
+      "missed": "Census figures cited by Nile Post show Zombo has 18,563 people aged 60 or over but only 3,288 aged 80 or over; our search found no other outlet reporting the unclaimed money.",
+      "momentum": [
+        {
+          "date": "2026-09-30",
+          "text": "Minister: cut in SAGE age to 65 is stalled by a UGX 252bn funding gap"
+        },
+        {
+          "date": "2026-12-19",
+          "text": "SAGE officer reveals about UGX 375m unclaimed for Zombo's deceased beneficiaries"
+        }
+      ],
+      "nation": "Northern",
+      "obscurity": 4,
+      "place": "Zombo",
+      "region": "Africa",
+      "signal": "medium",
+      "source": "Nile Post",
+      "summary": "An officer for SAGE, the state grant for older people, says about UGX 375 million owed to deceased beneficiaries in Zombo is unclaimed at Centenary Bank, and the total could near UGX 1 billion, because paperwork is delayed, especially by parish chiefs. Older residents there also want the age for the state grant cut from 80 to 60.",
+      "url": "https://nilepost.co.ug/news/395830/zombo-elders-want-sage-eligibility-age-reduced-from-80-to-60",
+      "watchFor": "Figures for unclaimed SAGE money from other districts, action against parish chiefs, or funding for the lower qualifying age in the 2027/28 budget.",
+      "why": "If the same paperwork problem exists in other districts, families nationwide could be owed grant money, adding pressure over a cut in the qualifying age to 65 that Cabinet approved but did not fund."
+    }
+  ],
+  "date": "2026-12-26",
+  "generatedAt": "2026-12-26T05:34:12Z",
+  "headlines": [
+    {
+      "category": "Politics",
+      "country": "Uganda",
+      "coveredBy": [
+        "The Observer",
+        "New Vision"
+      ],
+      "date": "2026-12-26",
+      "headline": "Freed on Christmas Day after ten days in army custody, Mugisha Muntu calls for other detainees' release",
+      "id": "muntu-freed-calls-release",
+      "lat": 0.35,
+      "lon": 32.58,
+      "missed": "Justice Collins Acellam, who heard the Law Society's habeas corpus application on 23 December, had not ruled when Muntu was freed, so a court never tested the legality of his detention.",
+      "nation": "Uganda-wide",
+      "place": "Kampala",
+      "region": "Africa",
+      "source": "The Observer",
+      "summary": "ANT leader Mugisha Muntu, held by the army since 15 December, was released in the early hours of 25 December and has called for the release of other Ugandans detained for exercising their civic rights. No formal charges were filed, though the army had said he would face the General Court Martial over alleged subversion.",
+      "url": "https://observer.ug/news/muntu-calls-for-release-of-other-detained-ugandans-after-christmas-freedom/"
+    },
+    {
+      "category": "Society",
+      "country": "Uganda",
+      "coveredBy": [
+        "New Vision",
+        "Daily Monitor",
+        "Nile Post"
+      ],
+      "date": "2026-12-25",
+      "headline": "Mayiga warns of widespread anger and urges reconciliation as Museveni preaches hard work at Christmas",
+      "id": "christmas-reconciliation-messages",
+      "lat": 0.31,
+      "lon": 32.58,
+      "missed": "In Jinja, Busoga's Bishop Grace Lubaale went further than most, telling politicians who rigged or bribed their way to victory to repent and \"take back people's victory\".",
+      "nation": "Central",
+      "place": "Kampala",
+      "region": "Africa",
+      "source": "New Vision",
+      "summary": "Buganda's Katikkiro Charles Peter Mayiga told worshippers at Christ the King Church that anger is everywhere and Uganda needs serious reconciliation, while clerics used Christmas sermons to raise political arrests. At State House Entebbe, President Museveni, 82, urged young people to avoid alcohol and drugs and to work hard in agriculture, manufacturing, services and ICT.",
+      "url": "https://www.newvision.co.ug/category/news/uganda-needs-serious-reconciliation-says-kati-NV_246320_122026"
+    },
+    {
+      "category": "Health",
+      "country": "Uganda",
+      "coveredBy": [
+        "The Observer",
+        "Nile Post"
+      ],
+      "date": "2026-12-24",
+      "headline": "Ebola border curbs keep Congolese buyers out of West Nile markets, and Arua asks to save its festive concerts",
+      "id": "ebola-west-nile-christmas",
+      "lat": 3.02,
+      "lon": 30.91,
+      "missed": "Nearly 900 Congolese people living with HIV are struggling to reach treatment at Arua Regional Referral Hospital, the Observer reports, a health cost of the closures that has nothing to do with Ebola itself.",
+      "nation": "Northern",
+      "place": "Arua",
+      "region": "Africa",
+      "source": "The Observer",
+      "summary": "With DR Congo's outbreak at 11,613 infections and 5,678 deaths by mid-November, cargo-only crossings and 21-day isolation for returnees have left West Nile traders without Congolese customers this Christmas. Arua's mayor has asked the national Ebola task force for conditional clearance to hold concerts banned in border districts since 17 November.",
+      "url": "https://observer.ug/news/ebola-steals-west-niles-christmas/"
+    },
+    {
+      "category": "Politics",
+      "country": "Uganda",
+      "coveredBy": [
+        "Uganda Radio Network",
+        "Daily Monitor"
+      ],
+      "date": "2026-12-24",
+      "headline": "Minister filmed spooning rice into bare palms in Butebo faces a human rights complaint",
+      "id": "butebo-rice-handouts-petition",
+      "lat": 1.19,
+      "lon": 33.93,
+      "missed": "Uganda Radio Network notes the clip may not show the whole distribution: it is unclear whether recipients later received more food than the palmfuls on camera, and the Commission had not responded.",
+      "nation": "Eastern",
+      "place": "Butebo",
+      "region": "Africa",
+      "source": "Uganda Radio Network",
+      "summary": "A video from 22 December shows Local Government Minister Balaam Barugahara serving cooked rice from trays into the hands of children, older women and other residents during an anti-corruption tour of Butebo. The Institute for Justice and Accountability, led by Kakwenza Rukirabashaija, has asked the Uganda Human Rights Commission to decide whether this amounted to degrading treatment.",
+      "url": "https://ugandaradionetwork.com/s/ija-petitions-human-rights-commission-over-balaams-food-distribution/"
+    }
+  ],
+  "note": "A quiet Boxing Day edition: Muntu speaks after his release, clerics press for reconciliation and Ebola curbs dim West Nile's Christmas. The Margin has four stories; none passed our checks from the north or west today.",
+  "stories": [
+    {
+      "category": "History",
+      "country": "Uganda",
+      "date": "2026-12-25",
+      "headline": "Uganda's first recorded Christmas Mass, in 1879, had five worshippers in a tent at Nabulagala",
+      "id": "first-christmas-1879",
+      "lat": 0.31,
+      "lead": true,
+      "lon": 32.56,
+      "missed": "Mark Kakumba, a teenager baptised at that 1883 Christmas, was killed in January 1885 for refusing to renounce his faith and is counted among the Uganda Martyrs remembered at Namugongo.",
+      "nation": "Central",
+      "obscurity": 3,
+      "place": "Nabulagala, Rubaga, Kampala",
+      "region": "Africa",
+      "source": "Nile Post",
+      "summary": "On 25 December 1879 Fr Livinhac led a Mass in a makeshift tent at Nabulagala attended only by Brother Amans and three Ugandans preparing for baptism. The first public celebration followed four years later, when CMS missionaries Robert Ashe and Philip O'Flaherty baptised 16 converts on Christmas Day 1883.",
+      "url": "https://nilepost.co.ug/today-in-history/396870/the-story-behind-ugandas-first-recorded-christmas",
+      "why": "A festival now marked by mass homecomings across the country began with a congregation smaller than most family Christmas lunches."
+    },
+    {
+      "category": "Science",
+      "country": "Uganda",
+      "date": "2026-12-17",
+      "headline": "Cold spells raise a child's risk of dying of malaria almost six-fold, a prize-winning Makerere study finds",
+      "id": "makerere-cold-spell-malaria",
+      "lat": 0.61,
+      "lon": 33.47,
+      "missed": "The team also found 82.1% of gut bacteria from the children resistant to third-generation cephalosporins, a mainstay antibiotic class, and only 29% of mothers with records had four or more antenatal visits.",
+      "nation": "Eastern",
+      "obscurity": 5,
+      "place": "Iganga and Mayuge",
+      "region": "Africa",
+      "source": "Makerere University News",
+      "summary": "Makerere's child health team MUCHAP analysed about 8,800 deaths from 2005 to 2022 and found extreme heat and cold both raised child mortality, with risk peaking 4 to 11 days after exposure. Its post-mortem study of 321 stillbirths and child deaths in Iganga and Mayuge found 79.8% preventable with care already available in Uganda, and won best oral abstract at CPHIA 2026 in Addis Ababa.",
+      "url": "https://news.mak.ac.ug/2026/12/makerere-university-research-team-wins-top-cphia-prize-with-their-research-on-causes-of-child-deaths-antibiotic-resistance-and-climate-impact/",
+      "why": "Malaria is usually linked with heat and rain, so a sharp rise in deaths during cold weather upends a common assumption."
+    },
+    {
+      "category": "Culture",
+      "country": "Uganda",
+      "date": "2026-12-25",
+      "headline": "Busoga Kingdom enlists event MCs in kanzu as ambassadors against teenage pregnancy",
+      "id": "busoga-mcs-teen-pregnancy",
+      "lat": 0.47,
+      "lon": 33.24,
+      "missed": "Organisers warned MCs and content creators against stigmatising language about teenage mothers, yet the kingdom offered no figures on how common teenage pregnancy is in Busoga.",
+      "nation": "Eastern",
+      "obscurity": 4,
+      "place": "Bugembe, Jinja",
+      "region": "Africa",
+      "source": "Daily Express",
+      "summary": "At a workshop in Bugembe, the kingdom's Kyabazinga Initiatives asked event masters of ceremony, alongside radio and TV presenters and social media influencers, to use their platforms to change attitudes to teenage pregnancy under the Abasaadha N'empango programme. Minister Babirye Yudaya's slogan for the drive is \"Men are the Pillars\", and she urged men to protect children over the holidays.",
+      "url": "https://dailyexpress.co.ug/2026/12/25/busoga-kingdom-enlists-media-mcs-in-campaign-against-teenage-pregnancies/",
+      "why": "The kingdom is betting that the people holding the microphone at community events can shift attitudes that official campaigns have not."
+    },
+    {
+      "category": "People",
+      "country": "Uganda",
+      "date": "2026-12-24",
+      "headline": "Uganda's prisons put 450 cattle and 300 goats on the Christmas menu for 88,000 inmates",
+      "id": "prisons-christmas-cattle",
+      "lat": 0.35,
+      "lon": 32.58,
+      "missed": "With about 102,000 inmates and officers sharing 450 cattle, that is roughly one cow for every 227 people, before officers' families are counted.",
+      "nation": "Uganda-wide",
+      "obscurity": 2,
+      "place": "Uganda-wide",
+      "region": "Africa",
+      "source": "Uganda Radio Network",
+      "summary": "The Uganda Prisons Service has secured 450 head of cattle and about 300 goats, partly from its own farms, to feed about 88,000 inmates and 14,000 prison officers and their families on Christmas Day. Officers are promised at least 5 kg of meat each, while inmates receive theirs under the standard prison ration, with prayers and entertainment.",
+      "url": "https://ugandaradionetwork.com/s/uganda-prisons-secures-450-cattle-300-goats-for-christmas-celebrations/",
+      "why": "The scale of the meal, a tradition the Service documented as far back as 2021, offers a rare glimpse of the size of Uganda's prison population."
+    }
+  ],
+  "track": {
+    "avgLeadDays": 7,
+    "flagged": 13,
+    "mainstream": 1,
+    "promoted": [
+      {
+        "date": "2026-12-17",
+        "flagged": "2026-12-10",
+        "id": "eudr-coffee-countdown"
+      }
+    ],
+    "since": "2026-12-08"
+  }
+}
