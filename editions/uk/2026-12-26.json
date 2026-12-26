@@ -1,0 +1,465 @@
+{
+  "bubbling": [
+    {
+      "bigScore": 3,
+      "category": "Economy",
+      "country": "United Kingdom",
+      "date": "2026-12-18",
+      "firstFlagged": "2026-12-06",
+      "headline": "Powell orders interim payments as retired teachers go unpaid after Tata's pension takeover",
+      "id": "teachers-pensions-tcs",
+      "lat": 51.5,
+      "lon": -0.13,
+      "missed": "Tes reports that senior Tata representatives were absent from weekly Department for Education meetings, and that some teachers who retired in September are still waiting for their pensions.",
+      "momentum": [
+        {
+          "date": "2026-11-29",
+          "text": "Retired teachers say payments stopped after the 1 November handover to TCS"
+        },
+        {
+          "date": "2026-12-07",
+          "text": "DfE calls delays 'not acceptable' and says 99.9% of payments were made"
+        },
+        {
+          "date": "2026-12-08",
+          "text": "Five education unions write to Lucy Powell; about 560 pensions still unpaid"
+        },
+        {
+          "date": "2026-12-10",
+          "text": "Schools Week: retirees, including ill-health pensioners, describe weeks without income"
+        },
+        {
+          "date": "2026-12-14",
+          "text": "Conservatives write to Powell demanding the number unpaid and the total owed"
+        },
+        {
+          "date": "2026-12-18",
+          "text": "Powell tells Parliament interim payments must be made; ministers to meet TCS bosses"
+        }
+      ],
+      "nation": "UK-wide",
+      "obscurity": 3,
+      "place": "England and Wales",
+      "region": "Europe",
+      "signal": "high",
+      "source": "Tes",
+      "summary": "Tata Consultancy Services took over the Teachers' Pension Scheme from Capita on 1 November, and unions say about 560 of 700,000 pensions are not being paid. Education Secretary Lucy Powell has told Parliament that interim payments must go to members whose benefits cannot be calculated in time, after the Conservatives accused her department of lacking grip.",
+      "url": "https://www.tes.com/magazine/news/general/tories-demand-answers-teacher-pension-chaos",
+      "watchFor": "Whether interim payments reach teachers retiring on 1 January, and what Powell says when she updates the House on TCS's performance.",
+      "why": "If retirements at New Year go unpaid across England and Wales, a contract the Department for Education owns becomes a national political problem."
+    },
+    {
+      "bigScore": 2,
+      "category": "Economy",
+      "country": "United Kingdom",
+      "date": "2026-12-24",
+      "firstFlagged": "2026-12-20",
+      "headline": "Holyrood will review island air links in the New Year while weighing a six-flight cap on islanders' discounts",
+      "id": "ads-flight-cap",
+      "lat": 58.21,
+      "lon": -6.39,
+      "missed": "Flynn's own letter confirms no island communities impact assessment has yet been done, though the cap sits in the draft budget MSPs vote on in the New Year.",
+      "momentum": [
+        {
+          "date": "2026-12-18",
+          "text": "SNP's Western Isles branch opposes the cap; Comhairle nan Eilean Siar also urges a rethink"
+        },
+        {
+          "date": "2026-12-21",
+          "text": "Shetland MSP Goodlad seeks exemptions; constituents say that is not enough"
+        },
+        {
+          "date": "2026-12-22",
+          "text": "Flynn confirms a New Year review of isles air links; cap 'likely' six return flights"
+        },
+        {
+          "date": "2026-12-22",
+          "text": "Loganair says it is 'concerned' and will seek a meeting with ministers over the cap"
+        },
+        {
+          "date": "2026-12-22",
+          "text": "Western Isles MSP and MP call the review 'disingenuous'; no impact assessment yet"
+        },
+        {
+          "date": "2026-12-24",
+          "text": "Orkney MSP McArthur calls the impact assessment 'tick-box'; Orkney council wants evidence published"
+        }
+      ],
+      "nation": "Scotland",
+      "obscurity": 4,
+      "place": "Stornoway, Isle of Lewis",
+      "region": "Europe",
+      "signal": "medium",
+      "source": "The Orcadian",
+      "summary": "Transport Secretary Stephen Flynn plans to cap Air Discount Scheme use at six return flights a year to save about £3m, with the saving already built into a proposed £85.4m air services budget for 2027/28, and a review of island air links in the New Year. Orkney MSP Liam McArthur calls the island impact assessment 'the very definition of a tick-box exercise', and Orkney Islands Council is demanding the evidence on how many residents would be hit.",
+      "url": "https://orcadian.co.uk/island-impact-assessments-have-become-the-very-definition-of-a-tick-box-exercise-amid-air-discount-cap-plans/",
+      "watchFor": "Publication of the island communities impact assessment and its evidence, the remit of the New Year air services review, and whether the cap survives the 2027/28 Scottish budget vote.",
+      "why": "With the islands' airline, the SNP's own island branch and MPs of several parties opposed, a cut to a lifeline subsidy could become a Scotland-wide budget row."
+    },
+    {
+      "bigScore": 2,
+      "category": "Economy",
+      "country": "United Kingdom",
+      "date": "2026-12-18",
+      "firstFlagged": "2026-12-13",
+      "headline": "Leeds and the GMB strike an outline equal pay deal, but the council still needs leave to borrow for it",
+      "id": "leeds-equal-pay-efs",
+      "lat": 53.8,
+      "lon": -1.55,
+      "missed": "At the council's executive board, a Conservative councillor asked what the contingency plan is if ministers do not approve enough borrowing; reserves alone cannot cover the claims.",
+      "momentum": [
+        {
+          "date": "2026-12-11",
+          "text": "Council report says reserves fall short; it will seek exceptional financial support"
+        },
+        {
+          "date": "2026-12-11",
+          "text": "Trade press LGC and The MJ pick up the bid; GMB puts claims in the hundreds of millions"
+        },
+        {
+          "date": "2026-12-18",
+          "text": "Council and GMB announce an agreement in principle; government decision on borrowing awaited"
+        }
+      ],
+      "nation": "England",
+      "obscurity": 3,
+      "place": "Leeds",
+      "region": "Europe",
+      "signal": "medium",
+      "source": "Leeds City Council",
+      "summary": "Leeds City Council and the GMB have reached an agreement in principle on the outstanding parts of thousands of equal pay claims, subject to approval in the council's 2027/28 budget. The council has asked the housing ministry for exceptional financial support so it can borrow to pay; neither side has published the cost, though the union has spoken of hundreds of millions of pounds.",
+      "url": "https://news.leeds.gov.uk/news/update-from-leeds-city-council-and-gmb-union-regarding-equal-pay-claims",
+      "watchFor": "The ministry's answer on exceptional financial support, the final settlement figure, and the council's 2027/28 budget vote.",
+      "why": "If ministers must let a major city council borrow to meet claims the GMB values in the hundreds of millions, equal pay could become a national council-finance story."
+    },
+    {
+      "bigScore": 2,
+      "category": "Health",
+      "country": "United Kingdom",
+      "date": "2026-12-16",
+      "firstFlagged": "2026-12-17",
+      "headline": "Records show drug-resistant salmonella found again and again in Moy Park's Northern Ireland supply chain",
+      "id": "moy-park-salmonella-records",
+      "lat": 54.75,
+      "lon": -6.32,
+      "missed": "Only enteritidis and typhimurium are fully regulated in Northern Ireland poultry; other strains, even multi-drug-resistant ones, get only 'direction and guidance', and Moy Park would not say where affected flocks went.",
+      "momentum": [
+        {
+          "date": "2026-12-16",
+          "text": "Bureau of Investigative Journalism records published; News Letter runs the findings"
+        },
+        {
+          "date": "2026-12-16",
+          "text": "DAERA does not dispute findings; Gerry Carroll MLA and FoE NI call for action"
+        }
+      ],
+      "nation": "Northern Ireland",
+      "obscurity": 4,
+      "place": "Randalstown, County Antrim",
+      "region": "Europe",
+      "signal": "medium",
+      "source": "News Letter",
+      "summary": "Government records obtained by the Bureau of Investigative Journalism show Salmonella infantis resistant to several antibiotics at County Antrim premises supplying Moy Park in 2022, and the mbandaka strain, linked to a 2021-24 European and UK outbreak, found at its Randalstown feed mill at least 15 times. Litter from infected farms was spread on land as fertiliser at least nine times between 2024 and 2026; Moy Park does not dispute the detections and says it is fully compliant.",
+      "url": "https://www.newsletter.co.uk/business/superbug-salmonella-found-in-moy-park-supply-chain-9509758",
+      "watchFor": "A statement from the Food Standards Agency or DAERA, questions at Stormont's agriculture committee, or pickup by national outlets or supermarkets.",
+      "why": "If the Food Standards Agency, supermarkets or MPs take up how lightly most salmonella strains are regulated in Northern Ireland poultry, it could become a UK-wide food-safety and antibiotic-resistance row."
+    },
+    {
+      "bigScore": 2,
+      "category": "Environment",
+      "country": "United Kingdom",
+      "date": "2026-12-22",
+      "firstFlagged": "2026-12-24",
+      "headline": "Wales' biggest opencast mine owes up to £120m in restoration, but its owner wants to do £15m",
+      "id": "ffos-y-fran-restoration",
+      "lat": 51.77,
+      "lon": -3.33,
+      "missed": "A 2024 Senedd committee report described 'epic mismanagement' at the mine, and residents say coal was dug illegally for 14 months after the licence expired in September 2022.",
+      "momentum": [
+        {
+          "date": "2026-12-22",
+          "text": "Welsh Government has already called in the scheme; Nation.Cymru reveals racehorse and car spending"
+        }
+      ],
+      "nation": "Wales",
+      "obscurity": 4,
+      "place": "Ffos-y-fran, Merthyr Tydfil",
+      "region": "Europe",
+      "signal": "low",
+      "source": "Nation.Cymru",
+      "summary": "The operator of Ffos-y-fran set aside £86.4m to restore the site but says it cannot afford a job now costed at up to £120m, and has proposed a £15m scheme that the Welsh Government has called in for its planning inspectorate to decide. A Nation.Cymru investigation says the parent company has run 13 racehorses in the past year and paid nearly £50m in dividends and royalties since 2017.",
+      "url": "https://nation.cymru/news/businessman-trying-to-avoid-mine-reclamation-under-scrutiny-over-spending-on-race-horses-and-cars",
+      "watchFor": "The Planning and Environment Decisions Wales ruling on the £15m restoration plan, and any Senedd or ministerial response to the spending revelations.",
+      "why": "A ruling letting the operator walk away from most of a £120m liability would set a precedent for every coal site left to restore across Wales and beyond."
+    },
+    {
+      "bigScore": 2,
+      "category": "Economy",
+      "country": "United Kingdom",
+      "date": "2026-12-18",
+      "firstFlagged": "2026-12-25",
+      "headline": "Ministers freeze grid offers for post-2030 projects, leaving data centres and renewables in limbo",
+      "id": "grid-gate2-pause",
+      "lat": 51.5,
+      "lon": -0.13,
+      "missed": "The National found 28 data-centre connection bids in Scotland totalling about 8.9GW, more than twice Scotland's peak demand, yet NESO keeps no public register of demand connections.",
+      "momentum": [
+        {
+          "date": "2026-12-18",
+          "text": "DESNZ letter halts Gate 2 Phase 2 offers with immediate effect; NESO stops issuing them"
+        },
+        {
+          "date": "2026-12-18",
+          "text": "Trade press reports industry fury: 'getting coal for Christmas'"
+        },
+        {
+          "date": "2026-12-20",
+          "text": "Sunday National: 28 Scottish data-centre bids, about 8.9GW, face uncertainty"
+        },
+        {
+          "date": "2026-12-22",
+          "text": "Shetland News: island renewable developers seek clarification on the suspension"
+        }
+      ],
+      "nation": "UK-wide",
+      "obscurity": 3,
+      "place": "Westminster",
+      "region": "Europe",
+      "signal": "medium",
+      "source": "Solar Power Portal",
+      "summary": "Energy Security Secretary Miatta Fahnbulleh and minister Michael Shanks wrote to the National Energy System Operator on 18 December ordering an immediate halt to 'Gate 2 Phase 2' connection offers for projects due to connect from around 2030. Ministers say parts of that queue are oversubscribed and risk stranded assets paid for by bill payers; developers say viable, consented schemes are caught up, with no date for a new application window.",
+      "url": "https://www.solarpowerportal.co.uk/solar-planning/government-pauses-gate-2-phase-2-grid-connections-offers",
+      "watchFor": "When DESNZ sets out its further reforms and reopens an application window, and whether Ofgem, Holyrood ministers or MPs challenge the pause.",
+      "why": "If consented wind, solar and data-centre schemes cannot connect until well into the 2030s, a technical queue reset could become a national row over growth and clean-power targets."
+    }
+  ],
+  "date": "2026-12-26",
+  "generatedAt": "2026-12-26T05:40:31Z",
+  "headlines": [
+    {
+      "category": "Climate",
+      "country": "United Kingdom",
+      "coveredBy": [
+        "ITV News",
+        "PA Media"
+      ],
+      "date": "2026-12-26",
+      "headline": "Christmas Day sets a UK record for its warmest night, and by day falls 0.1C short of 1920",
+      "id": "christmas-warmest-night",
+      "lat": 53.23,
+      "lon": -4.02,
+      "missed": "Northern Ireland set its own Christmas night record of 11.5C at Castle Espie and Killowen in County Down, and Killowen went on to reach 14.7C by day.",
+      "nation": "UK-wide",
+      "place": "Abergwyngregyn, Gwynedd",
+      "region": "Europe",
+      "source": "ITV News",
+      "summary": "The overnight low at Abergwyngregyn in Gwynedd was 12.8C, beating the 12.4C Christmas Day minimum from 2023, and Topcliffe in North Yorkshire reached 15.5C, just under Devon's 1920 record of 15.6C. Boxing Day turns cooler and wetter, with a yellow rain warning for much of southern and central Scotland until 2pm.",
+      "url": "https://www.itv.com/news/2026-12-25/new-uk-record-minimum-temperature-reached-on-christmas-day"
+    },
+    {
+      "category": "Society",
+      "country": "United Kingdom",
+      "coveredBy": [
+        "ITV News",
+        "PA Media"
+      ],
+      "date": "2026-12-25",
+      "headline": "King warns AI must not eclipse 'the light of humanity' as flu keeps the Queen from Sandringham",
+      "id": "kings-broadcast-ai",
+      "lat": 51.62,
+      "lon": -2.18,
+      "missed": "At Sandringham the King unveiled a bronze memorial to Elizabeth II and Prince Philip, while the broadcast closed with Jeremy Clarkson's Hawkstone Farmers Choir and showed no footage of the Sussexes.",
+      "nation": "England",
+      "place": "Highgrove, Gloucestershire",
+      "region": "Europe",
+      "source": "ITV News",
+      "summary": "Speaking from Highgrove, the King said artificial intelligence could do great good or great harm, and that compassion is something machines cannot replicate. The Queen missed the Christmas Day service at Sandringham on doctors' advice while she recovers from seasonal flu.",
+      "url": "https://www.itv.com/news/2026-12-25/king-warns-against-ai-eclipsing-light-of-humanity-in-christmas-address"
+    },
+    {
+      "category": "Politics",
+      "country": "United Kingdom",
+      "coveredBy": [
+        "ITV News",
+        "PA Media"
+      ],
+      "date": "2026-12-26",
+      "headline": "As Boxing Day hunts ride out, Labour MPs fear Burnham will run out of time to ban trail hunting",
+      "id": "trail-hunting-ban-delay",
+      "lat": 51.5,
+      "lon": -0.13,
+      "missed": "Ministers have yet to answer a consultation that drew 184,000 responses, and Rachael Maskell warns drag hunting could become the next loophole.",
+      "nation": "England",
+      "place": "Westminster",
+      "region": "Europe",
+      "source": "ITV News",
+      "summary": "Labour's 2024 manifesto promised to ban trail hunting, and Andy Burnham's 10-year plan repeated the pledge this month, but no bill has appeared. Backbenchers including Neil Duncan-Jordan, Perran Moon and Rachael Maskell say they see little urgency; the Countryside Alliance calls new law unnecessary.",
+      "url": "https://itv.com/news/2026-12-25/labour-mps-fear-ministers-running-out-of-time-to-ban-trail-hunting"
+    },
+    {
+      "category": "Conflict",
+      "country": "United Kingdom",
+      "coveredBy": [
+        "ITV News",
+        "BBC News"
+      ],
+      "date": "2026-12-24",
+      "headline": "Flying a drone over 155 more defence sites, from Brize Norton to Waddington, is now usually a crime",
+      "id": "defence-sites-drone-zones",
+      "lat": 51.76,
+      "lon": -1.58,
+      "missed": "The Civil Aviation Authority has published guidance on how operators can seek exemptions, and the MoD plans further restricted airspace over defence industry sites through 2027.",
+      "nation": "UK-wide",
+      "place": "RAF Brize Norton, Oxfordshire",
+      "region": "Europe",
+      "source": "ITV News",
+      "summary": "The Ministry of Defence has made 155 more bases and sites 'prohibited places' under the National Security Act, taking the total to almost 200. It follows drone sightings over RAF Lakenheath in November that prompted a US Air Force response.",
+      "url": "https://www.itv.com/news/2026-12-24/drone-restrictions-introduced-at-more-than-150-defence-sites"
+    },
+    {
+      "category": "Politics",
+      "country": "United Kingdom",
+      "coveredBy": [
+        "PA Media",
+        "The Guardian"
+      ],
+      "date": "2026-12-24",
+      "headline": "Burnham gives his Christmas message from a homeless charity as his rough sleeping pledge reaches its deadline",
+      "id": "burnham-christmas-rough-sleeping",
+      "lat": 51.53,
+      "lon": -0.03,
+      "missed": "Final figures, due in January, will count offers made rather than accepted, and Crisis says some ill rough sleepers were turned away by councils as not in 'priority need'.",
+      "nation": "England",
+      "place": "East London",
+      "region": "Europe",
+      "source": "Evening Standard",
+      "summary": "Andy Burnham recorded his first Christmas message as prime minister at the east London charity Your Place rather than Downing Street, saying tackling homelessness is 'what Christmas is all about'. Almost 6,000 of the 9,369 people estimated to be sleeping rough in England in September had received at least one offer of a route off the streets by the end of November, under an £874m programme.",
+      "url": "https://uk.news.yahoo.com/andy-burnham-says-tackling-homelessness-000209900.html"
+    }
+  ],
+  "note": "Christmas Day brought the UK's warmest night on record and came within 0.1C of the daytime high. In the margins: Kirkwall's women play the Ba' for the first time since 1946, Armagh's mummers and a tip full of lost bitcoin.",
+  "stories": [
+    {
+      "category": "Culture",
+      "country": "United Kingdom",
+      "date": "2026-12-24",
+      "headline": "Kirkwall's women play the Ba' on Boxing Day, 80 years after a 1946 game that lasted under five minutes",
+      "id": "kirkwall-womens-ba-returns",
+      "lat": 58.98,
+      "lead": true,
+      "lon": -2.96,
+      "missed": "Scott says some women fear ridicule or feel torn about upsetting Ba'-playing relatives, and in 1946 the Orkney Herald reported 'considerable opposition' and players fainting.",
+      "nation": "Scotland",
+      "obscurity": 4,
+      "place": "Kirkwall, Orkney",
+      "region": "Europe",
+      "source": "The Orcadian",
+      "summary": "A Girls' Ba' at 10.30am and a Women's Ba' at 1pm on Boxing Day, repeated on 2 January, will be the first women's games of Kirkwall's street football since 1946. The last women's winner was Uppie Violet Couper; organiser Teresa Scott made the new ba's herself and ran two etiquette sessions.",
+      "url": "https://orcadian.co.uk/historic-womens-ba-to-go-ahead/",
+      "why": "A men-only street tradition that briefly let women play after the war is being reopened 80 years on."
+    },
+    {
+      "category": "Animals",
+      "country": "United Kingdom",
+      "date": "2026-12-25",
+      "headline": "Wales shuts its century-old Burry Inlet cockle beds two days before Christmas: the year's surplus is gone",
+      "id": "burry-inlet-cockles-closed",
+      "lat": 51.64,
+      "lon": -4.11,
+      "missed": "Repeated mass die-offs since 2002 sharply cut landings and made the beds among Wales' most studied, and ministers have set no date for reopening.",
+      "nation": "Wales",
+      "obscurity": 4,
+      "place": "Penclawdd, Gower",
+      "region": "Europe",
+      "source": "Nation.Cymru",
+      "summary": "Welsh ministers closed the Burry Inlet cockle beds on 23 December, declaring that this year's harvestable surplus had been taken. A February survey estimated 9,885 tonnes of live cockles, of which 1,825 tonnes could be gathered, in a fishery open since 5 May on weekdays from Monday to Thursday.",
+      "url": "https://nation.cymru/news/cockle-gathering-halted-at-historic-welsh-fishery",
+      "why": "Gower's cockle women once walked their catch to Swansea Market; the fishery they built still runs on a strict ration."
+    },
+    {
+      "category": "Mishaps",
+      "country": "United Kingdom",
+      "date": "2026-12-25",
+      "headline": "Newport wants a £2m contractor to cap the tip where 8,000 lost bitcoins lie buried",
+      "id": "newport-bitcoin-tip-capping",
+      "lat": 51.56,
+      "lon": -2.97,
+      "missed": "A judge ruled in January 2025 that the drive became council property once dumped, and Howells was refused permission to appeal, so no legal claim stands in the way of the capping.",
+      "nation": "Wales",
+      "obscurity": 3,
+      "place": "Docksway landfill, Newport",
+      "region": "Europe",
+      "source": "Nation.Cymru",
+      "summary": "Newport City Council is tendering £2m of closure work at its Docksway landfill, to run from March to August 2027. James Howells says a hard drive thrown away in 2013 and buried there holds the key to about 8,000 bitcoins.",
+      "url": "https://nation.cymru/news/ps2m-closure-work-planned-at-welsh-tip-in-bitcoin-battle",
+      "why": "One of the most expensive mistakes in crypto is about to disappear under a landfill cap."
+    },
+    {
+      "category": "Mishaps",
+      "country": "United Kingdom",
+      "date": "2026-12-25",
+      "headline": "A quarry blast let loose old mine water; now a flooded-out Taff's Well couple and their duck must move",
+      "id": "taffs-well-mine-water-caravan",
+      "lat": 51.54,
+      "lon": -3.27,
+      "missed": "The flood came not from a storm but from a quarry blast that released water built up in an old mine, and the couple still have no date to return home.",
+      "nation": "Wales",
+      "obscurity": 4,
+      "place": "Taff's Well, near Cardiff",
+      "region": "Europe",
+      "source": "Nation.Cymru",
+      "summary": "Mike Dowling, 70, and Lindsey Jenkins, 58, have lived in a caravan beside Garth Park since the summer, with a bird called Pooh and a duck called Molly. Cardiff council says public parkland is no place to stay and has warned it may take legal action; they now plan to move the caravan into their own back garden.",
+      "url": "https://nation.cymru/news/couple-living-in-caravan-since-flood-told-to-move-by-council",
+      "why": "It's a vivid reminder that Wales' mining past can still flood a street with no rain at all."
+    },
+    {
+      "category": "Culture",
+      "country": "United Kingdom",
+      "date": "2026-12-25",
+      "headline": "Armagh's straw-masked mummers, with a horse goddess, knock on doors every 26 December",
+      "id": "armagh-rhymers-wren-day",
+      "lat": 54.35,
+      "lon": -6.65,
+      "missed": "Programme manager Clare Jennings says rhyme, rhythm and mime need no shared language, so the custom now helps welcome newly arrived families.",
+      "nation": "Northern Ireland",
+      "obscurity": 3,
+      "place": "Armagh",
+      "region": "Europe",
+      "source": "ITV News (UTV)",
+      "summary": "The Armagh Rhymers, founded in 1978 to bring republican and unionist communities together, go door to door every Wren Day in straw and sackcloth costumes. Their best known figure is Macha, the horse goddess who gave Armagh its name, and the custom had all but died out during the Troubles.",
+      "url": "https://www.itv.com/news/utv/2026-12-25/northern-irish-group-bridging-communities-with-pagan-christmas-tradition",
+      "why": "A pagan midwinter ritual survived the Troubles to become a peace project."
+    },
+    {
+      "category": "Places",
+      "country": "United Kingdom",
+      "date": "2026-12-22",
+      "headline": "Hampstead Heath scraps its mixed Christmas Day swim, and the Ladies' Pond swimmers push back",
+      "id": "hampstead-mixed-christmas-swim",
+      "lat": 51.56,
+      "lon": -0.16,
+      "missed": "The City says swimming on the Heath keeps growing in popularity, so demand on the charity's staff and lifeguards has grown with it.",
+      "nation": "England",
+      "obscurity": 3,
+      "place": "Hampstead Heath, London",
+      "region": "Europe",
+      "source": "Time Out",
+      "summary": "The City of London Corporation has cancelled the mixed Christmas Day swim at the Heath's men's pond, citing staffing and lifeguard cover, leaving it men-only that morning. The Kenwood Ladies' Pond Association says no swimming group was consulted and urged members to stick to the old 11.30am close, even though hours were extended to 3pm.",
+      "url": "https://www.timeout.com/london/news/hampstead-heath-mixed-gender-swim-christmas-day-cancelled-122226",
+      "why": "Even a festive dip on the Heath turns into a polite battle over who may swim where, and when."
+    }
+  ],
+  "track": {
+    "avgLeadDays": 16,
+    "flagged": 10,
+    "mainstream": 1,
+    "promoted": [
+      {
+        "date": "2026-12-22",
+        "flagged": "2026-12-06",
+        "id": "stormont-budget-stalemate"
+      }
+    ],
+    "since": "2026-12-06"
+  }
+}
