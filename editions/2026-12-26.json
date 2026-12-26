@@ -70,6 +70,10 @@
         {
           "date": "2026-12-24",
           "text": "Romblon toll reaches 263 across 11 towns; cause still undetermined"
+        },
+        {
+          "date": "2026-12-24",
+          "text": "Biotoxin results in but lack turtle benchmarks; heavy-metal tests still pending"
         }
       ],
       "obscurity": 3,
@@ -83,16 +87,16 @@
       "why": "If tests tie the deaths to mining waste or a toxin in seagrass, it could implicate mining on Sibuyan and raise food-safety questions for fishing grounds shared by Romblon and Masbate."
     },
     {
-      "bigScore": 2,
+      "bigScore": 3,
       "category": "Society",
       "country": "Russia",
-      "date": "2026-12-23",
+      "date": "2026-12-26",
       "firstFlagged": "2026-12-25",
-      "headline": "An Arctic port city of 19,000 loses heat at −27C as utility failures spread across Russia",
+      "headline": "Putin scolds governors as an Arctic port of 19,000 enters a fifth day of heating failures at −20C",
       "id": "russia-winter-heating-failures",
       "lat": 69.4,
       "lon": 86.18,
-      "missed": "Krasnoyarsk region spent about 81% of its 2025 debt-relief money on military payments rather than utilities, according to The Insider, while networks are up to 80% worn in places.",
+      "missed": "Dudinka's utility repair budget had been cut from 9 million roubles to 820,000, BBC Russian found, while officials had admitted its 50–60-year-old pipes were over 70% worn.",
       "momentum": [
         {
           "date": "2026-12-21",
@@ -103,23 +107,31 @@
           "text": "Dudinka declares emergency: 19,000 people without heat, power and water at about −27C"
         },
         {
-          "date": "2026-12-22",
-          "text": "Power back to most Dudinka homes by evening; prosecutors open a negligence case"
-        },
-        {
           "date": "2026-12-23",
           "text": "Day two: about 30 Dudinka blocks unheated, flats at −10C; 70,000+ hit in 13 regions"
+        },
+        {
+          "date": "2026-12-24",
+          "text": "Putin rebukes governors over Dudinka; two reported dead in unheated flats"
+        },
+        {
+          "date": "2026-12-25",
+          "text": "Governor flies in; 27 pupils from a children's home moved to Norilsk"
+        },
+        {
+          "date": "2026-12-26",
+          "text": "Heat back in 95 of 126 blocks; about −30C forecast by 28 December"
         }
       ],
       "obscurity": 4,
       "place": "Dudinka, Krasnoyarsk Krai",
       "region": "Asia",
-      "signal": "medium",
-      "source": "Euronews (Russian service)",
-      "summary": "A power failure on 22 December cut electricity, heat and water to about 19,000 people in 126 apartment blocks in Dudinka, the Taimyr port that ships Nornickel's metals, at around −25C; a day later about 30 blocks were still unheated and prosecutors opened a negligence case. Vladivostok, Blagoveshchensk and Iskitim also had failures, and The Insider counts more than 70,000 people affected in at least 13 regions in five days.",
-      "url": "https://ru.euronews.com/2026/12/23/infrastructure-failures-hitting-regions-across-russia-why-it-happens",
-      "watchFor": "A January cold snap that leaves a large city without heat for several days, or federal emergency measures.",
-      "why": "If January frosts deepen while networks that are up to 80% worn keep failing, outages could become a humanitarian and political problem for the Kremlin, especially as the 2027–29 budget cuts utility spending by about a third."
+      "signal": "high",
+      "source": "Argumenty i Fakty (Krasnoyarsk)",
+      "summary": "A power failure on the night of 21–22 December cut electricity, heat and water to 126 apartment blocks and more than 19,000 people in Dudinka, the Taimyr port that ships Nornickel's metals; by 25 December 32 blocks were still under repair and 27 children from a children's home had been moved to Norilsk. Investigators confirmed one of two deaths reported in unheated flats, Putin rebuked governors at a State Council meeting, and the regional governor flew in on 25 December.",
+      "url": "https://krsk.aif.ru/incidents/obogrevatelya-hvataet-na-komnatu-v-dudinke-5-den-kommunalnogo-kollapsa",
+      "watchFor": "Whether heat returns to all 126 blocks before temperatures near −30C forecast for 28 December, or federal measures beyond Putin's rebuke.",
+      "why": "A presidential rebuke has made one town's breakdown a national test; if January frosts bring similar failures to larger cities while networks up to 80% worn go unrepaired, outages could become a humanitarian and political problem for the Kremlin."
     },
     {
       "bigScore": 2,
@@ -167,6 +179,49 @@
       "url": "https://economist.kg/dengi/2026/12/24/natsbank-prokommentiroval-soobshcheniia-o-nekhvatke-dollarov-v-kyrgyzstane/",
       "watchFor": "Further large dollar sales before the year ends, visible queues or rationing at exchange offices, or a sharp fall in the som.",
       "why": "Selling on this scale steadily drains reserves; if the pressure behind it persists, it could end in a sharper adjustment of the som, which would ripple through a small, import-dependent economy."
+    },
+    {
+      "bigScore": 2,
+      "category": "Environment",
+      "country": "Zambia",
+      "date": "2026-12-25",
+      "firstFlagged": "2026-12-26",
+      "headline": "A Copperbelt tailings dam has failed twice this year, the latest breach sending mine waste towards the Kafue",
+      "id": "zambia-kitwe-tailings-collapse",
+      "lat": -12.8,
+      "lon": 28.21,
+      "missed": "Kitwe's water utility says its supply is safe only because the Chibuluma joins the Kafue downstream of its intakes, and the government has not said which substances were released.",
+      "momentum": [
+        {
+          "date": "2026-03-30",
+          "text": "Earlier partial collapse reported at the TD33C waste facility near Kitwe"
+        },
+        {
+          "date": "2026-12-17",
+          "text": "TD33C walls break; Chibuluma Stream samples come back brown and highly turbid"
+        },
+        {
+          "date": "2026-12-19",
+          "text": "Three ministers inspect; Krisos ordered to contain the spill at its own cost"
+        },
+        {
+          "date": "2026-12-21",
+          "text": "Joint statement warns against using stream water; Nkana Water says supply safe"
+        },
+        {
+          "date": "2026-12-25",
+          "text": "Heavy-metal results still unpublished; ministry gives no date for them"
+        }
+      ],
+      "obscurity": 4,
+      "place": "Kitwe, Copperbelt Province",
+      "region": "Africa",
+      "signal": "medium",
+      "source": "Mongabay",
+      "summary": "The walls of the TD33C waste facility near Kitwe, owned by Krisos Manufacturing, gave way on 17 December, turning the Chibuluma Stream, a Kafue tributary, brown and highly turbid. The government has told residents not to drink, cook with, bathe in or fish from the stream and ordered the firm to contain the spill at its own cost, but heavy-metal results have not been released.",
+      "url": "https://news.mongabay.com/short-article/2026/12/latest-mining-waste-spill-in-zambia-raises-concerns-over-environmental-oversight/",
+      "watchFor": "The heavy-metal test results the government has promised, or signs of contamination further down the Kafue.",
+      "why": "A 2025 acid spill into the Kafue from a Chinese-owned mine became an international story; if tests show toxic metals, this repeat failure at a dam that partly collapsed in March could reopen questions about how Copperbelt waste dams are overseen."
     },
     {
       "bigScore": 1,
@@ -686,27 +741,27 @@
       }
     ]
   },
-  "generatedAt": "2026-12-26T12:11:00Z",
+  "generatedAt": "2026-12-26T18:12:00Z",
   "headlines": [
     {
       "category": "Conflict",
-      "country": "Ukraine",
+      "country": "Saudi Arabia",
       "coveredBy": [
         "Al Jazeera",
-        "Reuters",
-        "AFP"
+        "AP",
+        "Reuters"
       ],
       "date": "2026-12-26",
-      "headline": "Russian missiles hit Kyiv about an hour after the 48-hour Christmas truce expired",
-      "id": "kyiv-strike-after-truce",
-      "lat": 50.45,
-      "lon": 30.52,
-      "missed": "Kyiv asked to stretch the pause to 8 January and Moscow refused; Ukraine's General Staff still logged 101 Russian attacks on its forces on Christmas Day itself.",
-      "place": "Kyiv",
-      "region": "Europe",
+      "headline": "Houthi missile debris kills two in Riyadh as Iran says three tankers are ablaze on mines near Hormuz",
+      "id": "hormuz-tankers-ablaze-ras-isa",
+      "lat": 24.71,
+      "lon": 46.68,
+      "missed": "In Yemen the same day, a Houthi drone hit a Taiz school sheltering displaced families, killing seven and wounding 60, as the Houthis claim Mount al-Arous overlooking the besieged city.",
+      "place": "Riyadh",
+      "region": "Middle East",
       "source": "Al Jazeera",
-      "summary": "Mayor Vitali Klitschko reported explosions and a hit on an infrastructure facility shortly after the US-brokered truce ended at 21:01 GMT on 25 December, with a five-storey block damaged in Desnyanskyi district and power and water outages reported. Two more 48-hour pauses are planned for New Year and Orthodox Christmas.",
-      "url": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor"
+      "summary": "Saudi Civil Defence says debris from an intercepted Houthi cruise missile killed two women, one Egyptian and one Syrian, and injured 24 in the Riyadh region on 26 December, the first deaths in the capital linked to the fighting since October. Iran's navy says three tankers are on fire after hitting mines east and west of the Strait of Hormuz, and Iraq has deployed forces across Baghdad after Kataib Hezbollah told people to keep 250 metres from the US embassy.",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port"
     },
     {
       "category": "Conflict",
@@ -729,61 +784,23 @@
     },
     {
       "category": "Conflict",
-      "country": "Iran",
+      "country": "Ukraine",
       "coveredBy": [
-        "Al Jazeera"
-      ],
-      "date": "2026-12-26",
-      "headline": "Iran says two more tankers caught fire on mines east of Hormuz as an air strike hits Yemen's Ras Isa port",
-      "id": "hormuz-tankers-ablaze-ras-isa",
-      "lat": 26.57,
-      "lon": 56.25,
-      "missed": "Analyst Martin Kelly counts 13 Iranian strikes on ships at anchor this month, six at Fujairah and the first at Omani anchorages, while Hormuz transits fell 41% in a week.",
-      "place": "Strait of Hormuz",
-      "region": "Middle East",
-      "source": "Al Jazeera",
-      "summary": "Iran's navy says two oil tankers were set ablaze after striking naval mines east of the Strait of Hormuz, and Foreign Minister Abbas Araghchi says there are no serious ceasefire talks with Washington. An air strike also hit a fuel-unloading vessel at the Houthi-run Ras Isa port in Yemen, killing two and wounding 10 according to Houthi television.",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port"
-    },
-    {
-      "category": "Politics",
-      "country": "Bangladesh",
-      "coveredBy": [
-        "AP",
+        "Al Jazeera",
+        "Reuters",
         "AFP"
       ],
       "date": "2026-12-26",
-      "headline": "Sentenced to death in absentia, Sheikh Hasina plans to cross back into Bangladesh from India on 28 December",
-      "id": "hasina-return-benapole",
-      "lat": 23.04,
-      "lon": 88.89,
-      "missed": "Her return follows a two-day Awami League lockdown this weekend, and a BNP activist was killed in Friday's clashes in Shariatpur, the tenth such death since 19 December.",
-      "place": "Benapole land port, Jashore",
-      "region": "Asia",
-      "source": "AP (via ABC News)",
-      "summary": "The banned Awami League says the ousted prime minister will return through the Benapole crossing on the morning of 28 December, ending more than two years of exile, while the government says she will be arrested and cannot enter without valid documents. At least 26 people have died in political violence since she announced her return in November.",
-      "url": "https://abcnews.com/International/wireStory/bangladeshs-ousted-leader-hasina-plans-end-exile-india-139161482"
-    },
-    {
-      "category": "Conflict",
-      "country": "Finland",
-      "coveredBy": [
-        "Al Jazeera",
-        "AFP",
-        "AP",
-        "Reuters"
-      ],
-      "date": "2026-12-25",
-      "headline": "Finland says the object its jets downed over central Finland was most likely an armed Russian Kh-101 missile",
-      "id": "finland-kh101-pihtipudas",
-      "lat": 63.37,
-      "lon": 25.57,
-      "missed": "Russian air traffic controllers in St Petersburg warned Finland the object was approaching; it then spent about 35 minutes in Finnish airspace before it was brought down.",
-      "place": "Pihtipudas",
+      "headline": "Russian missiles hit Kyiv about an hour after the 48-hour Christmas truce expired",
+      "id": "kyiv-strike-after-truce",
+      "lat": 50.45,
+      "lon": 30.52,
+      "missed": "Kyiv asked to stretch the pause to 8 January and Moscow refused; Ukraine's General Staff still logged 101 Russian attacks on its forces on Christmas Day itself.",
+      "place": "Kyiv",
       "region": "Europe",
       "source": "Al Jazeera",
-      "summary": "President Alexander Stubb said the object shot down over forest near Pihtipudas on 23 December was highly likely an armed Russian cruise missile, though nothing suggests Finland was deliberately targeted. Helsinki summoned Russia's ambassador; the air force calls it Finland's first engagement with a hostile target on its soil since the Second World War.",
-      "url": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile"
+      "summary": "Mayor Vitali Klitschko reported explosions and a hit on an infrastructure facility shortly after the US-brokered truce ended at 21:01 GMT on 25 December, with a five-storey block damaged in Desnyanskyi district and power and water outages reported. Two more 48-hour pauses are planned for New Year and Orthodox Christmas.",
+      "url": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor"
     },
     {
       "category": "Conflict",
@@ -792,8 +809,8 @@
         "Al Jazeera",
         "Reuters"
       ],
-      "date": "2026-12-25",
-      "headline": "Sudan says RSF fighters crossed from Ethiopia to attack Gallabat, and asks for an emergency UN meeting",
+      "date": "2026-12-26",
+      "headline": "Sudan calls RSF attacks from Ethiopian soil a 'declaration of war' and seeks an emergency UN meeting",
       "id": "sudan-gallabat-rsf-ethiopia",
       "lat": 12.96,
       "lon": 36.15,
@@ -801,8 +818,47 @@
       "place": "Gallabat, Gedaref state",
       "region": "Africa",
       "source": "Al Jazeera",
-      "summary": "Sudan's army says it repelled RSF fighters who crossed from Ethiopia at dawn on 25 December, a day after Prime Minister Abiy Ahmed pledged to bar attacks from Ethiopian soil, and drone strikes killed three people in Gedaref. Khartoum accuses Addis Ababa of direct intervention and has requested an emergency Security Council meeting.",
-      "url": "https://www.aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia"
+      "summary": "Foreign Minister Mohieddin Salem said on 26 December that Ethiopian 'aggression' through the RSF amounts to a declaration of war, after the army said it repelled fighters who crossed from Ethiopia into Gallabat at dawn on 25 December, a day after Abiy Ahmed pledged to bar attacks from Ethiopian soil. Drone strikes killed three people in Gedaref, and Khartoum has asked for an emergency Security Council meeting.",
+      "url": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of"
+    },
+    {
+      "category": "Health",
+      "country": "Democratic Republic of the Congo",
+      "coveredBy": [
+        "Al Jazeera",
+        "AP"
+      ],
+      "date": "2026-12-26",
+      "headline": "Congo's Ebola deaths pass 7,000 as fighting in the east hampers the response to the Bundibugyo strain",
+      "id": "drc-ebola-7000-deaths",
+      "lat": 0.49,
+      "lon": 29.47,
+      "missed": "After attacks in Mabalako displaced over 34,000 people, including five confirmed patients and about 1,000 contacts, new infections there doubled within a month and three health facilities were looted and burned.",
+      "place": "Beni, North Kivu",
+      "region": "Africa",
+      "source": "Al Jazeera",
+      "summary": "The health ministry reported 7,021 deaths among 13,946 confirmed cases on 26 December in the outbreak declared in Ituri on 15 May, with the death rate topping 50% this month and exceeding 60% in parts of Beni. There is no approved vaccine or treatment for the Bundibugyo virus, and WHO chief Tedros Adhanom Ghebreyesus has called for a ceasefire so health workers can operate safely.",
+      "url": "https://www.aljazeera.com/news/2026/12/26/ebola-death-toll-surpasses-7000-in-dr-congo"
+    },
+    {
+      "category": "Politics",
+      "country": "Bangladesh",
+      "coveredBy": [
+        "AP",
+        "AFP",
+        "Al Jazeera"
+      ],
+      "date": "2026-12-26",
+      "headline": "Sentenced to death in absentia, Sheikh Hasina plans to cross back into Bangladesh from India on 28 December",
+      "id": "hasina-return-benapole",
+      "lat": 23.04,
+      "lon": 88.89,
+      "missed": "The violence is not one-sided: a BNP activist was killed in Friday's clashes in Shariatpur, the tenth such death since 19 December.",
+      "place": "Benapole land port, Jashore",
+      "region": "Asia",
+      "source": "AP (via ABC News)",
+      "summary": "The banned Awami League says the ousted prime minister will return through the Benapole crossing on Monday 28 December after more than two years of exile, while the government says she will be arrested and can come back only through extradition from India. Police say about 15,000 supporters rallied in Faridpur on 26 December during a 48-hour lockdown, blocking highways to Dhaka, and at least 26 people have died in political violence since November.",
+      "url": "https://abcnews.com/International/wireStory/bangladeshs-ousted-leader-hasina-plans-end-exile-india-139161482"
     },
     {
       "category": "Disaster",
@@ -844,7 +900,7 @@
       "url": "https://dawn.com/news/2053873/trump-to-sign-bill-curbing-chinas-access-to-ai-chips"
     }
   ],
-  "note": "Today's Margin is about light and survival: an angel whose glass eyes wake by candlelight, Indian glass in a Shikoku grave, DNA where none should last. On the watchlist, Uganda's coffee faces the EU's traceability rules in four days.",
+  "note": "Today's Margin finds things hidden under rubble and soil: an Idlib church floor, seeds buried by beetles in chimp dung, a Yorkshire angel's glass eyes. On the watchlist, a burst Zambian tailings dam joins, and Dudinka's freeze has drawn Putin's anger.",
   "stories": [
     {
       "category": "History",
@@ -982,11 +1038,45 @@
       "summary": "A team led by Cosimo Posth of the University of Tübingen recovered mainly mitochondrial DNA from aurochs, straight-tusked elephant, red deer and roe deer bones about 300,000 years old, found on an ancient lakeshore. Open-air sites normally destroy DNA quickly; the researchers used the inner-ear temporal bone, the hardest in a mammal's skeleton.",
       "url": "https://www.infobae.com/salud/ciencia/2026/12/25/hallaron-adn-de-300000-anos-en-restos-de-4-especies-de-animales-y-reconstruyeron-parte-de-su-historia-evolutiva/",
       "why": "Genetic history has been limited to cold places and caves; this shows that warm, open landscapes may not be off limits."
+    },
+    {
+      "category": "History",
+      "country": "Syria",
+      "date": "2026-12-26",
+      "headline": "War rubble in an Idlib village hid a church mosaic whose crosses may predate a 5th-century ban",
+      "id": "idlib-ghassaniyah-church-mosaic",
+      "lat": 35.84,
+      "lon": 36.26,
+      "missed": "The find comes as Al-Ghassaniyah's Christians return: the village held its first church liturgy in 13 years only in November 2025, after residents began coming back from displacement.",
+      "obscurity": 3,
+      "place": "Al-Ghassaniyah, near Jisr al-Shughur, Idlib",
+      "region": "Middle East",
+      "source": "Arkeonews",
+      "summary": "Residents of Al-Ghassaniyah alerted Idlib's antiquities department to remains inside a building that collapsed during the war, and an emergency dig has so far exposed about 30% of a red-and-grey geometric mosaic floor. Archaeologists see two panels from different phases; a scholar who recorded a church floor here in 1967 dated its crosses to before AD 427, when Theodosius II banned crosses on floors.",
+      "url": "https://arkeonews.net/byzantine-mosaic-found-beneath-war-rubble-in-syria-may-have-belonged-to-an-early-christian-church/",
+      "why": "The collapse that wrecked a home is what brought a possible early Christian church back into view, though the link to the 1967 record is not yet confirmed."
+    },
+    {
+      "category": "Animals",
+      "country": "Côte d'Ivoire",
+      "date": "2026-12-25",
+      "headline": "Beetles that bury chimp dung in an Ivorian rainforest make its seeds up to 65 times likelier to sprout",
+      "id": "tai-dung-beetles-chimp-seeds",
+      "lat": 5.85,
+      "lon": -7.35,
+      "missed": "The beetles buried only 12% of the seeds they moved, yet that small share drives regrowth; an outside expert says dung beetles are almost entirely forgotten in conservation studies.",
+      "obscurity": 3,
+      "place": "Taï National Park",
+      "region": "Africa",
+      "source": "Mongabay",
+      "summary": "Researchers in Taï National Park pressed 5,880 seeds into 210 artificial chimpanzee droppings to see what tunnelling dung beetles, including the giant Heliocopris dianae, would do with them. The beetles moved more than half the seeds, and those buried 2–5 cm deep were 55–65 times likelier to germinate than seeds left on the surface, where only one of four species produced a viable seedling.",
+      "url": "https://news.mongabay.com/short-article/2026/12/giant-dung-beetles-help-chimpanzees-regenerate-rainforests/",
+      "why": "A chimpanzee's reputation as a forest gardener turns out to depend on a beetle finishing the job underground."
     }
   ],
   "track": {
     "avgLeadDays": 3,
-    "flagged": 16,
+    "flagged": 17,
     "mainstream": 1,
     "promoted": [
       {
