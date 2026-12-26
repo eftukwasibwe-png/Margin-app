@@ -686,7 +686,7 @@
       }
     ]
   },
-  "generatedAt": "2026-12-26T06:18:00Z",
+  "generatedAt": "2026-12-26T12:11:00Z",
   "headlines": [
     {
       "category": "Conflict",
@@ -710,6 +710,25 @@
     },
     {
       "category": "Conflict",
+      "country": "Cuba",
+      "coveredBy": [
+        "Al Jazeera",
+        "Reuters"
+      ],
+      "date": "2026-12-26",
+      "headline": "US warship filmed off eastern Cuba as Trump says he will decide on military action within weeks",
+      "id": "us-warship-off-cuba",
+      "lat": 21.3,
+      "lon": -77.02,
+      "missed": "Cuba's tourist lifeline was thinning before any strike: WestJet suspended all Cuba flights in June, and Canadian visits, once over a million a year, were about 127,000 in early 2026.",
+      "place": "Off Playa Covarrubias, Las Tunas",
+      "region": "Americas",
+      "source": "Al Jazeera",
+      "summary": "Passengers on the cruise ship MS Volendam filmed the USS Hershel 'Woody' Williams, an expeditionary sea base that stages helicopters and special forces, about 12 km off Playa Covarrubias on 24 December, footage Reuters verified. Trump says he will decide within a couple of weeks whether military action is needed, Trinidad and Tobago has pulled its diplomats from Havana, and hundreds of US Marines are heading to Guantánamo Bay for exercises.",
+      "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-spotted-off-cuban-coast-as-fears-of-strike-grow"
+    },
+    {
+      "category": "Conflict",
       "country": "Iran",
       "coveredBy": [
         "Al Jazeera"
@@ -723,8 +742,27 @@
       "place": "Strait of Hormuz",
       "region": "Middle East",
       "source": "Al Jazeera",
-      "summary": "Iran's navy says two oil tankers were set ablaze after striking naval mines east of the Strait of Hormuz, days after claiming more than 10 ships were hit in two days, which Washington called a lie. An air strike also hit a fuel-unloading vessel at the Houthi-run Ras Isa port in Yemen, killing two and wounding 10 according to Houthi television.",
+      "summary": "Iran's navy says two oil tankers were set ablaze after striking naval mines east of the Strait of Hormuz, and Foreign Minister Abbas Araghchi says there are no serious ceasefire talks with Washington. An air strike also hit a fuel-unloading vessel at the Houthi-run Ras Isa port in Yemen, killing two and wounding 10 according to Houthi television.",
       "url": "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port"
+    },
+    {
+      "category": "Politics",
+      "country": "Bangladesh",
+      "coveredBy": [
+        "AP",
+        "AFP"
+      ],
+      "date": "2026-12-26",
+      "headline": "Sentenced to death in absentia, Sheikh Hasina plans to cross back into Bangladesh from India on 28 December",
+      "id": "hasina-return-benapole",
+      "lat": 23.04,
+      "lon": 88.89,
+      "missed": "Her return follows a two-day Awami League lockdown this weekend, and a BNP activist was killed in Friday's clashes in Shariatpur, the tenth such death since 19 December.",
+      "place": "Benapole land port, Jashore",
+      "region": "Asia",
+      "source": "AP (via ABC News)",
+      "summary": "The banned Awami League says the ousted prime minister will return through the Benapole crossing on the morning of 28 December, ending more than two years of exile, while the government says she will be arrested and cannot enter without valid documents. At least 26 people have died in political violence since she announced her return in November.",
+      "url": "https://abcnews.com/International/wireStory/bangladeshs-ousted-leader-hasina-plans-end-exile-india-139161482"
     },
     {
       "category": "Conflict",
@@ -746,25 +784,6 @@
       "source": "Al Jazeera",
       "summary": "President Alexander Stubb said the object shot down over forest near Pihtipudas on 23 December was highly likely an armed Russian cruise missile, though nothing suggests Finland was deliberately targeted. Helsinki summoned Russia's ambassador; the air force calls it Finland's first engagement with a hostile target on its soil since the Second World War.",
       "url": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile"
-    },
-    {
-      "category": "Technology",
-      "country": "United States",
-      "coveredBy": [
-        "Reuters",
-        "AP"
-      ],
-      "date": "2026-12-25",
-      "headline": "Trump says he will sign a bill tightening China's access to US AI chips as Beijing threatens retaliation",
-      "id": "us-china-ai-chip-bill",
-      "lat": 38.9,
-      "lon": -77.04,
-      "missed": "Europe is uneasy too: ASML and the Dutch government lobbied to kill the bill, the EU condemned its reach beyond US borders, and Trump told NBC he thinks it unnecessary.",
-      "place": "Washington",
-      "region": "Americas",
-      "source": "Reuters (via Dawn)",
-      "summary": "The bill, passed unanimously by both chambers of Congress, tightens export controls on advanced AI chips and chipmaking equipment, requires anti-smuggling tracking and presses allies such as the Netherlands and Japan to curb tool sales to China. Beijing has promised resolute countermeasures and is reportedly weighing rare earth export curbs, even as both sides extend their trade truce by six months.",
-      "url": "https://dawn.com/news/2053873/trump-to-sign-bill-curbing-chinas-access-to-ai-chips"
     },
     {
       "category": "Conflict",
@@ -790,10 +809,11 @@
       "country": "Peru",
       "coveredBy": [
         "Al Jazeera",
-        "Reuters"
+        "Reuters",
+        "AFP"
       ],
       "date": "2026-12-26",
-      "headline": "Landslide in Peru's southern Andes kills up to 73 as El Niño rains trigger a national emergency",
+      "headline": "Landslide in Peru's southern Andes kills up to 73 as El Niño rains also turn deadly in Ecuador",
       "id": "peru-carabaya-landslide",
       "lat": -13.43,
       "lon": -70.4,
@@ -801,27 +821,27 @@
       "place": "Chacaneque, San Gabán district, Puno",
       "region": "Americas",
       "source": "Al Jazeera",
-      "summary": "San Gabán's mayor puts the death toll at 73 after Monday night's mudslide swept vehicles off the Interoceanic Highway, while prosecutors confirm at least 64 and about 60 people are still missing. It is Peru's second deadly landslide in two weeks, and the government has declared a nationwide state of emergency.",
+      "summary": "San Gabán's mayor puts the toll at 73 after a mudslide swept vehicles off the Interoceanic Highway on 21 December, while prosecutors confirm at least 64 and about 60 people are still missing, and Peru has declared a nationwide state of emergency. In neighbouring Ecuador, floods and landslides killed at least 17 more in Esmeraldas province on 25 and 26 December, during what the WMO calls the strongest El Niño since records began in 1950.",
       "url": "https://www.aljazeera.com/news/2026/12/25/peru-landslide-death-toll-climbs-to-64-as-rescue-operations-continue"
     },
     {
-      "category": "Politics",
-      "country": "Bangladesh",
+      "category": "Technology",
+      "country": "United States",
       "coveredBy": [
-        "AP",
-        "AFP"
+        "Reuters",
+        "AP"
       ],
-      "date": "2026-12-26",
-      "headline": "Sentenced to death in absentia, Sheikh Hasina plans to cross back into Bangladesh from India on 28 December",
-      "id": "hasina-return-benapole",
-      "lat": 23.04,
-      "lon": 88.89,
-      "missed": "Her return follows a two-day Awami League lockdown this weekend, and a BNP activist was killed in Friday's clashes in Shariatpur, the tenth such death since 19 December.",
-      "place": "Benapole land port, Jashore",
-      "region": "Asia",
-      "source": "AP (via ABC News)",
-      "summary": "The banned Awami League says the ousted prime minister will return through the Benapole crossing on the morning of 28 December, ending more than two years of exile, while the government says she will be arrested and cannot enter without valid documents. At least 26 people have died in political violence since she announced her return in November.",
-      "url": "https://abcnews.com/International/wireStory/bangladeshs-ousted-leader-hasina-plans-end-exile-india-139161482"
+      "date": "2026-12-25",
+      "headline": "Trump says he will sign a bill tightening China's access to US AI chips as Beijing threatens retaliation",
+      "id": "us-china-ai-chip-bill",
+      "lat": 38.9,
+      "lon": -77.04,
+      "missed": "Europe is uneasy too: ASML and the Dutch government lobbied to kill the bill, the EU condemned its reach beyond US borders, and Trump told NBC he thinks it unnecessary.",
+      "place": "Washington",
+      "region": "Americas",
+      "source": "Reuters (via Dawn)",
+      "summary": "The bill, passed unanimously by both chambers of Congress, tightens export controls on advanced AI chips and chipmaking equipment, requires anti-smuggling tracking and presses allies such as the Netherlands and Japan to curb tool sales to China. Beijing has promised resolute countermeasures and is reportedly weighing rare earth export curbs, even as both sides extend their trade truce by six months.",
+      "url": "https://dawn.com/news/2053873/trump-to-sign-bill-curbing-chinas-access-to-ai-chips"
     }
   ],
   "note": "Today's Margin is about light and survival: an angel whose glass eyes wake by candlelight, Indian glass in a Shikoku grave, DNA where none should last. On the watchlist, Uganda's coffee faces the EU's traceability rules in four days.",
