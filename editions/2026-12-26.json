@@ -240,6 +240,452 @@
     }
   ],
   "date": "2026-12-26",
+  "degrees": {
+    "anchors": [
+      {
+        "id": "ug-bonds",
+        "kind": "money",
+        "label": "Uganda bonds"
+      },
+      {
+        "id": "commute",
+        "kind": "place",
+        "label": "Commute"
+      },
+      {
+        "id": "work",
+        "kind": "work",
+        "label": "Work"
+      },
+      {
+        "id": "my-weekly-shop",
+        "kind": "money",
+        "label": "My weekly shop"
+      }
+    ],
+    "anchorsAt": "2026-12-08T00:02:41.034Z",
+    "basedOn": {
+      "ug": "2026-12-26T05:34:12Z",
+      "uk": "2026-12-26T05:40:31Z",
+      "world": "2026-12-26T06:18:00Z"
+    },
+    "generatedAt": "2026-12-26T06:53:13Z",
+    "quiet": [
+      "commute"
+    ],
+    "v": 2,
+    "week": {
+      "byAnchor": {
+        "commute": {
+          "cost": 0,
+          "favour": 0,
+          "watch": 1
+        },
+        "my-weekly-shop": {
+          "cost": 5,
+          "favour": 1,
+          "watch": 12
+        },
+        "ug-bonds": {
+          "cost": 0,
+          "favour": 0,
+          "watch": 14
+        },
+        "work": {
+          "cost": 0,
+          "favour": 0,
+          "watch": 20
+        }
+      },
+      "days": 7,
+      "line": "Work took the most routes over 7 days, all to watch; the weekly shop had 5 pointing to higher costs and 1 in its favour."
+    },
+    "you": [
+      {
+        "anchor": "my-weekly-shop",
+        "category": "Conflict",
+        "ed": "world",
+        "headline": "Iran says two more tankers caught fire on mines east of Hormuz as an air strike hits Yemen's Ras Isa port",
+        "id": "hormuz-tankers-ablaze-ras-isa",
+        "impact": {
+          "dir": "watch",
+          "horizon": "weeks",
+          "size": "small",
+          "sure": 2,
+          "tag": "Fuel",
+          "text": "Food prices may ease more slowly while diesel stays dear",
+          "when": "next few weeks"
+        },
+        "place": "Strait of Hormuz",
+        "route": [
+          {
+            "node": "The story: tankers ablaze near Hormuz",
+            "source": "Al Jazeera",
+            "str": "s",
+            "type": "SUPPLY",
+            "url": "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port",
+            "verb": "keeps up",
+            "why": "Iran says two more tankers hit mines east of Hormuz; transits through the strait fell 41% in a week."
+          },
+          {
+            "node": "Brent crude, near $92 a barrel",
+            "source": "Gulf News",
+            "str": "s",
+            "type": "MONEY",
+            "url": "https://gulfnews.com/business/energy/gulf-oil-exports-recover-despite-tanker-attacks-but-hormuz-shipping-comes-at-a-price-1.500793699",
+            "verb": "keeps up the cost of",
+            "why": "Brent was $92.06 on 23 December, with Gulf tanker attacks up and charter rates near $1m a day."
+          },
+          {
+            "node": "UK diesel, about 180p a litre",
+            "source": "PetrolPrices.co.uk",
+            "str": "s",
+            "type": "SUPPLY",
+            "url": "https://petrolprices.co.uk/petrol-below-150p-diesel-dearest-christmas-december-2026.php",
+            "verb": "adds to the cost of",
+            "why": "RAC put diesel at 182.99p on 14 December, over 30p dearer than petrol, though both are falling."
+          },
+          {
+            "node": "Lorries delivering food to shops",
+            "str": "l",
+            "type": "SUPPLY",
+            "verb": "can slow price falls in",
+            "weak": true,
+            "why": "Diesel is a running cost for food deliveries, so dear fuel can slow any easing in shop prices."
+          }
+        ],
+        "sec": "head",
+        "short": "Hormuz tankers",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port"
+      },
+      {
+        "anchor": "ug-bonds",
+        "category": "Conflict",
+        "ed": "world",
+        "headline": "Iran says two more tankers caught fire on mines east of Hormuz as an air strike hits Yemen's Ras Isa port",
+        "id": "hormuz-tankers-ablaze-ras-isa",
+        "impact": {
+          "dir": "watch",
+          "horizon": "months",
+          "size": "small",
+          "sure": 2,
+          "tag": "Real yield",
+          "text": "Real returns on Uganda shilling bonds may stay squeezed while oil is dear",
+          "when": "coming months"
+        },
+        "place": "Strait of Hormuz",
+        "route": [
+          {
+            "node": "The story: tankers ablaze near Hormuz",
+            "source": "Al Jazeera",
+            "str": "s",
+            "type": "SUPPLY",
+            "url": "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port",
+            "verb": "keeps up",
+            "why": "Iran says two more tankers hit mines east of Hormuz; transits through the strait fell 41% in a week."
+          },
+          {
+            "node": "Brent crude, near $92 a barrel",
+            "source": "Gulf News",
+            "str": "s",
+            "type": "MONEY",
+            "url": "https://gulfnews.com/business/energy/gulf-oil-exports-recover-despite-tanker-attacks-but-hormuz-shipping-comes-at-a-price-1.500793699",
+            "verb": "raises the cost of",
+            "why": "Brent was $92.06 on 23 December, with Gulf tanker attacks up and charter rates near $1m a day."
+          },
+          {
+            "node": "Uganda's imported fuel",
+            "str": "l",
+            "type": "MONEY",
+            "verb": "can cut the real return on",
+            "weak": true,
+            "why": "Uganda imports its fuel, so dearer crude can push up prices and shrink what a fixed bond coupon buys."
+          }
+        ],
+        "sec": "head",
+        "short": "Hormuz tankers",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port"
+      },
+      {
+        "anchor": "ug-bonds",
+        "category": "Economy",
+        "ed": "world",
+        "headline": "A week before EU deforestation rules bite, Uganda has mapped 1.75 million coffee plots of about four million",
+        "id": "uganda-coffee-eudr",
+        "impact": {
+          "dir": "watch",
+          "horizon": "months",
+          "size": "small",
+          "sure": 1,
+          "tag": "Shilling",
+          "text": "Coffee hold-ups at EU borders could weigh on the shilling against the pound",
+          "when": "1-3 months"
+        },
+        "place": "Kampala",
+        "route": [
+          {
+            "node": "The story: EU coffee rules from 30 Dec",
+            "source": "Uganda Broadcasting Corporation",
+            "str": "s",
+            "type": "LAW",
+            "url": "https://ubc.go.ug/2026/12/23/uganda-on-course-to-meet-eu-coffee-export-requirements-ahead-of-december-30-deadline",
+            "verb": "could hold up",
+            "why": "From 30 December EU coffee must trace to its plot; 1.745m plots are mapped against about 4m farms."
+          },
+          {
+            "node": "Uganda's coffee sales to Europe",
+            "source": "Uganda Broadcasting Corporation",
+            "str": "s",
+            "type": "MONEY",
+            "url": "https://ubc.go.ug/2026/12/23/uganda-on-course-to-meet-eu-coffee-export-requirements-ahead-of-december-30-deadline",
+            "verb": "bring dollars that support",
+            "why": "Europe takes most of Uganda's coffee exports, and the ministry says $1.47bn a year could be at risk."
+          },
+          {
+            "node": "The Uganda shilling",
+            "str": "l",
+            "type": "MONEY",
+            "verb": "sets the overseas value of",
+            "weak": true,
+            "why": "If coffee dollars slow, the shilling could weaken, which changes the value of shilling bonds in other currencies."
+          }
+        ],
+        "sec": "bub",
+        "short": "EU coffee rules",
+        "source": "Uganda Broadcasting Corporation",
+        "url": "https://ubc.go.ug/2026/12/23/uganda-on-course-to-meet-eu-coffee-export-requirements-ahead-of-december-30-deadline"
+      },
+      {
+        "anchor": "my-weekly-shop",
+        "category": "Health",
+        "ed": "uk",
+        "headline": "Records show drug-resistant salmonella found again and again in Moy Park's Northern Ireland supply chain",
+        "id": "moy-park-salmonella-records",
+        "impact": {
+          "dir": "watch",
+          "horizon": "months",
+          "size": "small",
+          "sure": 1,
+          "tag": "Chicken",
+          "text": "Checks on UK supermarket chicken could tighten; any price effect likely small",
+          "when": "2027"
+        },
+        "place": "Randalstown, County Antrim",
+        "route": [
+          {
+            "node": "The story: superbug salmonella at Moy Park",
+            "source": "News Letter",
+            "str": "s",
+            "type": "LAW",
+            "url": "https://www.newsletter.co.uk/business/superbug-salmonella-found-in-moy-park-supply-chain-9509758",
+            "verb": "puts pressure on",
+            "why": "Records show drug-resistant salmonella repeatedly found in Moy Park's NI supply chain; the firm says it is compliant."
+          },
+          {
+            "node": "NI salmonella rules for poultry",
+            "str": "l",
+            "type": "LAW",
+            "verb": "could tighten checks on",
+            "weak": true,
+            "why": "Only two strains trigger full controls in NI; if regulators widen that, more flocks could be tested or cleared."
+          },
+          {
+            "node": "Moy Park, a big supermarket supplier",
+            "source": "Food Manufacture",
+            "str": "s",
+            "type": "SUPPLY",
+            "url": "https://www.foodmanufacture.co.uk/Article/2026/12/17/salmonella-superbug-uncovered-in-moy-park-supply-chain/",
+            "verb": "supplies chicken for",
+            "why": "Moy Park, one of the UK's largest poultry producers, supplies major retailers including Tesco and Waitrose."
+          }
+        ],
+        "sec": "bub",
+        "short": "Chicken safety",
+        "source": "News Letter",
+        "url": "https://www.newsletter.co.uk/business/superbug-salmonella-found-in-moy-park-supply-chain-9509758"
+      },
+      {
+        "anchor": "work",
+        "category": "Environment",
+        "ed": "uk",
+        "headline": "Wales' biggest opencast mine owes up to £120m in restoration, but its owner wants to do £15m",
+        "id": "ffos-y-fran-restoration",
+        "impact": {
+          "dir": "watch",
+          "horizon": "years",
+          "size": "small",
+          "sure": 2,
+          "tag": "Planning",
+          "text": "Public lawyers could see a test case on who pays to restore old mines",
+          "when": "1-2 years"
+        },
+        "place": "Ffos-y-fran, Merthyr Tydfil",
+        "route": [
+          {
+            "node": "The story: Ffos-y-fran's £15m clean-up bid",
+            "source": "Nation.Cymru",
+            "str": "s",
+            "type": "LAW",
+            "url": "https://nation.cymru/news/businessman-trying-to-avoid-mine-reclamation-under-scrutiny-over-spending-on-race-horses-and-cars",
+            "verb": "puts before ministers",
+            "why": "Welsh ministers called in the operator's £15m plan for a site whose restoration is costed at up to £120m."
+          },
+          {
+            "node": "A called-in ruling on restoration duty",
+            "str": "l",
+            "type": "LAW",
+            "verb": "could bring a test case to",
+            "weak": true,
+            "why": "A call-in ruling letting an operator shed most of a liability is the kind of decision often tested by judicial review."
+          }
+        ],
+        "sec": "bub",
+        "short": "Mine restoration",
+        "source": "Nation.Cymru",
+        "url": "https://nation.cymru/news/businessman-trying-to-avoid-mine-reclamation-under-scrutiny-over-spending-on-race-horses-and-cars"
+      },
+      {
+        "anchor": "work",
+        "category": "Economy",
+        "ed": "uk",
+        "headline": "Holyrood will review island air links in the New Year while weighing a six-flight cap on islanders' discounts",
+        "id": "ads-flight-cap",
+        "impact": {
+          "dir": "watch",
+          "horizon": "months",
+          "size": "small",
+          "sure": 1,
+          "tag": "Duty",
+          "text": "A missing island impact assessment could become a public-law challenge",
+          "when": "early 2027"
+        },
+        "place": "Stornoway, Isle of Lewis",
+        "route": [
+          {
+            "node": "The story: cap on island flight discounts",
+            "source": "The Orcadian",
+            "str": "s",
+            "type": "LAW",
+            "url": "https://orcadian.co.uk/island-impact-assessments-have-become-the-very-definition-of-a-tick-box-exercise-amid-air-discount-cap-plans/",
+            "verb": "has yet to meet",
+            "why": "Flynn's own letter confirms no island communities impact assessment has yet been done for the six-flight cap."
+          },
+          {
+            "node": "An island impact assessment duty",
+            "str": "l",
+            "type": "LAW",
+            "verb": "could prompt a challenge in",
+            "weak": true,
+            "why": "Scotland's Islands Act expects such assessments for policies that hit islands harder, so a gap can invite challenge."
+          }
+        ],
+        "sec": "bub",
+        "short": "Island flights",
+        "source": "The Orcadian",
+        "url": "https://orcadian.co.uk/island-impact-assessments-have-become-the-very-definition-of-a-tick-box-exercise-amid-air-discount-cap-plans/"
+      },
+      {
+        "anchor": "work",
+        "category": "Economy",
+        "ed": "uk",
+        "headline": "Ministers freeze grid offers for post-2030 projects, leaving data centres and renewables in limbo",
+        "id": "grid-gate2-pause",
+        "impact": {
+          "dir": "watch",
+          "horizon": "year",
+          "size": "small",
+          "sure": 2,
+          "tag": "Grid rules",
+          "text": "New grid-queue rules could bring judicial-review cases",
+          "when": "2027"
+        },
+        "place": "Westminster",
+        "route": [
+          {
+            "node": "The story: grid offers frozen past 2030",
+            "source": "Solar Power Portal",
+            "str": "s",
+            "type": "LAW",
+            "url": "https://www.solarpowerportal.co.uk/solar-planning/government-pauses-gate-2-phase-2-grid-connections-offers",
+            "verb": "is to be followed by",
+            "why": "Ministers halted Gate 2 Phase 2 connection offers on 18 December, with no date yet for a new window."
+          },
+          {
+            "node": "Reform under the 2025 Planning Act",
+            "source": "Eversheds Sutherland",
+            "str": "s",
+            "type": "LAW",
+            "url": "https://www.eversheds-sutherland.com/en/united-kingdom/insights/reset-and-reform-uk-government-halts-gate-2-phase-2-connection-offers",
+            "verb": "will write",
+            "why": "DESNZ says it will use Planning and Infrastructure Act 2025 powers to bring in further connection reform."
+          },
+          {
+            "node": "New rules for the grid queue",
+            "str": "l",
+            "type": "LAW",
+            "verb": "could bring disputes to",
+            "weak": true,
+            "why": "Rules that reorder a crowded queue can be challenged by developers who lose out, often by judicial review."
+          }
+        ],
+        "sec": "bub",
+        "short": "Grid freeze",
+        "source": "Solar Power Portal",
+        "url": "https://www.solarpowerportal.co.uk/solar-planning/government-pauses-gate-2-phase-2-grid-connections-offers"
+      },
+      {
+        "anchor": "ug-bonds",
+        "category": "Economy",
+        "ed": "ug",
+        "headline": "Foot-and-mouth vaccination stalls in Ankole: Ntungamo reaches 5% of herds, Kazo threatens arrests",
+        "id": "ankole-fmd-vaccination-gap",
+        "impact": {
+          "dir": "watch",
+          "horizon": "months",
+          "size": "small",
+          "sure": 1,
+          "tag": "Beef",
+          "text": "Long cattle quarantines can add a little to inflation, trimming bond real returns",
+          "when": "coming months"
+        },
+        "place": "Ntungamo and Kazo",
+        "route": [
+          {
+            "node": "The story: FMD jabs stall in Ankole",
+            "source": "Nile Post",
+            "str": "s",
+            "type": "SUPPLY",
+            "url": "https://nilepost.co.ug/news/396524/fmd-quarantine-leaves-ntungamo-sub-county-with-shs4m-in-livestock-revenue-against-shs70m-target",
+            "verb": "keeps markets shut, cutting",
+            "why": "Ntungamo has been under quarantine with livestock markets shut since February, with about 5% of animals vaccinated."
+          },
+          {
+            "node": "Cattle reaching abattoirs",
+            "source": "allAfrica",
+            "str": "s",
+            "type": "SUPPLY",
+            "url": "https://allafrica.com/stories/202606050409.html",
+            "verb": "pushes up",
+            "why": "In June a Kalerwe abattoir leader said FMD quarantines cut cattle supply; beef rose from UGX 16,000 to 20-22,000 a kilo."
+          },
+          {
+            "node": "Beef prices in Uganda",
+            "str": "l",
+            "type": "MONEY",
+            "verb": "can trim the real return on",
+            "weak": true,
+            "why": "Beef is a staple, so dearer meat can add a little to inflation and shrink what a fixed coupon buys."
+          }
+        ],
+        "sec": "bub",
+        "short": "Cattle quarantine",
+        "source": "Nile Post",
+        "url": "https://nilepost.co.ug/news/396524/fmd-quarantine-leaves-ntungamo-sub-county-with-shs4m-in-livestock-revenue-against-shs70m-target"
+      }
+    ]
+  },
   "generatedAt": "2026-12-26T06:18:00Z",
   "headlines": [
     {
