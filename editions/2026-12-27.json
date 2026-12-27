@@ -92,7 +92,7 @@
       "country": "Russia",
       "date": "2026-12-27",
       "firstFlagged": "2026-12-25",
-      "headline": "An Arctic port of 19,000 enters a sixth day of heating failures as its governor calls repair reports false",
+      "headline": "An Arctic port of 19,000 enters a sixth day of heating failures as two federal ministers fly in",
       "id": "russia-winter-heating-failures",
       "lat": 69.4,
       "lon": 86.18,
@@ -101,10 +101,6 @@
         {
           "date": "2026-12-21",
           "text": "Deep freeze sets off heating and water failures across several Russian regions"
-        },
-        {
-          "date": "2026-12-23",
-          "text": "Day two: about 30 Dudinka blocks unheated, flats at −10C; 70,000+ hit in 13 regions"
         },
         {
           "date": "2026-12-24",
@@ -121,16 +117,20 @@
         {
           "date": "2026-12-27",
           "text": "Governor says the utility falsely reported blocks heated; more cold flats found"
+        },
+        {
+          "date": "2026-12-27",
+          "text": "Emergencies and construction ministers fly in to coordinate heat and water repairs"
         }
       ],
       "obscurity": 4,
       "place": "Dudinka, Krasnoyarsk Krai",
       "region": "Asia",
       "signal": "high",
-      "source": "VZGLYAD",
-      "summary": "A power failure on the night of 21–22 December cut electricity, heat and water to 126 apartment blocks and more than 19,000 people in Dudinka, the Taimyr port that ships Nornickel's metals, and heat was back in only 95 blocks by 26 December. Governor Mikhail Kotyukov now says the management company's reports that work was finished were apparently false, as residents' complaints uncovered more unheated homes; over 300 specialists worked overnight with equipment flown from Krasnoyarsk and Moscow, after Putin rebuked governors over the crisis.",
-      "url": "https://vz.ru/news/2026/12/27/1494331.html",
-      "watchFor": "Whether heat reaches every flat in all 126 blocks before temperatures near −30C forecast for 28 December, and any federal action against the utility.",
+      "source": "NGS24 (Krasnoyarsk)",
+      "summary": "A power failure on the night of 21–22 December cut electricity, heat and water to 126 apartment blocks and more than 19,000 people in Dudinka, the Taimyr port that ships Nornickel's metals, and the target of restoring heat to every block by the end of 26 December was missed. Governor Mikhail Kotyukov says the utility's reports of finished repairs were apparently false, and on 27 December Emergencies Minister Alexander Kurenkov and Construction Minister Irek Faizullin flew in to coordinate the crews.",
+      "url": "https://ngs24.ru/text/incidents/2026/12/27/76861568/",
+      "watchFor": "Whether heat reaches every flat in all 126 blocks now that two federal ministers are on site, and any federal action against the utility.",
       "why": "A presidential rebuke has made one town's breakdown a national test; if January frosts bring similar failures to larger cities while networks up to 80% worn go unrepaired, outages could become a humanitarian and political problem for the Kremlin."
     },
     {
@@ -743,7 +743,7 @@
       }
     ]
   },
-  "generatedAt": "2026-12-27T12:20:00Z",
+  "generatedAt": "2026-12-27T18:15:13Z",
   "headlines": [
     {
       "category": "Conflict",
@@ -767,25 +767,6 @@
     },
     {
       "category": "Conflict",
-      "country": "Ukraine",
-      "coveredBy": [
-        "Reuters",
-        "Al Jazeera"
-      ],
-      "date": "2026-12-26",
-      "headline": "Russia hits Kyiv's power and water supplies minutes after a US-brokered Christmas truce expires",
-      "id": "kyiv-strike-after-christmas-truce",
-      "lat": 50.45,
-      "lon": 30.52,
-      "missed": "The air force reported intercepting none of the ballistic missiles and only 56 of the 73 drones, and water was cut across Kyiv's eastern bank and parts of the western bank.",
-      "place": "Kyiv",
-      "region": "Europe",
-      "source": "Reuters (via Arab News)",
-      "summary": "Russia launched ballistic missiles and 73 Shahed drones soon after a 48-hour Christmas ceasefire expired at 23:01 on 25 December, killing at least one person and injuring 13 in Kyiv and damaging energy infrastructure. Zelensky says North Korean ballistic missiles hit a Kyiv power plant and warns of a possible massive attack before New Year, ahead of further truces due from 30 December and 5 January.",
-      "url": "https://www.arabnews.com/world/zelensky-says-russia-used-north-korean-missiles-on-kyiv-power-plant-3017865"
-    },
-    {
-      "category": "Conflict",
       "country": "Lebanon",
       "coveredBy": [
         "AFP",
@@ -805,23 +786,45 @@
       "url": "https://uk.news.yahoo.com/israel-kills-hezbollah-chief-staff-061700328.html"
     },
     {
-      "category": "Conflict",
-      "country": "Cuba",
+      "category": "Disaster",
+      "country": "Cameroon",
+      "coveredBy": [
+        "Reuters",
+        "AP",
+        "AFP",
+        "Al Jazeera"
+      ],
+      "date": "2026-12-27",
+      "headline": "Crowd crush outside a Yaoundé stadium kills at least 21 before French rapper Tiakola's concert",
+      "id": "yaounde-concert-crush",
+      "lat": 3.86,
+      "lon": 11.5,
+      "missed": "Yaoundé has been here before: in 2022 ticketless fans forcing one gate at Olembe stadium set off a crush that killed eight, among them a Supreme Court magistrate, prompting a CAF inquiry.",
+      "place": "Ngoa-Ekellé military stadium, Yaoundé",
+      "region": "Africa",
+      "source": "Al Jazeera",
+      "summary": "Thousands of fans squeezed through narrow entrances at the Ngoa-Ekellé military stadium late on 26 December, where witnesses say tickets were checked one by one, and the president's office puts the provisional toll at 21 dead and 31 injured. An event worker told AFP the crowd appeared to exceed the 15,000 organisers expected; Tiakola did not perform and authorities have opened an investigation.",
+      "url": "https://www.aljazeera.com/news/2026/12/27/crowd-crush-kills-at-least-21-before-rapper-tiakolas-concert-in-cameroon"
+    },
+    {
+      "category": "Politics",
+      "country": "Serbia",
       "coveredBy": [
         "Al Jazeera",
+        "AFP",
         "Reuters"
       ],
-      "date": "2026-12-26",
-      "headline": "US warship filmed off eastern Cuba as Trump says he will decide on military action within weeks",
-      "id": "us-warship-off-cuba",
-      "lat": 21.3,
-      "lon": -77.02,
-      "missed": "Cuba's tourist lifeline was thinning before any strike: WestJet suspended all Cuba flights in June, and Canadian visits, once over a million a year, were about 127,000 in early 2026.",
-      "place": "Off Playa Covarrubias, Las Tunas",
-      "region": "Americas",
+      "date": "2026-12-27",
+      "headline": "Serbia votes for a president in a three-way race, with Vučić's party fielding no candidate",
+      "id": "serbia-presidential-vote",
+      "lat": 44.79,
+      "lon": 20.45,
+      "missed": "Media-regulator data show campaign coverage filled at most 5.42% of monitored broadcasters' airtime, with no candidate presentations or ads, and analysts expect turnout well below October's 68.9%.",
+      "place": "Belgrade",
+      "region": "Europe",
       "source": "Al Jazeera",
-      "summary": "Passengers on the cruise ship MS Volendam filmed the USS Hershel 'Woody' Williams, an expeditionary sea base that stages helicopters and special forces, about 12 km off Playa Covarrubias on 24 December, footage Reuters verified. Trump says he will decide within a couple of weeks whether military action is needed, Trinidad and Tobago has pulled its diplomats from Havana, and hundreds of US Marines are heading to Guantánamo Bay for exercises.",
-      "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-spotted-off-cuban-coast-as-fears-of-strike-grow"
+      "summary": "About 6.4 million Serbs can vote on 27 December in a snap presidential election, with student-backed chemistry professor Radomir Saičić seen as frontrunner against Ivica Dačić and Bogoljub Karić; polls close at 20:00 and a run-off follows within 15 days if no one passes 50%. Turnout was 19.25% by 14:00, against 31.56% at the same hour in the 2022 presidential vote and 46.53% in October's parliamentary election.",
+      "url": "https://www.aljazeera.com/news/2026/12/27/serbia-heads-to-presidential-polls-in-shadow-of-deadly-factory-blasts"
     },
     {
       "category": "Politics",
@@ -844,43 +847,42 @@
       "url": "https://www.outlookindia.com/international/sheikh-hasina-return-benapole-border-security-bunkers-drones"
     },
     {
-      "category": "Politics",
-      "country": "Serbia",
-      "coveredBy": [
-        "Al Jazeera",
-        "AFP",
-        "Reuters"
-      ],
-      "date": "2026-12-27",
-      "headline": "Serbia votes for a president in a three-way race, with Vučić's party fielding no candidate",
-      "id": "serbia-presidential-vote",
-      "lat": 44.79,
-      "lon": 20.45,
-      "missed": "Media-regulator data show campaign coverage filled at most 5.42% of monitored broadcasters' airtime, with no candidate presentations or ads, and analysts expect turnout well below October's 68.9%.",
-      "place": "Belgrade",
-      "region": "Europe",
-      "source": "Al Jazeera",
-      "summary": "About 6.4 million Serbs can vote on 27 December in a snap presidential election, with student-backed chemistry professor Radomir Saičić seen as frontrunner against Ivica Dačić and Bogoljub Karić; polls close at 20:00 and a run-off follows within 15 days if no one passes 50%. The electoral commission put turnout at 5.01% by 10:00, roughly half the level of the 2017 and 2022 presidential votes.",
-      "url": "https://www.aljazeera.com/news/2026/12/27/serbia-heads-to-presidential-polls-in-shadow-of-deadly-factory-blasts"
-    },
-    {
       "category": "Conflict",
-      "country": "Sudan",
+      "country": "Cuba",
       "coveredBy": [
         "Al Jazeera",
         "Reuters"
       ],
       "date": "2026-12-26",
-      "headline": "Sudan calls RSF attacks from Ethiopian soil a 'declaration of war' and seeks an emergency UN meeting",
-      "id": "sudan-gallabat-rsf-ethiopia",
-      "lat": 12.96,
-      "lon": 36.15,
-      "missed": "Gedaref's governor says more than 20 drones hit the state and warned Ethiopia 'would pay a heavy price', a far sharper tone than the regional bloc IGAD's welcome for Abiy's pledge.",
-      "place": "Gallabat, Gedaref state",
-      "region": "Africa",
+      "headline": "US warship filmed off eastern Cuba as Trump says he will decide on military action within weeks",
+      "id": "us-warship-off-cuba",
+      "lat": 21.3,
+      "lon": -77.02,
+      "missed": "Cuba's tourist lifeline was thinning before any strike: WestJet suspended all Cuba flights in June, and Canadian visits, once over a million a year, were about 127,000 in early 2026.",
+      "place": "Off Playa Covarrubias, Las Tunas",
+      "region": "Americas",
       "source": "Al Jazeera",
-      "summary": "Foreign Minister Mohieddin Salem said on 26 December that Ethiopian 'aggression' through the RSF amounts to a declaration of war, after the army said it repelled fighters who crossed from Ethiopia into Gallabat at dawn on 25 December, a day after Abiy Ahmed pledged to bar attacks from Ethiopian soil. Drone strikes killed three people in Gedaref, and Khartoum has asked for an emergency Security Council meeting.",
-      "url": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of"
+      "summary": "Passengers on the cruise ship MS Volendam filmed the USS Hershel 'Woody' Williams, an expeditionary sea base that stages helicopters and special forces, about 12 km off Playa Covarrubias on 24 December, footage Reuters verified. Trump says he will decide within a couple of weeks whether military action is needed, Trinidad and Tobago has pulled its diplomats from Havana, and hundreds of US Marines are heading to Guantánamo Bay for exercises.",
+      "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-spotted-off-cuban-coast-as-fears-of-strike-grow"
+    },
+    {
+      "category": "Conflict",
+      "country": "Ukraine",
+      "coveredBy": [
+        "Reuters",
+        "Al Jazeera"
+      ],
+      "date": "2026-12-26",
+      "headline": "Russia hits Kyiv's power and water supplies minutes after a US-brokered Christmas truce expires",
+      "id": "kyiv-strike-after-christmas-truce",
+      "lat": 50.45,
+      "lon": 30.52,
+      "missed": "The air force reported intercepting none of the ballistic missiles and only 56 of the 73 drones, and water was cut across Kyiv's eastern bank and parts of the western bank.",
+      "place": "Kyiv",
+      "region": "Europe",
+      "source": "Reuters (via Arab News)",
+      "summary": "Russia launched ballistic missiles and 73 Shahed drones soon after a 48-hour Christmas ceasefire expired at 23:01 on 25 December, killing at least one person and injuring 13 in Kyiv and damaging energy infrastructure. Zelensky says North Korean ballistic missiles hit a Kyiv power plant and warns of a possible massive attack before New Year, ahead of further truces due from 30 December and 5 January.",
+      "url": "https://www.arabnews.com/world/zelensky-says-russia-used-north-korean-missiles-on-kyiv-power-plant-3017865"
     },
     {
       "category": "Health",
@@ -902,7 +904,7 @@
       "url": "https://www.aljazeera.com/news/2026/12/26/ebola-death-toll-surpasses-7000-in-dr-congo"
     }
   ],
-  "note": "Today's Margin is about what lasts and resurfaces: a bronze tube with two unknown Venetic words, Urartian bread ovens, a lost Carian hill-fort. On the watchlist, Dudinka's governor says its heating firm misreported repairs.",
+  "note": "The Margin's late additions are about things that travel slowly or not at all: moa bone that left New Zealand without paperwork, and a Santa postcard five years in the post. On the watchlist, two federal ministers have flown into freezing Dudinka.",
   "stories": [
     {
       "category": "Culture",
@@ -1057,6 +1059,40 @@
       "summary": "Researchers questioned frontline Department of Wildlife Conservation rangers with at least five years in the field, without prompting them with plant names, and recorded 234 forage species from 67 families, more than double previous records. In the dry season elephants turn to trees and bark, apparently as fallback food, and cultivated crops make up about 12% of the species documented.",
       "url": "https://news.mongabay.com/2026/12/what-wildlife-rangers-know-about-hungry-elephants-could-reshape-coexistence-in-sri-lanka/",
       "why": "Rangers' field knowledge more than doubled the scientific record, a cheap shortcut in a country where elephants and farmers compete for the same land."
+    },
+    {
+      "category": "Science",
+      "country": "New Zealand",
+      "date": "2026-12-22",
+      "headline": "Ministry says fossil moa bone for a US bid to revive the giant bird left NZ with no export application",
+      "id": "moa-bone-export-colossal",
+      "lat": -43.53,
+      "lon": 172.64,
+      "missed": "Moa bones already abroad can be traded legally unless proven to have left illegally, and Colossal's partner, the Ngāi Tahu Research Centre, says it knew nothing of the export.",
+      "obscurity": 3,
+      "place": "Christchurch, Canterbury",
+      "region": "Oceania",
+      "source": "Otago Daily Times (RNZ)",
+      "summary": "New Zealand's Ministry for Culture and Heritage says Colossal Biosciences, the US firm using genetic engineering to try to bring back the South Island giant moa, never applied to export the fossilised moa-bone material involved. The ministry has emailed the company about the requirement and could seek the material's return if it proves to be a protected object. Colossal, whose project Sir Peter Jackson backs, did not respond before deadline.",
+      "url": "https://www.odt.co.nz/canterbury/christchurch/bone-that-could-help-bring-the-moa-back-to-life-exported-without-permission-ministry-ec92zool",
+      "why": "A plan to resurrect an extinct bird has collided with heritage export rules, raising the question of who controls the raw material of de-extinction."
+    },
+    {
+      "category": "Mishaps",
+      "country": "Italy",
+      "date": "2026-12-24",
+      "headline": "A Taiwanese fan's postcard to an Italian Santa arrived about five years late, in a village Santa had left",
+      "id": "clusone-santa-postcard-taiwan",
+      "lat": 45.89,
+      "lon": 9.95,
+      "missed": "Nobody can say where the card spent those years: the organisers think the sender visited in 2021, and the paper says only that it wandered between East and West.",
+      "obscurity": 5,
+      "place": "Clusone, Valle Seriana",
+      "region": "Europe",
+      "source": "L'Eco di Bergamo",
+      "summary": "A postcard from a young Taiwanese fan, apparently postmarked 2021 and sent by ordinary mail, reached the Casa Bergamasca di Babbo Natale on Christmas Eve. It was addressed to Gromo, where the Santa house used to be, but this year the house moved to Palazzo Gorra in Clusone. The card asks Santa to reward the career of Chinese actor Dylan Wang.",
+      "url": "https://www.ecodibergamo.it/stories/valle-seriana/cartolina-per-il-babbo-natale-bergamasco-spedita-da-taiwan-arriva-a-destinazione-o_4022125_11/",
+      "why": "Ordinary post carried a fan's wish across continents for about five years and still delivered it, change of address and all, on Christmas Eve."
     }
   ],
   "track": {
