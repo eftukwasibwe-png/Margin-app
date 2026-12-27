@@ -743,7 +743,7 @@
       }
     ]
   },
-  "generatedAt": "2026-12-27T06:17:00Z",
+  "generatedAt": "2026-12-27T12:20:00Z",
   "headlines": [
     {
       "category": "Conflict",
@@ -753,36 +753,56 @@
         "AP",
         "Reuters"
       ],
-      "date": "2026-12-26",
-      "headline": "Houthi missile debris kills two in Riyadh as Iran says three tankers are ablaze on mines near Hormuz",
+      "date": "2026-12-27",
+      "headline": "A tanker is set ablaze off Saudi Arabia's Gulf coast as Iran says two more tankers hit mines near Hormuz",
       "id": "hormuz-tankers-ablaze-ras-isa",
-      "lat": 24.71,
-      "lon": 46.68,
+      "lat": 27.65,
+      "lon": 50.45,
       "missed": "In Yemen the same day, a Houthi drone hit a Taiz school sheltering displaced families, killing seven and wounding 60, as the Houthis claim Mount al-Arous overlooking the besieged city.",
-      "place": "Riyadh",
+      "place": "Off Jubail, Gulf",
       "region": "Middle East",
       "source": "Al Jazeera",
-      "summary": "Saudi Civil Defence says debris from an intercepted Houthi cruise missile killed two women, one Egyptian and one Syrian, and injured 24 in the Riyadh region on 26 December, the first deaths in the capital linked to the fighting since October. Iran's navy says three tankers are on fire after hitting mines east and west of the Strait of Hormuz, and Iraq has deployed forces across Baghdad after Kataib Hezbollah told people to keep 250 metres from the US embassy.",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port"
+      "summary": "UKMTO says an unknown projectile hit a tanker's engine room about 128 km north-east of Jubail late on 26 December, starting a fire on deck though all crew are safe, while Iran says two tankers that entered its prohibited zone struck mines near Hormuz and caught fire. A day earlier, debris from an intercepted Houthi cruise missile killed two women and injured 24 in the Riyadh region, the first deaths in the capital linked to the fighting since October.",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert"
+    },
+    {
+      "category": "Conflict",
+      "country": "Ukraine",
+      "coveredBy": [
+        "Reuters",
+        "Al Jazeera"
+      ],
+      "date": "2026-12-26",
+      "headline": "Russia hits Kyiv's power and water supplies minutes after a US-brokered Christmas truce expires",
+      "id": "kyiv-strike-after-christmas-truce",
+      "lat": 50.45,
+      "lon": 30.52,
+      "missed": "The air force reported intercepting none of the ballistic missiles and only 56 of the 73 drones, and water was cut across Kyiv's eastern bank and parts of the western bank.",
+      "place": "Kyiv",
+      "region": "Europe",
+      "source": "Reuters (via Arab News)",
+      "summary": "Russia launched ballistic missiles and 73 Shahed drones soon after a 48-hour Christmas ceasefire expired at 23:01 on 25 December, killing at least one person and injuring 13 in Kyiv and damaging energy infrastructure. Zelensky says North Korean ballistic missiles hit a Kyiv power plant and warns of a possible massive attack before New Year, ahead of further truces due from 30 December and 5 January.",
+      "url": "https://www.arabnews.com/world/zelensky-says-russia-used-north-korean-missiles-on-kyiv-power-plant-3017865"
     },
     {
       "category": "Conflict",
       "country": "Lebanon",
       "coveredBy": [
         "AFP",
-        "Al Jazeera"
+        "Al Jazeera",
+        "Reuters"
       ],
-      "date": "2026-12-26",
-      "headline": "Israel says it targeted Hezbollah's military chief near Beirut, its first strike there under PM Eisenkot",
+      "date": "2026-12-27",
+      "headline": "Hezbollah confirms Israel killed its military chief in the first strike near Beirut under PM Eisenkot",
       "id": "israel-strike-beirut-hezbollah-chief",
       "lat": 33.8,
       "lon": 35.48,
       "missed": "The strike landed amid Hezbollah's longest sit-in yet on the airport road: Beirut airport suspended all flights until noon on 27 December and Middle East Airlines cancelled 36 flights.",
       "place": "Dohat al-Hoss, south of Beirut",
       "region": "Middle East",
-      "source": "AFP (via CBS News)",
-      "summary": "Israel's army says an air strike on an apartment in Dohat al-Hoss, just south of Beirut, on 26 December targeted Bilal Abu Issa, Hezbollah's chief of staff for about a year, though his death has not been confirmed. It is the first Israeli strike near the capital since Gadi Eisenkot became prime minister; the last on Beirut's southern suburbs was on 14 June.",
-      "url": "https://www.cbsnews.com/news/israel-strike-targets-hezbollah-chief-bilal-abu-issa/"
+      "source": "DW (with Reuters, AFP)",
+      "summary": "Hezbollah confirmed early on 27 December that its chief of staff, Bilal Abu Issa, was killed in an Israeli strike on an apartment in Dohat al-Hoss, just south of Beirut, the previous day. It is the first Israeli strike near the capital since Gadi Eisenkot became prime minister, and comes as Hezbollah supporters block roads in protest at government moves to seize the group's weapons.",
+      "url": "https://uk.news.yahoo.com/israel-kills-hezbollah-chief-staff-061700328.html"
     },
     {
       "category": "Conflict",
@@ -804,25 +824,6 @@
       "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-spotted-off-cuban-coast-as-fears-of-strike-grow"
     },
     {
-      "category": "Conflict",
-      "country": "Sudan",
-      "coveredBy": [
-        "Al Jazeera",
-        "Reuters"
-      ],
-      "date": "2026-12-26",
-      "headline": "Sudan calls RSF attacks from Ethiopian soil a 'declaration of war' and seeks an emergency UN meeting",
-      "id": "sudan-gallabat-rsf-ethiopia",
-      "lat": 12.96,
-      "lon": 36.15,
-      "missed": "Gedaref's governor says more than 20 drones hit the state and warned Ethiopia 'would pay a heavy price', a far sharper tone than the regional bloc IGAD's welcome for Abiy's pledge.",
-      "place": "Gallabat, Gedaref state",
-      "region": "Africa",
-      "source": "Al Jazeera",
-      "summary": "Foreign Minister Mohieddin Salem said on 26 December that Ethiopian 'aggression' through the RSF amounts to a declaration of war, after the army said it repelled fighters who crossed from Ethiopia into Gallabat at dawn on 25 December, a day after Abiy Ahmed pledged to bar attacks from Ethiopian soil. Drone strikes killed three people in Gedaref, and Khartoum has asked for an emergency Security Council meeting.",
-      "url": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of"
-    },
-    {
       "category": "Politics",
       "country": "Bangladesh",
       "coveredBy": [
@@ -830,17 +831,17 @@
         "AFP",
         "Al Jazeera"
       ],
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "headline": "Sentenced to death in absentia, Sheikh Hasina plans to cross back into Bangladesh from India on 28 December",
       "id": "hasina-return-benapole",
       "lat": 23.04,
       "lon": 88.89,
-      "missed": "Benapole Custom House is halting all import and export work on 27 and 28 December, its clearing and forwarding agents' association told members, ANI reported.",
+      "missed": "Local media report BNP activists with sticks and machetes patrolling Benapole, stopping vehicles and searching phones, while Saturday's crossings fell to about 2,200 people from roughly 3,500 a week earlier.",
       "place": "Benapole land port, Jashore",
       "region": "Asia",
-      "source": "AP (via ABC News)",
-      "summary": "The banned Awami League says the ousted prime minister will return through the Benapole crossing on Monday 28 December after more than two years of exile, while the government says she will be arrested and can come back only through extradition from India. Police say about 15,000 supporters rallied in Faridpur on 26 December during a 48-hour lockdown, blocking highways to Dhaka, and at least 26 people have died in political violence since November.",
-      "url": "https://abcnews.com/International/wireStory/bangladeshs-ousted-leader-hasina-plans-end-exile-india-139161482"
+      "source": "Outlook India",
+      "summary": "The banned Awami League says the ousted prime minister will return through the Benapole crossing on Monday 28 December after more than two years of exile, but Dhaka says she lacks travel documents and can come back only through extradition from India. Army armoured vehicles now patrol the Jashore–Benapole highway, border guards are using drones, sandbags and barbed wire, and trains to Benapole are halted until 28 December over sabotage warnings.",
+      "url": "https://www.outlookindia.com/international/sheikh-hasina-return-benapole-border-security-bunkers-drones"
     },
     {
       "category": "Politics",
@@ -859,28 +860,27 @@
       "place": "Belgrade",
       "region": "Europe",
       "source": "Al Jazeera",
-      "summary": "About 6.4 million Serbs can vote on 27 December in a snap presidential election, with student-backed chemistry professor Radomir Saičić seen as frontrunner against Ivica Dačić and Bogoljub Karić, and a run-off due within 15 days if no one passes 50%. Campaigning was suspended after explosions at the Prva Iskra factory in Barič killed at least 20 people on 12 December.",
+      "summary": "About 6.4 million Serbs can vote on 27 December in a snap presidential election, with student-backed chemistry professor Radomir Saičić seen as frontrunner against Ivica Dačić and Bogoljub Karić; polls close at 20:00 and a run-off follows within 15 days if no one passes 50%. The electoral commission put turnout at 5.01% by 10:00, roughly half the level of the 2017 and 2022 presidential votes.",
       "url": "https://www.aljazeera.com/news/2026/12/27/serbia-heads-to-presidential-polls-in-shadow-of-deadly-factory-blasts"
     },
     {
       "category": "Conflict",
-      "country": "Chad",
+      "country": "Sudan",
       "coveredBy": [
         "Al Jazeera",
-        "AFP",
         "Reuters"
       ],
       "date": "2026-12-26",
-      "headline": "Boko Haram kills 56 Chadian soldiers in a five-hour battle near the Niger border in the Lake Chad region",
-      "id": "chad-lake-soldiers-killed",
-      "lat": 13.53,
-      "lon": 14.32,
-      "missed": "It is the second heavy blow in the same area this year: a May attack on a Chadian outpost killed 23 soldiers, and Niger quit the regional joint task force in March 2025.",
-      "place": "Lac province, near the Niger border",
+      "headline": "Sudan calls RSF attacks from Ethiopian soil a 'declaration of war' and seeks an emergency UN meeting",
+      "id": "sudan-gallabat-rsf-ethiopia",
+      "lat": 12.96,
+      "lon": 36.15,
+      "missed": "Gedaref's governor says more than 20 drones hit the state and warned Ethiopia 'would pay a heavy price', a far sharper tone than the regional bloc IGAD's welcome for Abiy's pledge.",
+      "place": "Gallabat, Gedaref state",
       "region": "Africa",
-      "source": "Al Jazeera (AFP, Reuters)",
-      "summary": "Chad's army says 56 soldiers were killed and 145 wounded, including the area commander, when Boko Haram fighters attacked a patrol on 24 December in fighting that lasted nearly five hours. It claims more than 200 militants died, among them four senior leaders, and the African Union and France have condemned the attack.",
-      "url": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack"
+      "source": "Al Jazeera",
+      "summary": "Foreign Minister Mohieddin Salem said on 26 December that Ethiopian 'aggression' through the RSF amounts to a declaration of war, after the army said it repelled fighters who crossed from Ethiopia into Gallabat at dawn on 25 December, a day after Abiy Ahmed pledged to bar attacks from Ethiopian soil. Drone strikes killed three people in Gedaref, and Khartoum has asked for an emergency Security Council meeting.",
+      "url": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of"
     },
     {
       "category": "Health",
