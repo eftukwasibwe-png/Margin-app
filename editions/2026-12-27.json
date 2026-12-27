@@ -1,0 +1,596 @@
+{
+  "bubbling": [
+    {
+      "bigScore": 4,
+      "category": "Economy",
+      "country": "Uganda",
+      "date": "2026-12-23",
+      "firstFlagged": "2026-12-16",
+      "headline": "A week before EU deforestation rules bite, Uganda has mapped 1.75 million coffee plots of about four million",
+      "id": "uganda-coffee-eudr",
+      "lat": 0.35,
+      "lon": 32.58,
+      "missed": "A coffee agency official concedes non-compliant exporters may have to seek other markets, and campaigners question how farmers' personal data gathered for registration will be protected.",
+      "momentum": [
+        {
+          "date": "2026-09-14",
+          "text": "Roadshow told 1.6m of 2.8m coffee farms mapped as of March; EU rules from 30 Dec"
+        },
+        {
+          "date": "2026-12-09",
+          "text": "Ministry: 1.65m of about 4m farms mapped, 40% of target; second phase deployed"
+        },
+        {
+          "date": "2026-12-17",
+          "text": "Deputy Speaker urges MPs to prepare farmers; ministry says $1.47bn a year at risk"
+        },
+        {
+          "date": "2026-12-23",
+          "text": "1.745m coffee plots mapped and 1.639m farmers registered; EU envoy says Uganda well placed"
+        }
+      ],
+      "obscurity": 4,
+      "place": "Kampala",
+      "region": "Africa",
+      "signal": "high",
+      "source": "Uganda Broadcasting Corporation",
+      "summary": "The EU Deforestation Regulation applies to large and medium operators from 30 December, requiring coffee to be traced to the plot where it grew. Officials told a Kampala meeting on 23 December that 1.745 million plots have been mapped and 1.639 million farmers registered, against the ministry's earlier estimate of about four million farms, and more work is needed. The EU ambassador says Uganda is well placed to comply, and a €44m EU coffee programme is planned.",
+      "url": "https://ubc.go.ug/2026/12/23/uganda-on-course-to-meet-eu-coffee-export-requirements-ahead-of-december-30-deadline",
+      "watchFor": "Whether EU importers start turning away or discounting Ugandan coffee lots once the rules apply on 30 December.",
+      "why": "Uganda supplies about 9% of the coffee entering the EU and Europe takes most of its exports, so hold-ups at EU borders could hit the country's biggest export and the smallholders who grow about 80% of it."
+    },
+    {
+      "bigScore": 3,
+      "category": "Environment",
+      "country": "Philippines",
+      "date": "2026-12-24",
+      "firstFlagged": "2026-12-24",
+      "headline": "247 dead sea turtles wash up in Romblon as officials test a mining-hit river for mercury and cyanide",
+      "id": "romblon-sea-turtle-deaths",
+      "lat": 12.48,
+      "lon": 122.51,
+      "missed": "The Supreme Court petition says turtles are also dying in Oriental Mindoro and Masbate, and drift modelling points to waters off Magdiwang and Burias Island rather than Romblon's own shores.",
+      "momentum": [
+        {
+          "date": "2026-12-21",
+          "text": "Romblon toll reaches 247 green, hawksbill and olive ridley turtles in 10 towns"
+        },
+        {
+          "date": "2026-12-22",
+          "text": "DENR probes Sibuyan pocket mining; first Nailog River tests within standards"
+        },
+        {
+          "date": "2026-12-22",
+          "text": "Drift models point to waters off Magdiwang and Burias Island, Masbate"
+        },
+        {
+          "date": "2026-12-23",
+          "text": "Teacher asks Supreme Court for writ of kalikasan and a coastal protection perimeter"
+        },
+        {
+          "date": "2026-12-24",
+          "text": "Romblon toll reaches 263 across 11 towns; cause still undetermined"
+        },
+        {
+          "date": "2026-12-24",
+          "text": "Biotoxin results in but lack turtle benchmarks; heavy-metal tests still pending"
+        }
+      ],
+      "obscurity": 3,
+      "place": "Magdiwang, Sibuyan Island",
+      "region": "Asia",
+      "signal": "high",
+      "source": "GMA News",
+      "summary": "Romblon's provincial government counts 263 dead sea turtles across 11 towns as of 24 December, 217 of them green turtles, and the cause is still undetermined. DENR is checking whether small-scale mining on Sibuyan Island played a part, and a teacher has asked the Supreme Court for a writ of kalikasan and a protective perimeter in the affected waters.",
+      "url": "https://www.gmanetwork.com/news/topstories/regions/1013640/pawikan-death-toll-in-romblon-rises-to-263/story/",
+      "watchFor": "DENR's mercury and cyanide results from Sibuyan's rivers, or the Supreme Court's response to the writ of kalikasan petition.",
+      "why": "If tests tie the deaths to mining waste or a toxin in seagrass, it could implicate mining on Sibuyan and raise food-safety questions for fishing grounds shared by Romblon and Masbate."
+    },
+    {
+      "bigScore": 3,
+      "category": "Society",
+      "country": "Russia",
+      "date": "2026-12-27",
+      "firstFlagged": "2026-12-25",
+      "headline": "An Arctic port of 19,000 enters a sixth day of heating failures as its governor calls repair reports false",
+      "id": "russia-winter-heating-failures",
+      "lat": 69.4,
+      "lon": 86.18,
+      "missed": "Dudinka's utility repair budget had been cut from 9 million roubles to 820,000, BBC Russian found, while officials had admitted its 50–60-year-old pipes were over 70% worn.",
+      "momentum": [
+        {
+          "date": "2026-12-21",
+          "text": "Deep freeze sets off heating and water failures across several Russian regions"
+        },
+        {
+          "date": "2026-12-23",
+          "text": "Day two: about 30 Dudinka blocks unheated, flats at −10C; 70,000+ hit in 13 regions"
+        },
+        {
+          "date": "2026-12-24",
+          "text": "Putin rebukes governors over Dudinka; two reported dead in unheated flats"
+        },
+        {
+          "date": "2026-12-25",
+          "text": "Governor flies in; 27 pupils from a children's home moved to Norilsk"
+        },
+        {
+          "date": "2026-12-26",
+          "text": "Heat back in 95 of 126 blocks; about −30C forecast by 28 December"
+        },
+        {
+          "date": "2026-12-27",
+          "text": "Governor says the utility falsely reported blocks heated; more cold flats found"
+        }
+      ],
+      "obscurity": 4,
+      "place": "Dudinka, Krasnoyarsk Krai",
+      "region": "Asia",
+      "signal": "high",
+      "source": "VZGLYAD",
+      "summary": "A power failure on the night of 21–22 December cut electricity, heat and water to 126 apartment blocks and more than 19,000 people in Dudinka, the Taimyr port that ships Nornickel's metals, and heat was back in only 95 blocks by 26 December. Governor Mikhail Kotyukov now says the management company's reports that work was finished were apparently false, as residents' complaints uncovered more unheated homes; over 300 specialists worked overnight with equipment flown from Krasnoyarsk and Moscow, after Putin rebuked governors over the crisis.",
+      "url": "https://vz.ru/news/2026/12/27/1494331.html",
+      "watchFor": "Whether heat reaches every flat in all 126 blocks before temperatures near −30C forecast for 28 December, and any federal action against the utility.",
+      "why": "A presidential rebuke has made one town's breakdown a national test; if January frosts bring similar failures to larger cities while networks up to 80% worn go unrepaired, outages could become a humanitarian and political problem for the Kremlin."
+    },
+    {
+      "bigScore": 2,
+      "category": "Economy",
+      "country": "Kyrgyzstan",
+      "date": "2026-12-24",
+      "firstFlagged": "2026-12-05",
+      "headline": "Kyrgyzstan's central bank sells $265m, its most this year, taking 2026's som defence to $3.12bn",
+      "id": "kyrgyz-som-interventions",
+      "lat": 42.87,
+      "lon": 74.59,
+      "missed": "All 17 of this year's interventions were dollar sales, about $618m of them in December alone, yet the bank gives no reason beyond smoothing sharp swings.",
+      "momentum": [
+        {
+          "date": "2026-12-02",
+          "text": "National Bank sells $218m, one of its largest interventions of the year"
+        },
+        {
+          "date": "2026-12-03",
+          "text": "Data show reserves fell about $200m in October; 2026 sales near $2.5bn"
+        },
+        {
+          "date": "2026-12-10",
+          "text": "Som holds at 87.45 per dollar; 2026 sales total about $2.72bn, with no purchases"
+        },
+        {
+          "date": "2026-12-15",
+          "text": "16th intervention: $135m sold; 2026 total $2.85bn, 3.35 times 2025's"
+        },
+        {
+          "date": "2026-12-18",
+          "text": "17th intervention: $264.9m sold, the year's largest; 2026 total reaches $3.12bn"
+        },
+        {
+          "date": "2026-12-24",
+          "text": "Dollar shortage reports grow; National Bank says banks hold enough cash and non-cash FX"
+        }
+      ],
+      "obscurity": 4,
+      "place": "Bishkek",
+      "region": "Asia",
+      "signal": "high",
+      "source": "Economist.kg",
+      "summary": "Reports of dollar shortages on Kyrgyzstan's domestic market are growing more frequent, prompting the National Bank to insist commercial banks hold enough cash and non-cash dollars. It has sold $617.9m since 1 December, including a record $264.9m on 18 December, taking 2026's 17 interventions, all sales, to $3.12bn.",
+      "url": "https://economist.kg/dengi/2026/12/24/natsbank-prokommentiroval-soobshcheniia-o-nekhvatke-dollarov-v-kyrgyzstane/",
+      "watchFor": "Further large dollar sales before the year ends, visible queues or rationing at exchange offices, or a sharp fall in the som.",
+      "why": "Selling on this scale steadily drains reserves; if the pressure behind it persists, it could end in a sharper adjustment of the som, which would ripple through a small, import-dependent economy."
+    },
+    {
+      "bigScore": 2,
+      "category": "Environment",
+      "country": "Zambia",
+      "date": "2026-12-25",
+      "firstFlagged": "2026-12-26",
+      "headline": "A Copperbelt tailings dam has failed twice this year, the latest breach sending mine waste towards the Kafue",
+      "id": "zambia-kitwe-tailings-collapse",
+      "lat": -12.8,
+      "lon": 28.21,
+      "missed": "Kitwe's water utility says its supply is safe only because the Chibuluma joins the Kafue downstream of its intakes, and the government has not said which substances were released.",
+      "momentum": [
+        {
+          "date": "2026-03-30",
+          "text": "Earlier partial collapse reported at the TD33C waste facility near Kitwe"
+        },
+        {
+          "date": "2026-12-17",
+          "text": "TD33C walls break; Chibuluma Stream samples come back brown and highly turbid"
+        },
+        {
+          "date": "2026-12-19",
+          "text": "Three ministers inspect; Krisos ordered to contain the spill at its own cost"
+        },
+        {
+          "date": "2026-12-21",
+          "text": "Joint statement warns against using stream water; Nkana Water says supply safe"
+        },
+        {
+          "date": "2026-12-25",
+          "text": "Heavy-metal results still unpublished; ministry gives no date for them"
+        }
+      ],
+      "obscurity": 4,
+      "place": "Kitwe, Copperbelt Province",
+      "region": "Africa",
+      "signal": "medium",
+      "source": "Mongabay",
+      "summary": "The walls of the TD33C waste facility near Kitwe, owned by Krisos Manufacturing, gave way on 17 December, turning the Chibuluma Stream, a Kafue tributary, brown and highly turbid. The government has told residents not to drink, cook with, bathe in or fish from the stream and ordered the firm to contain the spill at its own cost, but heavy-metal results have not been released.",
+      "url": "https://news.mongabay.com/short-article/2026/12/latest-mining-waste-spill-in-zambia-raises-concerns-over-environmental-oversight/",
+      "watchFor": "The heavy-metal test results the government has promised, or signs of contamination further down the Kafue.",
+      "why": "A 2025 acid spill into the Kafue from a Chinese-owned mine became an international story; if tests show toxic metals, this repeat failure at a dam that partly collapsed in March could reopen questions about how Copperbelt waste dams are overseen."
+    },
+    {
+      "bigScore": 1,
+      "category": "Economy",
+      "country": "Fiji",
+      "date": "2026-12-23",
+      "firstFlagged": "2026-12-18",
+      "headline": "Drought damage to Fiji's sugar cane is turning irreversible on 65% of surveyed farms",
+      "id": "fiji-cane-drought-damage",
+      "lat": -17.62,
+      "lon": 177.45,
+      "missed": "More than half of newly surveyed growers had applied no fertiliser and 59% had done no weed control while waiting for rain; the institute's next survey is due in February.",
+      "momentum": [
+        {
+          "date": "2026-11-07",
+          "text": "FSC chief warns 2027 losses could exceed past droughts that cut cane output by up to 36%"
+        },
+        {
+          "date": "2026-12-16",
+          "text": "SRIF survey: irreversible leaf drying on 65% of revisited farms, up from 18%"
+        },
+        {
+          "date": "2026-12-19",
+          "text": "Fiji extends drought state of disaster 30 days; 29 of 44 monitored water sources critical"
+        },
+        {
+          "date": "2026-12-23",
+          "text": "Fiji Met: strong-to-very-strong El Niño near record levels could peak in January"
+        }
+      ],
+      "obscurity": 5,
+      "place": "Western Viti Levu cane belt",
+      "region": "Oceania",
+      "signal": "medium",
+      "source": "The Fiji Times via PACNEWS (Islands Business)",
+      "summary": "A Sugar Research Institute of Fiji survey on 1-2 December across all eight cane districts found leaf drying that does not recover after rain on 65% of revisited farms, up from 18% in October. Average soil moisture on those farms fell from 21.5% to 11.8%, and shoots grew about 6 cm a month against an expected 32 cm. The Fiji Meteorological Service now says a strong-to-very-strong El Niño, near record levels, could peak in January.",
+      "url": "https://islandsbusiness.com/pacnews/pacnews-three-23-december-2026/",
+      "watchFor": "The Sugar Research Institute's February 2027 survey, or any official forecast of a smaller 2027 cane crush.",
+      "why": "The Fiji Sugar Corporation has already warned 2027 could be among the hardest years on record; if the damage cannot be reversed, an El Niño drought could become an export and rural-income shock."
+    }
+  ],
+  "date": "2026-12-27",
+  "generatedAt": "2026-12-27T06:17:00Z",
+  "headlines": [
+    {
+      "category": "Conflict",
+      "country": "Saudi Arabia",
+      "coveredBy": [
+        "Al Jazeera",
+        "AP",
+        "Reuters"
+      ],
+      "date": "2026-12-26",
+      "headline": "Houthi missile debris kills two in Riyadh as Iran says three tankers are ablaze on mines near Hormuz",
+      "id": "hormuz-tankers-ablaze-ras-isa",
+      "lat": 24.71,
+      "lon": 46.68,
+      "missed": "In Yemen the same day, a Houthi drone hit a Taiz school sheltering displaced families, killing seven and wounding 60, as the Houthis claim Mount al-Arous overlooking the besieged city.",
+      "place": "Riyadh",
+      "region": "Middle East",
+      "source": "Al Jazeera",
+      "summary": "Saudi Civil Defence says debris from an intercepted Houthi cruise missile killed two women, one Egyptian and one Syrian, and injured 24 in the Riyadh region on 26 December, the first deaths in the capital linked to the fighting since October. Iran's navy says three tankers are on fire after hitting mines east and west of the Strait of Hormuz, and Iraq has deployed forces across Baghdad after Kataib Hezbollah told people to keep 250 metres from the US embassy.",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port"
+    },
+    {
+      "category": "Conflict",
+      "country": "Lebanon",
+      "coveredBy": [
+        "AFP",
+        "Al Jazeera"
+      ],
+      "date": "2026-12-26",
+      "headline": "Israel says it targeted Hezbollah's military chief near Beirut, its first strike there under PM Eisenkot",
+      "id": "israel-strike-beirut-hezbollah-chief",
+      "lat": 33.8,
+      "lon": 35.48,
+      "missed": "The strike landed amid Hezbollah's longest sit-in yet on the airport road: Beirut airport suspended all flights until noon on 27 December and Middle East Airlines cancelled 36 flights.",
+      "place": "Dohat al-Hoss, south of Beirut",
+      "region": "Middle East",
+      "source": "AFP (via CBS News)",
+      "summary": "Israel's army says an air strike on an apartment in Dohat al-Hoss, just south of Beirut, on 26 December targeted Bilal Abu Issa, Hezbollah's chief of staff for about a year, though his death has not been confirmed. It is the first Israeli strike near the capital since Gadi Eisenkot became prime minister; the last on Beirut's southern suburbs was on 14 June.",
+      "url": "https://www.cbsnews.com/news/israel-strike-targets-hezbollah-chief-bilal-abu-issa/"
+    },
+    {
+      "category": "Conflict",
+      "country": "Cuba",
+      "coveredBy": [
+        "Al Jazeera",
+        "Reuters"
+      ],
+      "date": "2026-12-26",
+      "headline": "US warship filmed off eastern Cuba as Trump says he will decide on military action within weeks",
+      "id": "us-warship-off-cuba",
+      "lat": 21.3,
+      "lon": -77.02,
+      "missed": "Cuba's tourist lifeline was thinning before any strike: WestJet suspended all Cuba flights in June, and Canadian visits, once over a million a year, were about 127,000 in early 2026.",
+      "place": "Off Playa Covarrubias, Las Tunas",
+      "region": "Americas",
+      "source": "Al Jazeera",
+      "summary": "Passengers on the cruise ship MS Volendam filmed the USS Hershel 'Woody' Williams, an expeditionary sea base that stages helicopters and special forces, about 12 km off Playa Covarrubias on 24 December, footage Reuters verified. Trump says he will decide within a couple of weeks whether military action is needed, Trinidad and Tobago has pulled its diplomats from Havana, and hundreds of US Marines are heading to Guantánamo Bay for exercises.",
+      "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-spotted-off-cuban-coast-as-fears-of-strike-grow"
+    },
+    {
+      "category": "Conflict",
+      "country": "Sudan",
+      "coveredBy": [
+        "Al Jazeera",
+        "Reuters"
+      ],
+      "date": "2026-12-26",
+      "headline": "Sudan calls RSF attacks from Ethiopian soil a 'declaration of war' and seeks an emergency UN meeting",
+      "id": "sudan-gallabat-rsf-ethiopia",
+      "lat": 12.96,
+      "lon": 36.15,
+      "missed": "Gedaref's governor says more than 20 drones hit the state and warned Ethiopia 'would pay a heavy price', a far sharper tone than the regional bloc IGAD's welcome for Abiy's pledge.",
+      "place": "Gallabat, Gedaref state",
+      "region": "Africa",
+      "source": "Al Jazeera",
+      "summary": "Foreign Minister Mohieddin Salem said on 26 December that Ethiopian 'aggression' through the RSF amounts to a declaration of war, after the army said it repelled fighters who crossed from Ethiopia into Gallabat at dawn on 25 December, a day after Abiy Ahmed pledged to bar attacks from Ethiopian soil. Drone strikes killed three people in Gedaref, and Khartoum has asked for an emergency Security Council meeting.",
+      "url": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of"
+    },
+    {
+      "category": "Politics",
+      "country": "Bangladesh",
+      "coveredBy": [
+        "AP",
+        "AFP",
+        "Al Jazeera"
+      ],
+      "date": "2026-12-26",
+      "headline": "Sentenced to death in absentia, Sheikh Hasina plans to cross back into Bangladesh from India on 28 December",
+      "id": "hasina-return-benapole",
+      "lat": 23.04,
+      "lon": 88.89,
+      "missed": "Benapole Custom House is halting all import and export work on 27 and 28 December, its clearing and forwarding agents' association told members, ANI reported.",
+      "place": "Benapole land port, Jashore",
+      "region": "Asia",
+      "source": "AP (via ABC News)",
+      "summary": "The banned Awami League says the ousted prime minister will return through the Benapole crossing on Monday 28 December after more than two years of exile, while the government says she will be arrested and can come back only through extradition from India. Police say about 15,000 supporters rallied in Faridpur on 26 December during a 48-hour lockdown, blocking highways to Dhaka, and at least 26 people have died in political violence since November.",
+      "url": "https://abcnews.com/International/wireStory/bangladeshs-ousted-leader-hasina-plans-end-exile-india-139161482"
+    },
+    {
+      "category": "Politics",
+      "country": "Serbia",
+      "coveredBy": [
+        "Al Jazeera",
+        "AFP",
+        "Reuters"
+      ],
+      "date": "2026-12-27",
+      "headline": "Serbia votes for a president in a three-way race, with Vučić's party fielding no candidate",
+      "id": "serbia-presidential-vote",
+      "lat": 44.79,
+      "lon": 20.45,
+      "missed": "Media-regulator data show campaign coverage filled at most 5.42% of monitored broadcasters' airtime, with no candidate presentations or ads, and analysts expect turnout well below October's 68.9%.",
+      "place": "Belgrade",
+      "region": "Europe",
+      "source": "Al Jazeera",
+      "summary": "About 6.4 million Serbs can vote on 27 December in a snap presidential election, with student-backed chemistry professor Radomir Saičić seen as frontrunner against Ivica Dačić and Bogoljub Karić, and a run-off due within 15 days if no one passes 50%. Campaigning was suspended after explosions at the Prva Iskra factory in Barič killed at least 20 people on 12 December.",
+      "url": "https://www.aljazeera.com/news/2026/12/27/serbia-heads-to-presidential-polls-in-shadow-of-deadly-factory-blasts"
+    },
+    {
+      "category": "Conflict",
+      "country": "Chad",
+      "coveredBy": [
+        "Al Jazeera",
+        "AFP",
+        "Reuters"
+      ],
+      "date": "2026-12-26",
+      "headline": "Boko Haram kills 56 Chadian soldiers in a five-hour battle near the Niger border in the Lake Chad region",
+      "id": "chad-lake-soldiers-killed",
+      "lat": 13.53,
+      "lon": 14.32,
+      "missed": "It is the second heavy blow in the same area this year: a May attack on a Chadian outpost killed 23 soldiers, and Niger quit the regional joint task force in March 2025.",
+      "place": "Lac province, near the Niger border",
+      "region": "Africa",
+      "source": "Al Jazeera (AFP, Reuters)",
+      "summary": "Chad's army says 56 soldiers were killed and 145 wounded, including the area commander, when Boko Haram fighters attacked a patrol on 24 December in fighting that lasted nearly five hours. It claims more than 200 militants died, among them four senior leaders, and the African Union and France have condemned the attack.",
+      "url": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack"
+    },
+    {
+      "category": "Health",
+      "country": "Democratic Republic of the Congo",
+      "coveredBy": [
+        "Al Jazeera",
+        "AP"
+      ],
+      "date": "2026-12-26",
+      "headline": "Congo's Ebola deaths pass 7,000 as fighting in the east hampers the response to the Bundibugyo strain",
+      "id": "drc-ebola-7000-deaths",
+      "lat": 0.49,
+      "lon": 29.47,
+      "missed": "After attacks in Mabalako displaced over 34,000 people, including five confirmed patients and about 1,000 contacts, new infections there doubled within a month and three health facilities were looted and burned.",
+      "place": "Beni, North Kivu",
+      "region": "Africa",
+      "source": "Al Jazeera",
+      "summary": "The health ministry reported 7,021 deaths among 13,946 confirmed cases on 26 December in the outbreak declared in Ituri on 15 May, with the death rate topping 50% this month and exceeding 60% in parts of Beni. There is no approved vaccine or treatment for the Bundibugyo virus, and WHO chief Tedros Adhanom Ghebreyesus has called for a ceasefire so health workers can operate safely.",
+      "url": "https://www.aljazeera.com/news/2026/12/26/ebola-death-toll-surpasses-7000-in-dr-congo"
+    }
+  ],
+  "note": "Today's Margin is about what lasts and resurfaces: a bronze tube with two unknown Venetic words, Urartian bread ovens, a lost Carian hill-fort. On the watchlist, Dudinka's governor says its heating firm misreported repairs.",
+  "stories": [
+    {
+      "category": "Culture",
+      "country": "Slovenia",
+      "date": "2026-12-19",
+      "headline": "A 15 cm bronze tube a detectorist found in Slovenia holds two Venetic words seen nowhere else",
+      "id": "venetic-bronze-tube-slovenia",
+      "lat": 45.62,
+      "lead": true,
+      "lon": 14.24,
+      "missed": "Repanšek still cannot explain an upside-down V standing alone after a long gap at the tube's narrow end, and suspects a magical symbol rather than a letter.",
+      "obscurity": 4,
+      "place": "Gradišče nad Knežakom",
+      "region": "Europe",
+      "source": "Svet24",
+      "summary": "Found about 15 years ago by an unauthorised metal detectorist and assigned to the National Museum of Slovenia in 2024, the ritually broken bronze tube carries 65 letters in five lines from the 4th–3rd century BC. Linguist Luka Repanšek reads it as a dedication to ancestors on behalf of an assembly, naming three villagers and their fathers. Two words, tevtanija (a decision-making body) and avtobos ('those who departed'), appear in no other Venetic inscription.",
+      "url": "https://svet24.si/novice/slovenija/najdba-luka-repansek-venetski-zapis-1948565",
+      "why": "One small object has given an Iron Age community a word for its own assembly, a glimpse of local politics that no grave goods could show."
+    },
+    {
+      "category": "History",
+      "country": "Armenia",
+      "date": "2026-12-26",
+      "headline": "Three 2,700-year-old ovens in one Armenian room look like a Urartian city bakery, fired partly with dung",
+      "id": "urartu-bakery-argishtikhinili",
+      "lat": 40.08,
+      "lon": 43.99,
+      "missed": "Storage jars holding over 1,000 litres, previously found mainly in Urartian citadel storerooms, turned up here too, suggesting the city's administration ran food production beyond the fortress.",
+      "obscurity": 4,
+      "place": "Argishtikhinili, Nor Armavir",
+      "region": "Asia",
+      "source": "Nauka w Polsce (PAP)",
+      "summary": "At Argishtikhinili, founded around 774 BC by King Argishti I on Davti Blur hill, an Armenian-Polish team found a 6.5 by 5.5 m room with three cylindrical ovens set in a clay bench, and probably a fourth. Charred wheat, barley, millet and lentils lay inside, and coprolites show dung was burned alongside wood. The ovens resemble the tondir still used to bake lavash.",
+      "url": "https://naukawpolsce.pl/aktualnosci/news,116591,armenia-odkryto-piece-chlebowe-sprzed-27-tys-lat-mozliwe-pozostalosci",
+      "why": "The lavash oven, now on UNESCO's heritage list, may have a 2,700-year pedigree, and more ovens than any family needed hints at an organised bread supply."
+    },
+    {
+      "category": "History",
+      "country": "Turkey",
+      "date": "2026-12-26",
+      "headline": "A walled hilltop near Stratonikeia may be the centre of Idrias, a lost Carian land named by Herodotus",
+      "id": "idrias-carian-hillfort",
+      "lat": 37.27,
+      "lon": 28.12,
+      "missed": "It remains only a candidate until an inscription or stronger evidence turns up, and modern mining has already altered parts of the landscape around both sites.",
+      "obscurity": 4,
+      "place": "Kül Dağı Kale Tepe, Muğla province",
+      "region": "Middle East",
+      "source": "Arkeonews",
+      "summary": "Selçuk University archaeologist Aytekin Büyüközer examined Kül Dağı Kale Tepe, a 572 m hill south-east of Stratonikeia, where stone walls still up to about 3 m high enclose some 8,500 m² and pottery runs from Geometric to Classical times. He proposes it as a candidate centre of Idrias, where Herodotus says Carians gathered before the Ionian Revolt of 499 BC; a second fort 14 km away encloses about 5,000 m².",
+      "url": "https://arkeonews.net/2500-year-old-fortified-settlement-may-be-herodotus-lost-carian-city-of-idrias/",
+      "why": "A territory known for 2,500 years only from Herodotus and Athenian tribute lists may finally have a hill to stand on."
+    },
+    {
+      "category": "Science",
+      "country": "Iraq",
+      "date": "2026-12-26",
+      "headline": "AI checking Babylonian star diaries against the computed sky caught a bug in modern astronomy software",
+      "id": "babylon-diaries-ai-sky",
+      "lat": 32.54,
+      "lon": 44.42,
+      "missed": "The results are preliminary; the team hopes a searchable database could later help date tablets, and one diary records a lunar eclipse beside Alexander's victory at Gaugamela.",
+      "obscurity": 4,
+      "place": "Babylon",
+      "region": "Middle East",
+      "source": "Arkeonews (University of Chicago)",
+      "summary": "A University of Chicago team led by statistician Aaron Schein combines language models with Bayesian statistics to pull observations from Babylon's astronomical diaries, which span the 7th to 1st centuries BCE, and test them against calculated positions of the Moon and planets. Mismatches flag errors in the AI, translations, calendar conversions or the ancient records. Early results refine the Babylonian astronomical cubit and independently spotted known errors in an older chronology.",
+      "url": "https://arkeonews.net/ai-babylonian-astronomical-diaries/",
+      "why": "Clay-tablet notes such as the Moon sitting 'two cubits and eight fingers' east of Saturn are precise enough to audit both a machine and the tools modern astronomers use."
+    },
+    {
+      "category": "Places",
+      "country": "Australia",
+      "date": "2026-12-24",
+      "headline": "A remote Arnhem Land town is losing its barge-fed supermarket, so Aboriginal-run farms are planting more",
+      "id": "nhulunbuy-supermarket-farms",
+      "lat": -12.18,
+      "lon": 136.78,
+      "missed": "The supermarket exit is only the first blow: Rio Tinto is set to close its bauxite mine, the town's main employer, in 2029.",
+      "obscurity": 4,
+      "place": "Nhulunbuy, East Arnhem Land",
+      "region": "Oceania",
+      "source": "ABC News (ABC Rural)",
+      "summary": "Woolworths plans to close its Nhulunbuy store, which it calls one of its most remote because all stock arrives by ocean barge, in a town of more than 3,000 that serves over 25 homeland communities. Yirrkala Farm, revived by the Gumatj Corporation with two other Aboriginal corporations, is lending tools to three homelands, including Garrthalala, two hours away, where some families charter flights to shop.",
+      "url": "https://www.abc.net.au/news/2026-12-24/nhulunbuy-east-arnhem-woolworths-exit-food-supply-gap-farms/107478858",
+      "why": "When a remote town's big grocer leaves, food security can fall to a 10-person farm whose bananas were wiped out by disease in 2012."
+    },
+    {
+      "category": "Animals",
+      "country": "Guadeloupe",
+      "date": "2026-12-25",
+      "headline": "Manatees are reaching Caribbean islands that had seen few or none in generations, and no one knows why",
+      "id": "lesser-antilles-manatees-return",
+      "lat": 16.33,
+      "lon": -61.35,
+      "missed": "The numbers behind the story are shaky: the IUCN's Greater Caribbean estimate of 7,315 is highly uncertain, many areas lack new data for over 15 years, and US endangered listing remains unfinalised.",
+      "obscurity": 4,
+      "place": "Le Moule, Guadeloupe",
+      "region": "Americas",
+      "source": "Mongabay",
+      "summary": "Since July 2025 manatees have been confirmed in Guadeloupe, Anguilla, Antigua and Saint Barthélemy, and sightings in the US Virgin Islands have risen markedly since 2018. Guadeloupe's arrival, a rehabilitated female called Taicaraya, was its first free-ranging manatee in about a century and crossed roughly 500 km of open sea from Puerto Rico after her satellite tag fell off. Scientists cannot yet tell whether the animals are reclaiming old range, expanding or being pushed off course.",
+      "url": "https://news.mongabay.com/2026/12/as-manatees-reappear-across-the-caribbean-conservationists-push-for-regional-cooperation/",
+      "why": "A slow coastal mammal turning up along a whole island chain could be an early signal of change at sea, and the region is barely equipped to follow it."
+    },
+    {
+      "category": "History",
+      "country": "Egypt",
+      "date": "2026-12-26",
+      "headline": "A Coptic-era house at Dendera still has its red and white plaster, wine amphorae and a basin for storing wine",
+      "id": "dendera-coptic-house",
+      "lat": 26.14,
+      "lon": 32.67,
+      "missed": "The site layers history on history: reused stone blocks carry the names of Senusret I and Ptolemy II, and a pottery kiln lies beneath a chapel of the Roman emperor Claudius.",
+      "obscurity": 4,
+      "place": "Dendera, Qena governorate",
+      "region": "Africa",
+      "source": "HeritageDaily",
+      "summary": "An Ain Shams University team led by Mamdouh El-Damaty uncovered a mudbrick house thought to be linked to the ancient Diocese of Dendera, a bishop's seat since the 4th century AD. Its rooms keep red and white plaster and original floors, with amphorae, a wine-storage basin and signs of pottery-making; one room of about 1.55 by 1.45 m has a small plastered niche.",
+      "url": "https://www.heritagedaily.com/2026/12/ancient-residential-building-reveals-evidence-of-coptic-life-at-dendera/160489",
+      "why": "It is a rare look at ordinary domestic life, wine jars included, in a town that has been a bishop's seat since the 4th century."
+    },
+    {
+      "category": "History",
+      "country": "United Kingdom",
+      "date": "2026-12-23",
+      "headline": "Laying a new water main in Hampshire, diggers hit five ancient wells, one mended with an old shovel blade",
+      "id": "hampshire-pipeline-wooden-wells",
+      "lat": 50.98,
+      "lon": -1.36,
+      "missed": "Pottery shows the spring was still supplying water in Roman times, and the Roman plank-lined well's date awaits tree-ring analysis.",
+      "obscurity": 4,
+      "place": "Otterbourne to Southampton, Hampshire",
+      "region": "Europe",
+      "source": "HeritageDaily",
+      "summary": "Archaeology South-East found five Iron Age and Roman wells around a natural spring on the route of the 19 km Southampton Link Main, a £100m pipeline. Four are hollowed oak trunks, the largest about 70 cm across and one radiocarbon-dated to 719–396 BC, and another was repaired in antiquity with a repurposed wooden shovel blade. Waterlogged soil has kept axe marks visible on some timbers.",
+      "url": "https://www.heritagedaily.com/2026/12/2700-year-old-wooden-wells-unearthed-during-hampshire-pipeline-project/160463",
+      "why": "A modern water project ran straight into the local water supply of nearly 3,000 years ago, complete with its makeshift repairs."
+    },
+    {
+      "category": "Animals",
+      "country": "Sri Lanka",
+      "date": "2026-12-24",
+      "headline": "Asking Sri Lanka's wildlife rangers what elephants eat doubled the known menu, to 234 plant species",
+      "id": "sri-lanka-ranger-elephant-diet",
+      "lat": 6.93,
+      "lon": 79.86,
+      "missed": "The authors argue crop raiding mixes opportunistic calorie-seeking with landscape factors rather than simply signalling degraded forest, challenging a common explanation for the conflict.",
+      "obscurity": 4,
+      "place": "Colombo",
+      "region": "Asia",
+      "source": "Mongabay",
+      "summary": "Researchers questioned frontline Department of Wildlife Conservation rangers with at least five years in the field, without prompting them with plant names, and recorded 234 forage species from 67 families, more than double previous records. In the dry season elephants turn to trees and bark, apparently as fallback food, and cultivated crops make up about 12% of the species documented.",
+      "url": "https://news.mongabay.com/2026/12/what-wildlife-rangers-know-about-hungry-elephants-could-reshape-coexistence-in-sri-lanka/",
+      "why": "Rangers' field knowledge more than doubled the scientific record, a cheap shortcut in a country where elephants and farmers compete for the same land."
+    }
+  ],
+  "track": {
+    "avgLeadDays": 3,
+    "flagged": 17,
+    "mainstream": 1,
+    "promoted": [
+      {
+        "date": "2026-12-21",
+        "flagged": "2026-12-18",
+        "id": "chile-los-bronces-spill"
+      }
+    ],
+    "since": "2026-12-06"
+  }
+}
