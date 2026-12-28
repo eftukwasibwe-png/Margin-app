@@ -1,0 +1,341 @@
+{
+  "bubbling": [
+    {
+      "bigScore": 2,
+      "category": "Health",
+      "country": "Uganda",
+      "date": "2026-12-27",
+      "firstFlagged": "2026-12-27",
+      "headline": "A woman dies in a stampede as Arua police break up a banned disco, as Ebola gathering rules bite in West Nile",
+      "id": "west-nile-ebola-enforcement",
+      "lat": 3.02,
+      "lon": 30.91,
+      "missed": "In Nebbi, police reportedly dispersed children at a daytime show, confiscated music equipment and caned organisers, while night discos still run in some towns, fuelling accusations of selective enforcement.",
+      "momentum": [
+        {
+          "date": "2026-11-19",
+          "text": "Written Health ministry clearance required for mass gatherings in border districts"
+        },
+        {
+          "date": "2026-12-07",
+          "text": "Directive keeps concerts, festivals and music shows suspended"
+        },
+        {
+          "date": "2026-12-26",
+          "text": "Woman trampled as revellers flee police at an unauthorised Arua disco"
+        }
+      ],
+      "nation": "Northern",
+      "obscurity": 3,
+      "place": "Ayivu West, Arua City",
+      "region": "Africa",
+      "signal": "medium",
+      "source": "Nile Post",
+      "summary": "A 20-year-old woman was trampled at about 1am on 26 December when revellers fled a police patrol enforcing Health ministry rules at an unauthorised disco at Andelizua Trading Centre in Arua City. Since 19 November, mass gatherings in high-risk border districts have needed written ministry clearance, and a 7 December directive keeps concerts and festivals suspended.",
+      "url": "https://nilepost.co.ug/crime/397022/woman-dies-in-stampede-as-revellers-flee-police-enforcing-ebola-restrictions-in-arua",
+      "watchFor": "A post-mortem result or arrests in the Arua case, complaints to the Human Rights Commission over the Nebbi canings, or a Health ministry decision on New Year gatherings.",
+      "why": "With New Year events still banned and enforcement described as uneven, further injuries or complaints could push the Health ministry and police to explain publicly how the Ebola restrictions are policed."
+    },
+    {
+      "bigScore": 2,
+      "category": "Economy",
+      "country": "Uganda",
+      "date": "2026-12-24",
+      "firstFlagged": "2026-12-24",
+      "headline": "Foot-and-mouth vaccination stalls in Ankole: Ntungamo reaches 5% of herds, Kazo threatens arrests",
+      "id": "ankole-fmd-vaccination-gap",
+      "lat": -0.88,
+      "lon": 30.26,
+      "missed": "Ntungamo leaders say cattle are being moved at night to Rukiga to dodge the quarantine and allege some enforcement staff are corrupt, a route by which the disease could reach Kigezi.",
+      "momentum": [
+        {
+          "date": "2026-12-21",
+          "text": "Groundbreaking for a national foot-and-mouth vaccine factory at Nakyesasa"
+        },
+        {
+          "date": "2026-12-23",
+          "text": "Ntungamo: about 5% of animals vaccinated; Ngoma raises UGX 4m of UGX 70m target"
+        },
+        {
+          "date": "2026-12-24",
+          "text": "Kazo council threatens action against farmers resisting vaccination"
+        }
+      ],
+      "nation": "Western",
+      "obscurity": 3,
+      "place": "Ntungamo and Kazo",
+      "region": "Africa",
+      "signal": "medium",
+      "source": "Nile Post",
+      "summary": "Ntungamo, under foot-and-mouth quarantine since February with livestock markets closed, has vaccinated about 32,000 of 632,000 animals, and its Ngoma sub-county has collected UGX 4 million of a UGX 70 million livestock revenue target. In neighbouring Kazo, where the disease is in nine sub-counties, the council has resolved to act against farmers who refuse to pay UGX 8,000 a cow, some of whom say vaccinated animals still died.",
+      "url": "https://nilepost.co.ug/news/396524/fmd-quarantine-leaves-ntungamo-sub-county-with-shs4m-in-livestock-revenue-against-shs70m-target",
+      "watchFor": "Arrests of farmers in Kazo, the Ntungamo vaccination drive planned for early January, the quarantine being extended, or foot-and-mouth reported in Rukiga.",
+      "why": "With markets shut across two cattle districts and vaccination far below target, a prolonged quarantine or arrests of farmers could turn a local animal-health problem into a national question over the vaccination programme."
+    },
+    {
+      "bigScore": 2,
+      "category": "Environment",
+      "country": "Uganda",
+      "date": "2026-12-20",
+      "firstFlagged": "2026-12-21",
+      "headline": "Boundary pillars go up along four rivers in oil-rich Buliisa, and farmers who stay put face eviction",
+      "id": "buliisa-river-boundaries",
+      "lat": 2.2,
+      "lon": 31.5,
+      "missed": "Local station Biiso FM reported the scale beforehand: 1,075 concrete pillars along about 104 km, with the Petroleum Authority among the listed partners.",
+      "momentum": [
+        {
+          "date": "2026-12-09",
+          "text": "Ministry and Nature Uganda begin meetings with Buliisa leaders"
+        },
+        {
+          "date": "2026-12-18",
+          "text": "First boundary pillars installed at River Waiga, Ngwedo"
+        },
+        {
+          "date": "2026-12-20",
+          "text": "District commissioner's warning of evictions reported nationally by New Vision"
+        }
+      ],
+      "nation": "Western",
+      "obscurity": 4,
+      "place": "Ngwedo, Buliisa",
+      "region": "Africa",
+      "signal": "medium",
+      "source": "New Vision",
+      "summary": "The water ministry began marking buffer zones on the Avogera, Waiga, Kibambura and Kasinyi rivers on 18 December, blaming riverside farming, brickmaking and building for silting them up. Buliisa's resident district commissioner says encroachers who do not leave voluntarily will be evicted.",
+      "url": "https://www.newvision.co.ug/category/agriculture/govt-embarks-on-demarcation-of-four-rivers-in-NV_246075_122026",
+      "watchFor": "The first evictions or arrests over uprooted pillars, compensation or alternative-livelihood demands, or the exercise moving to other districts.",
+      "why": "Officials say the exercise is national and follows a presidential directive, so how Buliisa handles farmers who lose riverside land could set the pattern for lakes, rivers and wetlands elsewhere."
+    },
+    {
+      "bigScore": 1,
+      "category": "Environment",
+      "country": "Uganda",
+      "date": "2026-12-24",
+      "firstFlagged": "2026-12-25",
+      "headline": "Mature rice is slashed and burned days before harvest in a Pallisa wetland crackdown",
+      "id": "pallisa-oladot-wetland-crackdown",
+      "lat": 1.22,
+      "lon": 33.76,
+      "missed": "Farmers say they asked to harvest before the operation and were refused, and no compensation is mentioned; our search found no national outlet reporting the raid.",
+      "momentum": [
+        {
+          "date": "2026-12-18",
+          "text": "Water ministry begins marking river buffer zones in Buliisa"
+        },
+        {
+          "date": "2026-12-22",
+          "text": "Joint team destroys mature rice in Oladot wetland on the Pallisa-Kumi border"
+        },
+        {
+          "date": "2026-12-24",
+          "text": "Daily Express reports farmers' losses; no compensation mentioned"
+        }
+      ],
+      "nation": "Eastern",
+      "obscurity": 4,
+      "place": "Oladot wetland, Pallisa",
+      "region": "Africa",
+      "signal": "low",
+      "source": "Daily Express",
+      "summary": "A joint team from Pallisa district, NEMA, the environment protection police and the water ministry slashed and set fire to rice gardens in the Oladot wetland on the Pallisa-Kumi border on 22 December. One farmer says he expected about UGX 4 million from a tonne of rice; another borrowed UGX 700,000 from millers to grow hers.",
+      "url": "https://dailyexpress.co.ug/2026/12/24/pallisa-rice-farmers-count-losses-in-oladot-wetland-crackdown/",
+      "watchFor": "Similar raids in other Bukedi or Teso wetlands, a NEMA or district statement on compensation, or MPs raising the destruction in Parliament.",
+      "why": "Rice is grown widely in eastern Uganda's wetlands, so destroying standing crops without compensation could build pressure on NEMA as similar enforcement gets under way elsewhere, including along Buliisa's rivers."
+    },
+    {
+      "bigScore": 2,
+      "category": "Society",
+      "country": "Uganda",
+      "date": "2026-12-19",
+      "firstFlagged": "2026-12-21",
+      "headline": "In Zombo, dead pensioners' grants sit unclaimed in the bank while the living wait for a promised lower age",
+      "id": "sage-unclaimed-zombo",
+      "lat": 2.51,
+      "lon": 30.91,
+      "missed": "Census figures cited by Nile Post show Zombo has 18,563 people aged 60 or over but only 3,288 aged 80 or over; our search found no other outlet reporting the unclaimed money.",
+      "momentum": [
+        {
+          "date": "2026-09-30",
+          "text": "Minister: cut in SAGE age to 65 is stalled by a UGX 252bn funding gap"
+        },
+        {
+          "date": "2026-12-19",
+          "text": "SAGE officer reveals about UGX 375m unclaimed for Zombo's deceased beneficiaries"
+        },
+        {
+          "date": "2026-12-26",
+          "text": "Older persons' council meets in Zombo, urges NGOs to fill gaps; UGX 252bn gap still cited"
+        }
+      ],
+      "nation": "Northern",
+      "obscurity": 4,
+      "place": "Zombo",
+      "region": "Africa",
+      "signal": "medium",
+      "source": "Nile Post",
+      "summary": "An officer for SAGE, the state grant for older people, says about UGX 375 million owed to deceased beneficiaries in Zombo is unclaimed at Centenary Bank, and the total could near UGX 1 billion, because paperwork is delayed, especially by parish chiefs. Older residents there also want the age for the state grant cut from 80 to 60.",
+      "url": "https://nilepost.co.ug/news/395830/zombo-elders-want-sage-eligibility-age-reduced-from-80-to-60",
+      "watchFor": "Figures for unclaimed SAGE money from other districts, action against parish chiefs, or funding for the lower qualifying age in the 2027/28 budget.",
+      "why": "If the same paperwork problem exists in other districts, families nationwide could be owed grant money, adding pressure over a cut in the qualifying age to 65 that Cabinet approved but did not fund."
+    }
+  ],
+  "date": "2026-12-28",
+  "generatedAt": "2026-12-28T05:40:59Z",
+  "headlines": [
+    {
+      "category": "Disaster",
+      "country": "Uganda",
+      "coveredBy": [
+        "Nile Post",
+        "Daily Monitor"
+      ],
+      "date": "2026-12-28",
+      "headline": "Five drown at Lake Nabugabo's beaches on Boxing Day as police and army divers search for the missing",
+      "id": "nabugabo-boxing-day-drownings",
+      "lat": -0.36,
+      "lon": 31.88,
+      "missed": "Published victim names differ between outlets, and police told the Monitor they were still checking whether the bodies found at Nabugabo drowned there or drifted in from elsewhere.",
+      "nation": "Central",
+      "place": "Lake Nabugabo, Masaka",
+      "region": "Africa",
+      "source": "Nile Post",
+      "summary": "Thousands of revellers crowded Nabugabo Sand Beach and Birinzi Beach in Masaka district on 26 December, and five bodies have been recovered, four from Nabugabo and one from Birinzi. Police and the UPDF marine unit were still searching on 28 December for others reported missing.",
+      "url": "https://nilepost.co.ug/news/397073/police-updf-intensify-search-for-missing-revellers-on-lake-nabugabo-after-five-drown"
+    },
+    {
+      "category": "Politics",
+      "country": "Uganda",
+      "coveredBy": [
+        "Nile Post",
+        "The Observer",
+        "NTV Uganda"
+      ],
+      "date": "2026-12-28",
+      "headline": "After Muntu's release, NUP holds a Masaka memorial Mass for supporters it says died in political violence",
+      "id": "nup-masaka-memorial-mass",
+      "lat": -0.34,
+      "lon": 31.73,
+      "missed": "Masaka City's mayor used the Mass to ask government to stop actions violating opposition supporters' rights, and one bereaved mother said she is still seeking justice for her son.",
+      "nation": "Central",
+      "place": "Kirowooza, Masaka",
+      "region": "Africa",
+      "source": "Nile Post",
+      "summary": "National Unity Platform leaders, including secretary general David Lewis Rubongoya, gathered at Saints Alex and Henry Catholic Church in Kirowooza for prayers for members the party says died in incidents linked to political violence this year. The service follows Mugisha Muntu's Christmas release and his call, echoed by clergy and other politicians, for other detainees to be freed.",
+      "url": "https://nilepost.co.ug/news/397083/nup-members-hold-memorial-prayers-for-colleagues-killed-in-political-violence"
+    },
+    {
+      "category": "Society",
+      "country": "Uganda",
+      "coveredBy": [
+        "Nile Post",
+        "New Vision"
+      ],
+      "date": "2026-12-26",
+      "headline": "Police book 100 drink-drivers in a three-hour Kampala sweep as Christmas crashes kill three near Lukaya",
+      "id": "festive-roads-drink-driving",
+      "lat": 0.35,
+      "lon": 32.58,
+      "missed": "Police blamed the Lukaya crash on one car overtaking a queue of traffic, and Katwe station alone accounted for 16 of Kampala's 100 drink-driving arrests.",
+      "nation": "Central",
+      "place": "Kampala and Kalungu",
+      "region": "Africa",
+      "source": "Nile Post",
+      "summary": "Traffic police arrested 100 motorists for driving under the influence between 3am and 6am on 26 December across 13 stations in the Kampala metropolitan area. On the Kampala-Masaka highway at Lukaya, three people died in a head-on crash at 2:50am on Christmas Day, and a motorcyclist was killed near Kakira on the Jinja-Iganga road on Christmas Eve.",
+      "url": "https://nilepost.co.ug/news/396899/100-motorists-arrested-in-kampala-polices-drink-driving-operation-on-christmas-day"
+    },
+    {
+      "category": "Society",
+      "country": "Uganda",
+      "coveredBy": [
+        "New Vision",
+        "Nile Post",
+        "The Observer"
+      ],
+      "date": "2026-12-26",
+      "headline": "Apac man arrested after his wife is beaten to death in a row over Christmas meat",
+      "id": "apac-christmas-meat-killing",
+      "lat": 1.98,
+      "lon": 32.53,
+      "missed": "Police figures cited by New Vision show North Kyoga recorded 28 murders from domestic violence in 2025, the most of any policing region, and 1,206 domestic-violence cases.",
+      "nation": "Northern",
+      "place": "Rwakisaja, Ibuje, Apac",
+      "region": "Africa",
+      "source": "New Vision",
+      "summary": "Police in Apac say a 35-year-old woman died after her husband allegedly attacked her on 26 December, following an argument over meat meant for the family's Christmas that he reportedly gave to his other wife. He has been arrested and a homicide team from Apac Central Police Station has joined the investigation.",
+      "url": "https://www.newvision.co.ug/category/family/apac-man-allegedly-beats-wife-to-death-in-chr-NV_246350_122026"
+    }
+  ],
+  "note": "A quiet holiday Monday: Boxing Day drownings at Lake Nabugabo lead. The Margin is short today because few verifiable local stories surfaced over Christmas, so we've published three rather than pad.",
+  "stories": [
+    {
+      "category": "Places",
+      "country": "Uganda",
+      "date": "2026-12-27",
+      "headline": "Lira is first of Uganda's ten cities to issue customary land certificates: 112 so far, 12,000 waiting",
+      "id": "lira-customary-certificates",
+      "lat": 2.25,
+      "lead": true,
+      "lon": 32.9,
+      "missed": "At this pace the job has barely started: 112 certificates against roughly 12,000 applicants is under 1%, and officials are already warning applicants away from unverified land brokers.",
+      "nation": "Northern",
+      "obscurity": 4,
+      "place": "Lira City",
+      "region": "Africa",
+      "source": "Daily Express",
+      "summary": "Lira City Land Board has handed over its first 112 Certificates of Customary Ownership, out of about 12,000 registered applicants across the city's 49 wards, the first of Uganda's ten cities to do so. The certificates record land held under customary tenure, not freehold or leasehold, and the backlog was tackled with grants from a Netherlands-funded local governance programme run by VNG International.",
+      "url": "https://dailyexpress.co.ug/2026/12/27/lira-first-ugandan-city-to-issue-customary-land-certificates/",
+      "why": "Customary tenure is normally a rural arrangement, so a city registering it ward by ward shows how Ugandan towns are absorbing the villages around them."
+    },
+    {
+      "category": "Culture",
+      "country": "Uganda",
+      "date": "2026-12-27",
+      "headline": "A Busoga community of 33 clans asks to be recognised, and insists it wants neither a kingdom nor land",
+      "id": "bakenye-recognition-buyende",
+      "lat": 1.3,
+      "lon": 33.2,
+      "missed": "The push is running through district councils rather than the kingdom: Kibuku has reportedly passed a recognition resolution, and Buyende's chairperson promised the next one.",
+      "nation": "Eastern",
+      "obscurity": 4,
+      "place": "Nkondo, Buyende",
+      "region": "Africa",
+      "source": "Daily Express",
+      "summary": "Hundreds of Bakenye gathered at Nkondo in Buyende district to elect Babira clan leaders, and Dr Ronald Mbago, prime minister of the Bakenye Cultural Institution, said the community of 33 clans wants only to be recognised as existing within Busoga. He said they had no plan to create a rival kingdom or take Busoga's land.",
+      "url": "https://dailyexpress.co.ug/2026/12/27/bakenye-seek-cultural-recognition-pledge-peaceful-coexistence-with-busoga/",
+      "why": "It shows a cultural identity being claimed politely and in public, with promises of coexistence rather than demands for a throne."
+    },
+    {
+      "category": "Places",
+      "country": "Uganda",
+      "date": "2026-12-28",
+      "headline": "Apac's safe-water coverage is 79% on paper, but about 120 households in one village share water with animals",
+      "id": "apac-abolo-west-water",
+      "lat": 1.96,
+      "lon": 32.5,
+      "missed": "Apac's district chairperson put the onus on parishes, warning that communities which fail to submit their water needs for the new development plans may be overlooked.",
+      "nation": "Northern",
+      "obscurity": 5,
+      "place": "Abolo West, Atana, Apac",
+      "region": "Africa",
+      "source": "Daily Express",
+      "summary": "In Abolo West village, Atana parish, about 120 households draw water from sources that animals also use, including a swamp, or walk about 2 km to safer supplies, and a village health worker warns of diarrhoea among children. The 2024 census puts Apac district's safe water coverage at 79%, a figure residents say does not describe their village.",
+      "url": "https://dailyexpress.co.ug/2026/12/28/over-500-apac-residents-share-water-sources-with-animals",
+      "why": "A district average can hide a village that sits almost entirely outside it."
+    }
+  ],
+  "track": {
+    "avgLeadDays": 7,
+    "flagged": 14,
+    "mainstream": 1,
+    "promoted": [
+      {
+        "date": "2026-12-17",
+        "flagged": "2026-12-10",
+        "id": "eudr-coffee-countdown"
+      }
+    ],
+    "since": "2026-12-08"
+  }
+}
