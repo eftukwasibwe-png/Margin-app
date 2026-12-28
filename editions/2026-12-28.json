@@ -723,7 +723,7 @@
       }
     ]
   },
-  "generatedAt": "2026-12-28T06:16:16Z",
+  "generatedAt": "2026-12-28T12:15:52Z",
   "headlines": [
     {
       "category": "Politics",
@@ -733,16 +733,16 @@
         "AFP"
       ],
       "date": "2026-12-28",
-      "headline": "Bangladesh locks down Benapole as Sheikh Hasina says she will cross back from India today",
+      "headline": "Sheikh Hasina appears at India's Petrapole crossing, vowing to return to Bangladesh despite a death sentence",
       "id": "hasina-benapole-lockdown",
       "lat": 23.04,
       "lon": 88.89,
       "missed": "A 12-member war crimes tribunal team is due at Benapole to tell forces to detain her, while clashes in eight districts have cut road links between Dhaka and 21 southern districts.",
-      "place": "Benapole land port, Jashore",
+      "place": "Petrapole–Benapole border crossing",
       "region": "Asia",
-      "source": "Al Jazeera",
-      "summary": "The banned Awami League says the 79-year-old ousted prime minister, sentenced to death in absentia, will cross from Petrapole to Benapole on 28 December, and authorities say she will be arrested at once. Former party ministers waited overnight at Petrapole as India's Border Security Force stepped up patrols with drones and thermal imaging, a day after a police officer was shot dead in Jessore.",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-bangladesh-sheikh-hasina"
+      "source": "AFP (via Türkiye Today)",
+      "summary": "The ousted prime minister made her first public appearance in nearly two and a half years at the Petrapole border on 28 December, saying a death warrant does not frighten her and that she would cross that day. Dhaka says she will be arrested immediately, trade through the crossing has been suspended for two days, and the army has been deployed in Jessore after a police officer was killed there.",
+      "url": "https://www.turkiyetoday.com/world/ousted-bangladesh-pm-hasina-reaches-border-risks-arrest-3235398"
     },
     {
       "category": "Conflict",
