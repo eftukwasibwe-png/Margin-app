@@ -264,6 +264,465 @@
     }
   ],
   "date": "2026-12-28",
+  "degrees": {
+    "anchors": [
+      {
+        "id": "ug-bonds",
+        "kind": "money",
+        "label": "Uganda bonds"
+      },
+      {
+        "id": "commute",
+        "kind": "place",
+        "label": "Commute"
+      },
+      {
+        "id": "work",
+        "kind": "work",
+        "label": "Work"
+      },
+      {
+        "id": "my-weekly-shop",
+        "kind": "money",
+        "label": "My weekly shop"
+      }
+    ],
+    "anchorsAt": "2026-12-08T00:02:41.034Z",
+    "basedOn": {
+      "ug": "2026-12-28T05:40:59Z",
+      "uk": "2026-12-28T05:45:49Z",
+      "world": "2026-12-28T06:16:16Z"
+    },
+    "generatedAt": "2026-12-28T06:48:48Z",
+    "quiet": [],
+    "v": 2,
+    "week": {
+      "byAnchor": {
+        "commute": {
+          "cost": 1,
+          "favour": 0,
+          "watch": 0
+        },
+        "my-weekly-shop": {
+          "cost": 6,
+          "favour": 0,
+          "watch": 10
+        },
+        "ug-bonds": {
+          "cost": 0,
+          "favour": 0,
+          "watch": 13
+        },
+        "work": {
+          "cost": 0,
+          "favour": 0,
+          "watch": 21
+        }
+      },
+      "days": 7,
+      "line": "Work took the most routes this week, all to watch; the weekly shop drew the most likely costs, mainly higher food prices."
+    },
+    "you": [
+      {
+        "anchor": "commute",
+        "category": "Society",
+        "ed": "uk",
+        "headline": "Rail passengers told to avoid travel as an RMT strike and festive engineering works cancel trains",
+        "id": "rail-avoid-travel-strikes-works",
+        "impact": {
+          "dir": "cost",
+          "horizon": "days",
+          "size": "noticeable",
+          "sure": 3,
+          "tag": "Delays",
+          "text": "London rail journeys may be slower, especially via Paddington, until 4 January",
+          "when": "until 4 January"
+        },
+        "place": "Great Britain",
+        "route": [
+          {
+            "node": "The story: festive rail works and strike",
+            "source": "ITV News",
+            "str": "s",
+            "type": "PEOPLE",
+            "url": "https://www.itv.com/news/2026-12-27/avoid-travel-warning-as-strikes-and-major-engineering-works-cancel-trains",
+            "verb": "shuts mainline trains at",
+            "why": "National Rail told passengers to avoid travel; no Great Western trains run to or from Paddington until 4 January."
+          },
+          {
+            "node": "London Paddington until 4 January",
+            "source": "ITV News London",
+            "str": "s",
+            "type": "PEOPLE",
+            "url": "https://www.itv.com/news/london/2026-12-24/londoners-brace-for-disrupted-train-travel-over-festive-period",
+            "verb": "adds time to",
+            "why": "ITV London lists Paddington shut to GWR to 4 Jan, Elizabeth line there to 30 Dec, and Tube disruption to 4 Jan."
+          }
+        ],
+        "sec": "head",
+        "short": "Rail closures",
+        "source": "ITV News",
+        "url": "https://www.itv.com/news/2026-12-27/avoid-travel-warning-as-strikes-and-major-engineering-works-cancel-trains"
+      },
+      {
+        "anchor": "ug-bonds",
+        "category": "Economy",
+        "ed": "world",
+        "headline": "A week before EU deforestation rules bite, Uganda has mapped 1.75 million coffee plots of about four million",
+        "id": "uganda-coffee-eudr",
+        "impact": {
+          "dir": "watch",
+          "horizon": "months",
+          "size": "small",
+          "sure": 1,
+          "tag": "Shilling",
+          "text": "Coffee hold-ups could change what shilling bonds are worth in other currencies",
+          "when": "1-3 months"
+        },
+        "place": "Kampala",
+        "route": [
+          {
+            "node": "The story: EU coffee rules from 30 Dec",
+            "source": "EEAS",
+            "str": "s",
+            "type": "LAW",
+            "url": "https://www.eeas.europa.eu/delegations/south-korea/eu-deforestation-regulation-enters-application-30-december-2026_en",
+            "verb": "could hold up",
+            "why": "The EU confirms the deforestation rules apply from 30 December; Uganda has mapped 1.745m plots of about 4m farms."
+          },
+          {
+            "node": "Uganda's coffee sales to Europe",
+            "source": "Uganda Broadcasting Corporation",
+            "str": "s",
+            "type": "MONEY",
+            "url": "https://ubc.go.ug/2026/12/23/uganda-on-course-to-meet-eu-coffee-export-requirements-ahead-of-december-30-deadline",
+            "verb": "bring dollars that support",
+            "why": "Europe takes most of Uganda's coffee exports, and the ministry says $1.47bn a year could be at risk."
+          },
+          {
+            "node": "The Uganda shilling",
+            "str": "l",
+            "type": "MONEY",
+            "verb": "sets the overseas value of",
+            "weak": true,
+            "why": "If coffee dollars slow, the shilling could weaken, which changes the value of shilling bonds in other currencies."
+          }
+        ],
+        "sec": "bub",
+        "short": "EU coffee rules",
+        "source": "Uganda Broadcasting Corporation",
+        "url": "https://ubc.go.ug/2026/12/23/uganda-on-course-to-meet-eu-coffee-export-requirements-ahead-of-december-30-deadline"
+      },
+      {
+        "anchor": "my-weekly-shop",
+        "category": "Climate",
+        "ed": "uk",
+        "headline": "England could face water shortages in 2027 despite December rain, with 11 areas still in drought",
+        "id": "england-drought-2027-warning",
+        "impact": {
+          "dir": "cost",
+          "horizon": "months",
+          "size": "small",
+          "sure": 3,
+          "tag": "Potatoes",
+          "text": "Potatoes may cost noticeably more in UK shops in 2027",
+          "when": "2027"
+        },
+        "place": "England",
+        "route": [
+          {
+            "node": "The story: England's drought runs on",
+            "source": "ITV News",
+            "str": "s",
+            "type": "CLIMATE",
+            "url": "https://www.itv.com/news/2026-12-27/england-faces-risk-of-water-shortages-in-2027",
+            "verb": "has already shrunk",
+            "why": "Reservoirs are at 72.7%, 13.2 points below normal, with 11 areas still in drought and hosepipe bans in force."
+          },
+          {
+            "node": "Britain's 2026 potato harvest",
+            "source": "Anglia Ruskin University",
+            "str": "s",
+            "type": "SUPPLY",
+            "url": "https://www.aru.ac.uk/news/potato-harvest-this-christmas-is-smallest-in-decades",
+            "verb": "can raise the cost of",
+            "why": "An ARU farming lecturer says the drought made this one of the smallest potato harvests in decades; shop prices may rise next year."
+          }
+        ],
+        "sec": "head",
+        "short": "Drought harvest",
+        "source": "ITV News",
+        "url": "https://www.itv.com/news/2026-12-27/england-faces-risk-of-water-shortages-in-2027"
+      },
+      {
+        "anchor": "my-weekly-shop",
+        "category": "Economy",
+        "ed": "world",
+        "headline": "Drought damage to Fiji's sugar cane is turning irreversible on 65% of surveyed farms",
+        "id": "fiji-cane-drought-damage",
+        "impact": {
+          "dir": "cost",
+          "horizon": "months",
+          "size": "small",
+          "sure": 2,
+          "tag": "Prices",
+          "text": "Coffee, chocolate and foods made with palm oil could cost a little more",
+          "when": "2027"
+        },
+        "place": "Western Viti Levu cane belt",
+        "route": [
+          {
+            "node": "The story: Fiji drought as El Niño peaks",
+            "source": "The Fiji Times via PACNEWS (Islands Business)",
+            "str": "s",
+            "type": "CLIMATE",
+            "url": "https://islandsbusiness.com/pacnews/pacnews-three-23-december-2026/",
+            "verb": "threatens harvests of",
+            "why": "Fiji's forecasters say a strong-to-very-strong El Niño, near record levels, could peak in January."
+          },
+          {
+            "node": "Palm oil, coffee and cocoa crops",
+            "source": "The Star (Coface)",
+            "str": "s",
+            "type": "SUPPLY",
+            "url": "https://www.thestar.com.my/business/business-news/2026/12/14/el-nio-threatens-global-agriculture-food-prices-and-supply-chains-in-2027",
+            "verb": "can raise the price of",
+            "why": "Coface says El Niño into early 2027 threatens palm oil, Brazil's coffee and Ivorian cocoa, risking food inflation for importers."
+          },
+          {
+            "node": "Coffee, chocolate and palm-oil foods",
+            "str": "l",
+            "type": "MONEY",
+            "verb": "can add to the cost of",
+            "weak": true,
+            "why": "The UK imports all three, so dearer harvests often reach shop shelves some months later."
+          }
+        ],
+        "sec": "bub",
+        "short": "El Niño harvests",
+        "source": "The Fiji Times via PACNEWS (Islands Business)",
+        "url": "https://islandsbusiness.com/pacnews/pacnews-three-23-december-2026/"
+      },
+      {
+        "anchor": "work",
+        "category": "Environment",
+        "ed": "uk",
+        "headline": "Wales' biggest opencast mine owes up to £120m in restoration, but its owner wants to do £15m",
+        "id": "ffos-y-fran-restoration",
+        "impact": {
+          "dir": "watch",
+          "horizon": "years",
+          "size": "small",
+          "sure": 2,
+          "tag": "Planning",
+          "text": "A ruling on who pays to restore old mines could become a public-law test case",
+          "when": "1-2 years"
+        },
+        "place": "Ffos-y-fran, Merthyr Tydfil",
+        "route": [
+          {
+            "node": "The story: Ffos-y-fran's £15m clean-up bid",
+            "source": "Nation.Cymru",
+            "str": "s",
+            "type": "LAW",
+            "url": "https://nation.cymru/news/businessman-trying-to-avoid-mine-reclamation-under-scrutiny-over-spending-on-race-horses-and-cars",
+            "verb": "puts before ministers",
+            "why": "Welsh ministers called in the operator's £15m plan for a site whose restoration is costed at up to £120m."
+          },
+          {
+            "node": "A called-in ruling on restoration duty",
+            "str": "l",
+            "type": "LAW",
+            "verb": "could bring a test case to",
+            "weak": true,
+            "why": "A call-in ruling letting an operator shed most of a liability is the kind of decision often tested by judicial review."
+          }
+        ],
+        "sec": "bub",
+        "short": "Mine restoration",
+        "source": "Nation.Cymru",
+        "url": "https://nation.cymru/news/businessman-trying-to-avoid-mine-reclamation-under-scrutiny-over-spending-on-race-horses-and-cars"
+      },
+      {
+        "anchor": "work",
+        "category": "Economy",
+        "ed": "uk",
+        "headline": "Holyrood will review island air links in the New Year while weighing a six-flight cap on islanders' discounts",
+        "id": "ads-flight-cap",
+        "impact": {
+          "dir": "watch",
+          "horizon": "months",
+          "size": "small",
+          "sure": 1,
+          "tag": "Duty",
+          "text": "A missing island impact assessment could draw a public-law challenge",
+          "when": "early 2027"
+        },
+        "place": "Stornoway, Isle of Lewis",
+        "route": [
+          {
+            "node": "The story: cap on island flight discounts",
+            "source": "The Orcadian",
+            "str": "s",
+            "type": "LAW",
+            "url": "https://orcadian.co.uk/island-impact-assessments-have-become-the-very-definition-of-a-tick-box-exercise-amid-air-discount-cap-plans/",
+            "verb": "has yet to meet",
+            "why": "Flynn's own letter confirms no island communities impact assessment has yet been done for the six-flight cap."
+          },
+          {
+            "node": "An island impact assessment duty",
+            "str": "l",
+            "type": "LAW",
+            "verb": "could prompt a challenge in",
+            "weak": true,
+            "why": "Scotland's Islands Act expects such assessments for policies that hit islands harder, so a gap can invite challenge."
+          }
+        ],
+        "sec": "bub",
+        "short": "Island flights",
+        "source": "The Orcadian",
+        "url": "https://orcadian.co.uk/island-impact-assessments-have-become-the-very-definition-of-a-tick-box-exercise-amid-air-discount-cap-plans/"
+      },
+      {
+        "anchor": "work",
+        "category": "Economy",
+        "ed": "uk",
+        "headline": "Ministers freeze grid offers for post-2030 projects, leaving data centres and renewables in limbo",
+        "id": "grid-gate2-pause",
+        "impact": {
+          "dir": "watch",
+          "horizon": "year",
+          "size": "small",
+          "sure": 2,
+          "tag": "Grid rules",
+          "text": "New grid-queue rules could bring judicial-review challenges",
+          "when": "2027"
+        },
+        "place": "Westminster",
+        "route": [
+          {
+            "node": "The story: grid offers frozen past 2030",
+            "source": "Solar Power Portal",
+            "str": "s",
+            "type": "LAW",
+            "url": "https://www.solarpowerportal.co.uk/solar-planning/government-pauses-gate-2-phase-2-grid-connections-offers",
+            "verb": "is to be followed by",
+            "why": "Ministers halted Gate 2 Phase 2 connection offers on 18 December, with no date yet for a new window."
+          },
+          {
+            "node": "Reform under the 2025 Planning Act",
+            "source": "Eversheds Sutherland",
+            "str": "s",
+            "type": "LAW",
+            "url": "https://www.eversheds-sutherland.com/en/united-kingdom/insights/reset-and-reform-uk-government-halts-gate-2-phase-2-connection-offers",
+            "verb": "will write",
+            "why": "DESNZ says it will use Planning and Infrastructure Act 2025 powers to bring in further connection reform."
+          },
+          {
+            "node": "New rules for the grid queue",
+            "str": "l",
+            "type": "LAW",
+            "verb": "could bring disputes to",
+            "weak": true,
+            "why": "Rules that reorder a crowded queue can be challenged by developers who lose out, often by judicial review."
+          }
+        ],
+        "sec": "bub",
+        "short": "Grid freeze",
+        "source": "Solar Power Portal",
+        "url": "https://www.solarpowerportal.co.uk/solar-planning/government-pauses-gate-2-phase-2-grid-connections-offers"
+      },
+      {
+        "anchor": "work",
+        "category": "Politics",
+        "ed": "uk",
+        "headline": "As Boxing Day hunts ride out, Labour MPs fear Burnham will run out of time to ban trail hunting",
+        "id": "trail-hunting-ban-delay",
+        "impact": {
+          "dir": "watch",
+          "horizon": "year",
+          "size": "small",
+          "sure": 1,
+          "tag": "New law",
+          "text": "A trail-hunting ban bill would bring new law if it appears in 2027",
+          "when": "2027"
+        },
+        "place": "Westminster",
+        "route": [
+          {
+            "node": "The story: no bill yet to ban trail hunting",
+            "source": "ITV News",
+            "str": "s",
+            "type": "LAW",
+            "url": "https://itv.com/news/2026-12-25/labour-mps-fear-ministers-running-out-of-time-to-ban-trail-hunting",
+            "verb": "keeps pressure on for",
+            "why": "Labour promised a ban in 2024 and repeated it this month, but no bill has appeared after 184,000 consultation replies."
+          },
+          {
+            "node": "A government bill banning trail hunting",
+            "str": "l",
+            "type": "LAW",
+            "verb": "would bring new law to",
+            "weak": true,
+            "why": "A bill would create new offences, and MPs already flag scope fights such as drag hunting, which new law has to settle."
+          }
+        ],
+        "sec": "head",
+        "short": "Trail hunting",
+        "source": "ITV News",
+        "url": "https://itv.com/news/2026-12-25/labour-mps-fear-ministers-running-out-of-time-to-ban-trail-hunting"
+      },
+      {
+        "anchor": "ug-bonds",
+        "category": "Economy",
+        "ed": "ug",
+        "headline": "Foot-and-mouth vaccination stalls in Ankole: Ntungamo reaches 5% of herds, Kazo threatens arrests",
+        "id": "ankole-fmd-vaccination-gap",
+        "impact": {
+          "dir": "watch",
+          "horizon": "months",
+          "size": "small",
+          "sure": 1,
+          "tag": "Beef",
+          "text": "Long cattle quarantines can add a little to inflation, trimming bonds' real returns",
+          "when": "coming months"
+        },
+        "place": "Ntungamo and Kazo",
+        "route": [
+          {
+            "node": "The story: FMD jabs stall in Ankole",
+            "source": "Nile Post",
+            "str": "s",
+            "type": "SUPPLY",
+            "url": "https://nilepost.co.ug/news/396524/fmd-quarantine-leaves-ntungamo-sub-county-with-shs4m-in-livestock-revenue-against-shs70m-target",
+            "verb": "keeps markets shut, cutting",
+            "why": "Ntungamo has been under quarantine with livestock markets shut since February, with about 5% of animals vaccinated."
+          },
+          {
+            "node": "Cattle reaching abattoirs",
+            "source": "allAfrica",
+            "str": "s",
+            "type": "SUPPLY",
+            "url": "https://allafrica.com/stories/202606050409.html",
+            "verb": "pushes up",
+            "why": "In June a Kalerwe abattoir leader said FMD quarantines cut cattle supply; beef rose from UGX 16,000 to 20-22,000 a kilo."
+          },
+          {
+            "node": "Beef prices in Uganda",
+            "str": "l",
+            "type": "MONEY",
+            "verb": "can trim the real return on",
+            "weak": true,
+            "why": "Beef is a staple, so dearer meat can add a little to inflation and shrink what a fixed coupon buys."
+          }
+        ],
+        "sec": "bub",
+        "short": "Cattle quarantine",
+        "source": "Nile Post",
+        "url": "https://nilepost.co.ug/news/396524/fmd-quarantine-leaves-ntungamo-sub-county-with-shs4m-in-livestock-revenue-against-shs70m-target"
+      }
+    ]
+  },
   "generatedAt": "2026-12-28T06:16:16Z",
   "headlines": [
     {
