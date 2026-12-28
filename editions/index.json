@@ -2,6 +2,14 @@
   "editions": [
     {
       "bubbling": 6,
+      "count": 8,
+      "date": "2026-12-28",
+      "headlines": 7,
+      "lead": "A 4,000-year-old Highland tomb lit its dead in the weeks around midwinter, but never on the solstice itself",
+      "updated": "2026-12-28T06:16:16Z"
+    },
+    {
+      "bubbling": 6,
       "count": 9,
       "date": "2026-12-27",
       "degrees": "2026-12-27T06:50:03Z",
@@ -213,5 +221,5 @@
       "lead": "An entire island in Kiribati was told to pack up within 24 hours"
     }
   ],
-  "updated": "2026-12-27T18:16:03Z"
+  "updated": "2026-12-28T06:17:15Z"
 }

@@ -1,0 +1,558 @@
+{
+  "bubbling": [
+    {
+      "bigScore": 4,
+      "category": "Society",
+      "country": "Russia",
+      "date": "2026-12-28",
+      "firstFlagged": "2026-12-25",
+      "headline": "Heat is back in 90 of 126 blocks in an Arctic nickel port as a negligence case opens and −32C looms",
+      "id": "russia-winter-heating-failures",
+      "lat": 69.4,
+      "lon": 86.18,
+      "missed": "Regional reports say the utility falsely told officials blocks were heated, and residents are queuing at 15 water-truck points with their own containers while 98 buildings lack cold water.",
+      "momentum": [
+        {
+          "date": "2026-12-21",
+          "text": "Deep freeze sets off heating and water failures across several Russian regions"
+        },
+        {
+          "date": "2026-12-24",
+          "text": "Putin rebukes governors over Dudinka; two reported dead in unheated flats"
+        },
+        {
+          "date": "2026-12-27",
+          "text": "Governor says the utility falsely reported blocks heated; more cold flats found"
+        },
+        {
+          "date": "2026-12-27",
+          "text": "Emergencies and construction ministers fly in to coordinate heat and water repairs"
+        },
+        {
+          "date": "2026-12-27",
+          "text": "Bloomberg reports the outage at Norilsk Nickel's key port; −32C forecast"
+        },
+        {
+          "date": "2026-12-28",
+          "text": "Heat back in 90 of 126 blocks; criminal case opened over the outage"
+        }
+      ],
+      "obscurity": 4,
+      "place": "Dudinka, Krasnoyarsk Krai",
+      "region": "Asia",
+      "signal": "high",
+      "source": "Interfax",
+      "summary": "Emergency officials say 12 more blocks in Dudinka got heat in a day, leaving 36 of 126 without it at midnight on 27 December, and a criminal case has been opened over the outage. Water is being trucked to 15 points while 98 buildings lack cold water, and Bloomberg now reports the crisis at the main port for Norilsk Nickel.",
+      "url": "https://www.interfax.ru/russia/1139279",
+      "watchFor": "Whether the last 36 blocks get heat before about −32C arrives, and whether the negligence case reaches utility or municipal officials.",
+      "why": "A week-long failure in a port that handles Norilsk Nickel's metal shipments, now with a criminal case and ministers on site, could become a national test of Russia's ageing Arctic utilities if the coming −32C cold sets back repairs."
+    },
+    {
+      "bigScore": 4,
+      "category": "Economy",
+      "country": "Uganda",
+      "date": "2026-12-23",
+      "firstFlagged": "2026-12-16",
+      "headline": "A week before EU deforestation rules bite, Uganda has mapped 1.75 million coffee plots of about four million",
+      "id": "uganda-coffee-eudr",
+      "lat": 0.35,
+      "lon": 32.58,
+      "missed": "A coffee agency official concedes non-compliant exporters may have to seek other markets, and campaigners question how farmers' personal data gathered for registration will be protected.",
+      "momentum": [
+        {
+          "date": "2026-09-14",
+          "text": "Roadshow told 1.6m of 2.8m coffee farms mapped as of March; EU rules from 30 Dec"
+        },
+        {
+          "date": "2026-12-09",
+          "text": "Ministry: 1.65m of about 4m farms mapped, 40% of target; second phase deployed"
+        },
+        {
+          "date": "2026-12-17",
+          "text": "Deputy Speaker urges MPs to prepare farmers; ministry says $1.47bn a year at risk"
+        },
+        {
+          "date": "2026-12-23",
+          "text": "1.745m coffee plots mapped and 1.639m farmers registered; EU envoy says Uganda well placed"
+        }
+      ],
+      "obscurity": 4,
+      "place": "Kampala",
+      "region": "Africa",
+      "signal": "high",
+      "source": "Uganda Broadcasting Corporation",
+      "summary": "The EU Deforestation Regulation applies to large and medium operators from 30 December, requiring coffee to be traced to the plot where it grew. Officials told a Kampala meeting on 23 December that 1.745 million plots have been mapped and 1.639 million farmers registered, against the ministry's earlier estimate of about four million farms, and more work is needed. The EU ambassador says Uganda is well placed to comply, and a €44m EU coffee programme is planned.",
+      "url": "https://ubc.go.ug/2026/12/23/uganda-on-course-to-meet-eu-coffee-export-requirements-ahead-of-december-30-deadline",
+      "watchFor": "Whether EU importers start turning away or discounting Ugandan coffee lots once the rules apply on 30 December.",
+      "why": "Uganda supplies about 9% of the coffee entering the EU and Europe takes most of its exports, so hold-ups at EU borders could hit the country's biggest export and the smallholders who grow about 80% of it."
+    },
+    {
+      "bigScore": 3,
+      "category": "Environment",
+      "country": "Philippines",
+      "date": "2026-12-24",
+      "firstFlagged": "2026-12-24",
+      "headline": "247 dead sea turtles wash up in Romblon as officials test a mining-hit river for mercury and cyanide",
+      "id": "romblon-sea-turtle-deaths",
+      "lat": 12.48,
+      "lon": 122.51,
+      "missed": "The Supreme Court petition says turtles are also dying in Oriental Mindoro and Masbate, and drift modelling points to waters off Magdiwang and Burias Island rather than Romblon's own shores.",
+      "momentum": [
+        {
+          "date": "2026-12-21",
+          "text": "Romblon toll reaches 247 green, hawksbill and olive ridley turtles in 10 towns"
+        },
+        {
+          "date": "2026-12-22",
+          "text": "DENR probes Sibuyan pocket mining; first Nailog River tests within standards"
+        },
+        {
+          "date": "2026-12-22",
+          "text": "Drift models point to waters off Magdiwang and Burias Island, Masbate"
+        },
+        {
+          "date": "2026-12-23",
+          "text": "Teacher asks Supreme Court for writ of kalikasan and a coastal protection perimeter"
+        },
+        {
+          "date": "2026-12-24",
+          "text": "Romblon toll reaches 263 across 11 towns; cause still undetermined"
+        },
+        {
+          "date": "2026-12-24",
+          "text": "Biotoxin results in but lack turtle benchmarks; heavy-metal tests still pending"
+        }
+      ],
+      "obscurity": 3,
+      "place": "Magdiwang, Sibuyan Island",
+      "region": "Asia",
+      "signal": "high",
+      "source": "GMA News",
+      "summary": "Romblon's provincial government counts 263 dead sea turtles across 11 towns as of 24 December, 217 of them green turtles, and the cause is still undetermined. DENR is checking whether small-scale mining on Sibuyan Island played a part, and a teacher has asked the Supreme Court for a writ of kalikasan and a protective perimeter in the affected waters.",
+      "url": "https://www.gmanetwork.com/news/topstories/regions/1013640/pawikan-death-toll-in-romblon-rises-to-263/story/",
+      "watchFor": "DENR's mercury and cyanide results from Sibuyan's rivers, or the Supreme Court's response to the writ of kalikasan petition.",
+      "why": "If tests tie the deaths to mining waste or a toxin in seagrass, it could implicate mining on Sibuyan and raise food-safety questions for fishing grounds shared by Romblon and Masbate."
+    },
+    {
+      "bigScore": 2,
+      "category": "Economy",
+      "country": "Kyrgyzstan",
+      "date": "2026-12-24",
+      "firstFlagged": "2026-12-05",
+      "headline": "Kyrgyzstan's central bank sells $265m, its most this year, taking 2026's som defence to $3.12bn",
+      "id": "kyrgyz-som-interventions",
+      "lat": 42.87,
+      "lon": 74.59,
+      "missed": "All 17 of this year's interventions were dollar sales, about $618m of them in December alone, yet the bank gives no reason beyond smoothing sharp swings.",
+      "momentum": [
+        {
+          "date": "2026-12-02",
+          "text": "National Bank sells $218m, one of its largest interventions of the year"
+        },
+        {
+          "date": "2026-12-03",
+          "text": "Data show reserves fell about $200m in October; 2026 sales near $2.5bn"
+        },
+        {
+          "date": "2026-12-10",
+          "text": "Som holds at 87.45 per dollar; 2026 sales total about $2.72bn, with no purchases"
+        },
+        {
+          "date": "2026-12-15",
+          "text": "16th intervention: $135m sold; 2026 total $2.85bn, 3.35 times 2025's"
+        },
+        {
+          "date": "2026-12-18",
+          "text": "17th intervention: $264.9m sold, the year's largest; 2026 total reaches $3.12bn"
+        },
+        {
+          "date": "2026-12-24",
+          "text": "Dollar shortage reports grow; National Bank says banks hold enough cash and non-cash FX"
+        }
+      ],
+      "obscurity": 4,
+      "place": "Bishkek",
+      "region": "Asia",
+      "signal": "high",
+      "source": "Economist.kg",
+      "summary": "Reports of dollar shortages on Kyrgyzstan's domestic market are growing more frequent, prompting the National Bank to insist commercial banks hold enough cash and non-cash dollars. It has sold $617.9m since 1 December, including a record $264.9m on 18 December, taking 2026's 17 interventions, all sales, to $3.12bn.",
+      "url": "https://economist.kg/dengi/2026/12/24/natsbank-prokommentiroval-soobshcheniia-o-nekhvatke-dollarov-v-kyrgyzstane/",
+      "watchFor": "Further large dollar sales before the year ends, visible queues or rationing at exchange offices, or a sharp fall in the som.",
+      "why": "Selling on this scale steadily drains reserves; if the pressure behind it persists, it could end in a sharper adjustment of the som, which would ripple through a small, import-dependent economy."
+    },
+    {
+      "bigScore": 2,
+      "category": "Environment",
+      "country": "Zambia",
+      "date": "2026-12-25",
+      "firstFlagged": "2026-12-26",
+      "headline": "A Copperbelt tailings dam has failed twice this year, the latest breach sending mine waste towards the Kafue",
+      "id": "zambia-kitwe-tailings-collapse",
+      "lat": -12.8,
+      "lon": 28.21,
+      "missed": "Kitwe's water utility says its supply is safe only because the Chibuluma joins the Kafue downstream of its intakes, and the government has not said which substances were released.",
+      "momentum": [
+        {
+          "date": "2026-03-30",
+          "text": "Earlier partial collapse reported at the TD33C waste facility near Kitwe"
+        },
+        {
+          "date": "2026-12-17",
+          "text": "TD33C walls break; Chibuluma Stream samples come back brown and highly turbid"
+        },
+        {
+          "date": "2026-12-19",
+          "text": "Three ministers inspect; Krisos ordered to contain the spill at its own cost"
+        },
+        {
+          "date": "2026-12-21",
+          "text": "Joint statement warns against using stream water; Nkana Water says supply safe"
+        },
+        {
+          "date": "2026-12-25",
+          "text": "Heavy-metal results still unpublished; ministry gives no date for them"
+        }
+      ],
+      "obscurity": 4,
+      "place": "Kitwe, Copperbelt Province",
+      "region": "Africa",
+      "signal": "medium",
+      "source": "Mongabay",
+      "summary": "The walls of the TD33C waste facility near Kitwe, owned by Krisos Manufacturing, gave way on 17 December, turning the Chibuluma Stream, a Kafue tributary, brown and highly turbid. The government has told residents not to drink, cook with, bathe in or fish from the stream and ordered the firm to contain the spill at its own cost, but heavy-metal results have not been released.",
+      "url": "https://news.mongabay.com/short-article/2026/12/latest-mining-waste-spill-in-zambia-raises-concerns-over-environmental-oversight/",
+      "watchFor": "The heavy-metal test results the government has promised, or signs of contamination further down the Kafue.",
+      "why": "A 2025 acid spill into the Kafue from a Chinese-owned mine became an international story; if tests show toxic metals, this repeat failure at a dam that partly collapsed in March could reopen questions about how Copperbelt waste dams are overseen."
+    },
+    {
+      "bigScore": 1,
+      "category": "Economy",
+      "country": "Fiji",
+      "date": "2026-12-23",
+      "firstFlagged": "2026-12-18",
+      "headline": "Drought damage to Fiji's sugar cane is turning irreversible on 65% of surveyed farms",
+      "id": "fiji-cane-drought-damage",
+      "lat": -17.62,
+      "lon": 177.45,
+      "missed": "More than half of newly surveyed growers had applied no fertiliser and 59% had done no weed control while waiting for rain; the institute's next survey is due in February.",
+      "momentum": [
+        {
+          "date": "2026-11-07",
+          "text": "FSC chief warns 2027 losses could exceed past droughts that cut cane output by up to 36%"
+        },
+        {
+          "date": "2026-12-16",
+          "text": "SRIF survey: irreversible leaf drying on 65% of revisited farms, up from 18%"
+        },
+        {
+          "date": "2026-12-19",
+          "text": "Fiji extends drought state of disaster 30 days; 29 of 44 monitored water sources critical"
+        },
+        {
+          "date": "2026-12-23",
+          "text": "Fiji Met: strong-to-very-strong El Niño near record levels could peak in January"
+        }
+      ],
+      "obscurity": 5,
+      "place": "Western Viti Levu cane belt",
+      "region": "Oceania",
+      "signal": "medium",
+      "source": "The Fiji Times via PACNEWS (Islands Business)",
+      "summary": "A Sugar Research Institute of Fiji survey on 1-2 December across all eight cane districts found leaf drying that does not recover after rain on 65% of revisited farms, up from 18% in October. Average soil moisture on those farms fell from 21.5% to 11.8%, and shoots grew about 6 cm a month against an expected 32 cm. The Fiji Meteorological Service now says a strong-to-very-strong El Niño, near record levels, could peak in January.",
+      "url": "https://islandsbusiness.com/pacnews/pacnews-three-23-december-2026/",
+      "watchFor": "The Sugar Research Institute's February 2027 survey, or any official forecast of a smaller 2027 cane crush.",
+      "why": "The Fiji Sugar Corporation has already warned 2027 could be among the hardest years on record; if the damage cannot be reversed, an El Niño drought could become an export and rural-income shock."
+    }
+  ],
+  "date": "2026-12-28",
+  "generatedAt": "2026-12-28T06:16:16Z",
+  "headlines": [
+    {
+      "category": "Politics",
+      "country": "Bangladesh",
+      "coveredBy": [
+        "Al Jazeera",
+        "AFP"
+      ],
+      "date": "2026-12-28",
+      "headline": "Bangladesh locks down Benapole as Sheikh Hasina says she will cross back from India today",
+      "id": "hasina-benapole-lockdown",
+      "lat": 23.04,
+      "lon": 88.89,
+      "missed": "A 12-member war crimes tribunal team is due at Benapole to tell forces to detain her, while clashes in eight districts have cut road links between Dhaka and 21 southern districts.",
+      "place": "Benapole land port, Jashore",
+      "region": "Asia",
+      "source": "Al Jazeera",
+      "summary": "The banned Awami League says the 79-year-old ousted prime minister, sentenced to death in absentia, will cross from Petrapole to Benapole on 28 December, and authorities say she will be arrested at once. Former party ministers waited overnight at Petrapole as India's Border Security Force stepped up patrols with drones and thermal imaging, a day after a police officer was shot dead in Jessore.",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-bangladesh-sheikh-hasina"
+    },
+    {
+      "category": "Conflict",
+      "country": "Lebanon",
+      "coveredBy": [
+        "Reuters",
+        "AP",
+        "CNN"
+      ],
+      "date": "2026-12-27",
+      "headline": "Israel strikes Lebanon's Bekaa a day after killing Hezbollah's military commander south of Beirut",
+      "id": "israel-strikes-bekaa",
+      "lat": 33.88,
+      "lon": 36.12,
+      "missed": "The Lebanese army says the Nabi Chit buildings were the civilian homes of a serving soldier and his retired brother, and two civil defence workers were wounded responding to a strike.",
+      "place": "Nabi Chit, Bekaa",
+      "region": "Middle East",
+      "source": "Reuters (via TimesLIVE)",
+      "summary": "Israel carried out a series of airstrikes in the eastern Bekaa on 27 December, including two on a building in Nabi Chit after an evacuation warning, a day after killing Hezbollah military commander Mohammed Ali Sharf, known as Abu Issa. Prime Minister Gadi Eisenkot signalled more action despite a ceasefire agreed in June.",
+      "url": "https://www.timeslive.co.za/news/world/2026-12-27-israel-launches-strikes-on-lebanon-after-killing-hezbollah-commander/"
+    },
+    {
+      "category": "Conflict",
+      "country": "Ukraine",
+      "coveredBy": [
+        "Reuters"
+      ],
+      "date": "2026-12-27",
+      "headline": "Drones kill two in Kyiv and Kremenchuk as Zelensky warns of a massive strike before a New Year truce",
+      "id": "ukraine-drones-before-new-year-truce",
+      "lat": 50.45,
+      "lon": 30.52,
+      "missed": "Moldova reported four drone violations of its airspace the same day, with one drone crashing in a field near a village.",
+      "place": "Kyiv",
+      "region": "Europe",
+      "source": "Reuters (via The Spokesman-Review)",
+      "summary": "Drone attacks on 27 December killed one person and injured eight in Kyiv and killed one and injured 29 in Kremenchuk, a day after missiles and drones cut heating to at least 3,000 Kyiv apartment blocks as the Christmas truce ended. Zelensky says Russia is stockpiling missiles for a massive strike before a New Year truce.",
+      "url": "https://www.spokesman.com/stories/2026/dec/27/russian-drone-strikes-on-ukraines-kyiv-kill-one-fo/"
+    },
+    {
+      "category": "Conflict",
+      "country": "Cuba",
+      "coveredBy": [
+        "Reuters",
+        "Al Jazeera"
+      ],
+      "date": "2026-12-26",
+      "headline": "A US Navy base ship is filmed 12 km off Cuba as Washington's regime-change talk stokes invasion fears",
+      "id": "us-warship-off-cuba",
+      "lat": 21.33,
+      "lon": -76.95,
+      "missed": "Amid the war talk, UN figures show 76% of essential medicines are unavailable in Cuba and more than 2.3 million people face water cuts lasting over two weeks.",
+      "place": "Off Playa Covarrubias, Las Tunas",
+      "region": "Americas",
+      "source": "Reuters (via Military Times)",
+      "summary": "Reuters verified footage, filmed from a cruise ship on 24 December, of the USS Hershel 'Woody' Williams, an expeditionary mobile base, about 12 km off Playa Covarrubias in eastern Cuba. Southern Command confirms amphibious training near Guantánamo Bay, while President Díaz-Canel calls it the gravest threat in 70 years and says Cuba is preparing its fiercest resistance.",
+      "url": "https://www.militarytimes.com/news/your-military/2026/12/26/us-navy-ship-spotted-off-cuba-as-fears-of-military-strike-mount/"
+    },
+    {
+      "category": "Politics",
+      "country": "Serbia",
+      "coveredBy": [
+        "Al Jazeera",
+        "AP"
+      ],
+      "date": "2026-12-27",
+      "headline": "Student-backed chemistry professor Radomir Saičić wins Serbia's presidency on a record-low turnout",
+      "id": "serbia-saicic-wins",
+      "lat": 44.79,
+      "lon": 20.45,
+      "missed": "Crta puts turnout at 33.2%, the lowest in a Serbian presidential election since multi-party voting began in 1990, after the long-ruling party urged its voters to stay home.",
+      "place": "Belgrade",
+      "region": "Europe",
+      "source": "Al Jazeera",
+      "summary": "Pollster Crta projects that Saičić, 65, took about 83.7% of the vote on 27 December, far above the 50% needed to avoid a run-off, against Ivica Dačić and Bogoljub Karić. Vučić's Serbian Progressive Party boycotted the vote, held weeks after munitions-factory blasts at Barič killed at least 20 people.",
+      "url": "https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election"
+    },
+    {
+      "category": "Health",
+      "country": "Democratic Republic of the Congo",
+      "coveredBy": [
+        "Al Jazeera",
+        "AP"
+      ],
+      "date": "2026-12-26",
+      "headline": "Congo's Ebola deaths pass 7,000 as fighting in the east hampers the response to the Bundibugyo strain",
+      "id": "drc-ebola-7000-deaths",
+      "lat": 0.49,
+      "lon": 29.47,
+      "missed": "The epidemic's centre has shifted: North Kivu now accounts for most new infections, and in parts of the province, including Beni city, more than 60% of patients are dying.",
+      "place": "Beni, North Kivu",
+      "region": "Africa",
+      "source": "Al Jazeera",
+      "summary": "The health ministry reports 7,021 deaths among 13,946 confirmed cases in the outbreak declared in Ituri on 15 May, with the fatality rate above 50%. There is no approved vaccine or treatment for the Bundibugyo strain, and WHO's head has called for a ceasefire.",
+      "url": "https://www.aljazeera.com/news/2026/12/26/ebola-death-toll-surpasses-7000-in-dr-congo"
+    },
+    {
+      "category": "Disaster",
+      "country": "Cameroon",
+      "coveredBy": [
+        "Al Jazeera",
+        "Reuters",
+        "AP",
+        "AFP"
+      ],
+      "date": "2026-12-27",
+      "headline": "A crush outside a Yaoundé military stadium kills at least 21 before French rapper Tiakola's concert",
+      "id": "yaounde-concert-crush",
+      "lat": 3.86,
+      "lon": 11.5,
+      "missed": "Witnesses told Reuters tickets were checked one by one at the gates, and a Tiakola concert in Abidjan on 20 December had already been cut short by disturbances.",
+      "place": "Ngoa-Ekellé military stadium, Yaoundé",
+      "region": "Africa",
+      "source": "Al Jazeera",
+      "summary": "Thousands of fans struggled through narrow entrances on the evening of 26 December, and the president's office says at least 21 people died and 31 were injured. Organisers expected about 15,000 people; authorities have opened an investigation.",
+      "url": "https://www.aljazeera.com/news/2026/12/27/crowd-crush-kills-at-least-21-before-rapper-tiakolas-concert-in-cameroon"
+    }
+  ],
+  "note": "Today's Margin is about slow reveals: a Highland tomb lit only either side of midwinter, a lime that waited 70 years to be named, and a white panda that beat the odds. On the watchlist, heat is back in 90 of Dudinka's 126 blocks.",
+  "stories": [
+    {
+      "category": "History",
+      "country": "United Kingdom",
+      "date": "2026-12-26",
+      "headline": "A 4,000-year-old Highland tomb lit its dead in the weeks around midwinter, but never on the solstice itself",
+      "id": "corrimony-solstice-tomb",
+      "lat": 57.33,
+      "lead": true,
+      "lon": -4.69,
+      "missed": "The researchers argue the chamber was sealed with cobbles after a short period of display, challenging the idea that Clava cairns were meant as permanent monuments.",
+      "obscurity": 4,
+      "place": "Corrimony, Glen Urquhart",
+      "region": "Europe",
+      "source": "Arkeonews",
+      "summary": "A new study of the Corrimony passage grave argues its south-west-facing, narrowing passage focused sunlight on the spot where a body lay. Light reaches the chamber about four weeks before and after the winter solstice, because a rocky outcrop blocks the solstice sunset itself.",
+      "url": "https://arkeonews.net/4000-year-old-scottish-tomb-may-have-been-designed-to-illuminate-the-dead/",
+      "why": "The tomb seems to have been staged for a brief winter display, not eternity: the authors title their paper 'Not built to last'."
+    },
+    {
+      "category": "Science",
+      "country": "Hungary",
+      "date": "2026-12-26",
+      "headline": "A 4,000-year-old Hungarian bone holds the oldest known pox virus, a cousin of smallpox closer to mousepox",
+      "id": "bronze-age-orthopoxvirus-hungary",
+      "lat": 47.31,
+      "lon": 18.92,
+      "missed": "The genome lacks mutations linked to adapting to human immunity, so the man may have caught it from an animal; the study is a preprint not yet peer reviewed.",
+      "obscurity": 3,
+      "place": "Százhalombatta",
+      "region": "Europe",
+      "source": "ScienceAlert",
+      "summary": "Researchers reconstructed a previously unknown orthopoxvirus from a Bronze Age man's bone, about 2,500 years older than the earliest smallpox DNA from the Viking Age. With at least 191 intact genes, against 159 in smallpox, it looks less specialised and may have infected many animals.",
+      "url": "https://www.sciencealert.com/4000-year-old-human-bone-holds-oldest-known-evidence-of-a-smallpox-related-virus",
+      "why": "It pushes pox viruses able to infect people back into the Bronze Age, and shows how much viral history is hiding in old DNA data."
+    },
+    {
+      "category": "Animals",
+      "country": "China",
+      "date": "2026-12-21",
+      "headline": "The only known all-white giant panda has survived to adulthood, tracked by 135 camera traps for seven years",
+      "id": "wolong-white-panda-adult",
+      "lat": 31.03,
+      "lon": 103.2,
+      "missed": "A second all-white panda, filmed following its mother in July 2024, hints the trait could be inherited, though researchers have not established whether the two are related.",
+      "obscurity": 2,
+      "place": "Wolong, Sichuan",
+      "region": "Asia",
+      "source": "PetaPixel",
+      "summary": "First filmed in 2019 at about two years old, the pink-eyed male has been followed across about 16 square kilometres of Giant Panda National Park in more than 400 photos and videos. Researchers suspect albinism rather than leucism, though genetic confirmation is pending.",
+      "url": "https://petapixel.com/2026/12/21/camera-traps-capture-first-known-white-giant-panda-to-survive-into-adulthood/",
+      "why": "Scientists feared white fur would doom it; dense forest, low light, snow and a solitary, scent-led life may have kept it safe."
+    },
+    {
+      "category": "History",
+      "country": "Thailand",
+      "date": "2026-12-27",
+      "headline": "A Khmer sanctuary in Thailand yields an 11th-century lintel of Krishna subduing the serpent king Kaliya",
+      "id": "nakhon-ratchasima-krishna-lintel",
+      "lat": 14.97,
+      "lon": 102.1,
+      "missed": "The lintel is part of a run of finds at the same small sanctuary: a ceremonial stone slab on 22 December and a sandstone pedestal uncovered on 25 December.",
+      "obscurity": 4,
+      "place": "Ku Prasat Hin Sai, Nakhon Ratchasima",
+      "region": "Asia",
+      "source": "Arkeonews (Fine Arts Department, Thailand)",
+      "summary": "Archaeologists from the Fine Arts Department's Nakhon Ratchasima office found the sandstone lintel, carved in the late Baphuon style around the middle of the 11th century, while excavating the Ku Prasat Hin Sai sanctuary. It was moved to the Maha Viravong National Museum on 24 December for conservation.",
+      "url": "https://arkeonews.net/1000-year-old-carving-of-krishna-defeating-a-serpent-king-found-in-thailand/",
+      "why": "A Hindu myth carved in Khmer style on Thailand's Khorat plateau shows how far the Angkor-era empire's art and religion reached."
+    },
+    {
+      "category": "Animals",
+      "country": "India",
+      "date": "2026-12-26",
+      "headline": "A teenage birder found a Baikal teal, a duck that winters in Japan and Korea, on a wetland outside Mumbai",
+      "id": "virar-baikal-teal",
+      "lat": 19.46,
+      "lon": 72.8,
+      "missed": "A naturalist links the stray to an unusual storm year, citing three large Indian Ocean cyclones, and cautions that older unreported sightings still need checking.",
+      "obscurity": 4,
+      "place": "Chikhaldongri wetland, Virar",
+      "region": "Asia",
+      "source": "Free Press Journal (Mumbai)",
+      "summary": "Nineteen-year-old Riddhant Dhuri spotted the male Baikal teal while birdwatching with friends at a wetland in Virar West, and a friend photographed it. An ornithologist calls it the very first record of the species in Maharashtra.",
+      "url": "https://www.freepressjournal.in/mumbai/maharashtra-first-ever-sighting-of-rare-baikal-teal-at-virar-wetland-weather-events-may-have-altered-its-migratory-route-say-experts",
+      "why": "A strikingly patterned East Asian duck turning up on India's west coast is a vivid clue that this year's weather has been bending migration routes."
+    },
+    {
+      "category": "History",
+      "country": "Israel",
+      "date": "2026-12-23",
+      "headline": "A dried lime from a Judean Desert cave turns out to be 750 years old, a medieval import from the Far East",
+      "id": "judean-desert-persian-lime",
+      "lat": 31.43,
+      "lon": 35.33,
+      "missed": "The identification came from comparing its rind and oil glands with dried limes bought in spice markets in Israel, Bahrain and the UAE, seven decades after it was dug up.",
+      "obscurity": 3,
+      "place": "Nahal Hever, Judean Desert",
+      "region": "Middle East",
+      "source": "Archaeology Magazine",
+      "summary": "Excavated in 1953 with 11 segments and two seeds intact, the fruit has been identified by Bar-Ilan University researchers as the small sour lime sold dried today as Persian lime. Radiocarbon dating places it in the second half of the 13th century.",
+      "url": "https://archaeology.org/news/2026/12/23/750-year-old-persian-lime-identified-in-israel/",
+      "why": "One shrivelled fruit left in a desert cave shows a citrus from the Far East had reached local kitchens by the 13th century."
+    },
+    {
+      "category": "History",
+      "country": "Greece",
+      "date": "2026-12-22",
+      "headline": "A 150 square metre pebble 'paradise garden' lies under the school where Aristotle taught Alexander",
+      "id": "mieza-flower-mosaic",
+      "lat": 40.63,
+      "lon": 22.12,
+      "missed": "Greece's culture ministry says this floor and the one at Aigai were probably designed by the same artist but laid by different mosaicists; half is still under a crust of ash and salts.",
+      "obscurity": 3,
+      "place": "Mieza, near Naousa",
+      "region": "Europe",
+      "source": "Neos Kosmos",
+      "summary": "Excavators at Mieza have cleared half of a pebble mosaic of lilies, roses, crocuses, irises and daffodils around a large white flower, with gold-adorned nymphs at the corners. It floored a banquet hall of about 240 square metres with room for 24 dining couches.",
+      "url": "https://neoskosmos.com/en/2026/12/22/news/greece/ancient-mosaic-uncovered-at-site-where-alexander-the-great-was-educated/",
+      "why": "The school where the young Alexander studied had a banquet floor three times larger than a matching one at the royal palace of Aigai."
+    },
+    {
+      "category": "Animals",
+      "country": "Argentina",
+      "date": "2026-12-21",
+      "headline": "A wild-born Chilean huemul deer, proof that a cross-Andes corridor works, is released in Argentina's Lanín",
+      "id": "newenche-huemul-lanin",
+      "lat": -40.15,
+      "lon": -71.72,
+      "missed": "His arrival in Argentina in February 2025 was the first sign that the corridor linking Huilo Huilo and Lanín is usable and safe, a model for returning huemul to their historic range.",
+      "obscurity": 5,
+      "place": "Queñi unit, Lanín National Park",
+      "region": "Americas",
+      "source": "Diario Binacional",
+      "summary": "Born free in November 2023 at Chile's Huilo Huilo reserve to captive-bred parents, Newenche is the first wild-born generation of a breeding programme over 25 years old. On 15 December he was released into the Queñi acclimatisation unit in Argentina's Lanín National Park, where teams will monitor him for months.",
+      "url": "https://www.diariobinacional.cl/noticia/actualidad/2026/12/newenche-el-huemul-que-cruzo-los-andes-inicia-nueva-etapa-en-argentina",
+      "why": "An endangered deer becomes a binational test case: proof that a protected strip of forest can carry wildlife across a border."
+    }
+  ],
+  "track": {
+    "avgLeadDays": 3,
+    "flagged": 17,
+    "mainstream": 1,
+    "promoted": [
+      {
+        "date": "2026-12-21",
+        "flagged": "2026-12-18",
+        "id": "chile-los-bronces-spill"
+      }
+    ],
+    "since": "2026-12-06"
+  }
+}
