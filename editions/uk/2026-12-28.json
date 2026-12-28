@@ -1,0 +1,483 @@
+{
+  "bubbling": [
+    {
+      "bigScore": 3,
+      "category": "Economy",
+      "country": "United Kingdom",
+      "date": "2026-12-18",
+      "firstFlagged": "2026-12-06",
+      "headline": "Powell orders interim payments as retired teachers go unpaid after Tata's pension takeover",
+      "id": "teachers-pensions-tcs",
+      "lat": 51.5,
+      "lon": -0.13,
+      "missed": "Tes reports that senior Tata representatives were absent from weekly Department for Education meetings, and that some teachers who retired in September are still waiting for their pensions.",
+      "momentum": [
+        {
+          "date": "2026-11-29",
+          "text": "Retired teachers say payments stopped after the 1 November handover to TCS"
+        },
+        {
+          "date": "2026-12-07",
+          "text": "DfE calls delays 'not acceptable' and says 99.9% of payments were made"
+        },
+        {
+          "date": "2026-12-08",
+          "text": "Five education unions write to Lucy Powell; about 560 pensions still unpaid"
+        },
+        {
+          "date": "2026-12-10",
+          "text": "Schools Week: retirees, including ill-health pensioners, describe weeks without income"
+        },
+        {
+          "date": "2026-12-14",
+          "text": "Conservatives write to Powell demanding the number unpaid and the total owed"
+        },
+        {
+          "date": "2026-12-18",
+          "text": "Powell tells Parliament interim payments must be made; ministers to meet TCS bosses"
+        }
+      ],
+      "nation": "UK-wide",
+      "obscurity": 3,
+      "place": "England and Wales",
+      "region": "Europe",
+      "signal": "high",
+      "source": "Tes",
+      "summary": "Tata Consultancy Services took over the Teachers' Pension Scheme from Capita on 1 November, and unions say about 560 of 700,000 pensions are not being paid. Education Secretary Lucy Powell has told Parliament that interim payments must go to members whose benefits cannot be calculated in time, after the Conservatives accused her department of lacking grip.",
+      "url": "https://www.tes.com/magazine/news/general/tories-demand-answers-teacher-pension-chaos",
+      "watchFor": "Whether interim payments reach teachers retiring on 1 January, and what Powell says when she updates the House on TCS's performance.",
+      "why": "If retirements at New Year go unpaid across England and Wales, a contract the Department for Education owns becomes a national political problem."
+    },
+    {
+      "bigScore": 2,
+      "category": "Economy",
+      "country": "United Kingdom",
+      "date": "2026-12-24",
+      "firstFlagged": "2026-12-20",
+      "headline": "Holyrood will review island air links in the New Year while weighing a six-flight cap on islanders' discounts",
+      "id": "ads-flight-cap",
+      "lat": 58.21,
+      "lon": -6.39,
+      "missed": "Flynn's own letter confirms no island communities impact assessment has yet been done, though the cap sits in the draft budget MSPs vote on in the New Year.",
+      "momentum": [
+        {
+          "date": "2026-12-18",
+          "text": "SNP's Western Isles branch opposes the cap; Comhairle nan Eilean Siar also urges a rethink"
+        },
+        {
+          "date": "2026-12-21",
+          "text": "Shetland MSP Goodlad seeks exemptions; constituents say that is not enough"
+        },
+        {
+          "date": "2026-12-22",
+          "text": "Flynn confirms a New Year review of isles air links; cap 'likely' six return flights"
+        },
+        {
+          "date": "2026-12-22",
+          "text": "Loganair says it is 'concerned' and will seek a meeting with ministers over the cap"
+        },
+        {
+          "date": "2026-12-22",
+          "text": "Western Isles MSP and MP call the review 'disingenuous'; no impact assessment yet"
+        },
+        {
+          "date": "2026-12-24",
+          "text": "Orkney MSP McArthur calls the impact assessment 'tick-box'; Orkney council wants evidence published"
+        }
+      ],
+      "nation": "Scotland",
+      "obscurity": 4,
+      "place": "Stornoway, Isle of Lewis",
+      "region": "Europe",
+      "signal": "medium",
+      "source": "The Orcadian",
+      "summary": "Transport Secretary Stephen Flynn plans to cap Air Discount Scheme use at six return flights a year to save about £3m, with the saving already built into a proposed £85.4m air services budget for 2027/28, and a review of island air links in the New Year. Orkney MSP Liam McArthur calls the island impact assessment 'the very definition of a tick-box exercise', and Orkney Islands Council is demanding the evidence on how many residents would be hit.",
+      "url": "https://orcadian.co.uk/island-impact-assessments-have-become-the-very-definition-of-a-tick-box-exercise-amid-air-discount-cap-plans/",
+      "watchFor": "Publication of the island communities impact assessment and its evidence, the remit of the New Year air services review, and whether the cap survives the 2027/28 Scottish budget vote.",
+      "why": "With the islands' airline, the SNP's own island branch and MPs of several parties opposed, a cut to a lifeline subsidy could become a Scotland-wide budget row."
+    },
+    {
+      "bigScore": 2,
+      "category": "Economy",
+      "country": "United Kingdom",
+      "date": "2026-12-18",
+      "firstFlagged": "2026-12-13",
+      "headline": "Leeds and the GMB strike an outline equal pay deal, but the council still needs leave to borrow for it",
+      "id": "leeds-equal-pay-efs",
+      "lat": 53.8,
+      "lon": -1.55,
+      "missed": "At the council's executive board, a Conservative councillor asked what the contingency plan is if ministers do not approve enough borrowing; reserves alone cannot cover the claims.",
+      "momentum": [
+        {
+          "date": "2026-12-11",
+          "text": "Council report says reserves fall short; it will seek exceptional financial support"
+        },
+        {
+          "date": "2026-12-11",
+          "text": "Trade press LGC and The MJ pick up the bid; GMB puts claims in the hundreds of millions"
+        },
+        {
+          "date": "2026-12-18",
+          "text": "Council and GMB announce an agreement in principle; government decision on borrowing awaited"
+        }
+      ],
+      "nation": "England",
+      "obscurity": 3,
+      "place": "Leeds",
+      "region": "Europe",
+      "signal": "medium",
+      "source": "Leeds City Council",
+      "summary": "Leeds City Council and the GMB have reached an agreement in principle on the outstanding parts of thousands of equal pay claims, subject to approval in the council's 2027/28 budget. The council has asked the housing ministry for exceptional financial support so it can borrow to pay; neither side has published the cost, though the union has spoken of hundreds of millions of pounds.",
+      "url": "https://news.leeds.gov.uk/news/update-from-leeds-city-council-and-gmb-union-regarding-equal-pay-claims",
+      "watchFor": "The ministry's answer on exceptional financial support, the final settlement figure, and the council's 2027/28 budget vote.",
+      "why": "If ministers must let a major city council borrow to meet claims the GMB values in the hundreds of millions, equal pay could become a national council-finance story."
+    },
+    {
+      "bigScore": 2,
+      "category": "Environment",
+      "country": "United Kingdom",
+      "date": "2026-12-22",
+      "firstFlagged": "2026-12-24",
+      "headline": "Wales' biggest opencast mine owes up to £120m in restoration, but its owner wants to do £15m",
+      "id": "ffos-y-fran-restoration",
+      "lat": 51.77,
+      "lon": -3.33,
+      "missed": "A 2024 Senedd committee report described 'epic mismanagement' at the mine, and residents say coal was dug illegally for 14 months after the licence expired in September 2022.",
+      "momentum": [
+        {
+          "date": "2026-12-22",
+          "text": "Welsh Government has already called in the scheme; Nation.Cymru reveals racehorse and car spending"
+        }
+      ],
+      "nation": "Wales",
+      "obscurity": 4,
+      "place": "Ffos-y-fran, Merthyr Tydfil",
+      "region": "Europe",
+      "signal": "low",
+      "source": "Nation.Cymru",
+      "summary": "The operator of Ffos-y-fran set aside £86.4m to restore the site but says it cannot afford a job now costed at up to £120m, and has proposed a £15m scheme that the Welsh Government has called in for its planning inspectorate to decide. A Nation.Cymru investigation says the parent company has run 13 racehorses in the past year and paid nearly £50m in dividends and royalties since 2017.",
+      "url": "https://nation.cymru/news/businessman-trying-to-avoid-mine-reclamation-under-scrutiny-over-spending-on-race-horses-and-cars",
+      "watchFor": "The Planning and Environment Decisions Wales ruling on the £15m restoration plan, and any Senedd or ministerial response to the spending revelations.",
+      "why": "A ruling letting the operator walk away from most of a £120m liability would set a precedent for every coal site left to restore across Wales and beyond."
+    },
+    {
+      "bigScore": 2,
+      "category": "Economy",
+      "country": "United Kingdom",
+      "date": "2026-12-18",
+      "firstFlagged": "2026-12-25",
+      "headline": "Ministers freeze grid offers for post-2030 projects, leaving data centres and renewables in limbo",
+      "id": "grid-gate2-pause",
+      "lat": 51.5,
+      "lon": -0.13,
+      "missed": "The National found 28 data-centre connection bids in Scotland totalling about 8.9GW, more than twice Scotland's peak demand, yet NESO keeps no public register of demand connections.",
+      "momentum": [
+        {
+          "date": "2026-12-18",
+          "text": "DESNZ letter halts Gate 2 Phase 2 offers with immediate effect; NESO stops issuing them"
+        },
+        {
+          "date": "2026-12-18",
+          "text": "Trade press reports industry fury: 'getting coal for Christmas'"
+        },
+        {
+          "date": "2026-12-20",
+          "text": "Sunday National: 28 Scottish data-centre bids, about 8.9GW, face uncertainty"
+        },
+        {
+          "date": "2026-12-22",
+          "text": "Shetland News: island renewable developers seek clarification on the suspension"
+        }
+      ],
+      "nation": "UK-wide",
+      "obscurity": 3,
+      "place": "Westminster",
+      "region": "Europe",
+      "signal": "medium",
+      "source": "Solar Power Portal",
+      "summary": "Energy Security Secretary Miatta Fahnbulleh and minister Michael Shanks wrote to the National Energy System Operator on 18 December ordering an immediate halt to 'Gate 2 Phase 2' connection offers for projects due to connect from around 2030. Ministers say parts of that queue are oversubscribed and risk stranded assets paid for by bill payers; developers say viable, consented schemes are caught up, with no date for a new application window.",
+      "url": "https://www.solarpowerportal.co.uk/solar-planning/government-pauses-gate-2-phase-2-grid-connections-offers",
+      "watchFor": "When DESNZ sets out its further reforms and reopens an application window, and whether Ofgem, Holyrood ministers or MPs challenge the pause.",
+      "why": "If consented wind, solar and data-centre schemes cannot connect until well into the 2030s, a technical queue reset could become a national row over growth and clean-power targets."
+    },
+    {
+      "bigScore": 1,
+      "category": "Economy",
+      "country": "United Kingdom",
+      "date": "2026-12-27",
+      "firstFlagged": "2026-12-28",
+      "headline": "Dublin is pressed to seek mediation or arbitration in the Rockall fishing row with the UK",
+      "id": "rockall-fishing-row",
+      "lat": 57.6,
+      "lon": -13.69,
+      "missed": "Scotland's own Rockall haddock fishery has been recertified by the MSC until 2031, potentially putting an extra 8,600 tonnes on the market for its 30-boat fleet.",
+      "momentum": [
+        {
+          "date": "2026-12-27",
+          "text": "Donegal TD presses the Dáil on Rockall access; Irish minister won't comment on mediation"
+        }
+      ],
+      "nation": "Scotland",
+      "obscurity": 4,
+      "place": "Rockall, off the Western Isles",
+      "region": "Europe",
+      "signal": "low",
+      "source": "We Love Stornoway",
+      "summary": "Donegal TD Pádraig Mac Lochlainn asked in the Dáil before Christmas for an update on talks to restore Irish boats' access to the fishing grounds around Rockall, about 230 miles west of North Uist, and the Irish Government is being urged to consider international mediation or arbitration. Minister of State Timmy Dooley would not comment on mediation, saying only that he is committed to finding a way forward.",
+      "url": "https://welovestornoway.com/index.php/articles/44832-rockall-fishing-row-intensifies",
+      "watchFor": "Whether the Irish Government formally proposes mediation or arbitration, and any response from the UK or Scottish governments.",
+      "why": "If Dublin takes the dispute to international mediation or arbitration, a niche fishing quarrel could become a UK–Ireland diplomatic story."
+    }
+  ],
+  "date": "2026-12-28",
+  "generatedAt": "2026-12-28T05:45:49Z",
+  "headlines": [
+    {
+      "category": "Society",
+      "country": "United Kingdom",
+      "coveredBy": [
+        "ITV News",
+        "PA Media"
+      ],
+      "date": "2026-12-27",
+      "headline": "Rail passengers told to avoid travel as an RMT strike and festive engineering works cancel trains",
+      "id": "rail-avoid-travel-strikes-works",
+      "lat": 51.5,
+      "lon": -0.13,
+      "missed": "Birmingham New Street services won't resume until 29 December, and CrossCountry and Northern are also short of crew, forcing both to relax ticket restrictions.",
+      "nation": "UK-wide",
+      "place": "Great Britain",
+      "region": "Europe",
+      "source": "ITV News",
+      "summary": "National Rail warned of significantly disrupted, extremely busy trains on 27 December, with only a handful of TransPennine Express services running during an RMT strike and the worst disruption on the East Coast Main Line between Doncaster and Edinburgh. No Great Western trains will run to or from London Paddington until 4 January.",
+      "url": "https://www.itv.com/news/2026-12-27/avoid-travel-warning-as-strikes-and-major-engineering-works-cancel-trains"
+    },
+    {
+      "category": "Climate",
+      "country": "United Kingdom",
+      "coveredBy": [
+        "ITV News",
+        "Sky News",
+        "PA Media"
+      ],
+      "date": "2026-12-27",
+      "headline": "After a record-mild Christmas, the Met Office says a colder end to the year could bring snow to Scotland",
+      "id": "boxing-day-floods-cold-turn",
+      "lat": 51.5,
+      "lon": -0.13,
+      "missed": "In Shetland, NorthLink cancelled both Sunday's and Monday's ferry sailings as gale warnings hit, leaving the islands without their lifeline boat for two days of the holiday.",
+      "nation": "UK-wide",
+      "place": "Across the UK",
+      "region": "Europe",
+      "source": "ITV News",
+      "summary": "Forecasters expect gales in the north on Monday and single-figure highs by Wednesday, as low as 4C in the north, with showers turning to snow over higher ground and possibly lower parts of Scotland. Flood warnings remained at Felixstowe's ferry terminal and a Keswick campsite after Force Crag in Cumbria took 52.9mm of rain on Boxing Day.",
+      "url": "https://www.itv.com/news/2026-12-26/flood-warnings-in-place-after-mild-christmas-replaced-with-boxing-day-downpours"
+    },
+    {
+      "category": "Climate",
+      "country": "United Kingdom",
+      "coveredBy": [
+        "ITV News",
+        "PA Media"
+      ],
+      "date": "2026-12-27",
+      "headline": "England could face water shortages in 2027 despite December rain, with 11 areas still in drought",
+      "id": "england-drought-2027-warning",
+      "lat": 51.5,
+      "lon": -0.13,
+      "missed": "The agency logged 468 drought incidents in 2026, more than in 2022's drought, and farmers face a race to refill winter reservoirs before the 2027 irrigation season.",
+      "nation": "England",
+      "place": "England",
+      "region": "Europe",
+      "source": "ITV News",
+      "summary": "Environment Agency figures show reservoirs at 72.7% of capacity, 13.2 points below normal for the season, with Bewl Water in Kent at 37.6% and hosepipe bans still in force across nine major water companies. Parts of Kent, south London and the Solent and South Downs remain in severe drought.",
+      "url": "https://www.itv.com/news/2026-12-27/england-faces-risk-of-water-shortages-in-2027"
+    },
+    {
+      "category": "Economy",
+      "country": "United Kingdom",
+      "coveredBy": [
+        "ITV News",
+        "PA Media",
+        "Sky News"
+      ],
+      "date": "2026-12-26",
+      "headline": "Boxing Day spending is forecast to fall to £3bn from £3.6bn, even as more people say they will hit the sales",
+      "id": "boxing-day-sales-spend-falls",
+      "lat": 51.5,
+      "lon": -0.13,
+      "missed": "Market towns were the day's quiet winners: footfall there was up 10.5% by midday, against 6% for shopping centres and only 0.6% on high streets.",
+      "nation": "UK-wide",
+      "place": "Across the UK",
+      "region": "Europe",
+      "source": "ITV News",
+      "summary": "MRI Software counted UK footfall 0.2% down on last year by midday on the first Saturday Boxing Day since 2015, with spending forecast to drop from £3.6bn to £3bn. A Barclays survey found 37% of adults planned to shop the sales, up from 26%, but the average shopper meant to spend just £145.",
+      "url": "https://www.itv.com/news/2026-12-26/boxing-day-sales-off-to-steady-start-as-spending-expected-to-fall-this-year"
+    },
+    {
+      "category": "Politics",
+      "country": "United Kingdom",
+      "coveredBy": [
+        "ITV News",
+        "PA Media"
+      ],
+      "date": "2026-12-26",
+      "headline": "As Boxing Day hunts ride out, Labour MPs fear Burnham will run out of time to ban trail hunting",
+      "id": "trail-hunting-ban-delay",
+      "lat": 51.5,
+      "lon": -0.13,
+      "missed": "Ministers have yet to answer a consultation that drew 184,000 responses, and Rachael Maskell warns drag hunting could become the next loophole.",
+      "nation": "England",
+      "place": "Westminster",
+      "region": "Europe",
+      "source": "ITV News",
+      "summary": "Labour's 2024 manifesto promised to ban trail hunting and Andy Burnham's 10-year plan repeated the pledge this month, but no bill has appeared and backbenchers say they see little urgency. At Boxing Day meets, hunt supporters told the prime minister 'hands off our hounds'.",
+      "url": "https://itv.com/news/2026-12-25/labour-mps-fear-ministers-running-out-of-time-to-ban-trail-hunting"
+    },
+    {
+      "category": "Society",
+      "country": "United Kingdom",
+      "coveredBy": [
+        "ITV News",
+        "PA Media"
+      ],
+      "date": "2026-12-26",
+      "headline": "The King's AI warning was Christmas Day's most-watched programme, with 3.6 million tuning in",
+      "id": "kings-broadcast-ai",
+      "lat": 51.62,
+      "lon": -2.18,
+      "missed": "At Sandringham the King unveiled a bronze memorial to Elizabeth II and Prince Philip, while the broadcast closed with Jeremy Clarkson's Hawkstone Farmers Choir and showed no footage of the Sussexes.",
+      "nation": "England",
+      "place": "Highgrove, Gloucestershire",
+      "region": "Europe",
+      "source": "ITV News",
+      "summary": "Speaking from Highgrove, the King said artificial intelligence could do great good or great harm, while the Queen missed the Sandringham service on doctors' advice as she recovers from flu. BBC figures put the ITN-produced message top of the day's ratings at 3.6 million, just ahead of Michael McIntyre's Christmas Wheel and Strictly.",
+      "url": "https://www.itv.com/news/2026-12-25/king-warns-against-ai-eclipsing-light-of-humanity-in-christmas-address"
+    }
+  ],
+  "note": "Trains and weather lead a quiet bank holiday: avoid-travel warnings, a cold turn and a drought warning for 2027. In the margins: Uist's Grand Theft Tractor, Barra's bronze saint and a Cornish spider that dives.",
+  "stories": [
+    {
+      "category": "Culture",
+      "country": "United Kingdom",
+      "date": "2026-12-26",
+      "headline": "In 'Grand Theft Tractor', South Uist police chase you for lifting peats while everyone is at Mass",
+      "id": "grand-theft-tractor-uist",
+      "lat": 57.25,
+      "lead": true,
+      "lon": -7.33,
+      "missed": "GTA itself is made by Edinburgh's Rockstar North; this home-grown island spoof, offered as a free stand-in for anyone Santa didn't bring GTA6, has been reported only by We Love Stornoway.",
+      "nation": "Scotland",
+      "obscurity": 5,
+      "place": "South Uist, Western Isles",
+      "region": "Europe",
+      "source": "We Love Stornoway",
+      "summary": "A free, blocky browser game parodying Grand Theft Auto is set on South Uist, where the player must repay Uncle Donald £2,600 for a car they wrote off. His jobs include kidnapping a prize ram, getting cousin Ruaraidh from the pub onto the last ferry and stealing Seòras MacDonald's tractor, all while dodging sheep, wheelie bins and the police.",
+      "url": "https://welovestornoway.com/index.php/articles/44829-isles-setting-for-parody-game-grand-theft-tractor",
+      "why": "It swaps the mean streets of San Andreas for single-track island roads, and rewards you for waving at other drivers."
+    },
+    {
+      "category": "History",
+      "country": "United Kingdom",
+      "date": "2026-12-27",
+      "headline": "Barra's new 12ft bronze saint went up 1,403 years after his death, and he was Cork's first bishop too",
+      "id": "saint-barr-bronze-barra",
+      "lat": 56.95,
+      "lon": -7.49,
+      "missed": "Because Barr is Finbarr in Ireland, the film features Cork's bishop and Ireland's consul general, an island tie to Ireland even as the two governments argue over Rockall's fishing grounds.",
+      "nation": "Scotland",
+      "obscurity": 4,
+      "place": "Barra, Western Isles",
+      "region": "Europe",
+      "source": "We Love Stornoway",
+      "summary": "Islanders raised £100,000 in just over a year to replace a brittle 1970s concrete statue of Saint Barr with a bronze by sculptor Stephen Tinney, helped by an £85,000 gift. A BBC Alba documentary on the casting, pour and placement airs on 30 December.",
+      "url": "https://welovestornoway.com/index.php/articles/44835-tv-unveils-tale-of-saintly-statue-restoration",
+      "why": "A sixth-century follower of Columba still pulls an island community, an Irish city and donors in Spain together."
+    },
+    {
+      "category": "Animals",
+      "country": "United Kingdom",
+      "date": "2026-12-22",
+      "headline": "A rare spider was photographed underwater in Cornwall's Fowey estuary, wrapped in its own air bubble",
+      "id": "fowey-spider-air-bubble",
+      "lat": 50.34,
+      "lon": -4.64,
+      "missed": "It is one of many surprises in the Wildlife Trusts' review of fast-warming Cornish seas, alongside a second octopus bloom and a 200-volt marbled torpedo ray at Porth Mellon.",
+      "nation": "England",
+      "obscurity": 3,
+      "place": "River Fowey estuary, Cornwall",
+      "region": "Europe",
+      "source": "The Wildlife Trusts",
+      "summary": "A Cornwall Wildlife Trust snorkeller surveying seagrass restoration during June's heatwave found a lichen running spider alive underwater, with a bubble of air around its body. The British Arachnological Society's president says the behaviour has never been seen before in the species or its wider family; the spider is nationally rare and Near Threatened.",
+      "url": "https://www.wildlifetrusts.org/news/scuba-diving-spider-record-breaking-puffins-and-signs-marine-recovery-wildlife-trusts-2026",
+      "why": "A tree-dwelling spider turning up as a diver rewrites what anyone thought its family could do."
+    },
+    {
+      "category": "Animals",
+      "country": "United Kingdom",
+      "date": "2026-12-22",
+      "headline": "Skomer counted a record 52,019 puffins this year, up by more than 8,000 in twelve months",
+      "id": "skomer-record-puffins",
+      "lat": 51.74,
+      "lon": -5.3,
+      "missed": "The same review records 144 dead, mostly emaciated puffins in Cornwall and over 400 dead seabird reports there in two months, so Skomer's boom sits beside a southern wreck.",
+      "nation": "Wales",
+      "obscurity": 3,
+      "place": "Skomer Island, Pembrokeshire",
+      "region": "Europe",
+      "source": "The Wildlife Trusts",
+      "summary": "The Wildlife Trust of South and West Wales recorded 52,019 puffins on Skomer in 2026, up from 43,626 in 2025, in a monitoring series that runs back more than 40 years. The count features in the Wildlife Trusts' annual review of UK seas.",
+      "url": "https://www.wildlifetrusts.org/news/scuba-diving-spider-record-breaking-puffins-and-signs-marine-recovery-wildlife-trusts-2026",
+      "why": "A small Welsh island is having its best puffin year on record while seabirds struggle elsewhere."
+    },
+    {
+      "category": "Places",
+      "country": "United Kingdom",
+      "date": "2026-12-27",
+      "headline": "R.S. Thomas's old home in Manafon is for sale with eight bedrooms, sequoias and its own fishing rights",
+      "id": "rs-thomas-manafon-grange-sale",
+      "lat": 52.62,
+      "lon": -3.31,
+      "missed": "The sale is for cash buyers only, and the house needs improvement, so the poet's former home may depend on a buyer prepared to restore a listed Georgian building.",
+      "nation": "Wales",
+      "obscurity": 4,
+      "place": "Manafon, Powys",
+      "region": "Europe",
+      "source": "Nation.Cymru",
+      "summary": "Manafon Grange, a Grade II-listed Georgian house about eight miles from Welshpool and a former home of the poet-priest R.S. Thomas, is on the market through Halls of Welshpool. It has eight bedrooms over three floors, backs onto the River Rhiw with fishing rights included, and needs modernising.",
+      "url": "https://nation.cymru/news/former-home-of-one-of-wales-most-beloved-poets-hits-the-market",
+      "why": "Few poets' houses come with fishing rights on the river at the bottom of the garden and sequoias in the grounds."
+    },
+    {
+      "category": "Places",
+      "country": "United Kingdom",
+      "date": "2026-12-26",
+      "headline": "With Western Isles textile banks shut, 10 lorry loads of old clothes a year need a new island future",
+      "id": "islands-textile-waste",
+      "lat": 58.21,
+      "lon": -6.39,
+      "missed": "A UHI researcher calls textiles an unplanned waste stream that island councils now have to deal with, often without the resources to do so.",
+      "nation": "Scotland",
+      "obscurity": 4,
+      "place": "Western Isles, Orkney and Shetland",
+      "region": "Europe",
+      "source": "We Love Stornoway",
+      "summary": "An estimated 120-140 tonnes of unwanted clothing used to leave the Western Isles each year through textile collections, but the banks closed in 2025. Robert Gordon University and UHI are holding an online forum on 11 January, with Harris Tweed Hebrides and Shetland and Orkney designers, on repair, reuse and new businesses from surplus cloth.",
+      "url": "https://welovestornoway.com/index.php/articles/44830-rags-to-riches-hope-for-island-textile-waste",
+      "why": "Islands with generations of mending know-how may be better placed than cities to make circular fashion work."
+    }
+  ],
+  "track": {
+    "avgLeadDays": 16,
+    "flagged": 11,
+    "mainstream": 1,
+    "promoted": [
+      {
+        "date": "2026-12-22",
+        "flagged": "2026-12-06",
+        "id": "stormont-budget-stalemate"
+      }
+    ],
+    "since": "2026-12-06"
+  }
+}
