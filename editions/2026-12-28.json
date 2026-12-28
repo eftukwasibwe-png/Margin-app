@@ -6,19 +6,15 @@
       "country": "Russia",
       "date": "2026-12-28",
       "firstFlagged": "2026-12-25",
-      "headline": "Heat is back in 90 of 126 blocks in an Arctic nickel port as a negligence case opens and −32C looms",
+      "headline": "A week on, 36 blocks in an Arctic nickel port still lack heat as every resident is promised 15,000 roubles",
       "id": "russia-winter-heating-failures",
       "lat": 69.4,
       "lon": 86.18,
-      "missed": "Regional reports say the utility falsely told officials blocks were heated, and residents are queuing at 15 water-truck points with their own containers while 98 buildings lack cold water.",
+      "missed": "The governor first said pipes inside buildings were residents' own property to fix, and later blamed residents' 'disorganisation' for not opening their doors to repair crews.",
       "momentum": [
         {
           "date": "2026-12-21",
           "text": "Deep freeze sets off heating and water failures across several Russian regions"
-        },
-        {
-          "date": "2026-12-24",
-          "text": "Putin rebukes governors over Dudinka; two reported dead in unheated flats"
         },
         {
           "date": "2026-12-27",
@@ -35,15 +31,19 @@
         {
           "date": "2026-12-28",
           "text": "Heat back in 90 of 126 blocks; criminal case opened over the outage"
+        },
+        {
+          "date": "2026-12-28",
+          "text": "Governor orders 15,000 roubles per resident; 36 blocks still unheated, 43 in shelter"
         }
       ],
       "obscurity": 4,
       "place": "Dudinka, Krasnoyarsk Krai",
       "region": "Asia",
       "signal": "high",
-      "source": "Interfax",
-      "summary": "Emergency officials say 12 more blocks in Dudinka got heat in a day, leaving 36 of 126 without it at midnight on 27 December, and a criminal case has been opened over the outage. Water is being trucked to 15 points while 98 buildings lack cold water, and Bloomberg now reports the crisis at the main port for Norilsk Nickel.",
-      "url": "https://www.interfax.ru/russia/1139279",
+      "source": "Meduza",
+      "summary": "A week after a power-line failure stopped Dudinka's only boiler house, 36 of 126 blocks still lacked heat on the morning of 28 December, with 98 without cold water and 43 without sewage, and a criminal case is open. The Krasnoyarsk governor has ordered a payment of 15,000 roubles to each of about 19,000 residents, and 43 people, 30 of them children, are in a temporary shelter.",
+      "url": "https://meduza.io/news/2026/12/28/zhitelyam-dudinki-vyplatyat-po-15-tysyach-rubley-spustya-nedelyu-posle-kommunalnoy-avarii-v-gorode-bez-vody-i-tepla-ostayutsya-desyatki-domov",
       "watchFor": "Whether the last 36 blocks get heat before about −32C arrives, and whether the negligence case reaches utility or municipal officials.",
       "why": "A week-long failure in a port that handles Norilsk Nickel's metal shipments, now with a criminal case and ministers on site, could become a national test of Russia's ageing Arctic utilities if the coming −32C cold sets back repairs."
     },
@@ -90,9 +90,9 @@
       "bigScore": 3,
       "category": "Environment",
       "country": "Philippines",
-      "date": "2026-12-24",
+      "date": "2026-12-27",
       "firstFlagged": "2026-12-24",
-      "headline": "247 dead sea turtles wash up in Romblon as officials test a mining-hit river for mercury and cyanide",
+      "headline": "271 dead sea turtles in Romblon, and now two senators want an inquiry as metal tests are awaited",
       "id": "romblon-sea-turtle-deaths",
       "lat": 12.48,
       "lon": 122.51,
@@ -101,10 +101,6 @@
         {
           "date": "2026-12-21",
           "text": "Romblon toll reaches 247 green, hawksbill and olive ridley turtles in 10 towns"
-        },
-        {
-          "date": "2026-12-22",
-          "text": "DENR probes Sibuyan pocket mining; first Nailog River tests within standards"
         },
         {
           "date": "2026-12-22",
@@ -121,16 +117,20 @@
         {
           "date": "2026-12-24",
           "text": "Biotoxin results in but lack turtle benchmarks; heavy-metal tests still pending"
+        },
+        {
+          "date": "2026-12-27",
+          "text": "Toll reaches 271; a second Senate resolution seeks an inquiry into the deaths"
         }
       ],
       "obscurity": 3,
       "place": "Magdiwang, Sibuyan Island",
       "region": "Asia",
       "signal": "high",
-      "source": "GMA News",
-      "summary": "Romblon's provincial government counts 263 dead sea turtles across 11 towns as of 24 December, 217 of them green turtles, and the cause is still undetermined. DENR is checking whether small-scale mining on Sibuyan Island played a part, and a teacher has asked the Supreme Court for a writ of kalikasan and a protective perimeter in the affected waters.",
-      "url": "https://www.gmanetwork.com/news/topstories/regions/1013640/pawikan-death-toll-in-romblon-rises-to-263/story/",
-      "watchFor": "DENR's mercury and cyanide results from Sibuyan's rivers, or the Supreme Court's response to the writ of kalikasan petition.",
+      "source": "Philippine Daily Inquirer",
+      "summary": "Romblon's turtle death toll has reached 271, up from 159 on 16 December, and Senator Erwin Tulfo has filed Senate Resolution 821 seeking an investigation, following a similar resolution by his brother. DENR has widened its probe to seagrass checks and marine water sampling across the Mimaropa and Bicol regions, but no test results have been reported.",
+      "url": "https://newsinfo.inquirer.net/2364003/new-senate-reso-seeks-probe-as-romblon-sea-turtle-deaths-hit-271",
+      "watchFor": "DENR's heavy-metal results from Sibuyan's rivers, a Senate hearing date, or the Supreme Court's response to the writ of kalikasan petition.",
       "why": "If tests tie the deaths to mining waste or a toxin in seagrass, it could implicate mining on Sibuyan and raise food-safety questions for fishing grounds shared by Romblon and Masbate."
     },
     {
@@ -723,26 +723,47 @@
       }
     ]
   },
-  "generatedAt": "2026-12-28T12:15:52Z",
+  "generatedAt": "2026-12-28T18:12:00Z",
   "headlines": [
+    {
+      "category": "Conflict",
+      "country": "Cuba",
+      "coveredBy": [
+        "Al Jazeera",
+        "Reuters",
+        "AFP"
+      ],
+      "date": "2026-12-28",
+      "headline": "US jets strike a military shipyard in Havana's port as Trump warns Cuba against retaliating",
+      "id": "us-strike-havana-shipyard",
+      "lat": 23.13,
+      "lon": -82.33,
+      "missed": "Havana's governor asked residents of Regla, the harbour-side municipality beside the targeted Granma Military-Industrial Company, to leave their homes while the damage was assessed.",
+      "place": "Regla, Havana",
+      "region": "Americas",
+      "source": "Al Jazeera",
+      "summary": "Trump said US forces carried out a precision strike on 28 December that destroyed a military facility and naval shipyard in Havana's port, which he said served Cuba's drone and missile programme; Defence Secretary Pete Hegseth said F-35s flew the mission from outside Cuban airspace. President Díaz-Canel called the attack completely unjustified, said one person was wounded and denied Cuba has offensive weapons, while Trump warned any retaliation would meet a stronger attack.",
+      "url": "https://www.aljazeera.com/news/2026/12/28/us-launches-strike-on-cuba-what-we-know"
+    },
     {
       "category": "Politics",
       "country": "Bangladesh",
       "coveredBy": [
         "Al Jazeera",
+        "Reuters",
         "AFP"
       ],
       "date": "2026-12-28",
-      "headline": "Sheikh Hasina appears at India's Petrapole crossing, vowing to return to Bangladesh despite a death sentence",
+      "headline": "Sheikh Hasina is turned back at the Bangladesh border after 90 minutes and vows to try again next month",
       "id": "hasina-benapole-lockdown",
       "lat": 23.04,
       "lon": 88.89,
-      "missed": "A 12-member war crimes tribunal team is due at Benapole to tell forces to detain her, while clashes in eight districts have cut road links between Dhaka and 21 southern districts.",
+      "missed": "As she headed for the border, police in Bongaon, West Bengal, arrested three people carrying two firearms and 15 live rounds, PTI reported.",
       "place": "Petrapole–Benapole border crossing",
       "region": "Asia",
-      "source": "AFP (via Türkiye Today)",
-      "summary": "The ousted prime minister made her first public appearance in nearly two and a half years at the Petrapole border on 28 December, saying a death warrant does not frighten her and that she would cross that day. Dhaka says she will be arrested immediately, trade through the crossing has been suspended for two days, and the army has been deployed in Jessore after a police officer was killed there.",
-      "url": "https://www.turkiyetoday.com/world/ousted-bangladesh-pm-hasina-reaches-border-risks-arrest-3235398"
+      "source": "Al Jazeera",
+      "summary": "The ousted prime minister, 79, waited about 90 minutes at the Petrapole land port on 28 December, but Bangladeshi immigration did not clear her and trucks and containers were parked across the Benapole gate. At least nine people, including a police officer, were killed in clashes across Bangladesh that day, and she says she will try again next month.",
+      "url": "https://www.aljazeera.com/news/2026/12/28/sheikh-hasina-denied-entry-into-bangladesh-in-first-attempt-since-2024-exile"
     },
     {
       "category": "Conflict",
@@ -783,25 +804,6 @@
       "url": "https://www.spokesman.com/stories/2026/dec/27/russian-drone-strikes-on-ukraines-kyiv-kill-one-fo/"
     },
     {
-      "category": "Conflict",
-      "country": "Cuba",
-      "coveredBy": [
-        "Reuters",
-        "Al Jazeera"
-      ],
-      "date": "2026-12-26",
-      "headline": "A US Navy base ship is filmed 12 km off Cuba as Washington's regime-change talk stokes invasion fears",
-      "id": "us-warship-off-cuba",
-      "lat": 21.33,
-      "lon": -76.95,
-      "missed": "Amid the war talk, UN figures show 76% of essential medicines are unavailable in Cuba and more than 2.3 million people face water cuts lasting over two weeks.",
-      "place": "Off Playa Covarrubias, Las Tunas",
-      "region": "Americas",
-      "source": "Reuters (via Military Times)",
-      "summary": "Reuters verified footage, filmed from a cruise ship on 24 December, of the USS Hershel 'Woody' Williams, an expeditionary mobile base, about 12 km off Playa Covarrubias in eastern Cuba. Southern Command confirms amphibious training near Guantánamo Bay, while President Díaz-Canel calls it the gravest threat in 70 years and says Cuba is preparing its fiercest resistance.",
-      "url": "https://www.militarytimes.com/news/your-military/2026/12/26/us-navy-ship-spotted-off-cuba-as-fears-of-military-strike-mount/"
-    },
-    {
       "category": "Politics",
       "country": "Serbia",
       "coveredBy": [
@@ -819,25 +821,6 @@
       "source": "Al Jazeera",
       "summary": "Pollster Crta projects that Saičić, 65, took about 83.7% of the vote on 27 December, far above the 50% needed to avoid a run-off, against Ivica Dačić and Bogoljub Karić. Vučić's Serbian Progressive Party boycotted the vote, held weeks after munitions-factory blasts at Barič killed at least 20 people.",
       "url": "https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election"
-    },
-    {
-      "category": "Health",
-      "country": "Democratic Republic of the Congo",
-      "coveredBy": [
-        "Al Jazeera",
-        "AP"
-      ],
-      "date": "2026-12-26",
-      "headline": "Congo's Ebola deaths pass 7,000 as fighting in the east hampers the response to the Bundibugyo strain",
-      "id": "drc-ebola-7000-deaths",
-      "lat": 0.49,
-      "lon": 29.47,
-      "missed": "The epidemic's centre has shifted: North Kivu now accounts for most new infections, and in parts of the province, including Beni city, more than 60% of patients are dying.",
-      "place": "Beni, North Kivu",
-      "region": "Africa",
-      "source": "Al Jazeera",
-      "summary": "The health ministry reports 7,021 deaths among 13,946 confirmed cases in the outbreak declared in Ituri on 15 May, with the fatality rate above 50%. There is no approved vaccine or treatment for the Bundibugyo strain, and WHO's head has called for a ceasefire.",
-      "url": "https://www.aljazeera.com/news/2026/12/26/ebola-death-toll-surpasses-7000-in-dr-congo"
     },
     {
       "category": "Disaster",
@@ -859,9 +842,28 @@
       "source": "Al Jazeera",
       "summary": "Thousands of fans struggled through narrow entrances on the evening of 26 December, and the president's office says at least 21 people died and 31 were injured. Organisers expected about 15,000 people; authorities have opened an investigation.",
       "url": "https://www.aljazeera.com/news/2026/12/27/crowd-crush-kills-at-least-21-before-rapper-tiakolas-concert-in-cameroon"
+    },
+    {
+      "category": "Health",
+      "country": "Democratic Republic of the Congo",
+      "coveredBy": [
+        "Al Jazeera",
+        "AP"
+      ],
+      "date": "2026-12-26",
+      "headline": "Congo's Ebola deaths pass 7,000 as fighting in the east hampers the response to the Bundibugyo strain",
+      "id": "drc-ebola-7000-deaths",
+      "lat": 0.49,
+      "lon": 29.47,
+      "missed": "The epidemic's centre has shifted: North Kivu now accounts for most new infections, and in parts of the province, including Beni city, more than 60% of patients are dying.",
+      "place": "Beni, North Kivu",
+      "region": "Africa",
+      "source": "Al Jazeera",
+      "summary": "The health ministry reports 7,021 deaths among 13,946 confirmed cases in the outbreak declared in Ituri on 15 May, with the fatality rate above 50%. There is no approved vaccine or treatment for the Bundibugyo strain, and WHO's head has called for a ceasefire.",
+      "url": "https://www.aljazeera.com/news/2026/12/26/ebola-death-toll-surpasses-7000-in-dr-congo"
     }
   ],
-  "note": "Today's Margin is about slow reveals: a Highland tomb lit only either side of midwinter, a lime that waited 70 years to be named, and a white panda that beat the odds. On the watchlist, heat is back in 90 of Dudinka's 126 blocks.",
+  "note": "A quiet evening on the Margin: under El Rocío's pilgrim square lies a village lived in for 400 years. On the watchlist, Dudinka is still partly unheated a week on, and Romblon's turtle toll has reached 271.",
   "stories": [
     {
       "category": "History",
@@ -999,6 +1001,23 @@
       "summary": "Born free in November 2023 at Chile's Huilo Huilo reserve to captive-bred parents, Newenche is the first wild-born generation of a breeding programme over 25 years old. On 15 December he was released into the Queñi acclimatisation unit in Argentina's Lanín National Park, where teams will monitor him for months.",
       "url": "https://www.diariobinacional.cl/noticia/actualidad/2026/12/newenche-el-huemul-que-cruzo-los-andes-inicia-nueva-etapa-en-argentina",
       "why": "An endangered deer becomes a binational test case: proof that a protected strip of forest can carry wildlife across a border."
+    },
+    {
+      "category": "History",
+      "country": "Spain",
+      "date": "2026-12-28",
+      "headline": "Under the sandy square of El Rocío, Spain's great pilgrimage village, lies a village lived in from the 1300s",
+      "id": "el-rocio-medieval-village",
+      "lat": 37.13,
+      "lon": -6.49,
+      "missed": "Some remains lie so close to the surface that the team calls them especially vulnerable and will propose protection, and sediment studies suggest the old La Madre channel was tidal and possibly navigable.",
+      "obscurity": 5,
+      "place": "El Rocío, Almonte, Huelva",
+      "region": "Europe",
+      "source": "Huelva Hoy",
+      "summary": "University of Huelva archaeologists digging about 360 square metres beneath the Real, El Rocío's central esplanade, found adobe walls, wooden structures, hearths, pottery and metal objects. Radiocarbon dates put the earliest levels in the 14th century, and coins and tableware show a settled village occupied until the mid-18th century.",
+      "url": "https://www.huelvahoy.com/provincia/excavaciones-real-rocio-revelan-vestigios-asentamiento-habitado-siglo-xiv/20261228121629410425.html",
+      "why": "The place famous for a vast once-a-year gathering turns out to have been an ordinary year-round village for some 400 years, possibly linked by a tidal channel to the Doñana marshes."
     }
   ],
   "track": {
