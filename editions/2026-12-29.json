@@ -1,12 +1,12 @@
 {
   "bubbling": [
     {
-      "bigScore": 4,
+      "bigScore": 3,
       "category": "Society",
       "country": "Russia",
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "firstFlagged": "2026-12-25",
-      "headline": "Putin calls Dudinka's week-long heat outage 'clear negligence' as 35 Arctic blocks wait for heat",
+      "headline": "Heat returns to 100 Dudinka homes after a week-long Arctic outage, with a criminal case now open",
       "id": "russia-winter-heating-failures",
       "lat": 69.4,
       "lon": 86.18,
@@ -15,10 +15,6 @@
         {
           "date": "2026-12-21",
           "text": "Deep freeze sets off heating and water failures across several Russian regions"
-        },
-        {
-          "date": "2026-12-27",
-          "text": "Governor says the utility falsely reported blocks heated; more cold flats found"
         },
         {
           "date": "2026-12-27",
@@ -35,16 +31,20 @@
         {
           "date": "2026-12-28",
           "text": "Putin calls it 'clear negligence' by utilities and local authorities; 91 of 126 blocks reheated"
+        },
+        {
+          "date": "2026-12-29",
+          "text": "Heat back in 100 homes and water in 47; a charity to host 137 children at a Sochi resort"
         }
       ],
       "obscurity": 4,
       "place": "Dudinka, Krasnoyarsk Krai",
       "region": "Asia",
       "signal": "high",
-      "source": "Meduza",
-      "summary": "A week after a power-line failure stopped Dudinka's only boiler house, 91 of the city's 126 apartment blocks had been reconnected to heating by 28 December, and a criminal case and state of emergency are in place. Putin called the outage an 'outrageous incident' showing clear negligence by both the responsible organisations and local authorities, and the Krasnoyarsk governor has ordered 15,000 roubles for each of about 19,000 residents.",
-      "url": "https://meduza.io/en/news/2026/12/28/nearly-a-week-after-an-arctic-russian-city-of-19-000-lost-heat-water-and-power-dozens-of-apartment-buildings-still-have-no-heat-or-water-putin-calls-it-clear-negligence",
-      "watchFor": "Whether the remaining blocks get heat before about −32C arrives, and whether the negligence case reaches utility or municipal officials now that Putin has blamed both.",
+      "source": "The Moscow Times",
+      "summary": "A breakdown on 22 December cut power, heat and water to almost all of Dudinka, a Norilsk Nickel port of over 19,000 people north of the Arctic Circle. By 29 December emergency crews had restored heating to 100 homes and water to 47; a criminal investigation is open and residents are promised 15,000 roubles each.",
+      "url": "https://www.themoscowtimes.com/2026/12/29/heating-begins-returning-to-arctic-town-after-major-utilities-outage-a812636",
+      "watchFor": "Whether the criminal case names utility or municipal officials Putin blamed, and whether any blocks are still unheated when the deepest cold arrives.",
       "why": "A week-long failure in a port that handles Norilsk Nickel's metal shipments, now with a criminal case and ministers on site, could become a national test of Russia's ageing Arctic utilities if the coming −32C cold sets back repairs."
     },
     {
@@ -760,7 +760,7 @@
       }
     ]
   },
-  "generatedAt": "2026-12-29T12:16:00Z",
+  "generatedAt": "2026-12-29T18:11:00Z",
   "headlines": [
     {
       "category": "Conflict",
@@ -772,7 +772,7 @@
         "AFP"
       ],
       "date": "2026-12-29",
-      "headline": "UN Security Council meets on US strikes on Havana as Cuba cuts ties and Trump warns against retaliation",
+      "headline": "Cuba cuts ties and vows no concessions after US strikes on Havana, as Rubio says there was no imminent threat",
       "id": "us-strikes-havana",
       "lat": 23.13,
       "lon": -82.38,
@@ -780,8 +780,45 @@
       "place": "Havana",
       "region": "Americas",
       "source": "Al Jazeera",
-      "summary": "Four US F-35s dropped 32 bombs on a naval shipyard and military plant at the Port of Havana on 28 December, which Trump says built attack drones; Cuba reports one person injured and denies holding offensive weapons. Havana has cut diplomatic ties and called emergency UN Security Council and General Assembly sessions, while Trump warned any retaliation would meet a crippling response.",
-      "url": "https://www.aljazeera.com/news/2026/12/28/cuba-warns-it-will-respond-forcefully-to-any-further-us-attacks"
+      "summary": "Four US F-35s bombed a naval shipyard and military plant at the Port of Havana on 28 December; Cuba has cut diplomatic ties and President Miguel Díaz-Canel says his government will make no concessions under pressure. Secretary of State Marco Rubio has confirmed Cuba posed no imminent threat, stirring anger on Capitol Hill, while Trump keeps further military action on the table.",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail"
+    },
+    {
+      "category": "Conflict",
+      "country": "Sudan",
+      "coveredBy": [
+        "Al Jazeera",
+        "AFP"
+      ],
+      "date": "2026-12-29",
+      "headline": "Sudan declares Ethiopia an 'aggressor state' as border fighting near Gallabat uproots thousands",
+      "id": "sudan-ethiopia-aggressor",
+      "lat": 12.96,
+      "lon": 36.15,
+      "missed": "Gedaref state already shelters more than 55,000 refugees and 150,000 displaced people, and the border crossing into Ethiopia has been closed, narrowing the escape routes for those now fleeing.",
+      "place": "Gallabat, Gedaref state",
+      "region": "Africa",
+      "source": "Al Jazeera",
+      "summary": "Sudan's Security and Defence Council, chaired by army chief Abdel Fattah al-Burhan, accused Ethiopia on 27 December of letting Rapid Support Forces fighters attack the Gallabat area from its territory, which Addis Ababa denies. The IOM recorded 3,550 people fleeing Basunda, Doka and nearby villages on 26-27 December, and UN chief António Guterres has called for an immediate end to hostilities.",
+      "url": "https://www.aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise"
+    },
+    {
+      "category": "Conflict",
+      "country": "Ukraine",
+      "coveredBy": [
+        "AFP"
+      ],
+      "date": "2026-12-29",
+      "headline": "Russian drones kill three in Ukraine's Sumy region as both sides prepare a 700-for-700 prisoner swap",
+      "id": "ukraine-sumy-strike-prisoner-swap",
+      "lat": 51.87,
+      "lon": 33.48,
+      "missed": "The 700-for-700 exchange falls well short of the 3,400 prisoners US envoy Jared Kushner had said Washington hoped to free before the holidays.",
+      "place": "Shostka district, Sumy region",
+      "region": "Europe",
+      "source": "AFP (via African Insider)",
+      "summary": "Drones hit two sites in Shostka district on the evening of 28 December, one near a shelter entrance, killing a woman and two men as Russian strikes resumed after a 48-hour Christmas truce. A Russian lawmaker says each side will free 700 prisoners of war on 30 and 31 December, and further US-brokered truces are planned for New Year's Eve and Orthodox Christmas.",
+      "url": "https://www.africaninsider.com/world/russian-strikes-kill-three-ukraines-northeast-authorities/"
     },
     {
       "category": "Politics",
@@ -802,24 +839,6 @@
       "source": "Al Jazeera",
       "summary": "Radomir Saičić, 65, a University of Belgrade organic chemist who has never held elected office, won 84.7% after Vučić's party boycotted the vote. It completes a turnover that began with the Student List's October win of 140 of 250 parliamentary seats.",
       "url": "https://www.aljazeera.com/news/2026/12/28/political-earthquake-serbia-elects-student-backed-professor-as-president"
-    },
-    {
-      "category": "Conflict",
-      "country": "Ukraine",
-      "coveredBy": [
-        "AFP"
-      ],
-      "date": "2026-12-29",
-      "headline": "Russian drones kill three in Ukraine's Sumy region as both sides prepare a 700-for-700 prisoner swap",
-      "id": "ukraine-sumy-strike-prisoner-swap",
-      "lat": 51.87,
-      "lon": 33.48,
-      "missed": "The 700-for-700 exchange falls well short of the 3,400 prisoners US envoy Jared Kushner had said Washington hoped to free before the holidays.",
-      "place": "Shostka district, Sumy region",
-      "region": "Europe",
-      "source": "AFP (via African Insider)",
-      "summary": "Drones hit two sites in Shostka district on the evening of 28 December, one near a shelter entrance, killing a woman and two men as Russian strikes resumed after a 48-hour Christmas truce. A Russian lawmaker says each side will free 700 prisoners of war on 30 and 31 December, and further US-brokered truces are planned for New Year's Eve and Orthodox Christmas.",
-      "url": "https://www.africaninsider.com/world/russian-strikes-kill-three-ukraines-northeast-authorities/"
     },
     {
       "category": "Conflict",
@@ -879,7 +898,7 @@
       "url": "https://www.aljazeera.com/news/2026/12/28/israeli-attacks-on-gaza-kill-one-person-as-hospital-generators-fail"
     }
   ],
-  "note": "An edition of things not being what they seemed: Kenya's 'spotted lion' was a lion, Dordogne's cave 'roofs' may be stars. On the watchlist, a Chinese-marked drone on a Penghu beach, and Putin weighs in on Dudinka.",
+  "note": "A day of re-dating and re-reading: Dunhuang's manuscript cave was sealed calmly and earlier than thought, and Norway's biggest mound had company. On the watchlist, heat is returning to Dudinka, but a criminal case is now open.",
   "stories": [
     {
       "category": "Animals",
@@ -1017,6 +1036,74 @@
       "summary": "Local artist Balazs Onhausz had fixed his Grinch painting at the foot of the Market Cross Christmas tree, and had posed beside it in costume earlier in the month. On Christmas Eve a Santa impersonator cut it down, and police spoke to him in the street.",
       "url": "https://www.shetnews.co.uk/2026/12/26/santa-stole-christmas-artist-sad/",
       "why": "The festive villain was the victim and Father Christmas the culprit, a role reversal the artist himself called very ironic."
+    },
+    {
+      "category": "History",
+      "country": "Norway",
+      "date": "2026-12-28",
+      "headline": "Radar finds 14 to 15 ploughed-out burial mounds beside Norway's biggest mound, which never held a king",
+      "id": "raknehaugen-hidden-mounds",
+      "lat": 60.16,
+      "lon": 11.15,
+      "missed": "The radar also traced the edge of a huge quick-clay landslide beside the mound, reviving the idea that Raknehaugen was a ritual response to disaster rather than a grave.",
+      "obscurity": 4,
+      "place": "Ullensaker, Akershus",
+      "region": "Europe",
+      "source": "Norwegian Institute for Cultural Heritage Research (NIKU)",
+      "summary": "A one-day ground-penetrating radar survey of a three-hectare field next to Raknehaugen, a 77-metre mound built around AD 550 from an estimated 75,000 logs, found ditches of about 14 to 15 burial mounds invisible on the surface. Digs since 1869 have found no grave from the mound's construction, only Bronze Age cremated bones far older than it.",
+      "url": "https://www.niku.no/2026/12/raknehaugen-la-ikke-alene-georadar-viser-spor-etter-flere-ukjente-gravhauger/",
+      "why": "Norway's largest man-made mound may have stood in a whole cemetery rather than alone, which changes what kind of monument it was."
+    },
+    {
+      "category": "Animals",
+      "country": "Malaysia",
+      "date": "2026-12-28",
+      "headline": "Ants killed by 'zombie' fungus in Borneo stay clamped to leaves for a median of 413 days",
+      "id": "borneo-zombie-ant-corpses",
+      "lat": 4.96,
+      "lon": 117.8,
+      "missed": "These fungi are already used as farm insecticides, and the team warns that logging could wipe them out, letting a few invertebrate species take over the rainforest.",
+      "obscurity": 3,
+      "place": "Danum Valley, Sabah",
+      "region": "Asia",
+      "source": "Queen Mary University of London (EurekAlert)",
+      "summary": "Over ten months of censuses in three 25-square-metre rainforest plots, researchers tracked 417 fungus-killed arthropods, more than 60% of them ants. Infected ant corpses lasted far longer than other victims, and bodies higher up, up to 2.2 metres above the ground, survived longest.",
+      "url": "https://www.eurekalert.org/news-releases/1157176",
+      "why": "The fungus's 'death grip', which makes an ant bite a leaf before it dies, seems to keep the body on display for over a year, so clusters of corpses may mean long-lasting bodies rather than outbreaks."
+    },
+    {
+      "category": "History",
+      "country": "China",
+      "date": "2026-12-25",
+      "headline": "Straw in the plaster shows Dunhuang's cave of 60,000 manuscripts was walled up by 1022, not in a panic",
+      "id": "dunhuang-library-cave-straw",
+      "lat": 40.04,
+      "lon": 94.81,
+      "missed": "The new dates point to another possible trigger: the fall of the Buddhist kingdom of Khotan to Karakhanid invaders in 1006, rather than the Tangut advance three decades later.",
+      "obscurity": 2,
+      "place": "Mogao Grottoes, Dunhuang, Gansu",
+      "region": "Asia",
+      "source": "Discover Magazine",
+      "summary": "Radiocarbon dating of straw in the plaster layers at the entrance of Cave 17, the Library Cave found by a Taoist monk in 1900, puts its sealing between AD 1002 and 1022, within about 20 years of the latest dated text inside. That is earlier than the long-held view that it was closed as Tangut forces approached in 1035.",
+      "url": "https://www.discovermagazine.com/new-evidence-narrows-down-when-60-000-ancient-manuscripts-were-sealed-in-a-chinese-cave-50186",
+      "why": "One of the world's great manuscript hoards was hidden calmly and carefully redecorated, which upends a century-old story of a hurried hiding."
+    },
+    {
+      "category": "History",
+      "country": "Peru",
+      "date": "2026-12-28",
+      "headline": "A 2,000-year-old Paracas woman buried with elite men's shark insignia may have been a warrior-priestess",
+      "id": "paracas-lady-of-the-sharks",
+      "lat": -13.86,
+      "lon": -76.3,
+      "missed": "The bundle was excavated in 1927 and only fully unwrapped in 2012; the study's author stresses that grave goods alone cannot prove she ever fought or led sacrifices.",
+      "obscurity": 4,
+      "place": "Paracas Peninsula, Ica",
+      "region": "Americas",
+      "source": "Arkeonews",
+      "summary": "Funerary bundle 347 from the Wari Kayan cemetery held a woman of about 40, 1.52 metres tall, with an elongated skull, tattooed hands and feet and 44 offerings, including a 10-metre braided headband and a sling. Her teeth show a seafood-rich diet from childhood like that of high-ranking men, and shark-themed textiles usually tied to elite males.",
+      "url": "https://arkeonews.net/perus-2000-year-old-lady-of-the-sharks-may-have-been-a-warrior-priestess/",
+      "why": "It challenges the assumption that Paracas power and ritual violence were a men-only affair."
     }
   ],
   "track": {
