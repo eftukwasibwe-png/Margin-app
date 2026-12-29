@@ -760,7 +760,7 @@
       }
     ]
   },
-  "generatedAt": "2026-12-29T06:10:46Z",
+  "generatedAt": "2026-12-29T12:16:00Z",
   "headlines": [
     {
       "category": "Conflict",
@@ -771,17 +771,17 @@
         "AP",
         "AFP"
       ],
-      "date": "2026-12-28",
-      "headline": "US F-35s strike a naval shipyard and drone stores in Havana, and Cuba severs diplomatic ties",
+      "date": "2026-12-29",
+      "headline": "UN Security Council meets on US strikes on Havana as Cuba cuts ties and Trump warns against retaliation",
       "id": "us-strikes-havana",
       "lat": 23.13,
       "lon": -82.38,
-      "missed": "Lufthansa and American Airlines cancelled Cuba flights or avoided its airspace, deepening jet fuel shortages on an island already short of fuel.",
+      "missed": "Europe's aviation regulator EASA has told European airlines to avoid the Havana flight region until 4 January, cutting air links to an island already squeezed by a US fuel blockade.",
       "place": "Havana",
       "region": "Americas",
       "source": "Al Jazeera",
-      "summary": "US jets hit a military-industrial plant and a naval shipyard in Havana early on 28 December, with Trump saying the plant secretly built drones; Cuba reports one person injured and did not fire back. Havana has cut diplomatic ties and asked for emergency UN sessions, while Guterres and Macron said the strikes broke international law and the EU urged restraint.",
-      "url": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba"
+      "summary": "Four US F-35s dropped 32 bombs on a naval shipyard and military plant at the Port of Havana on 28 December, which Trump says built attack drones; Cuba reports one person injured and denies holding offensive weapons. Havana has cut diplomatic ties and called emergency UN Security Council and General Assembly sessions, while Trump warned any retaliation would meet a crippling response.",
+      "url": "https://www.aljazeera.com/news/2026/12/28/cuba-warns-it-will-respond-forcefully-to-any-further-us-attacks"
     },
     {
       "category": "Politics",
@@ -804,23 +804,22 @@
       "url": "https://www.aljazeera.com/news/2026/12/28/political-earthquake-serbia-elects-student-backed-professor-as-president"
     },
     {
-      "category": "Disaster",
-      "country": "Cameroon",
+      "category": "Conflict",
+      "country": "Ukraine",
       "coveredBy": [
-        "Al Jazeera",
-        "Reuters"
+        "AFP"
       ],
-      "date": "2026-12-27",
-      "headline": "A crowd crush at a Yaoundé stadium kills at least 21 before French rapper Tiakola's concert",
-      "id": "cameroon-concert-crush",
-      "lat": 3.86,
-      "lon": 11.5,
-      "missed": "The rapper never took the stage, and as the prime minister chaired an emergency interministerial meeting, the government urged people to treat casualty claims on social media with discernment.",
-      "place": "Ngoa-Ekellé military stadium, Yaoundé",
-      "region": "Africa",
-      "source": "Al Jazeera",
-      "summary": "Thousands of fans pushed through narrow entrances at the Ngoa-Ekellé military stadium on the evening of 26 December, with witnesses blaming one-by-one ticket checks for the build-up; at least 21 people died and 31 were hurt. Attendance exceeded the 15,000 the organisers expected, and authorities have opened an investigation and detained the organisers.",
-      "url": "https://www.aljazeera.com/news/2026/12/27/crowd-crush-kills-at-least-21-before-rapper-tiakolas-concert-in-cameroon"
+      "date": "2026-12-29",
+      "headline": "Russian drones kill three in Ukraine's Sumy region as both sides prepare a 700-for-700 prisoner swap",
+      "id": "ukraine-sumy-strike-prisoner-swap",
+      "lat": 51.87,
+      "lon": 33.48,
+      "missed": "The 700-for-700 exchange falls well short of the 3,400 prisoners US envoy Jared Kushner had said Washington hoped to free before the holidays.",
+      "place": "Shostka district, Sumy region",
+      "region": "Europe",
+      "source": "AFP (via African Insider)",
+      "summary": "Drones hit two sites in Shostka district on the evening of 28 December, one near a shelter entrance, killing a woman and two men as Russian strikes resumed after a 48-hour Christmas truce. A Russian lawmaker says each side will free 700 prisoners of war on 30 and 31 December, and further US-brokered truces are planned for New Year's Eve and Orthodox Christmas.",
+      "url": "https://www.africaninsider.com/world/russian-strikes-kill-three-ukraines-northeast-authorities/"
     },
     {
       "category": "Conflict",
@@ -843,6 +842,25 @@
       "url": "https://www.aljazeera.com/news/2026/12/28/gunmen-kill-at-least-21-in-nigerias-northwest-ahead-of-election-rally"
     },
     {
+      "category": "Disaster",
+      "country": "Cameroon",
+      "coveredBy": [
+        "Al Jazeera",
+        "Reuters"
+      ],
+      "date": "2026-12-27",
+      "headline": "A crowd crush at a Yaoundé stadium kills at least 21 before French rapper Tiakola's concert",
+      "id": "cameroon-concert-crush",
+      "lat": 3.86,
+      "lon": 11.5,
+      "missed": "The rapper never took the stage, and as the prime minister chaired an emergency interministerial meeting, the government urged people to treat casualty claims on social media with discernment.",
+      "place": "Ngoa-Ekellé military stadium, Yaoundé",
+      "region": "Africa",
+      "source": "Al Jazeera",
+      "summary": "Thousands of fans pushed through narrow entrances at the Ngoa-Ekellé military stadium on the evening of 26 December, with witnesses blaming one-by-one ticket checks for the build-up; at least 21 people died and 31 were hurt. Attendance exceeded the 15,000 the organisers expected, and authorities have opened an investigation and detained the organisers.",
+      "url": "https://www.aljazeera.com/news/2026/12/27/crowd-crush-kills-at-least-21-before-rapper-tiakolas-concert-in-cameroon"
+    },
+    {
       "category": "Health",
       "country": "Palestine",
       "coveredBy": [
@@ -859,24 +877,6 @@
       "source": "Al Jazeera",
       "summary": "Generators stopped at Nasser Medical Complex in Khan Younis and Al-Aqsa Martyrs Hospital in Deir el-Balah, with reporters saying Israel is not letting oil and spare parts in. Israeli gunfire and strikes killed several more people across the territory on 28 December.",
       "url": "https://www.aljazeera.com/news/2026/12/28/israeli-attacks-on-gaza-kill-one-person-as-hospital-generators-fail"
-    },
-    {
-      "category": "Conflict",
-      "country": "Lebanon",
-      "coveredBy": [
-        "Al Jazeera"
-      ],
-      "date": "2026-12-28",
-      "headline": "Three blasts rip through Beirut's southern suburbs, two days after Israel killed Hezbollah's military chief",
-      "id": "beirut-dahiyeh-blasts",
-      "lat": 33.85,
-      "lon": 35.5,
-      "missed": "A Lebanese security source said an initial inspection ruled out an assassination attempt and officials found no traces of explosives, rockets or missiles.",
-      "place": "Dahiyeh, Beirut",
-      "region": "Middle East",
-      "source": "Al Jazeera",
-      "summary": "Three explosions a minute apart hit the Madi district of Dahiyeh after 1am on 28 December, damaging homes, destroying cars and starting fires. Israel denied any strike in Beirut, and a Hezbollah MP blamed chemical reactions at a shoe factory.",
-      "url": "https://www.aljazeera.com/news/2026/12/28/three-blasts-destroy-buildings-in-lebanons-beirut-suburbs"
     }
   ],
   "note": "An edition of things not being what they seemed: Kenya's 'spotted lion' was a lion, Dordogne's cave 'roofs' may be stars. On the watchlist, a Chinese-marked drone on a Penghu beach, and Putin weighs in on Dudinka.",
