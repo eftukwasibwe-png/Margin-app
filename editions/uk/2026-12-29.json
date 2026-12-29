@@ -1,0 +1,420 @@
+{
+  "bubbling": [
+    {
+      "bigScore": 3,
+      "category": "Economy",
+      "country": "United Kingdom",
+      "date": "2026-12-18",
+      "firstFlagged": "2026-12-06",
+      "headline": "Powell orders interim payments as retired teachers go unpaid after Tata's pension takeover",
+      "id": "teachers-pensions-tcs",
+      "lat": 51.5,
+      "lon": -0.13,
+      "missed": "Tes reports that senior Tata representatives were absent from weekly Department for Education meetings, and that some teachers who retired in September are still waiting for their pensions.",
+      "momentum": [
+        {
+          "date": "2026-11-29",
+          "text": "Retired teachers say payments stopped after the 1 November handover to TCS"
+        },
+        {
+          "date": "2026-12-07",
+          "text": "DfE calls delays 'not acceptable' and says 99.9% of payments were made"
+        },
+        {
+          "date": "2026-12-08",
+          "text": "Five education unions write to Lucy Powell; about 560 pensions still unpaid"
+        },
+        {
+          "date": "2026-12-10",
+          "text": "Schools Week: retirees, including ill-health pensioners, describe weeks without income"
+        },
+        {
+          "date": "2026-12-14",
+          "text": "Conservatives write to Powell demanding the number unpaid and the total owed"
+        },
+        {
+          "date": "2026-12-18",
+          "text": "Powell tells Parliament interim payments must be made; ministers to meet TCS bosses"
+        }
+      ],
+      "nation": "UK-wide",
+      "obscurity": 3,
+      "place": "England and Wales",
+      "region": "Europe",
+      "signal": "high",
+      "source": "Tes",
+      "summary": "Tata Consultancy Services took over the Teachers' Pension Scheme from Capita on 1 November, and unions say about 560 of 700,000 pensions are not being paid. Education Secretary Lucy Powell has told Parliament that interim payments must go to members whose benefits cannot be calculated in time, after the Conservatives accused her department of lacking grip.",
+      "url": "https://www.tes.com/magazine/news/general/tories-demand-answers-teacher-pension-chaos",
+      "watchFor": "Whether interim payments reach teachers retiring on 1 January, and what Powell says when she updates the House on TCS's performance.",
+      "why": "If retirements at New Year go unpaid across England and Wales, a contract the Department for Education owns becomes a national political problem."
+    },
+    {
+      "bigScore": 2,
+      "category": "Economy",
+      "country": "United Kingdom",
+      "date": "2026-12-24",
+      "firstFlagged": "2026-12-20",
+      "headline": "Holyrood will review island air links in the New Year while weighing a six-flight cap on islanders' discounts",
+      "id": "ads-flight-cap",
+      "lat": 58.21,
+      "lon": -6.39,
+      "missed": "Flynn's own letter confirms no island communities impact assessment has yet been done, though the cap sits in the draft budget MSPs vote on in the New Year.",
+      "momentum": [
+        {
+          "date": "2026-12-18",
+          "text": "SNP's Western Isles branch opposes the cap; Comhairle nan Eilean Siar also urges a rethink"
+        },
+        {
+          "date": "2026-12-21",
+          "text": "Shetland MSP Goodlad seeks exemptions; constituents say that is not enough"
+        },
+        {
+          "date": "2026-12-22",
+          "text": "Flynn confirms a New Year review of isles air links; cap 'likely' six return flights"
+        },
+        {
+          "date": "2026-12-22",
+          "text": "Loganair says it is 'concerned' and will seek a meeting with ministers over the cap"
+        },
+        {
+          "date": "2026-12-22",
+          "text": "Western Isles MSP and MP call the review 'disingenuous'; no impact assessment yet"
+        },
+        {
+          "date": "2026-12-24",
+          "text": "Orkney MSP McArthur calls the impact assessment 'tick-box'; Orkney council wants evidence published"
+        }
+      ],
+      "nation": "Scotland",
+      "obscurity": 4,
+      "place": "Stornoway, Isle of Lewis",
+      "region": "Europe",
+      "signal": "medium",
+      "source": "The Orcadian",
+      "summary": "Transport Secretary Stephen Flynn plans to cap Air Discount Scheme use at six return flights a year to save about £3m, with the saving already built into a proposed £85.4m air services budget for 2027/28, and a review of island air links in the New Year. Orkney MSP Liam McArthur calls the island impact assessment 'the very definition of a tick-box exercise', and Orkney Islands Council is demanding the evidence on how many residents would be hit.",
+      "url": "https://orcadian.co.uk/island-impact-assessments-have-become-the-very-definition-of-a-tick-box-exercise-amid-air-discount-cap-plans/",
+      "watchFor": "Publication of the island communities impact assessment and its evidence, the remit of the New Year air services review, and whether the cap survives the 2027/28 Scottish budget vote.",
+      "why": "With the islands' airline, the SNP's own island branch and MPs of several parties opposed, a cut to a lifeline subsidy could become a Scotland-wide budget row."
+    },
+    {
+      "bigScore": 2,
+      "category": "Environment",
+      "country": "United Kingdom",
+      "date": "2026-12-22",
+      "firstFlagged": "2026-12-24",
+      "headline": "Wales' biggest opencast mine owes up to £120m in restoration, but its owner wants to do £15m",
+      "id": "ffos-y-fran-restoration",
+      "lat": 51.77,
+      "lon": -3.33,
+      "missed": "A 2024 Senedd committee report described 'epic mismanagement' at the mine, and residents say coal was dug illegally for 14 months after the licence expired in September 2022.",
+      "momentum": [
+        {
+          "date": "2026-12-22",
+          "text": "Welsh Government has already called in the scheme; Nation.Cymru reveals racehorse and car spending"
+        }
+      ],
+      "nation": "Wales",
+      "obscurity": 4,
+      "place": "Ffos-y-fran, Merthyr Tydfil",
+      "region": "Europe",
+      "signal": "low",
+      "source": "Nation.Cymru",
+      "summary": "The operator of Ffos-y-fran set aside £86.4m to restore the site but says it cannot afford a job now costed at up to £120m, and has proposed a £15m scheme that the Welsh Government has called in for its planning inspectorate to decide. A Nation.Cymru investigation says the parent company has run 13 racehorses in the past year and paid nearly £50m in dividends and royalties since 2017.",
+      "url": "https://nation.cymru/news/businessman-trying-to-avoid-mine-reclamation-under-scrutiny-over-spending-on-race-horses-and-cars",
+      "watchFor": "The Planning and Environment Decisions Wales ruling on the £15m restoration plan, and any Senedd or ministerial response to the spending revelations.",
+      "why": "A ruling letting the operator walk away from most of a £120m liability would set a precedent for every coal site left to restore across Wales and beyond."
+    },
+    {
+      "bigScore": 2,
+      "category": "Economy",
+      "country": "United Kingdom",
+      "date": "2026-12-18",
+      "firstFlagged": "2026-12-25",
+      "headline": "Ministers freeze grid offers for post-2030 projects, leaving data centres and renewables in limbo",
+      "id": "grid-gate2-pause",
+      "lat": 51.5,
+      "lon": -0.13,
+      "missed": "The National found 28 data-centre connection bids in Scotland totalling about 8.9GW, more than twice Scotland's peak demand, yet NESO keeps no public register of demand connections.",
+      "momentum": [
+        {
+          "date": "2026-12-18",
+          "text": "DESNZ letter halts Gate 2 Phase 2 offers with immediate effect; NESO stops issuing them"
+        },
+        {
+          "date": "2026-12-18",
+          "text": "Trade press reports industry fury: 'getting coal for Christmas'"
+        },
+        {
+          "date": "2026-12-20",
+          "text": "Sunday National: 28 Scottish data-centre bids, about 8.9GW, face uncertainty"
+        },
+        {
+          "date": "2026-12-22",
+          "text": "Shetland News: island renewable developers seek clarification on the suspension"
+        }
+      ],
+      "nation": "UK-wide",
+      "obscurity": 3,
+      "place": "Westminster",
+      "region": "Europe",
+      "signal": "medium",
+      "source": "Solar Power Portal",
+      "summary": "Energy Security Secretary Miatta Fahnbulleh and minister Michael Shanks wrote to the National Energy System Operator on 18 December ordering an immediate halt to 'Gate 2 Phase 2' connection offers for projects due to connect from around 2030. Ministers say parts of that queue are oversubscribed and risk stranded assets paid for by bill payers; developers say viable, consented schemes are caught up, with no date for a new application window.",
+      "url": "https://www.solarpowerportal.co.uk/solar-planning/government-pauses-gate-2-phase-2-grid-connections-offers",
+      "watchFor": "When DESNZ sets out its further reforms and reopens an application window, and whether Ofgem, Holyrood ministers or MPs challenge the pause.",
+      "why": "If consented wind, solar and data-centre schemes cannot connect until well into the 2030s, a technical queue reset could become a national row over growth and clean-power targets."
+    },
+    {
+      "bigScore": 1,
+      "category": "Economy",
+      "country": "United Kingdom",
+      "date": "2026-12-27",
+      "firstFlagged": "2026-12-28",
+      "headline": "Dublin is pressed to seek mediation or arbitration in the Rockall fishing row with the UK",
+      "id": "rockall-fishing-row",
+      "lat": 57.6,
+      "lon": -13.69,
+      "missed": "Scotland's own Rockall haddock fishery has been recertified by the MSC until 2031, potentially putting an extra 8,600 tonnes on the market for its 30-boat fleet.",
+      "momentum": [
+        {
+          "date": "2026-12-27",
+          "text": "Donegal TD presses the Dáil on Rockall access; Irish minister won't comment on mediation"
+        }
+      ],
+      "nation": "Scotland",
+      "obscurity": 4,
+      "place": "Rockall, off the Western Isles",
+      "region": "Europe",
+      "signal": "low",
+      "source": "We Love Stornoway",
+      "summary": "Donegal TD Pádraig Mac Lochlainn asked in the Dáil before Christmas for an update on talks to restore Irish boats' access to the fishing grounds around Rockall, about 230 miles west of North Uist, and the Irish Government is being urged to consider international mediation or arbitration. Minister of State Timmy Dooley would not comment on mediation, saying only that he is committed to finding a way forward.",
+      "url": "https://welovestornoway.com/index.php/articles/44832-rockall-fishing-row-intensifies",
+      "watchFor": "Whether the Irish Government formally proposes mediation or arbitration, and any response from the UK or Scottish governments.",
+      "why": "If Dublin takes the dispute to international mediation or arbitration, a niche fishing quarrel could become a UK–Ireland diplomatic story."
+    },
+    {
+      "bigScore": 1,
+      "category": "Politics",
+      "country": "United Kingdom",
+      "date": "2026-12-28",
+      "firstFlagged": "2026-12-29",
+      "headline": "Wales will control £7.5m a year of youth justice funding from April, its first slice of justice powers",
+      "id": "wales-youth-justice-devolution",
+      "lat": 51.48,
+      "lon": -3.18,
+      "missed": "Welsh ministers get no power to raise the age of criminal responsibility or replace centralised custody, and the Ministry of Justice keeps setting national standards for England and Wales.",
+      "momentum": [
+        {
+          "date": "2026-12-28",
+          "text": "MoJ and Welsh Government agree youth justice funding handover from April 2027"
+        }
+      ],
+      "nation": "Wales",
+      "obscurity": 4,
+      "place": "Cardiff",
+      "region": "Europe",
+      "signal": "low",
+      "source": "Nation.Cymru",
+      "summary": "Under a deal with the Ministry of Justice, the Welsh Government will decide from April 2027 how about £7.5m a year in youth justice grants is structured and shared out, and will lead oversight of local youth justice services. Welsh ministers say only full devolution of justice and policing will do, and Andy Burnham says he is open to continuing the conversation.",
+      "url": "https://nation.cymru/news/welsh-government-secures-new-justice-responsibilities-despite-westminsters-resistance-to-further-devolution",
+      "watchFor": "A formal UK Government reply to the Senedd's call for full justice and policing devolution, and how the cut to 20 police forces treats Wales.",
+      "why": "With the Senedd voting 50 to 32 for wider devolution and police forces about to be merged, a first concession could turn Wales' justice settlement into a UK constitutional row."
+    }
+  ],
+  "date": "2026-12-29",
+  "generatedAt": "2026-12-29T06:16:08Z",
+  "headlines": [
+    {
+      "category": "Conflict",
+      "country": "United Kingdom",
+      "coveredBy": [
+        "PA Media",
+        "ITV News",
+        "Sky News",
+        "The Guardian",
+        "BBC News"
+      ],
+      "date": "2026-12-28",
+      "headline": "UK says it is 'concerned' by US strikes on Havana but stops short of condemning them, as Labour MPs cry foul",
+      "id": "cuba-strike-uk-response",
+      "lat": 51.5,
+      "lon": -0.13,
+      "missed": "The Foreign Office already advises against all but essential travel to Cuba, warning the situation could deteriorate quickly and without warning, a live worry for Britons booked on winter holidays there.",
+      "nation": "UK-wide",
+      "place": "Westminster",
+      "region": "Europe",
+      "source": "PA Media",
+      "summary": "After US F-35s hit a military site and naval shipyard in Havana early on Monday, the government said only that it was concerned and that upholding international law was vital, while the UN and France condemned the attack. Foreign Affairs Committee chair Emily Thornberry called the strikes illegal, and protesters gathered near Downing Street and the US embassy.",
+      "url": "https://uk.news.yahoo.com/crowds-gather-london-protest-against-200554479.html"
+    },
+    {
+      "category": "Climate",
+      "country": "United Kingdom",
+      "coveredBy": [
+        "The Guardian",
+        "The Independent"
+      ],
+      "date": "2026-12-28",
+      "headline": "Colder air from Wednesday brings snow, ice and possible blizzards to Scotland's hills for Hogmanay",
+      "id": "hogmanay-cold-snap-snow",
+      "lat": 57.48,
+      "lon": -4.22,
+      "missed": "Mountain forecasters at MWIS expect wind chill near -18C at 900m in the western Highlands, with heavy snow forecast at Glencoe on Hogmanay itself, just as hillwalkers head out for the holiday.",
+      "nation": "Scotland",
+      "place": "Scottish Highlands",
+      "region": "Europe",
+      "source": "The Herald",
+      "summary": "The Met Office says it will turn colder and windy from Wednesday with frequent showers, some bringing snow in the north, and freezing levels could drop to about 200m in the Highlands and Grampians. No weather warnings had been issued for Scotland over Hogmanay as of Monday afternoon.",
+      "url": "https://uk.news.yahoo.com/scotland-braced-snow-met-office-141514840.html"
+    },
+    {
+      "category": "Technology",
+      "country": "United Kingdom",
+      "coveredBy": [
+        "ITV News"
+      ],
+      "date": "2026-12-27",
+      "headline": "Vodafone says hackers reached some customer data, as Britain heads for its worst year of cyber attacks",
+      "id": "vodafone-cyber-attack",
+      "lat": 51.5,
+      "lon": -0.13,
+      "missed": "The breach was spotted on 22 December, yet affected customers were only emailed five days later, on Sunday, and Vodafone has not said what kind of information was taken.",
+      "nation": "UK-wide",
+      "place": "Across the UK",
+      "region": "Europe",
+      "source": "ITV News",
+      "summary": "Vodafone says it found unauthorised access to limited parts of its systems on 22 December, took them offline and has told regulators; fewer than 25,000 customers are understood to be affected. It joins a 2026 list of hit UK firms including Sainsbury's, New Look, Lakeland and Asos.",
+      "url": "https://www.itv.com/news/2027-12-27/vodafone-says-some-customer-information-accessed-in-cyber-attack"
+    },
+    {
+      "category": "Politics",
+      "country": "United Kingdom",
+      "coveredBy": [
+        "ITV News",
+        "BBC News",
+        "PA Media"
+      ],
+      "date": "2026-12-29",
+      "headline": "Blair refused Ahern's call to search UK files on the 1972-73 Dublin bombings, Irish state papers show",
+      "id": "irish-state-papers-blair-dublin",
+      "lat": 54.6,
+      "lon": -5.93,
+      "missed": "The same release shows UK officials told Irish counterparts that the £26.5m Northern Bank raid in Belfast was 'not a brigade job' and named Bobby Storey as its organiser.",
+      "nation": "Northern Ireland",
+      "place": "Belfast and Dublin",
+      "region": "Europe",
+      "source": "ITV News",
+      "summary": "Newly released Irish files include a January 2005 letter in which Tony Blair told Bertie Ahern the UK had cooperated as fully as possible with the Barron inquiry and would hold no collusion inquiry of its own. The earlier Dublin bombings killed three bus workers and injured about 190 people.",
+      "url": "https://itv.com/news/2027-12-28/tony-blair-rejected-demands-to-examine-files-about-dublin-bombings"
+    },
+    {
+      "category": "Climate",
+      "country": "United Kingdom",
+      "coveredBy": [
+        "ITV News",
+        "PA Media"
+      ],
+      "date": "2026-12-27",
+      "headline": "England could face water shortages in 2027 despite December rain, with 11 areas still in drought",
+      "id": "england-drought-2027-warning",
+      "lat": 51.5,
+      "lon": -0.13,
+      "missed": "The agency logged 468 drought incidents in 2026, more than in 2022's drought, and farmers face a race to refill winter reservoirs before the 2027 irrigation season.",
+      "nation": "England",
+      "place": "England",
+      "region": "Europe",
+      "source": "ITV News",
+      "summary": "Environment Agency figures show reservoirs at 72.7% of capacity, 13.2 points below normal for the season, with Bewl Water in Kent at 37.6% and hosepipe bans still in force across nine major water companies. Parts of Kent, south London and the Solent and South Downs remain in severe drought.",
+      "url": "https://www.itv.com/news/2026-12-27/england-faces-risk-of-water-shortages-in-2027"
+    }
+  ],
+  "note": "Washington's strikes on Havana lead, with Scotland braced for Hogmanay snow and Irish files reopening Blair's Troubles letters. In the margins: Iran's Satanic Verses price for a Belfast hostage, the Airlander's last landing and an island lighter factory.",
+  "stories": [
+    {
+      "category": "History",
+      "country": "United Kingdom",
+      "date": "2026-12-29",
+      "headline": "Iran offered to help free Belfast hostage Brian Keenan if Ireland cleared The Satanic Verses from its shops",
+      "id": "keenan-satanic-verses-iran",
+      "lat": 54.6,
+      "lead": true,
+      "lon": -5.93,
+      "missed": "Iran's price also included Irish backing for claims against the US and UK reportedly worth up to £7bn, yet Haughey's thank-you after Keenan's August 1990 release never mentioned the book.",
+      "nation": "Northern Ireland",
+      "obscurity": 3,
+      "place": "Belfast",
+      "region": "Europe",
+      "source": "ITV News",
+      "summary": "Newly released Irish state papers show that in May 1990 officials for Iran's President Rafsanjani handed Irish diplomats a letter suggesting he might help locate the Belfast-born writer, held in Beirut since 1986. The conditions included churches and secular leaders working to have Salman Rushdie's novel removed from every shop in Ireland, in a letter signed by Charles Haughey.",
+      "url": "https://itv.com/news/2027-12-28/iran-hinted-at-release-of-brian-keenan-in-exchange-for-ban-on-the-satanic-verses",
+      "why": "A literary row and a hostage crisis turn out to have been bargaining chips on the same diplomatic table."
+    },
+    {
+      "category": "Mishaps",
+      "country": "United Kingdom",
+      "date": "2026-12-27",
+      "headline": "The world's largest hybrid aircraft is grounded: Airlander's Bedford maker has gone into administration",
+      "id": "airlander-hav-administration",
+      "lat": 52.11,
+      "lon": -0.42,
+      "missed": "The prototype already survived one near-ending: a 2016 crash landing after its mooring line caught power lines, followed by roughly £7m of repairs before it flew safely again.",
+      "nation": "England",
+      "obscurity": 3,
+      "place": "Cardington, Bedfordshire",
+      "region": "Europe",
+      "source": "ITV News Anglia",
+      "summary": "Hybrid Air Vehicles, which built and flight-tested the Airlander 10 at Cardington airfield, appointed joint administrators on 23 December after failing to raise the money for certification and production. Administrators are now working out whether the giant aircraft and its technology have any future.",
+      "url": "https://www.itv.com/news/anglia/2026-12-27/company-behind-worlds-largest-hybrid-aircraft-goes-into-administration",
+      "why": "A giant that survived a crash landing was finally brought down by the cost of certification."
+    },
+    {
+      "category": "History",
+      "country": "United Kingdom",
+      "date": "2026-12-27",
+      "headline": "At Newport's Ronson lighter factory, women worked all day beside a live flame they nicknamed 'the bomb'",
+      "id": "ronson-lighter-factory-newport",
+      "lat": 50.7,
+      "lon": -1.29,
+      "missed": "Ronson laid workers off in batches, and Pat was made redundant in 1981 at 20; this five-day OnTheWight oral-history series is recording that vanished workforce before memories go.",
+      "nation": "England",
+      "obscurity": 5,
+      "place": "Newport, Isle of Wight",
+      "region": "Europe",
+      "source": "OnTheWight",
+      "summary": "Pat Kennedy started at a bench on Forest Road at 16, the Monday after leaving school in 1977, fitting tiny washers called 'shimmies' onto lighter stems and testing each one on a small flame. Faulty lighters that leaked or caught fire were thrown into a sand pit, and pay arrived on Wednesdays in brown packets on a trolley.",
+      "url": "https://onthewight.com/flame-keepers-ronson-worker-pat-kennedy-on-life-at-newport-lighter-factory/",
+      "why": "It recovers the working life of an island factory, open from 1961 to 1984, that made gas lighters for the world."
+    },
+    {
+      "category": "People",
+      "country": "United Kingdom",
+      "date": "2026-12-28",
+      "headline": "A card trick won a Swansea barman an IT sales job in Dubai; now he is a full-time magician to royalty",
+      "id": "swansea-magician-dubai-card-trick",
+      "lat": 51.61,
+      "lon": -3.98,
+      "missed": "He fears artificial intelligence could finish off his trade because 'there will be no secrets', a magician's take on the AI worries that led the King's Christmas broadcast.",
+      "nation": "Wales",
+      "obscurity": 4,
+      "place": "Sketty, Swansea",
+      "region": "Europe",
+      "source": "Nation.Cymru",
+      "summary": "Ash Rose, 36, from Sketty Park, once earned about £4.50 an hour behind the bar at a Swansea nightclub, moved to Dubai in 2013 and landed a regional sales job at Lenovo after impressing staff with a card trick. He quit IT in 2021, joined The Magic Circle and now performs for celebrities and royals, and hopes to bring his 75-minute show home.",
+      "url": "https://nation.cymru/news/swansea-mans-return-to-childhood-passion-for-magic-opens-up-a-world-of-opportunities",
+      "why": "It is a career built, quite literally, on sleight of hand."
+    }
+  ],
+  "track": {
+    "avgLeadDays": 16,
+    "flagged": 12,
+    "mainstream": 1,
+    "promoted": [
+      {
+        "date": "2026-12-22",
+        "flagged": "2026-12-06",
+        "id": "stormont-budget-stalemate"
+      }
+    ],
+    "since": "2026-12-06"
+  }
+}
