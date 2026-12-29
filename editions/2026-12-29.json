@@ -1,0 +1,566 @@
+{
+  "bubbling": [
+    {
+      "bigScore": 4,
+      "category": "Society",
+      "country": "Russia",
+      "date": "2026-12-28",
+      "firstFlagged": "2026-12-25",
+      "headline": "Putin calls Dudinka's week-long heat outage 'clear negligence' as 35 Arctic blocks wait for heat",
+      "id": "russia-winter-heating-failures",
+      "lat": 69.4,
+      "lon": 86.18,
+      "missed": "The governor first said pipes inside buildings were residents' own property to fix, and later blamed residents' 'disorganisation' for not opening their doors to repair crews.",
+      "momentum": [
+        {
+          "date": "2026-12-21",
+          "text": "Deep freeze sets off heating and water failures across several Russian regions"
+        },
+        {
+          "date": "2026-12-27",
+          "text": "Governor says the utility falsely reported blocks heated; more cold flats found"
+        },
+        {
+          "date": "2026-12-27",
+          "text": "Bloomberg reports the outage at Norilsk Nickel's key port; −32C forecast"
+        },
+        {
+          "date": "2026-12-28",
+          "text": "Heat back in 90 of 126 blocks; criminal case opened over the outage"
+        },
+        {
+          "date": "2026-12-28",
+          "text": "Governor orders 15,000 roubles per resident; 36 blocks still unheated, 43 in shelter"
+        },
+        {
+          "date": "2026-12-28",
+          "text": "Putin calls it 'clear negligence' by utilities and local authorities; 91 of 126 blocks reheated"
+        }
+      ],
+      "obscurity": 4,
+      "place": "Dudinka, Krasnoyarsk Krai",
+      "region": "Asia",
+      "signal": "high",
+      "source": "Meduza",
+      "summary": "A week after a power-line failure stopped Dudinka's only boiler house, 91 of the city's 126 apartment blocks had been reconnected to heating by 28 December, and a criminal case and state of emergency are in place. Putin called the outage an 'outrageous incident' showing clear negligence by both the responsible organisations and local authorities, and the Krasnoyarsk governor has ordered 15,000 roubles for each of about 19,000 residents.",
+      "url": "https://meduza.io/en/news/2026/12/28/nearly-a-week-after-an-arctic-russian-city-of-19-000-lost-heat-water-and-power-dozens-of-apartment-buildings-still-have-no-heat-or-water-putin-calls-it-clear-negligence",
+      "watchFor": "Whether the remaining blocks get heat before about −32C arrives, and whether the negligence case reaches utility or municipal officials now that Putin has blamed both.",
+      "why": "A week-long failure in a port that handles Norilsk Nickel's metal shipments, now with a criminal case and ministers on site, could become a national test of Russia's ageing Arctic utilities if the coming −32C cold sets back repairs."
+    },
+    {
+      "bigScore": 4,
+      "category": "Economy",
+      "country": "Uganda",
+      "date": "2026-12-23",
+      "firstFlagged": "2026-12-16",
+      "headline": "A week before EU deforestation rules bite, Uganda has mapped 1.75 million coffee plots of about four million",
+      "id": "uganda-coffee-eudr",
+      "lat": 0.35,
+      "lon": 32.58,
+      "missed": "A coffee agency official concedes non-compliant exporters may have to seek other markets, and campaigners question how farmers' personal data gathered for registration will be protected.",
+      "momentum": [
+        {
+          "date": "2026-09-14",
+          "text": "Roadshow told 1.6m of 2.8m coffee farms mapped as of March; EU rules from 30 Dec"
+        },
+        {
+          "date": "2026-12-09",
+          "text": "Ministry: 1.65m of about 4m farms mapped, 40% of target; second phase deployed"
+        },
+        {
+          "date": "2026-12-17",
+          "text": "Deputy Speaker urges MPs to prepare farmers; ministry says $1.47bn a year at risk"
+        },
+        {
+          "date": "2026-12-23",
+          "text": "1.745m coffee plots mapped and 1.639m farmers registered; EU envoy says Uganda well placed"
+        }
+      ],
+      "obscurity": 4,
+      "place": "Kampala",
+      "region": "Africa",
+      "signal": "high",
+      "source": "Uganda Broadcasting Corporation",
+      "summary": "The EU Deforestation Regulation applies to large and medium operators from 30 December, requiring coffee to be traced to the plot where it grew. Officials told a Kampala meeting on 23 December that 1.745 million plots have been mapped and 1.639 million farmers registered, against the ministry's earlier estimate of about four million farms, and more work is needed. The EU ambassador says Uganda is well placed to comply, and a €44m EU coffee programme is planned.",
+      "url": "https://ubc.go.ug/2026/12/23/uganda-on-course-to-meet-eu-coffee-export-requirements-ahead-of-december-30-deadline",
+      "watchFor": "Whether EU importers start turning away or discounting Ugandan coffee lots once the rules apply on 30 December.",
+      "why": "Uganda supplies about 9% of the coffee entering the EU and Europe takes most of its exports, so hold-ups at EU borders could hit the country's biggest export and the smallholders who grow about 80% of it."
+    },
+    {
+      "bigScore": 3,
+      "category": "Environment",
+      "country": "Philippines",
+      "date": "2026-12-27",
+      "firstFlagged": "2026-12-24",
+      "headline": "271 dead sea turtles in Romblon, and now two senators want an inquiry as metal tests are awaited",
+      "id": "romblon-sea-turtle-deaths",
+      "lat": 12.48,
+      "lon": 122.51,
+      "missed": "The Supreme Court petition says turtles are also dying in Oriental Mindoro and Masbate, and drift modelling points to waters off Magdiwang and Burias Island rather than Romblon's own shores.",
+      "momentum": [
+        {
+          "date": "2026-12-21",
+          "text": "Romblon toll reaches 247 green, hawksbill and olive ridley turtles in 10 towns"
+        },
+        {
+          "date": "2026-12-22",
+          "text": "Drift models point to waters off Magdiwang and Burias Island, Masbate"
+        },
+        {
+          "date": "2026-12-23",
+          "text": "Teacher asks Supreme Court for writ of kalikasan and a coastal protection perimeter"
+        },
+        {
+          "date": "2026-12-24",
+          "text": "Romblon toll reaches 263 across 11 towns; cause still undetermined"
+        },
+        {
+          "date": "2026-12-24",
+          "text": "Biotoxin results in but lack turtle benchmarks; heavy-metal tests still pending"
+        },
+        {
+          "date": "2026-12-27",
+          "text": "Toll reaches 271; a second Senate resolution seeks an inquiry into the deaths"
+        }
+      ],
+      "obscurity": 3,
+      "place": "Magdiwang, Sibuyan Island",
+      "region": "Asia",
+      "signal": "high",
+      "source": "Philippine Daily Inquirer",
+      "summary": "Romblon's turtle death toll has reached 271, up from 159 on 16 December, and Senator Erwin Tulfo has filed Senate Resolution 821 seeking an investigation, following a similar resolution by his brother. DENR has widened its probe to seagrass checks and marine water sampling across the Mimaropa and Bicol regions, but no test results have been reported.",
+      "url": "https://newsinfo.inquirer.net/2364003/new-senate-reso-seeks-probe-as-romblon-sea-turtle-deaths-hit-271",
+      "watchFor": "DENR's heavy-metal results from Sibuyan's rivers, a Senate hearing date, or the Supreme Court's response to the writ of kalikasan petition.",
+      "why": "If tests tie the deaths to mining waste or a toxin in seagrass, it could implicate mining on Sibuyan and raise food-safety questions for fishing grounds shared by Romblon and Masbate."
+    },
+    {
+      "bigScore": 2,
+      "category": "Economy",
+      "country": "Kyrgyzstan",
+      "date": "2026-12-24",
+      "firstFlagged": "2026-12-05",
+      "headline": "Kyrgyzstan's central bank sells $265m, its most this year, taking 2026's som defence to $3.12bn",
+      "id": "kyrgyz-som-interventions",
+      "lat": 42.87,
+      "lon": 74.59,
+      "missed": "All 17 of this year's interventions were dollar sales, about $618m of them in December alone, yet the bank gives no reason beyond smoothing sharp swings.",
+      "momentum": [
+        {
+          "date": "2026-12-02",
+          "text": "National Bank sells $218m, one of its largest interventions of the year"
+        },
+        {
+          "date": "2026-12-03",
+          "text": "Data show reserves fell about $200m in October; 2026 sales near $2.5bn"
+        },
+        {
+          "date": "2026-12-10",
+          "text": "Som holds at 87.45 per dollar; 2026 sales total about $2.72bn, with no purchases"
+        },
+        {
+          "date": "2026-12-15",
+          "text": "16th intervention: $135m sold; 2026 total $2.85bn, 3.35 times 2025's"
+        },
+        {
+          "date": "2026-12-18",
+          "text": "17th intervention: $264.9m sold, the year's largest; 2026 total reaches $3.12bn"
+        },
+        {
+          "date": "2026-12-24",
+          "text": "Dollar shortage reports grow; National Bank says banks hold enough cash and non-cash FX"
+        }
+      ],
+      "obscurity": 4,
+      "place": "Bishkek",
+      "region": "Asia",
+      "signal": "high",
+      "source": "Economist.kg",
+      "summary": "Reports of dollar shortages on Kyrgyzstan's domestic market are growing more frequent, prompting the National Bank to insist commercial banks hold enough cash and non-cash dollars. It has sold $617.9m since 1 December, including a record $264.9m on 18 December, taking 2026's 17 interventions, all sales, to $3.12bn.",
+      "url": "https://economist.kg/dengi/2026/12/24/natsbank-prokommentiroval-soobshcheniia-o-nekhvatke-dollarov-v-kyrgyzstane/",
+      "watchFor": "Further large dollar sales before the year ends, visible queues or rationing at exchange offices, or a sharp fall in the som.",
+      "why": "Selling on this scale steadily drains reserves; if the pressure behind it persists, it could end in a sharper adjustment of the som, which would ripple through a small, import-dependent economy."
+    },
+    {
+      "bigScore": 2,
+      "category": "Environment",
+      "country": "Zambia",
+      "date": "2026-12-25",
+      "firstFlagged": "2026-12-26",
+      "headline": "A Copperbelt tailings dam has failed twice this year, the latest breach sending mine waste towards the Kafue",
+      "id": "zambia-kitwe-tailings-collapse",
+      "lat": -12.8,
+      "lon": 28.21,
+      "missed": "Kitwe's water utility says its supply is safe only because the Chibuluma joins the Kafue downstream of its intakes, and the government has not said which substances were released.",
+      "momentum": [
+        {
+          "date": "2026-03-30",
+          "text": "Earlier partial collapse reported at the TD33C waste facility near Kitwe"
+        },
+        {
+          "date": "2026-12-17",
+          "text": "TD33C walls break; Chibuluma Stream samples come back brown and highly turbid"
+        },
+        {
+          "date": "2026-12-19",
+          "text": "Three ministers inspect; Krisos ordered to contain the spill at its own cost"
+        },
+        {
+          "date": "2026-12-21",
+          "text": "Joint statement warns against using stream water; Nkana Water says supply safe"
+        },
+        {
+          "date": "2026-12-25",
+          "text": "Heavy-metal results still unpublished; ministry gives no date for them"
+        }
+      ],
+      "obscurity": 4,
+      "place": "Kitwe, Copperbelt Province",
+      "region": "Africa",
+      "signal": "medium",
+      "source": "Mongabay",
+      "summary": "The walls of the TD33C waste facility near Kitwe, owned by Krisos Manufacturing, gave way on 17 December, turning the Chibuluma Stream, a Kafue tributary, brown and highly turbid. The government has told residents not to drink, cook with, bathe in or fish from the stream and ordered the firm to contain the spill at its own cost, but heavy-metal results have not been released.",
+      "url": "https://news.mongabay.com/short-article/2026/12/latest-mining-waste-spill-in-zambia-raises-concerns-over-environmental-oversight/",
+      "watchFor": "The heavy-metal test results the government has promised, or signs of contamination further down the Kafue.",
+      "why": "A 2025 acid spill into the Kafue from a Chinese-owned mine became an international story; if tests show toxic metals, this repeat failure at a dam that partly collapsed in March could reopen questions about how Copperbelt waste dams are overseen."
+    },
+    {
+      "bigScore": 1,
+      "category": "Economy",
+      "country": "Fiji",
+      "date": "2026-12-23",
+      "firstFlagged": "2026-12-18",
+      "headline": "Drought damage to Fiji's sugar cane is turning irreversible on 65% of surveyed farms",
+      "id": "fiji-cane-drought-damage",
+      "lat": -17.62,
+      "lon": 177.45,
+      "missed": "More than half of newly surveyed growers had applied no fertiliser and 59% had done no weed control while waiting for rain; the institute's next survey is due in February.",
+      "momentum": [
+        {
+          "date": "2026-11-07",
+          "text": "FSC chief warns 2027 losses could exceed past droughts that cut cane output by up to 36%"
+        },
+        {
+          "date": "2026-12-16",
+          "text": "SRIF survey: irreversible leaf drying on 65% of revisited farms, up from 18%"
+        },
+        {
+          "date": "2026-12-19",
+          "text": "Fiji extends drought state of disaster 30 days; 29 of 44 monitored water sources critical"
+        },
+        {
+          "date": "2026-12-23",
+          "text": "Fiji Met: strong-to-very-strong El Niño near record levels could peak in January"
+        }
+      ],
+      "obscurity": 5,
+      "place": "Western Viti Levu cane belt",
+      "region": "Oceania",
+      "signal": "medium",
+      "source": "The Fiji Times via PACNEWS (Islands Business)",
+      "summary": "A Sugar Research Institute of Fiji survey on 1-2 December across all eight cane districts found leaf drying that does not recover after rain on 65% of revisited farms, up from 18% in October. Average soil moisture on those farms fell from 21.5% to 11.8%, and shoots grew about 6 cm a month against an expected 32 cm. The Fiji Meteorological Service now says a strong-to-very-strong El Niño, near record levels, could peak in January.",
+      "url": "https://islandsbusiness.com/pacnews/pacnews-three-23-december-2026/",
+      "watchFor": "The Sugar Research Institute's February 2027 survey, or any official forecast of a smaller 2027 cane crush.",
+      "why": "The Fiji Sugar Corporation has already warned 2027 could be among the hardest years on record; if the damage cannot be reversed, an El Niño drought could become an export and rural-income shock."
+    },
+    {
+      "bigScore": 2,
+      "category": "Politics",
+      "country": "Taiwan",
+      "date": "2026-12-27",
+      "firstFlagged": "2026-12-29",
+      "headline": "A 5-metre orange underwater drone marked with a Chinese defence firm's name washed up on Penghu",
+      "id": "penghu-underwater-drone",
+      "lat": 23.58,
+      "lon": 119.48,
+      "missed": "The name on the hull links it to Xi'an Tianhe Defense Technology, a publicly listed Chinese maker of reconnaissance and command systems; no major international outlet had reported the find in our searches.",
+      "momentum": [
+        {
+          "date": "2026-12-27",
+          "text": "Coast guard finds 5 m, one-tonne drone marked 'Tianhe Defense' on a Penghu shore"
+        }
+      ],
+      "obscurity": 4,
+      "place": "Yuwengdao, Penghu County",
+      "region": "Asia",
+      "signal": "medium",
+      "source": "Focus Taiwan (CNA)",
+      "summary": "A coast guard beach patrol found a streamlined orange vehicle about 5 m long and roughly one tonne about 50 m from a pier near the Yuwengdao Visitor Center on 27 December. It bears the name Tianhe Defense, and the Coast Guard Administration calls it a suspected Chinese-made underwater drone; it has been reported to national security and military authorities and will be sent to Taipei for examination.",
+      "url": "https://focustaiwan.tw/society/202612270013",
+      "watchFor": "The result of the examination in Taipei, or an official statement on whether the vehicle is military or a survey drone.",
+      "why": "If examination confirms a Chinese military or survey drone, it could become evidence of undersea activity around Taiwan's frontline islands just as Taipei and Washington protest Chinese maritime operations east of Taiwan."
+    }
+  ],
+  "date": "2026-12-29",
+  "generatedAt": "2026-12-29T06:10:46Z",
+  "headlines": [
+    {
+      "category": "Conflict",
+      "country": "Cuba",
+      "coveredBy": [
+        "Al Jazeera",
+        "Reuters",
+        "AP",
+        "AFP"
+      ],
+      "date": "2026-12-28",
+      "headline": "US F-35s strike a naval shipyard and drone stores in Havana, and Cuba severs diplomatic ties",
+      "id": "us-strikes-havana",
+      "lat": 23.13,
+      "lon": -82.38,
+      "missed": "Lufthansa and American Airlines cancelled Cuba flights or avoided its airspace, deepening jet fuel shortages on an island already short of fuel.",
+      "place": "Havana",
+      "region": "Americas",
+      "source": "Al Jazeera",
+      "summary": "US jets hit a military-industrial plant and a naval shipyard in Havana early on 28 December, with Trump saying the plant secretly built drones; Cuba reports one person injured and did not fire back. Havana has cut diplomatic ties and asked for emergency UN sessions, while Guterres and Macron said the strikes broke international law and the EU urged restraint.",
+      "url": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba"
+    },
+    {
+      "category": "Politics",
+      "country": "Serbia",
+      "coveredBy": [
+        "Al Jazeera",
+        "AFP",
+        "Reuters"
+      ],
+      "date": "2026-12-28",
+      "headline": "A chemistry professor backed by Serbia's student movement wins the presidency with 84.7%",
+      "id": "serbia-saicic-president",
+      "lat": 44.79,
+      "lon": 20.45,
+      "missed": "Saičić has not blamed Russia for the 12 December munitions blast at Barić that killed at least 20, although US intelligence has reportedly linked it to Russian military intelligence.",
+      "place": "Belgrade",
+      "region": "Europe",
+      "source": "Al Jazeera",
+      "summary": "Radomir Saičić, 65, a University of Belgrade organic chemist who has never held elected office, won 84.7% after Vučić's party boycotted the vote. It completes a turnover that began with the Student List's October win of 140 of 250 parliamentary seats.",
+      "url": "https://www.aljazeera.com/news/2026/12/28/political-earthquake-serbia-elects-student-backed-professor-as-president"
+    },
+    {
+      "category": "Disaster",
+      "country": "Cameroon",
+      "coveredBy": [
+        "Al Jazeera",
+        "Reuters"
+      ],
+      "date": "2026-12-27",
+      "headline": "A crowd crush at a Yaoundé stadium kills at least 21 before French rapper Tiakola's concert",
+      "id": "cameroon-concert-crush",
+      "lat": 3.86,
+      "lon": 11.5,
+      "missed": "The rapper never took the stage, and as the prime minister chaired an emergency interministerial meeting, the government urged people to treat casualty claims on social media with discernment.",
+      "place": "Ngoa-Ekellé military stadium, Yaoundé",
+      "region": "Africa",
+      "source": "Al Jazeera",
+      "summary": "Thousands of fans pushed through narrow entrances at the Ngoa-Ekellé military stadium on the evening of 26 December, with witnesses blaming one-by-one ticket checks for the build-up; at least 21 people died and 31 were hurt. Attendance exceeded the 15,000 the organisers expected, and authorities have opened an investigation and detained the organisers.",
+      "url": "https://www.aljazeera.com/news/2026/12/27/crowd-crush-kills-at-least-21-before-rapper-tiakolas-concert-in-cameroon"
+    },
+    {
+      "category": "Conflict",
+      "country": "Nigeria",
+      "coveredBy": [
+        "Al Jazeera",
+        "AFP",
+        "Reuters"
+      ],
+      "date": "2026-12-28",
+      "headline": "Gunmen kill at least 21 in a Zamfara village weeks before Nigeria's 16 January elections",
+      "id": "zamfara-village-attack",
+      "lat": 12.13,
+      "lon": 5.47,
+      "missed": "Residents say it was revenge after vigilantes killed about 20 bandits in an earlier raid; the attackers seized about 50 women but abandoned them when soldiers and vigilantes gave chase.",
+      "place": "Tungar Sakke, Bukkuyum",
+      "region": "Africa",
+      "source": "Al Jazeera",
+      "summary": "Armed gangs attacked Tungar Sakke for five hours on 27 December, shooting 18 people, burning three alive and setting more than two-thirds of the village on fire. Vice-President Shettima campaigned in nearby Gusau the next day, promising to restore peace.",
+      "url": "https://www.aljazeera.com/news/2026/12/28/gunmen-kill-at-least-21-in-nigerias-northwest-ahead-of-election-rally"
+    },
+    {
+      "category": "Health",
+      "country": "Palestine",
+      "coveredBy": [
+        "Al Jazeera"
+      ],
+      "date": "2026-12-28",
+      "headline": "Generators fail at two of Gaza's main hospitals as Israeli fire keeps killing people daily",
+      "id": "gaza-hospital-generators",
+      "lat": 31.34,
+      "lon": 34.3,
+      "missed": "Nasser's oxygen station could stop at any moment, a reporter warned, and a storm was forecast to hit Gaza from Monday afternoon to Wednesday evening.",
+      "place": "Khan Younis",
+      "region": "Middle East",
+      "source": "Al Jazeera",
+      "summary": "Generators stopped at Nasser Medical Complex in Khan Younis and Al-Aqsa Martyrs Hospital in Deir el-Balah, with reporters saying Israel is not letting oil and spare parts in. Israeli gunfire and strikes killed several more people across the territory on 28 December.",
+      "url": "https://www.aljazeera.com/news/2026/12/28/israeli-attacks-on-gaza-kill-one-person-as-hospital-generators-fail"
+    },
+    {
+      "category": "Conflict",
+      "country": "Lebanon",
+      "coveredBy": [
+        "Al Jazeera"
+      ],
+      "date": "2026-12-28",
+      "headline": "Three blasts rip through Beirut's southern suburbs, two days after Israel killed Hezbollah's military chief",
+      "id": "beirut-dahiyeh-blasts",
+      "lat": 33.85,
+      "lon": 35.5,
+      "missed": "A Lebanese security source said an initial inspection ruled out an assassination attempt and officials found no traces of explosives, rockets or missiles.",
+      "place": "Dahiyeh, Beirut",
+      "region": "Middle East",
+      "source": "Al Jazeera",
+      "summary": "Three explosions a minute apart hit the Madi district of Dahiyeh after 1am on 28 December, damaging homes, destroying cars and starting fires. Israel denied any strike in Beirut, and a Hezbollah MP blamed chemical reactions at a shoe factory.",
+      "url": "https://www.aljazeera.com/news/2026/12/28/three-blasts-destroy-buildings-in-lebanons-beirut-suburbs"
+    }
+  ],
+  "note": "An edition of things not being what they seemed: Kenya's 'spotted lion' was a lion, Dordogne's cave 'roofs' may be stars. On the watchlist, a Chinese-marked drone on a Penghu beach, and Putin weighs in on Dudinka.",
+  "stories": [
+    {
+      "category": "Animals",
+      "country": "Kenya",
+      "date": "2026-12-27",
+      "headline": "Kenya's 'spotted lion', a 1931 pelt long argued over as a new big cat, was just a lion with spots",
+      "id": "marozi-spotted-lion-dna",
+      "lat": -0.42,
+      "lead": true,
+      "lon": 36.7,
+      "missed": "The DNA was too degraded to find the genetic cause of the spots or show whether they helped survival, and nobody knows whether spotted lions still live in the wild.",
+      "obscurity": 3,
+      "place": "Aberdare Mountains",
+      "region": "Africa",
+      "source": "ScienceAlert",
+      "summary": "The only known marozi pelt, acquired by farmer Michael Trent in the Aberdares in 1931 and kept at London's Natural History Museum, has had its DNA compared with 19 lions, 22 leopards and a clouded leopard. Its ancestry is entirely lion, with no leopard hybridisation and no separate lineage; its closest relatives are lions from the Serengeti and Tsavo.",
+      "url": "https://www.sciencealert.com/dna-finally-reveals-the-identity-of-an-african-cryptid-with-a-lions-mane-and-a-leopards-spots",
+      "why": "A cryptid that was given its own scientific name in 1955 turns out to be a coat colour, so the mystery shifts from what the animal was to why lions can grow spots."
+    },
+    {
+      "category": "Animals",
+      "country": "United States",
+      "date": "2026-12-26",
+      "headline": "Guam's kingfisher, extinct in the wild since 1988, is nesting on a remote atoll 1,600 km from Hawaii",
+      "id": "sihek-palmyra-nests",
+      "lat": 5.88,
+      "lon": -162.08,
+      "missed": "All of the roughly 150 sihek alive today descend from just 29 birds rescued by Guam's biologists, and no wild chick has yet been reported.",
+      "obscurity": 3,
+      "place": "Palmyra Atoll",
+      "region": "Oceania",
+      "source": "Honolulu Star-Advertiser",
+      "summary": "Five more sihek were released on Palmyra Atoll on 27 November and 1 December, bringing the birds there to 14. Four pairs have built nests and laid eggs, and the team hopes to raise the species' first wild-born chicks since the 1980s.",
+      "url": "https://www.staradvertiser.com/2026/12/26/hawaii-news/near-extinct-birds-find-new-home-on-palmyra-atoll/",
+      "why": "A bird wiped out on its home island by a snake that hitched a ride after World War II is being rebuilt as a wild species on a different island altogether."
+    },
+    {
+      "category": "Science",
+      "country": "United Kingdom",
+      "date": "2026-12-28",
+      "headline": "Counting bug splats on car number plates shows UK flying insects falling 18% a year for six years",
+      "id": "bugs-matter-number-plates",
+      "lat": 51.51,
+      "lon": -0.13,
+      "missed": "Ireland and France joined the survey for the first time this year, so the number-plate method is now setting baselines beyond the UK after a drought-heavy summer.",
+      "obscurity": 3,
+      "place": "Nationwide",
+      "region": "Europe",
+      "source": "Mongabay",
+      "summary": "In the sixth year of the Bugs Matter survey run by Buglife and Kent Wildlife Trust, drivers logged splats on their number plates over 25,000 trips and more than 1.5 million miles between April and September. Splats fell 19.6% in England, 19.3% in Wales, 17.6% in Scotland and 12.1% in Northern Ireland between 2025 and 2026.",
+      "url": "https://news.mongabay.com/2026/12/bug-splats-show-large-scale-insect-decline-in-the-uk/",
+      "why": "The old road-trip observation that windscreens stay cleaner than they used to has been turned into a standardised measurement, because number plates share one shape, size and angle."
+    },
+    {
+      "category": "Mishaps",
+      "country": "Argentina",
+      "date": "2026-12-26",
+      "headline": "Workers sorting cardboard in Río Cuarto found a depleted uranium plate stamped by a US firm",
+      "id": "rio-cuarto-uranium-plate",
+      "lat": -33.13,
+      "lon": -64.35,
+      "missed": "NL Industries once ran a smelter at Puerto Vilelas in Chaco and was tied to Jujuy's El Aguilar mine; it sold its Argentine arm in 1979, leaving liabilities the paper says were never addressed.",
+      "obscurity": 4,
+      "place": "Río Cuarto, Córdoba",
+      "region": "Americas",
+      "source": "El Ciudadano (Rosario)",
+      "summary": "Staff at the Circularity recycling plant found a depleted uranium plate about 30 by 10 cm among the cardboard they were handling. Police checked the eight workers with a Geiger counter and reported low doses, and nuclear agencies, firefighters and staff from the Embalse nuclear plant were called in; the plate is marked 'N.L. Industries Inc.'",
+      "url": "https://elciudadanoweb.com/sociedad-uranio-empobrecido-rio-cuarto-nl-industries-national-lead-argentina/",
+      "why": "A slab of nuclear-industry metal turned up in an ordinary recycling stream, and the only clue to how it got there is a company name stamped on its face."
+    },
+    {
+      "category": "History",
+      "country": "France",
+      "date": "2026-12-27",
+      "headline": "Roof-shaped Ice Age symbols in four Dordogne caves may be the Charioteer constellation",
+      "id": "tectiforms-auriga",
+      "lat": 44.94,
+      "lon": 1.01,
+      "missed": "Only about 15 of France's 56 recorded tectiforms survive fairly complete, and the authors themselves call this an informed interpretation rather than proof.",
+      "obscurity": 4,
+      "place": "Les Eyzies, Dordogne",
+      "region": "Europe",
+      "source": "Arkeonews",
+      "summary": "Researchers Brian Hayden and Fabio Silva compared the five-sided 'tectiforms' in Bernifal, Les Combarelles, Font-de-Gaume and Rouffignac with the sky around 17,000 BCE. Most complete examples have roof angles of 34 to 51 degrees, close to the roughly 40 degrees of the Auriga asterism, which then stayed visible all night for about six weeks around the spring equinox.",
+      "url": "https://arkeonews.net/mysterious-ice-age-cave-symbols-may-depict-a-constellation-in-the-prehistoric-sky/",
+      "why": "Signs long read as huts, traps or roofs could instead be a calendar marker, which would make them among the oldest pictures of a constellation anywhere."
+    },
+    {
+      "category": "History",
+      "country": "Turkey",
+      "date": "2026-12-28",
+      "headline": "A Roman gravestone quoting the Iliad, with a cross and a swastika, sat at a village shed door",
+      "id": "simav-homeric-tombstone",
+      "lat": 39.09,
+      "lon": 28.98,
+      "missed": "The gammadion is the first recorded in the Mysia Abbaeitis region and both names are new to its inscriptions, yet the study says the stone does not prove the father was Christian.",
+      "obscurity": 5,
+      "place": "Boğazköy, Simav, Kütahya",
+      "region": "Middle East",
+      "source": "Arkeonews",
+      "summary": "A 62 cm altar-shaped grave marker, probably from the 3rd or 4th century, was found at the entrance to a wooden storage building in a house courtyard. Its nine-line Greek text, in which Aidesis honours his father Aidesios, borrows a line from the Iliad, and it carries a cross inside a circle and a 4 cm gammadion.",
+      "url": "https://arkeonews.net/early-christian-era-tombstone-bearing-homeric-verse-and-a-swastika-discovered/",
+      "why": "Homer, an early Christian cross and a symbol now loaded with 20th-century meaning share one small stone, showing how freely late Roman provincials mixed their references."
+    },
+    {
+      "category": "Mishaps",
+      "country": "Taiwan",
+      "date": "2026-12-27",
+      "headline": "A Taiwanese express carriage derailed, was repaired overnight, then derailed again on its way to repair",
+      "id": "tainan-train-derails-twice",
+      "lat": 23.31,
+      "lon": 120.32,
+      "missed": "Investigators found the car's bogie badly twisted and are studying marks on ballast and concrete sleepers between Linfengying and Liuying, possibly from a dragged object.",
+      "obscurity": 4,
+      "place": "Xinying, Tainan",
+      "region": "Asia",
+      "source": "Focus Taiwan (CNA)",
+      "summary": "The ninth car of an EMU3000 Tze-Chiang express derailed at Liuying Station on 26 December. After overnight repairs it was moved to Xinying, and around noon the next day, as staff prepared to take it for repairs, it derailed again near a level crossing, holding up road traffic.",
+      "url": "https://focustaiwan.tw/society/202612270012",
+      "why": "A safety investigation got a second incident to examine before it had finished collecting evidence on the first, involving the very same carriage."
+    },
+    {
+      "category": "Mishaps",
+      "country": "United Kingdom",
+      "date": "2026-12-26",
+      "headline": "In Lerwick a man dressed as Santa cut down an artist's Grinch painting on Christmas Eve",
+      "id": "lerwick-santa-grinch",
+      "lat": 60.15,
+      "lon": -1.15,
+      "missed": "Police reportedly put the painting behind the fencing around the tree, but the artist still had not got it back two days later, and no charge has been reported.",
+      "obscurity": 5,
+      "place": "Lerwick, Shetland",
+      "region": "Europe",
+      "source": "Shetland News",
+      "summary": "Local artist Balazs Onhausz had fixed his Grinch painting at the foot of the Market Cross Christmas tree, and had posed beside it in costume earlier in the month. On Christmas Eve a Santa impersonator cut it down, and police spoke to him in the street.",
+      "url": "https://www.shetnews.co.uk/2026/12/26/santa-stole-christmas-artist-sad/",
+      "why": "The festive villain was the victim and Father Christmas the culprit, a role reversal the artist himself called very ironic."
+    }
+  ],
+  "track": {
+    "avgLeadDays": 3,
+    "flagged": 18,
+    "mainstream": 1,
+    "promoted": [
+      {
+        "date": "2026-12-21",
+        "flagged": "2026-12-18",
+        "id": "chile-los-bronces-spill"
+      }
+    ],
+    "since": "2026-12-06"
+  }
+}
