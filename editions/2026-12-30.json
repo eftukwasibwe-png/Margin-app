@@ -1,0 +1,565 @@
+{
+  "bubbling": [
+    {
+      "bigScore": 2,
+      "category": "Society",
+      "country": "Russia",
+      "date": "2026-12-29",
+      "firstFlagged": "2026-12-25",
+      "headline": "Heat is back in 105 of 126 Dudinka blocks, but water and sewage lag and a criminal case is open",
+      "id": "russia-winter-heating-failures",
+      "lat": 69.4,
+      "lon": 86.18,
+      "missed": "Residents told the visiting minister of low water pressure and unevenly heated radiators even in reconnected blocks, and 48 people, 32 of them children, are still in temporary shelter.",
+      "momentum": [
+        {
+          "date": "2026-12-21",
+          "text": "Deep freeze sets off heating and water failures across several Russian regions"
+        },
+        {
+          "date": "2026-12-27",
+          "text": "Bloomberg reports the outage at Norilsk Nickel's key port; −32C forecast"
+        },
+        {
+          "date": "2026-12-28",
+          "text": "Governor orders 15,000 roubles per resident; 36 blocks still unheated, 43 in shelter"
+        },
+        {
+          "date": "2026-12-28",
+          "text": "Putin calls it 'clear negligence' by utilities and local authorities; 91 of 126 blocks reheated"
+        },
+        {
+          "date": "2026-12-29",
+          "text": "Heat back in 100 homes and water in 47; a charity to host 137 children at a Sochi resort"
+        },
+        {
+          "date": "2026-12-29",
+          "text": "Heat in 105 of 126 blocks; minister promises heat and hot water to all by 30 Dec"
+        }
+      ],
+      "obscurity": 4,
+      "place": "Dudinka, Krasnoyarsk Krai",
+      "region": "Asia",
+      "signal": "high",
+      "source": "Argumenty i Fakty Krasnoyarsk",
+      "summary": "A breakdown on the night of 22 December stopped Dudinka's boiler plant, cutting power, heat and water to 126 apartment blocks, home to about 19,000 people, and 45 social facilities north of the Arctic Circle. By the evening of 29 December heat was back in 105 blocks, but cold water was still off in 79 and sewage in 38; Construction Minister Irek Faizullin, visiting with the governor, promised heat and hot water everywhere by 30 December. A criminal case is open and residents are receiving 15,000 roubles each.",
+      "url": "https://krsk.aif.ru/zhkh/kommunalnaya-avariya-v-dudinke-poslednie-novosti-na-vecher-29-dekabrya-2026",
+      "watchFor": "Whether the minister's 30 December deadline for heat and hot water in every block is met, and whom the criminal case charges.",
+      "why": "A failure at Norilsk Nickel's key Arctic port, with a criminal case and a federal minister on site, could become a national test of Russia's ageing northern utilities if repairs slip as the deep cold sets in."
+    },
+    {
+      "bigScore": 4,
+      "category": "Economy",
+      "country": "Uganda",
+      "date": "2026-12-23",
+      "firstFlagged": "2026-12-16",
+      "headline": "A week before EU deforestation rules bite, Uganda has mapped 1.75 million coffee plots of about four million",
+      "id": "uganda-coffee-eudr",
+      "lat": 0.35,
+      "lon": 32.58,
+      "missed": "A coffee agency official concedes non-compliant exporters may have to seek other markets, and campaigners question how farmers' personal data gathered for registration will be protected.",
+      "momentum": [
+        {
+          "date": "2026-09-14",
+          "text": "Roadshow told 1.6m of 2.8m coffee farms mapped as of March; EU rules from 30 Dec"
+        },
+        {
+          "date": "2026-12-09",
+          "text": "Ministry: 1.65m of about 4m farms mapped, 40% of target; second phase deployed"
+        },
+        {
+          "date": "2026-12-17",
+          "text": "Deputy Speaker urges MPs to prepare farmers; ministry says $1.47bn a year at risk"
+        },
+        {
+          "date": "2026-12-23",
+          "text": "1.745m coffee plots mapped and 1.639m farmers registered; EU envoy says Uganda well placed"
+        }
+      ],
+      "obscurity": 4,
+      "place": "Kampala",
+      "region": "Africa",
+      "signal": "high",
+      "source": "Uganda Broadcasting Corporation",
+      "summary": "The EU Deforestation Regulation applies to large and medium operators from 30 December, requiring coffee to be traced to the plot where it grew. Officials told a Kampala meeting on 23 December that 1.745 million plots have been mapped and 1.639 million farmers registered, against the ministry's earlier estimate of about four million farms, and more work is needed. The EU ambassador says Uganda is well placed to comply, and a €44m EU coffee programme is planned.",
+      "url": "https://ubc.go.ug/2026/12/23/uganda-on-course-to-meet-eu-coffee-export-requirements-ahead-of-december-30-deadline",
+      "watchFor": "Whether EU importers start turning away or discounting Ugandan coffee lots once the rules apply on 30 December.",
+      "why": "Uganda supplies about 9% of the coffee entering the EU and Europe takes most of its exports, so hold-ups at EU borders could hit the country's biggest export and the smallholders who grow about 80% of it."
+    },
+    {
+      "bigScore": 3,
+      "category": "Environment",
+      "country": "Philippines",
+      "date": "2026-12-27",
+      "firstFlagged": "2026-12-24",
+      "headline": "271 dead sea turtles in Romblon, and now two senators want an inquiry as metal tests are awaited",
+      "id": "romblon-sea-turtle-deaths",
+      "lat": 12.48,
+      "lon": 122.51,
+      "missed": "The Supreme Court petition says turtles are also dying in Oriental Mindoro and Masbate, and drift modelling points to waters off Magdiwang and Burias Island rather than Romblon's own shores.",
+      "momentum": [
+        {
+          "date": "2026-12-21",
+          "text": "Romblon toll reaches 247 green, hawksbill and olive ridley turtles in 10 towns"
+        },
+        {
+          "date": "2026-12-22",
+          "text": "Drift models point to waters off Magdiwang and Burias Island, Masbate"
+        },
+        {
+          "date": "2026-12-23",
+          "text": "Teacher asks Supreme Court for writ of kalikasan and a coastal protection perimeter"
+        },
+        {
+          "date": "2026-12-24",
+          "text": "Romblon toll reaches 263 across 11 towns; cause still undetermined"
+        },
+        {
+          "date": "2026-12-24",
+          "text": "Biotoxin results in but lack turtle benchmarks; heavy-metal tests still pending"
+        },
+        {
+          "date": "2026-12-27",
+          "text": "Toll reaches 271; a second Senate resolution seeks an inquiry into the deaths"
+        }
+      ],
+      "obscurity": 3,
+      "place": "Magdiwang, Sibuyan Island",
+      "region": "Asia",
+      "signal": "high",
+      "source": "Philippine Daily Inquirer",
+      "summary": "Romblon's turtle death toll has reached 271, up from 159 on 16 December, and Senator Erwin Tulfo has filed Senate Resolution 821 seeking an investigation, following a similar resolution by his brother. DENR has widened its probe to seagrass checks and marine water sampling across the Mimaropa and Bicol regions, but no test results have been reported.",
+      "url": "https://newsinfo.inquirer.net/2364003/new-senate-reso-seeks-probe-as-romblon-sea-turtle-deaths-hit-271",
+      "watchFor": "DENR's heavy-metal results from Sibuyan's rivers, a Senate hearing date, or the Supreme Court's response to the writ of kalikasan petition.",
+      "why": "If tests tie the deaths to mining waste or a toxin in seagrass, it could implicate mining on Sibuyan and raise food-safety questions for fishing grounds shared by Romblon and Masbate."
+    },
+    {
+      "bigScore": 2,
+      "category": "Economy",
+      "country": "Kyrgyzstan",
+      "date": "2026-12-24",
+      "firstFlagged": "2026-12-05",
+      "headline": "Kyrgyzstan's central bank sells $265m, its most this year, taking 2026's som defence to $3.12bn",
+      "id": "kyrgyz-som-interventions",
+      "lat": 42.87,
+      "lon": 74.59,
+      "missed": "All 17 of this year's interventions were dollar sales, about $618m of them in December alone, yet the bank gives no reason beyond smoothing sharp swings.",
+      "momentum": [
+        {
+          "date": "2026-12-02",
+          "text": "National Bank sells $218m, one of its largest interventions of the year"
+        },
+        {
+          "date": "2026-12-03",
+          "text": "Data show reserves fell about $200m in October; 2026 sales near $2.5bn"
+        },
+        {
+          "date": "2026-12-10",
+          "text": "Som holds at 87.45 per dollar; 2026 sales total about $2.72bn, with no purchases"
+        },
+        {
+          "date": "2026-12-15",
+          "text": "16th intervention: $135m sold; 2026 total $2.85bn, 3.35 times 2025's"
+        },
+        {
+          "date": "2026-12-18",
+          "text": "17th intervention: $264.9m sold, the year's largest; 2026 total reaches $3.12bn"
+        },
+        {
+          "date": "2026-12-24",
+          "text": "Dollar shortage reports grow; National Bank says banks hold enough cash and non-cash FX"
+        }
+      ],
+      "obscurity": 4,
+      "place": "Bishkek",
+      "region": "Asia",
+      "signal": "high",
+      "source": "Economist.kg",
+      "summary": "Reports of dollar shortages on Kyrgyzstan's domestic market are growing more frequent, prompting the National Bank to insist commercial banks hold enough cash and non-cash dollars. It has sold $617.9m since 1 December, including a record $264.9m on 18 December, taking 2026's 17 interventions, all sales, to $3.12bn.",
+      "url": "https://economist.kg/dengi/2026/12/24/natsbank-prokommentiroval-soobshcheniia-o-nekhvatke-dollarov-v-kyrgyzstane/",
+      "watchFor": "Further large dollar sales before the year ends, visible queues or rationing at exchange offices, or a sharp fall in the som.",
+      "why": "Selling on this scale steadily drains reserves; if the pressure behind it persists, it could end in a sharper adjustment of the som, which would ripple through a small, import-dependent economy."
+    },
+    {
+      "bigScore": 2,
+      "category": "Environment",
+      "country": "Zambia",
+      "date": "2026-12-25",
+      "firstFlagged": "2026-12-26",
+      "headline": "A Copperbelt tailings dam has failed twice this year, the latest breach sending mine waste towards the Kafue",
+      "id": "zambia-kitwe-tailings-collapse",
+      "lat": -12.8,
+      "lon": 28.21,
+      "missed": "Kitwe's water utility says its supply is safe only because the Chibuluma joins the Kafue downstream of its intakes, and the government has not said which substances were released.",
+      "momentum": [
+        {
+          "date": "2026-03-30",
+          "text": "Earlier partial collapse reported at the TD33C waste facility near Kitwe"
+        },
+        {
+          "date": "2026-12-17",
+          "text": "TD33C walls break; Chibuluma Stream samples come back brown and highly turbid"
+        },
+        {
+          "date": "2026-12-19",
+          "text": "Three ministers inspect; Krisos ordered to contain the spill at its own cost"
+        },
+        {
+          "date": "2026-12-21",
+          "text": "Joint statement warns against using stream water; Nkana Water says supply safe"
+        },
+        {
+          "date": "2026-12-25",
+          "text": "Heavy-metal results still unpublished; ministry gives no date for them"
+        }
+      ],
+      "obscurity": 4,
+      "place": "Kitwe, Copperbelt Province",
+      "region": "Africa",
+      "signal": "medium",
+      "source": "Mongabay",
+      "summary": "The walls of the TD33C waste facility near Kitwe, owned by Krisos Manufacturing, gave way on 17 December, turning the Chibuluma Stream, a Kafue tributary, brown and highly turbid. The government has told residents not to drink, cook with, bathe in or fish from the stream and ordered the firm to contain the spill at its own cost, but heavy-metal results have not been released.",
+      "url": "https://news.mongabay.com/short-article/2026/12/latest-mining-waste-spill-in-zambia-raises-concerns-over-environmental-oversight/",
+      "watchFor": "The heavy-metal test results the government has promised, or signs of contamination further down the Kafue.",
+      "why": "A 2025 acid spill into the Kafue from a Chinese-owned mine became an international story; if tests show toxic metals, this repeat failure at a dam that partly collapsed in March could reopen questions about how Copperbelt waste dams are overseen."
+    },
+    {
+      "bigScore": 1,
+      "category": "Economy",
+      "country": "Fiji",
+      "date": "2026-12-23",
+      "firstFlagged": "2026-12-18",
+      "headline": "Drought damage to Fiji's sugar cane is turning irreversible on 65% of surveyed farms",
+      "id": "fiji-cane-drought-damage",
+      "lat": -17.62,
+      "lon": 177.45,
+      "missed": "More than half of newly surveyed growers had applied no fertiliser and 59% had done no weed control while waiting for rain; the institute's next survey is due in February.",
+      "momentum": [
+        {
+          "date": "2026-11-07",
+          "text": "FSC chief warns 2027 losses could exceed past droughts that cut cane output by up to 36%"
+        },
+        {
+          "date": "2026-12-16",
+          "text": "SRIF survey: irreversible leaf drying on 65% of revisited farms, up from 18%"
+        },
+        {
+          "date": "2026-12-19",
+          "text": "Fiji extends drought state of disaster 30 days; 29 of 44 monitored water sources critical"
+        },
+        {
+          "date": "2026-12-23",
+          "text": "Fiji Met: strong-to-very-strong El Niño near record levels could peak in January"
+        }
+      ],
+      "obscurity": 5,
+      "place": "Western Viti Levu cane belt",
+      "region": "Oceania",
+      "signal": "medium",
+      "source": "The Fiji Times via PACNEWS (Islands Business)",
+      "summary": "A Sugar Research Institute of Fiji survey on 1-2 December across all eight cane districts found leaf drying that does not recover after rain on 65% of revisited farms, up from 18% in October. Average soil moisture on those farms fell from 21.5% to 11.8%, and shoots grew about 6 cm a month against an expected 32 cm. The Fiji Meteorological Service now says a strong-to-very-strong El Niño, near record levels, could peak in January.",
+      "url": "https://islandsbusiness.com/pacnews/pacnews-three-23-december-2026/",
+      "watchFor": "The Sugar Research Institute's February 2027 survey, or any official forecast of a smaller 2027 cane crush.",
+      "why": "The Fiji Sugar Corporation has already warned 2027 could be among the hardest years on record; if the damage cannot be reversed, an El Niño drought could become an export and rural-income shock."
+    },
+    {
+      "bigScore": 2,
+      "category": "Politics",
+      "country": "Taiwan",
+      "date": "2026-12-27",
+      "firstFlagged": "2026-12-29",
+      "headline": "A 5-metre orange underwater drone marked with a Chinese defence firm's name washed up on Penghu",
+      "id": "penghu-underwater-drone",
+      "lat": 23.58,
+      "lon": 119.48,
+      "missed": "The name on the hull links it to Xi'an Tianhe Defense Technology, a publicly listed Chinese maker of reconnaissance and command systems; no major international outlet had reported the find in our searches.",
+      "momentum": [
+        {
+          "date": "2026-12-27",
+          "text": "Coast guard finds 5 m, one-tonne drone marked 'Tianhe Defense' on a Penghu shore"
+        }
+      ],
+      "obscurity": 4,
+      "place": "Yuwengdao, Penghu County",
+      "region": "Asia",
+      "signal": "medium",
+      "source": "Focus Taiwan (CNA)",
+      "summary": "A coast guard beach patrol found a streamlined orange vehicle about 5 m long and roughly one tonne about 50 m from a pier near the Yuwengdao Visitor Center on 27 December. It bears the name Tianhe Defense, and the Coast Guard Administration calls it a suspected Chinese-made underwater drone; it has been reported to national security and military authorities and will be sent to Taipei for examination.",
+      "url": "https://focustaiwan.tw/society/202612270013",
+      "watchFor": "The result of the examination in Taipei, or an official statement on whether the vehicle is military or a survey drone.",
+      "why": "If examination confirms a Chinese military or survey drone, it could become evidence of undersea activity around Taiwan's frontline islands just as Taipei and Washington protest Chinese maritime operations east of Taiwan."
+    }
+  ],
+  "date": "2026-12-30",
+  "generatedAt": "2026-12-30T06:11:00Z",
+  "headlines": [
+    {
+      "category": "Conflict",
+      "country": "Cuba",
+      "coveredBy": [
+        "Al Jazeera",
+        "Reuters"
+      ],
+      "date": "2026-12-30",
+      "headline": "Trump says Rubio is taking terms to Cuba after the Havana strikes; Havana says no talks have taken place",
+      "id": "us-strikes-havana",
+      "lat": 23.13,
+      "lon": -82.35,
+      "missed": "The FAA lifted its ban on US airlines flying over Havana but kept restrictions over eastern Cuba, including Santiago de Cuba and Guantánamo Bay, until 19:00 GMT on Wednesday.",
+      "place": "Havana",
+      "region": "Americas",
+      "source": "Al Jazeera",
+      "summary": "Trump says he has sent Secretary of State Marco Rubio to deliver terms to Cuba and is in near-constant contact with its leaders, but Cuba's UN envoy says there have been no talks since the US bombed a naval shipyard in the Port of Havana. At an emergency Security Council meeting Guterres condemned the attack as a breach of international law, and Putin phoned President Díaz-Canel to express solidarity.",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders"
+    },
+    {
+      "category": "Conflict",
+      "country": "Ukraine",
+      "coveredBy": [
+        "Al Jazeera",
+        "Reuters",
+        "AFP",
+        "AP"
+      ],
+      "date": "2026-12-30",
+      "headline": "Russia and Ukraine swap 1,400 prisoners in Belarus before a New Year ceasefire begins on Thursday",
+      "id": "ukraine-prisoner-swap",
+      "lat": 50.45,
+      "lon": 30.52,
+      "missed": "The swap completes a 3,400-prisoner exchange, the largest of the war, and a further 48-hour pause is planned for Orthodox Christmas on 7 January.",
+      "place": "Kyiv",
+      "region": "Europe",
+      "source": "Al Jazeera",
+      "summary": "Russia and Ukraine are exchanging 700 prisoners each in Belarus on 30 and 31 December, completing a deal negotiated in Abu Dhabi, and Trump says a ceasefire starts at 00:01 Moscow time on Thursday (21:01 GMT on Wednesday). Russian strikes killed at least three people in Zaporizhzhia on 29 December, and Zelenskyy warned of a possible attack of about 70 missiles before the pause.",
+      "url": "https://www.aljazeera.com/news/2026/12/29/russian-attacks-kill-three-in-ukraines-zaporizhzhia-before-prisoner-swap"
+    },
+    {
+      "category": "Conflict",
+      "country": "Yemen",
+      "coveredBy": [
+        "Al Jazeera",
+        "Reuters"
+      ],
+      "date": "2026-12-30",
+      "headline": "Houthis claim strikes on Saudi energy sites and tell Red Sea ports to clear after a Mocha raid kills 37",
+      "id": "houthi-saudi-escalation",
+      "lat": 13.32,
+      "lon": 43.25,
+      "missed": "The Saudi-backed government says Mocha was declared a closed military zone more than two months ago, and its forces reported 36 separate airstrikes on Houthi targets in Taiz province on Monday.",
+      "place": "Mocha",
+      "region": "Middle East",
+      "source": "Al Jazeera",
+      "summary": "The Houthis say they hit energy storage sites in Najran and Jazan, an Aramco pumping station near Yanbu and Abha airport, and told shippers to cancel voyages to seven Saudi Red Sea ports including Jeddah and NEOM. The claims follow a Saudi airstrike on the Yemeni port of Mocha that the Houthi-run health ministry says killed 37 people and wounded 12.",
+      "url": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports"
+    },
+    {
+      "category": "Conflict",
+      "country": "Oman",
+      "coveredBy": [
+        "Al Jazeera"
+      ],
+      "date": "2026-12-29",
+      "headline": "A fourth Qatari gas carrier this month is struck by 'unidentified objects' in the Strait of Hormuz",
+      "id": "hormuz-qatari-lng-carrier",
+      "lat": 26.45,
+      "lon": 56.35,
+      "missed": "Nakilat says it is assessing possible pollution, and after the Al Shamal was hit on 22 December Qatar told the UN that Iran's targeting of that ship was a 'hostile act'.",
+      "place": "Strait of Hormuz, off Musandam",
+      "region": "Middle East",
+      "source": "Al Jazeera",
+      "summary": "Nakilat's LNG carrier Bu Samra was hit by several unidentified objects while transiting the Strait of Hormuz on 28 December; no crew were hurt. It is the fourth such incident involving a Qatari gas carrier in Gulf waters this month, amid the US-Israeli war on Iran.",
+      "url": "https://www.aljazeera.com/news/2026/12/29/qatari-gas-carrier-struck-by-unidentified-objects-in-strait-of-hormuz"
+    },
+    {
+      "category": "Conflict",
+      "country": "Sudan",
+      "coveredBy": [
+        "Al Jazeera"
+      ],
+      "date": "2026-12-29",
+      "headline": "Thousands flee fighting on Sudan's border with Ethiopia after Khartoum brands it an 'aggressor state'",
+      "id": "sudan-ethiopia-aggressor",
+      "lat": 12.96,
+      "lon": 36.15,
+      "missed": "In Basunda alone about 8,300 people have fled since 5 December, IOM figures show, and six countries including Saudi Arabia, Egypt and Türkiye have jointly warned of regional destabilisation.",
+      "place": "Gallabat, Gadarif state",
+      "region": "Africa",
+      "source": "Al Jazeera",
+      "summary": "Clashes between Sudan's army and the RSF around Gallabat and Basunda in Gadarif state displaced 3,550 people in two days and closed the Ethiopian border crossing, the IOM says. Sudan has declared Ethiopia an aggressor state and recalled its ambassador, while Ethiopia denies the RSF attacked from its territory.",
+      "url": "https://www.aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise"
+    },
+    {
+      "category": "Disaster",
+      "country": "Germany",
+      "coveredBy": [
+        "Al Jazeera",
+        "Reuters",
+        "AFP"
+      ],
+      "date": "2026-12-29",
+      "headline": "At least two dead and about 10 missing after a four-storey block collapses in Leverkusen",
+      "id": "leverkusen-building-collapse",
+      "lat": 51.05,
+      "lon": 7.03,
+      "missed": "Firefighters say a gas explosion is unlikely because the block had no gas connection; landlord Vivawest handed space heaters to tenants after district heating was cut across parts of the estate.",
+      "place": "Alkenrath, Leverkusen",
+      "region": "Europe",
+      "source": "Al Jazeera",
+      "summary": "A residential building with eight flats in Leverkusen's Alkenrath district collapsed at 3.33am on 28 December; two bodies have been recovered, three people were pulled out alive and about 10 are missing. Three neighbouring houses with 24 flats were evacuated, and police are investigating the cause.",
+      "url": "https://www.aljazeera.com/news/2026/12/29/at-least-two-dead-several-missing-in-western-germany-building-collapse"
+    }
+  ],
+  "note": "Today's Margin runs on long shadows: a 1966 superstition still shaping Japanese health, a Tang mirror buried a century after it was made, and a 1924 sketch of the Alhambra proved right. On the watchlist, Dudinka's heat is nearly back.",
+  "stories": [
+    {
+      "category": "Culture",
+      "country": "Japan",
+      "date": "2026-12-28",
+      "headline": "Japan's Fire Horse year cut 1966 births by a quarter; the smaller class found college easier and smoked less",
+      "id": "japan-fire-horse-1966-college",
+      "lat": 35.71,
+      "lead": true,
+      "lon": 139.72,
+      "missed": "2026 is itself a Fire Horse year, and ScienceAlert notes the superstition seems to have lost its hold on Japanese parents this time round.",
+      "obscurity": 3,
+      "place": "Tokyo",
+      "region": "Asia",
+      "source": "ScienceAlert",
+      "summary": "Belief in the Fire Horse superstition cut Japan's births by about 25% in 1966, roughly 500,000 to 600,000 fewer babies than in neighbouring years. Waseda University economists used that shrunken school cohort, which faced less competition for college places, to show that college education cut the chance of ever smoking by 13 points and raised colon cancer screening by 12.9 points. The study appears in Health Economics.",
+      "url": "https://www.sciencealert.com/a-superstition-saw-births-in-japan-plummet-in-1966-with-a-strange-impact-decades-later",
+      "why": "A superstition that recurs every 60 years became a natural experiment, letting economists measure what a degree does to health without the usual chicken-and-egg problem."
+    },
+    {
+      "category": "History",
+      "country": "Japan",
+      "date": "2026-12-23",
+      "headline": "A Tang dragon mirror in an Asuka grave is the first complete one ever excavated in Japan",
+      "id": "asuka-tang-dragon-mirror",
+      "lat": 34.48,
+      "lon": 135.81,
+      "missed": "Officials say the occupant was of high status, and the grave is a charcoal-packed coffin burial, one of only 22 of that type identified in Japan.",
+      "obscurity": 4,
+      "place": "Asuka, Nara Prefecture",
+      "region": "Asia",
+      "source": "Nara Shimbun",
+      "summary": "Asuka's board of education announced on 22 December that an early Heian-period coffin grave at the Amakashi hill site held a 19.2 cm bronze 'cloud-dragon eight-flower' mirror, a design popular in Tang China around the mid-8th century. Counting heirloom pieces it is only the fifth such mirror known in Japan, and the first complete one recovered by excavation; a pure silver hairpin lay with it.",
+      "url": "https://www.nara-np.co.jp/news/20261223210627.html",
+      "why": "A mirror made in China ended up in a Japanese grave a century or more later, a sign of how long Tang luxuries kept circulating among Japan's elite."
+    },
+    {
+      "category": "History",
+      "country": "Netherlands",
+      "date": "2026-12-23",
+      "headline": "Wealthy women buried in Delft's Nieuwe Kerk had foot arthritis far more often than Arnhem's clog wearers",
+      "id": "delft-pointed-shoes-arthritis",
+      "lat": 52.01,
+      "lon": 4.36,
+      "missed": "The team cautions that the rich women may simply have lived longer or eaten fattier food, so the shoes are a suspect rather than a proven cause.",
+      "obscurity": 4,
+      "place": "Delft",
+      "region": "Europe",
+      "source": "Archaeology Magazine",
+      "summary": "A Leiden University study of 100 Dutch skeletons from about 1650 to 1830 found foot arthritis in 11 of 52 well-off women buried inside Delft's Nieuwe Kerk, against one among 48 people from lower-status graves in industrial Arnhem. The researchers suspect fashionable pointed leather shoes, while working people mostly wore wooden clogs.",
+      "url": "https://archaeology.org/news/2026/12/23/fashionable-shoes-may-have-contributed-to-arthritis-in-the-netherlands/",
+      "why": "Bones can record fashion: long before high heels took the blame, status footwear may have been leaving its mark on Dutch feet."
+    },
+    {
+      "category": "History",
+      "country": "Greece",
+      "date": "2026-12-29",
+      "headline": "A hilltop temple near ancient Tenea has two doorways, a layout tied to underworld cults and divination",
+      "id": "tenea-two-door-temple",
+      "lat": 37.82,
+      "lon": 22.84,
+      "missed": "Coins showing Asclepius and Sarapis, plus earlier finds of votive limbs and a Harpocrates mask, suggest Tenea's sanctuaries also drew people seeking cures.",
+      "obscurity": 4,
+      "place": "Kastraki-Dafnias, near Stefani, Corinthia",
+      "region": "Europe",
+      "source": "HeritageDaily",
+      "summary": "Greece's culture ministry says the first excavation of an Archaic temple at Kastraki-Dafnias, about 766 m up near Stefani, revealed a 16.85 by 9.5 m building with a double doorway on the east and a single one on the south. Two-entrance plans are often linked to chthonic cults and divination. In Tenea's Roman cemetery, 12 new burials brought the total to 116, including two children laid in a reused porphyry sarcophagus.",
+      "url": "https://www.heritagedaily.com/2026/12/excavations-at-tenea-reveal-archaic-greek-temple-and-luxurious-roman-building/160524",
+      "why": "Most temples have one front door; a second entrance hints that people came here to consult the gods of the earth, not just to honour them."
+    },
+    {
+      "category": "History",
+      "country": "Vietnam",
+      "date": "2026-12-28",
+      "headline": "Over 400 jade flakes beside an old waterway mark where a Bronze Age Hanoi craftsman sat",
+      "id": "vuon-chuoi-jade-workshop",
+      "lat": 21.07,
+      "lon": 105.76,
+      "missed": "Found in 1969, the site lies within a Hanoi urban development; a 2017 Tia Sáng article warned bulldozers had flattened parts because it was never listed as protected heritage.",
+      "obscurity": 4,
+      "place": "Vườn Chuối, Hoài Đức, Hanoi",
+      "region": "Asia",
+      "source": "Thanh Niên",
+      "summary": "Researchers say Vườn Chuối, a Phùng Nguyên culture site on Hanoi's western edge, held a jade workshop covering every stage from sawing and drilling to polishing. More than 400 small flakes beside a waterway suggest where a worker sat, and digs have yielded over 1,200 objects, including a 524 g moss-green hexagonal jade bi from a grave. The findings are published in a new book edited by Lâm Thị Mỹ Dung and colleagues.",
+      "url": "https://thanhnien.vn/cong-xuong-che-tac-ngoc-o-di-tich-thoi-hung-vuong-185261227202407471.htm",
+      "why": "Northern Vietnam's jade makers chiefly turned out bangles while workshops in southern China made earrings, a hint of distinct local tastes in the age of the Hùng Kings."
+    },
+    {
+      "category": "Animals",
+      "country": "Australia",
+      "date": "2026-12-28",
+      "headline": "Varroa has wiped out half of Canberra's 6,000 beehives, and a beekeeper saw one bee in all of Floriade",
+      "id": "canberra-varroa-hives",
+      "lat": -35.28,
+      "lon": 149.13,
+      "missed": "Only about 5% of wild European colonies survive varroa, and with a strawberry needing about 20 pollinator visits, backyard fruit across the capital could be next to suffer.",
+      "obscurity": 5,
+      "place": "Canberra",
+      "region": "Oceania",
+      "source": "ABC News (Canberra)",
+      "summary": "At least 3,000 of the ACT's roughly 6,000 managed beehives have been destroyed since the varroa mite was first found there in April 2025, and local beekeepers believe every hive is now affected. The mite feeds on bees and can spread about 20 viruses; the Canberra Region Beekeepers Association expects numbers to keep falling for a year or two before recovering in three to four years.",
+      "url": "https://www.abc.net.au/news/2026-12-28/beehives-across-canberra-ravaged-by-varroa-mite/107503134",
+      "why": "It shows how fast one mite can strip a city of pollinators: within about 20 months of its arrival, Canberra's famous flower festival was almost bee-free."
+    },
+    {
+      "category": "History",
+      "country": "Spain",
+      "date": "2026-12-27",
+      "headline": "A royal estate sketched on a 1924 plan has turned up under the Alhambra's Cerro del Sol",
+      "id": "alhambra-cerro-del-sol-almunia",
+      "lat": 37.17,
+      "lon": -3.58,
+      "missed": "A 1924 plan had already marked buildings near the Alberca Rota; the dig now opens a three-year study of how water reached these estates from the Aljibe de la Lluvia ravine.",
+      "obscurity": 3,
+      "place": "Cerro del Sol, Granada",
+      "region": "Europe",
+      "source": "Diario en Positivo",
+      "summary": "Excavations begun in November on the Cerro del Sol, in the Dehesa del Generalife above Granada, have uncovered a rectangular Nasrid residence about 41 m by 12 m, with herringbone brick floors, plastered walls and terraces around a sunken garden. Its CSIC directors think it may have been an almunia, a royal country estate, probably from the reign of Muhammad V (1362-1391).",
+      "url": "https://www.diarioenpositivo.com/cultura/excavaciones-arqueologicas-cerro-sol-granada-identifican-restos-posible-palacio-nazari/20261227144105101872.html",
+      "why": "Even the Alhambra, picked over for centuries, still hides whole buildings on its edges."
+    },
+    {
+      "category": "Places",
+      "country": "Canada",
+      "date": "2026-12-24",
+      "headline": "Giant Mine's cleanup may cost Yellowknife sailors their dock for two years and sole use until about 2038",
+      "id": "yellowknife-sailing-club-giant-mine",
+      "lat": 62.45,
+      "lon": -114.37,
+      "missed": "The other option, storing big boats in Hay River, works only if water levels or dredging let them reach shore, and would need Coast Guard or search-and-rescue support.",
+      "obscurity": 5,
+      "place": "Yellowknife",
+      "region": "Americas",
+      "source": "Cabin Radio",
+      "summary": "Delays to the Giant Mine remediation project, now due to start near the Great Slave Sailing Club's wharf in 2029 rather than 2028, mean the club expects to lose its dock and storage for about two years. Its lot then becomes the main public boat launch for 8 to 10 years, and commodore Ben Russo does not expect exclusive use to return before about 2038. Moving boats to Kam Lake could need cranes, highway closures and escorts.",
+      "url": "https://cabinradio.ca/324523/news/yellowknife/yellowknife-sailing-club-considers-storing-boats-in-kam-lake-or-hay-river/",
+      "why": "Cleaning up mining's legacy is slow and disruptive enough to push a whole sailing club off its own waterfront for more than a decade."
+    }
+  ],
+  "track": {
+    "avgLeadDays": 3,
+    "flagged": 18,
+    "mainstream": 1,
+    "promoted": [
+      {
+        "date": "2026-12-21",
+        "flagged": "2026-12-18",
+        "id": "chile-los-bronces-spill"
+      }
+    ],
+    "since": "2026-12-06"
+  }
+}
