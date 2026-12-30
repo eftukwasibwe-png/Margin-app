@@ -1,12 +1,12 @@
 {
   "bubbling": [
     {
-      "bigScore": 2,
+      "bigScore": 1,
       "category": "Society",
       "country": "Russia",
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "firstFlagged": "2026-12-25",
-      "headline": "Heat is back in 105 of 126 Dudinka blocks, but water and sewage lag and a criminal case is open",
+      "headline": "On the minister's deadline day, 113 of 126 Dudinka blocks have heat again and 13 are still under repair",
       "id": "russia-winter-heating-failures",
       "lat": 69.4,
       "lon": 86.18,
@@ -15,10 +15,6 @@
         {
           "date": "2026-12-21",
           "text": "Deep freeze sets off heating and water failures across several Russian regions"
-        },
-        {
-          "date": "2026-12-27",
-          "text": "Bloomberg reports the outage at Norilsk Nickel's key port; −32C forecast"
         },
         {
           "date": "2026-12-28",
@@ -35,16 +31,20 @@
         {
           "date": "2026-12-29",
           "text": "Heat in 105 of 126 blocks; minister promises heat and hot water to all by 30 Dec"
+        },
+        {
+          "date": "2026-12-30",
+          "text": "Heat back in 113 of 126 blocks on deadline day; repairs continue in 13"
         }
       ],
       "obscurity": 4,
       "place": "Dudinka, Krasnoyarsk Krai",
       "region": "Asia",
       "signal": "high",
-      "source": "Argumenty i Fakty Krasnoyarsk",
-      "summary": "A breakdown on the night of 22 December stopped Dudinka's boiler plant, cutting power, heat and water to 126 apartment blocks, home to about 19,000 people, and 45 social facilities north of the Arctic Circle. By the evening of 29 December heat was back in 105 blocks, but cold water was still off in 79 and sewage in 38; Construction Minister Irek Faizullin, visiting with the governor, promised heat and hot water everywhere by 30 December. A criminal case is open and residents are receiving 15,000 roubles each.",
-      "url": "https://krsk.aif.ru/zhkh/kommunalnaya-avariya-v-dudinke-poslednie-novosti-na-vecher-29-dekabrya-2026",
-      "watchFor": "Whether the minister's 30 December deadline for heat and hot water in every block is met, and whom the criminal case charges.",
+      "source": "Vedomosti",
+      "summary": "A breakdown on the night of 22 December cut power, heat and water to 126 apartment blocks in Dudinka, home to more than 19,000 people, and 45 social facilities north of the Arctic Circle. By 30 December, the date Construction Minister Irek Faizullin had set for restoring heat everywhere, 113 blocks and 365 of 420 entrances were reheated, with repairs continuing in 13 blocks.",
+      "url": "https://www.vedomosti.ru/society/news/2026/12/30/1425071-teplo-vernuli",
+      "watchFor": "Whether the last 13 blocks are reheated in the next few days, and whom the open criminal case charges.",
       "why": "A failure at Norilsk Nickel's key Arctic port, with a criminal case and a federal minister on site, could become a national test of Russia's ageing northern utilities if repairs slip as the deep cold sets in."
     },
     {
@@ -266,7 +266,7 @@
       "bigScore": 2,
       "category": "Politics",
       "country": "Taiwan",
-      "date": "2026-12-27",
+      "date": "2026-12-28",
       "firstFlagged": "2026-12-29",
       "headline": "A 5-metre orange underwater drone marked with a Chinese defence firm's name washed up on Penghu",
       "id": "penghu-underwater-drone",
@@ -277,17 +277,56 @@
         {
           "date": "2026-12-27",
           "text": "Coast guard finds 5 m, one-tonne drone marked 'Tianhe Defense' on a Penghu shore"
+        },
+        {
+          "date": "2026-12-28",
+          "text": "Security units notified; defence analyst says such drones chart the seabed"
         }
       ],
       "obscurity": 4,
       "place": "Yuwengdao, Penghu County",
       "region": "Asia",
       "signal": "medium",
-      "source": "Focus Taiwan (CNA)",
-      "summary": "A coast guard beach patrol found a streamlined orange vehicle about 5 m long and roughly one tonne about 50 m from a pier near the Yuwengdao Visitor Center on 27 December. It bears the name Tianhe Defense, and the Coast Guard Administration calls it a suspected Chinese-made underwater drone; it has been reported to national security and military authorities and will be sent to Taipei for examination.",
-      "url": "https://focustaiwan.tw/society/202612270013",
+      "source": "Liberty Times",
+      "summary": "A coast guard patrol found a streamlined orange vehicle about 5 m long and 1 m wide by a pier near the Yuwengdao Visitor Center on 27 December, marked in simplified Chinese with the name of Xi'an Tianhe Defense. National security units were notified and it is being taken away for examination; a defence analyst told the Liberty Times it carried measuring gear but no weapons and was most likely mapping the seabed.",
+      "url": "https://news.ltn.com.tw/news/politics/paper/1783898",
       "watchFor": "The result of the examination in Taipei, or an official statement on whether the vehicle is military or a survey drone.",
       "why": "If examination confirms a Chinese military or survey drone, it could become evidence of undersea activity around Taiwan's frontline islands just as Taipei and Washington protest Chinese maritime operations east of Taiwan."
+    },
+    {
+      "bigScore": 1,
+      "category": "Politics",
+      "country": "Chile",
+      "date": "2026-12-24",
+      "firstFlagged": "2026-12-30",
+      "headline": "Chile protests an Argentine gendarme patrol on an undrawn stretch of the Southern Patagonian Ice Field",
+      "id": "chile-argentina-hielo-sur",
+      "lat": -49.3,
+      "lon": -73.25,
+      "missed": "Chile's Senate has scheduled a secret session on the incursions for 4 January, and Carabineros have set up a temporary post at Paso Marconi to watch the area.",
+      "momentum": [
+        {
+          "date": "2026-12-09",
+          "text": "Chile confirms a complaint over Argentine-Italian army exercises in the zone"
+        },
+        {
+          "date": "2026-12-14",
+          "text": "Argentine gendarmes end a four-day patrol of Circo de los Altares"
+        },
+        {
+          "date": "2026-12-24",
+          "text": "Chile sends a diplomatic note; Senate sets a secret session for 4 January"
+        }
+      ],
+      "obscurity": 4,
+      "place": "Circo de los Altares, Southern Patagonian Ice Field",
+      "region": "Americas",
+      "signal": "medium",
+      "source": "Diario Río Negro",
+      "summary": "A mountain unit of Argentina's Gendarmería patrolled Circo de los Altares from 11 to 14 December, in a sector of the ice field where the 1998 treaty left the border to be drawn later, and posted photos online. Chile sent a diplomatic note saying the treaty and practice require advance notice, after an earlier December complaint over Argentine-Italian army exercises in the same zone.",
+      "url": "https://www.rionegro.com.ar/politica/campos-de-hielo-sur-chile-envio-una-nota-a-argentina-por-gendarmeria-4848173/",
+      "watchFor": "The Chilean Senate's secret session on 4 January, or any public reply from Argentina's government.",
+      "why": "Repeated incidents in the undrawn Fitz Roy to Cerro Murallón sector could harden into a wider sovereignty row between the neighbours, already at odds over the Strait of Magellan and a planned Punta Arenas to Falklands shipping route."
     }
   ],
   "date": "2026-12-30",
@@ -759,7 +798,7 @@
       }
     ]
   },
-  "generatedAt": "2026-12-30T12:25:00Z",
+  "generatedAt": "2026-12-30T18:16:00Z",
   "headlines": [
     {
       "category": "Conflict",
@@ -769,37 +808,37 @@
         "Reuters"
       ],
       "date": "2026-12-30",
-      "headline": "Trump says Rubio has delivered US terms to Cuba after the Havana strike; Havana calls the attack illegal",
+      "headline": "Díaz-Canel calls the US drone-threat claim 'ridiculous' as Trump says Rubio is delivering terms to Cuba",
       "id": "us-strikes-havana",
       "lat": 23.13,
       "lon": -82.35,
-      "missed": "The FAA lifted its ban on US airlines flying over Havana but kept restrictions over eastern Cuba, including Santiago de Cuba and Guantánamo Bay, until 19:00 GMT on Wednesday.",
+      "missed": "Díaz-Canel says workers at the bombed military-industrial complex describe the damaged plants as assembling stoves, pots and pans for Cuban households, though no one has named the plants or given casualty figures.",
       "place": "Havana",
       "region": "Americas",
       "source": "Al Jazeera",
-      "summary": "Trump says Secretary of State Marco Rubio has delivered US terms to Cuban officials and speaks with them daily, while warning that any Cuban 'offensive moves' would bring a much more severe attack. At the UN Security Council, Cuba's ambassador called the strike on military sites and a naval shipyard in the Port of Havana illegal and unprovoked, and Guterres condemned it.",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders"
+      "summary": "Cuban President Miguel Díaz-Canel called US claims of a drone threat 'completely ridiculous', saying many of the drones were commercial and that the Havana port site struck on 28 December assembled kitchen appliances and household goods. Trump says he has dispatched Marco Rubio to deliver US terms, but Cuba's UN envoy says there have been no talks since the attack.",
+      "url": "https://www.aljazeera.com/news/2026/12/30/cuban-president-says-us-claims-of-drone-threat-completely-ridiculous"
     },
     {
       "category": "Conflict",
       "country": "Ukraine",
       "coveredBy": [
-        "Al Jazeera",
         "AFP",
+        "Al Jazeera",
         "Reuters",
         "AP"
       ],
       "date": "2026-12-30",
-      "headline": "Russian strikes cut power across Ukraine and trap 223 miners hours before a 48-hour New Year truce",
+      "headline": "Russia fires over 50 missiles and 350 drones at Ukraine's grid hours before a 48-hour New Year truce",
       "id": "ukraine-prisoner-swap",
       "lat": 50.45,
       "lon": 30.52,
       "missed": "This truce is the second of three holiday pauses agreed at US-brokered talks in the UAE, with a further 48-hour pause planned for Orthodox Christmas on 7 January.",
       "place": "Kyiv",
       "region": "Europe",
-      "source": "Al Jazeera",
-      "summary": "Russian attacks early on 30 December killed one person in Boryspil, injured four in Kyiv and forced emergency power cuts in Kyiv and nine other regions, while a blackout trapped 223 miners underground in Kryvyi Rih. A 48-hour US-brokered ceasefire begins at 21:01 GMT on Wednesday, and a prisoner exchange agreed at the Abu Dhabi talks was due to start the same day.",
-      "url": "https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground"
+      "source": "AFP (via The Korea Times)",
+      "summary": "Zelensky said Russia launched more than 50 missiles and about 350 drones overnight, forcing emergency power cuts in nine regions including Kyiv and briefly trapping 223 miners in Kryvyi Rih, all later rescued, while Russia said a Ukrainian attack on Lgov in Kursk region killed 10. A 48-hour US-brokered pause begins at 21:01 GMT on 30 December, and Trump says each side will swap 700 prisoners of war in the coming days.",
+      "url": "https://www.koreatimes.co.kr/world/20261230/russia-ukraine-exchange-deadly-strikes-hours-before-new-year-truce"
     },
     {
       "category": "Politics",
@@ -856,9 +895,28 @@
       "source": "Al Jazeera",
       "summary": "Iran's Revolutionary Guards said on 30 December that two oil tankers using unauthorised routes through the Strait of Hormuz exploded and caught fire, a claim not independently verified. A day earlier South Korea's parliament voted 215-14 to extend its Cheonghae naval unit and widen its patrols towards the Gulf of Oman, which Iran's foreign ministry said would bring consequences.",
       "url": "https://www.aljazeera.com/news/2026/12/30/why-iran-has-warned-south-korea-over-naval-operations-near-hormuz"
+    },
+    {
+      "category": "Technology",
+      "country": "United States",
+      "coveredBy": [
+        "Al Jazeera",
+        "Bloomberg"
+      ],
+      "date": "2026-12-30",
+      "headline": "Google says a hacker stole code from two Gemini 4 AI models by exploiting an employee credential",
+      "id": "google-gemini-code-breach",
+      "lat": 37.42,
+      "lon": -122.08,
+      "missed": "The intrusion ran over 24 and 25 December in a standalone cloud testing environment, and Google has named no attacker while describing wider attempts to distil or exfiltrate AI models.",
+      "place": "Mountain View, California",
+      "region": "Americas",
+      "source": "Al Jazeera",
+      "summary": "Google disclosed on 29 December that an attacker exploited a flaw involving an employee's credentials to copy code from Gemini 4 Hydrogen and Gemini 4 Carbon, both released last month. It says it found no tampering and no access to customer, user or training data and has contacted law enforcement, but it has not said whether model weights were taken.",
+      "url": "https://www.aljazeera.com/economy/2026/12/30/google-says-hackers-stole-code-from-gemini-ai-models"
     }
   ],
-  "note": "Today's Margin runs on long shadows: a 1966 superstition still shaping Japanese health, a Tang mirror buried a century after it was made, and a 1924 sketch of the Alhambra proved right. On the watchlist, Dudinka's heat is nearly back.",
+  "note": "Two birds that refuse to fit join today's long shadows: a 'mythical' tern lost for 63 years lands on a new Guangdong shore, and a Rhode Island kingbird sings a call nobody knows. On the watchlist, Chile and Argentina spar over an unmapped ice field.",
   "stories": [
     {
       "category": "Culture",
@@ -996,11 +1054,45 @@
       "summary": "Delays to the Giant Mine remediation project, now due to start near the Great Slave Sailing Club's wharf in 2029 rather than 2028, mean the club expects to lose its dock and storage for about two years. Its lot then becomes the main public boat launch for 8 to 10 years, and commodore Ben Russo does not expect exclusive use to return before about 2038. Moving boats to Kam Lake could need cranes, highway closures and escorts.",
       "url": "https://cabinradio.ca/324523/news/yellowknife/yellowknife-sailing-club-considers-storing-boats-in-kam-lake-or-hay-river/",
       "why": "Cleaning up mining's legacy is slow and disruptive enough to push a whole sailing club off its own waterfront for more than a decade."
+    },
+    {
+      "category": "Animals",
+      "country": "China",
+      "date": "2026-12-28",
+      "headline": "A 'mythical' tern lost for 63 years, with about 200 left, is seen at a Guangdong reserve for the first time",
+      "id": "haifeng-chinese-crested-tern",
+      "lat": 22.9,
+      "lon": 115.33,
+      "missed": "The sighting fills a gap in the tern's known route along the South China coast, at a reserve where black-faced spoonbills rose from 27 in 2004 to 451 in 2025.",
+      "obscurity": 4,
+      "place": "Haifeng Bird Nature Reserve, Shanwei",
+      "region": "Asia",
+      "source": "21st Century Business Herald (21jingji), from Southern Plus",
+      "summary": "Monitoring staff at the Haifeng bird reserve in eastern Guangdong have recorded a Chinese crested tern, the first ever seen there. The species went unrecorded from 1937 until its rediscovery in the Matsu Islands in 2000, and only about 200 are thought to survive.",
+      "url": "https://m.21jingji.com/article/20261228/herald/541aaceb28ab3c83a39493fbd4dc468a.html",
+      "why": "A bird once written off as extinct is now turning up on restored mudflats, proof that a coastline can be made worth stopping at again."
+    },
+    {
+      "category": "Animals",
+      "country": "United States",
+      "date": "2026-12-30",
+      "headline": "A yellow kingbird on a Rhode Island campus has a call no birder can match to any known species",
+      "id": "uri-mystery-kingbird",
+      "lat": 41.48,
+      "lon": -71.53,
+      "missed": "Even the likeliest parent, the western kingbird, normally winters in Mexico or Central America, so any of the candidates is a rare December vagrant in New England.",
+      "obscurity": 4,
+      "place": "University of Rhode Island, Kingston",
+      "region": "Americas",
+      "source": "The Boston Globe",
+      "summary": "A sophomore birder spotted an odd kingbird behind the University of Rhode Island's recreation centre on 1 December, and it was still there three weeks later. Neither its looks nor its call fit western, tropical, Couch's or Cassin's kingbirds, so birders suspect a hybrid of a kind seen only once or twice before; over 3,000 photos are online.",
+      "url": "https://boston.com/news/the-boston-globe/2026/12/30/right-away-we-knew-it-was-weird-the-discovery-of-an-unknown-bird-has-the-uri-campus-aflutter",
+      "why": "Kingbirds are born knowing their calls rather than learning them, so a song nobody recognises is a genuine clue that something new is sitting outside the dorms."
     }
   ],
   "track": {
     "avgLeadDays": 3,
-    "flagged": 18,
+    "flagged": 19,
     "mainstream": 1,
     "promoted": [
       {
