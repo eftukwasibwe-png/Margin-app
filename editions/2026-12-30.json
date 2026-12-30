@@ -759,7 +759,7 @@
       }
     ]
   },
-  "generatedAt": "2026-12-30T06:11:00Z",
+  "generatedAt": "2026-12-30T12:25:00Z",
   "headlines": [
     {
       "category": "Conflict",
@@ -769,7 +769,7 @@
         "Reuters"
       ],
       "date": "2026-12-30",
-      "headline": "Trump says Rubio is taking terms to Cuba after the Havana strikes; Havana says no talks have taken place",
+      "headline": "Trump says Rubio has delivered US terms to Cuba after the Havana strike; Havana calls the attack illegal",
       "id": "us-strikes-havana",
       "lat": 23.13,
       "lon": -82.35,
@@ -777,7 +777,7 @@
       "place": "Havana",
       "region": "Americas",
       "source": "Al Jazeera",
-      "summary": "Trump says he has sent Secretary of State Marco Rubio to deliver terms to Cuba and is in near-constant contact with its leaders, but Cuba's UN envoy says there have been no talks since the US bombed a naval shipyard in the Port of Havana. At an emergency Security Council meeting Guterres condemned the attack as a breach of international law, and Putin phoned President Díaz-Canel to express solidarity.",
+      "summary": "Trump says Secretary of State Marco Rubio has delivered US terms to Cuban officials and speaks with them daily, while warning that any Cuban 'offensive moves' would bring a much more severe attack. At the UN Security Council, Cuba's ambassador called the strike on military sites and a naval shipyard in the Port of Havana illegal and unprovoked, and Guterres condemned it.",
       "url": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders"
     },
     {
@@ -785,21 +785,40 @@
       "country": "Ukraine",
       "coveredBy": [
         "Al Jazeera",
-        "Reuters",
         "AFP",
+        "Reuters",
         "AP"
       ],
       "date": "2026-12-30",
-      "headline": "Russia and Ukraine swap 1,400 prisoners in Belarus before a New Year ceasefire begins on Thursday",
+      "headline": "Russian strikes cut power across Ukraine and trap 223 miners hours before a 48-hour New Year truce",
       "id": "ukraine-prisoner-swap",
       "lat": 50.45,
       "lon": 30.52,
-      "missed": "The swap completes a 3,400-prisoner exchange, the largest of the war, and a further 48-hour pause is planned for Orthodox Christmas on 7 January.",
+      "missed": "This truce is the second of three holiday pauses agreed at US-brokered talks in the UAE, with a further 48-hour pause planned for Orthodox Christmas on 7 January.",
       "place": "Kyiv",
       "region": "Europe",
       "source": "Al Jazeera",
-      "summary": "Russia and Ukraine are exchanging 700 prisoners each in Belarus on 30 and 31 December, completing a deal negotiated in Abu Dhabi, and Trump says a ceasefire starts at 00:01 Moscow time on Thursday (21:01 GMT on Wednesday). Russian strikes killed at least three people in Zaporizhzhia on 29 December, and Zelenskyy warned of a possible attack of about 70 missiles before the pause.",
-      "url": "https://www.aljazeera.com/news/2026/12/29/russian-attacks-kill-three-in-ukraines-zaporizhzhia-before-prisoner-swap"
+      "summary": "Russian attacks early on 30 December killed one person in Boryspil, injured four in Kyiv and forced emergency power cuts in Kyiv and nine other regions, while a blackout trapped 223 miners underground in Kryvyi Rih. A 48-hour US-brokered ceasefire begins at 21:01 GMT on Wednesday, and a prisoner exchange agreed at the Abu Dhabi talks was due to start the same day.",
+      "url": "https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground"
+    },
+    {
+      "category": "Politics",
+      "country": "Bangladesh",
+      "coveredBy": [
+        "Al Jazeera",
+        "Reuters"
+      ],
+      "date": "2026-12-30",
+      "headline": "At least 17 killed as Sheikh Hasina's bid to return from exile ends at Bangladesh's Benapole border",
+      "id": "bangladesh-hasina-return-clashes",
+      "lat": 23.04,
+      "lon": 88.9,
+      "missed": "The violence spread far from the border: in Chattogram's Fatikchhari, hundreds stormed a police station, burned three police vehicles and blocked the Khagrachhari highway for nearly six hours.",
+      "place": "Benapole and Narail",
+      "region": "Asia",
+      "source": "Al Jazeera",
+      "summary": "Ousted prime minister Sheikh Hasina tried to cross back into Bangladesh at Benapole on 28 December but was escorted back by Indian forces as armed crowds approached, and clashes across the country killed at least 17 people and injured nearly 200. Home Minister Salahuddin Ahmed has launched a nationwide army-led joint operation with troops in five districts including Gopalganj, and former cricket captain Mashrafe Bin Mortaza has been arrested.",
+      "url": "https://www.aljazeera.com/news/2026/12/30/bangladesh-launches-security-crackdown-after-sheikh-hasinas-failed-return"
     },
     {
       "category": "Conflict",
@@ -826,55 +845,17 @@
       "coveredBy": [
         "Al Jazeera"
       ],
-      "date": "2026-12-29",
-      "headline": "A fourth Qatari gas carrier this month is struck by 'unidentified objects' in the Strait of Hormuz",
-      "id": "hormuz-qatari-lng-carrier",
+      "date": "2026-12-30",
+      "headline": "Iran says two 'smuggling' tankers caught fire in Hormuz and warns Seoul over its expanded naval mission",
+      "id": "hormuz-tankers-korea",
       "lat": 26.45,
       "lon": 56.35,
-      "missed": "Nakilat says it is assessing possible pollution, and after the Al Shamal was hit on 22 December Qatar told the UN that Iran's targeting of that ship was a 'hostile act'.",
-      "place": "Strait of Hormuz, off Musandam",
+      "missed": "The Korean unit grows from 320 to 395 personnel and gains unmanned mine-sweeping gear, though Seoul says it will clear mines only after hostilities end and with host-country approval.",
+      "place": "Strait of Hormuz",
       "region": "Middle East",
       "source": "Al Jazeera",
-      "summary": "Nakilat's LNG carrier Bu Samra was hit by several unidentified objects while transiting the Strait of Hormuz on 28 December; no crew were hurt. It is the fourth such incident involving a Qatari gas carrier in Gulf waters this month, amid the US-Israeli war on Iran.",
-      "url": "https://www.aljazeera.com/news/2026/12/29/qatari-gas-carrier-struck-by-unidentified-objects-in-strait-of-hormuz"
-    },
-    {
-      "category": "Conflict",
-      "country": "Sudan",
-      "coveredBy": [
-        "Al Jazeera"
-      ],
-      "date": "2026-12-29",
-      "headline": "Thousands flee fighting on Sudan's border with Ethiopia after Khartoum brands it an 'aggressor state'",
-      "id": "sudan-ethiopia-aggressor",
-      "lat": 12.96,
-      "lon": 36.15,
-      "missed": "In Basunda alone about 8,300 people have fled since 5 December, IOM figures show, and six countries including Saudi Arabia, Egypt and Türkiye have jointly warned of regional destabilisation.",
-      "place": "Gallabat, Gadarif state",
-      "region": "Africa",
-      "source": "Al Jazeera",
-      "summary": "Clashes between Sudan's army and the RSF around Gallabat and Basunda in Gadarif state displaced 3,550 people in two days and closed the Ethiopian border crossing, the IOM says. Sudan has declared Ethiopia an aggressor state and recalled its ambassador, while Ethiopia denies the RSF attacked from its territory.",
-      "url": "https://www.aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise"
-    },
-    {
-      "category": "Disaster",
-      "country": "Germany",
-      "coveredBy": [
-        "Al Jazeera",
-        "Reuters",
-        "AFP"
-      ],
-      "date": "2026-12-29",
-      "headline": "At least two dead and about 10 missing after a four-storey block collapses in Leverkusen",
-      "id": "leverkusen-building-collapse",
-      "lat": 51.05,
-      "lon": 7.03,
-      "missed": "Firefighters say a gas explosion is unlikely because the block had no gas connection; landlord Vivawest handed space heaters to tenants after district heating was cut across parts of the estate.",
-      "place": "Alkenrath, Leverkusen",
-      "region": "Europe",
-      "source": "Al Jazeera",
-      "summary": "A residential building with eight flats in Leverkusen's Alkenrath district collapsed at 3.33am on 28 December; two bodies have been recovered, three people were pulled out alive and about 10 are missing. Three neighbouring houses with 24 flats were evacuated, and police are investigating the cause.",
-      "url": "https://www.aljazeera.com/news/2026/12/29/at-least-two-dead-several-missing-in-western-germany-building-collapse"
+      "summary": "Iran's Revolutionary Guards said on 30 December that two oil tankers using unauthorised routes through the Strait of Hormuz exploded and caught fire, a claim not independently verified. A day earlier South Korea's parliament voted 215-14 to extend its Cheonghae naval unit and widen its patrols towards the Gulf of Oman, which Iran's foreign ministry said would bring consequences.",
+      "url": "https://www.aljazeera.com/news/2026/12/30/why-iran-has-warned-south-korea-over-naval-operations-near-hormuz"
     }
   ],
   "note": "Today's Margin runs on long shadows: a 1966 superstition still shaping Japanese health, a Tang mirror buried a century after it was made, and a 1924 sketch of the Alhambra proved right. On the watchlist, Dudinka's heat is nearly back.",
