@@ -1,0 +1,433 @@
+{
+  "bubbling": [
+    {
+      "bigScore": 2,
+      "category": "Health",
+      "country": "Uganda",
+      "date": "2026-12-27",
+      "firstFlagged": "2026-12-27",
+      "headline": "A woman dies in a stampede as Arua police break up a banned disco, as Ebola gathering rules bite in West Nile",
+      "id": "west-nile-ebola-enforcement",
+      "lat": 3.02,
+      "lon": 30.91,
+      "missed": "In Nebbi, police reportedly dispersed children at a daytime show, confiscated music equipment and caned organisers, while night discos still run in some towns, fuelling accusations of selective enforcement.",
+      "momentum": [
+        {
+          "date": "2026-11-19",
+          "text": "Written Health ministry clearance required for mass gatherings in border districts"
+        },
+        {
+          "date": "2026-12-07",
+          "text": "Directive keeps concerts, festivals and music shows suspended"
+        },
+        {
+          "date": "2026-12-22",
+          "text": "Arua district orders 10pm curfew to 29 Dec and bans fireworks without IGP clearance"
+        },
+        {
+          "date": "2026-12-26",
+          "text": "Woman trampled as revellers flee police at an unauthorised Arua disco"
+        }
+      ],
+      "nation": "Northern",
+      "obscurity": 3,
+      "place": "Ayivu West, Arua City",
+      "region": "Africa",
+      "signal": "medium",
+      "source": "Nile Post",
+      "summary": "A 20-year-old woman was trampled at about 1am on 26 December when revellers fled a police patrol enforcing Health ministry rules at an unauthorised disco at Andelizua Trading Centre in Arua City. Since 19 November, mass gatherings in high-risk border districts have needed written ministry clearance, and a 7 December directive keeps concerts and festivals suspended.",
+      "url": "https://nilepost.co.ug/crime/397022/woman-dies-in-stampede-as-revellers-flee-police-enforcing-ebola-restrictions-in-arua",
+      "watchFor": "A post-mortem result or arrests in the Arua case, complaints to the Human Rights Commission over the Nebbi canings, or a Health ministry decision on New Year gatherings.",
+      "why": "With New Year events still banned and enforcement described as uneven, further injuries or complaints could push the Health ministry and police to explain publicly how the Ebola restrictions are policed."
+    },
+    {
+      "bigScore": 2,
+      "category": "Economy",
+      "country": "Uganda",
+      "date": "2026-12-24",
+      "firstFlagged": "2026-12-24",
+      "headline": "Foot-and-mouth vaccination stalls in Ankole: Ntungamo reaches 5% of herds, Kazo threatens arrests",
+      "id": "ankole-fmd-vaccination-gap",
+      "lat": -0.88,
+      "lon": 30.26,
+      "missed": "Ntungamo leaders say cattle are being moved at night to Rukiga to dodge the quarantine and allege some enforcement staff are corrupt, a route by which the disease could reach Kigezi.",
+      "momentum": [
+        {
+          "date": "2026-12-21",
+          "text": "Groundbreaking for a national foot-and-mouth vaccine factory at Nakyesasa"
+        },
+        {
+          "date": "2026-12-23",
+          "text": "Ntungamo: about 5% of animals vaccinated; Ngoma raises UGX 4m of UGX 70m target"
+        },
+        {
+          "date": "2026-12-24",
+          "text": "Kazo council threatens action against farmers resisting vaccination"
+        }
+      ],
+      "nation": "Western",
+      "obscurity": 3,
+      "place": "Ntungamo and Kazo",
+      "region": "Africa",
+      "signal": "medium",
+      "source": "Nile Post",
+      "summary": "Ntungamo, under foot-and-mouth quarantine since February with livestock markets closed, has vaccinated about 32,000 of 632,000 animals, and its Ngoma sub-county has collected UGX 4 million of a UGX 70 million livestock revenue target. In neighbouring Kazo, where the disease is in nine sub-counties, the council has resolved to act against farmers who refuse to pay UGX 8,000 a cow, some of whom say vaccinated animals still died.",
+      "url": "https://nilepost.co.ug/news/396524/fmd-quarantine-leaves-ntungamo-sub-county-with-shs4m-in-livestock-revenue-against-shs70m-target",
+      "watchFor": "Arrests of farmers in Kazo, the Ntungamo vaccination drive planned for early January, the quarantine being extended, or foot-and-mouth reported in Rukiga.",
+      "why": "With markets shut across two cattle districts and vaccination far below target, a prolonged quarantine or arrests of farmers could turn a local animal-health problem into a national question over the vaccination programme."
+    },
+    {
+      "bigScore": 2,
+      "category": "Environment",
+      "country": "Uganda",
+      "date": "2026-12-20",
+      "firstFlagged": "2026-12-21",
+      "headline": "Boundary pillars go up along four rivers in oil-rich Buliisa, and farmers who stay put face eviction",
+      "id": "buliisa-river-boundaries",
+      "lat": 2.2,
+      "lon": 31.5,
+      "missed": "Local station Biiso FM reported the scale beforehand: 1,075 concrete pillars along about 104 km, with the Petroleum Authority among the listed partners.",
+      "momentum": [
+        {
+          "date": "2026-12-09",
+          "text": "Ministry and Nature Uganda begin meetings with Buliisa leaders"
+        },
+        {
+          "date": "2026-12-18",
+          "text": "First boundary pillars installed at River Waiga, Ngwedo"
+        },
+        {
+          "date": "2026-12-20",
+          "text": "District commissioner's warning of evictions reported nationally by New Vision"
+        }
+      ],
+      "nation": "Western",
+      "obscurity": 4,
+      "place": "Ngwedo, Buliisa",
+      "region": "Africa",
+      "signal": "medium",
+      "source": "New Vision",
+      "summary": "The water ministry began marking buffer zones on the Avogera, Waiga, Kibambura and Kasinyi rivers on 18 December, blaming riverside farming, brickmaking and building for silting them up. Buliisa's resident district commissioner says encroachers who do not leave voluntarily will be evicted.",
+      "url": "https://www.newvision.co.ug/category/agriculture/govt-embarks-on-demarcation-of-four-rivers-in-NV_246075_122026",
+      "watchFor": "The first evictions or arrests over uprooted pillars, compensation or alternative-livelihood demands, or the exercise moving to other districts.",
+      "why": "Officials say the exercise is national and follows a presidential directive, so how Buliisa handles farmers who lose riverside land could set the pattern for lakes, rivers and wetlands elsewhere."
+    },
+    {
+      "bigScore": 1,
+      "category": "Environment",
+      "country": "Uganda",
+      "date": "2026-12-24",
+      "firstFlagged": "2026-12-25",
+      "headline": "Mature rice is slashed and burned days before harvest in a Pallisa wetland crackdown",
+      "id": "pallisa-oladot-wetland-crackdown",
+      "lat": 1.22,
+      "lon": 33.76,
+      "missed": "Farmers say they asked to harvest before the operation and were refused, and no compensation is mentioned; our search found no national outlet reporting the raid.",
+      "momentum": [
+        {
+          "date": "2026-12-18",
+          "text": "Water ministry begins marking river buffer zones in Buliisa"
+        },
+        {
+          "date": "2026-12-22",
+          "text": "Joint team destroys mature rice in Oladot wetland on the Pallisa-Kumi border"
+        },
+        {
+          "date": "2026-12-24",
+          "text": "Daily Express reports farmers' losses; no compensation mentioned"
+        }
+      ],
+      "nation": "Eastern",
+      "obscurity": 4,
+      "place": "Oladot wetland, Pallisa",
+      "region": "Africa",
+      "signal": "low",
+      "source": "Daily Express",
+      "summary": "A joint team from Pallisa district, NEMA, the environment protection police and the water ministry slashed and set fire to rice gardens in the Oladot wetland on the Pallisa-Kumi border on 22 December. One farmer says he expected about UGX 4 million from a tonne of rice; another borrowed UGX 700,000 from millers to grow hers.",
+      "url": "https://dailyexpress.co.ug/2026/12/24/pallisa-rice-farmers-count-losses-in-oladot-wetland-crackdown/",
+      "watchFor": "Similar raids in other Bukedi or Teso wetlands, a NEMA or district statement on compensation, or MPs raising the destruction in Parliament.",
+      "why": "Rice is grown widely in eastern Uganda's wetlands, so destroying standing crops without compensation could build pressure on NEMA as similar enforcement gets under way elsewhere, including along Buliisa's rivers."
+    },
+    {
+      "bigScore": 2,
+      "category": "Society",
+      "country": "Uganda",
+      "date": "2026-12-19",
+      "firstFlagged": "2026-12-21",
+      "headline": "In Zombo, dead pensioners' grants sit unclaimed in the bank while the living wait for a promised lower age",
+      "id": "sage-unclaimed-zombo",
+      "lat": 2.51,
+      "lon": 30.91,
+      "missed": "Census figures cited by Nile Post show Zombo has 18,563 people aged 60 or over but only 3,288 aged 80 or over; our search found no other outlet reporting the unclaimed money.",
+      "momentum": [
+        {
+          "date": "2026-09-30",
+          "text": "Minister: cut in SAGE age to 65 is stalled by a UGX 252bn funding gap"
+        },
+        {
+          "date": "2026-12-19",
+          "text": "SAGE officer reveals about UGX 375m unclaimed for Zombo's deceased beneficiaries"
+        },
+        {
+          "date": "2026-12-26",
+          "text": "Older persons' council meets in Zombo, urges NGOs to fill gaps; UGX 252bn gap still cited"
+        }
+      ],
+      "nation": "Northern",
+      "obscurity": 4,
+      "place": "Zombo",
+      "region": "Africa",
+      "signal": "medium",
+      "source": "Nile Post",
+      "summary": "An officer for SAGE, the state grant for older people, says about UGX 375 million owed to deceased beneficiaries in Zombo is unclaimed at Centenary Bank, and the total could near UGX 1 billion, because paperwork is delayed, especially by parish chiefs. Older residents there also want the age for the state grant cut from 80 to 60.",
+      "url": "https://nilepost.co.ug/news/395830/zombo-elders-want-sage-eligibility-age-reduced-from-80-to-60",
+      "watchFor": "Figures for unclaimed SAGE money from other districts, action against parish chiefs, or funding for the lower qualifying age in the 2027/28 budget.",
+      "why": "If the same paperwork problem exists in other districts, families nationwide could be owed grant money, adding pressure over a cut in the qualifying age to 65 that Cabinet approved but did not fund."
+    },
+    {
+      "bigScore": 3,
+      "category": "Society",
+      "country": "Uganda",
+      "date": "2026-12-28",
+      "firstFlagged": "2026-12-29",
+      "headline": "Railway corporation gives Kampala-Mukono line occupants until 7 January before evictions for AFCON halts",
+      "id": "kampala-mukono-railway-evictions",
+      "lat": 0.35,
+      "lon": 32.66,
+      "missed": "Neither the notice nor the coverage says how many people live in the reserve or offers compensation, and which passenger services will actually run before the tournament has not been established.",
+      "momentum": [
+        {
+          "date": "2026-12-28",
+          "text": "URC issues notice: vacate the Kampala-Mukono reserve by 7 January"
+        },
+        {
+          "date": "2026-12-28",
+          "text": "State broadcaster UBC links the halts to moving fans to Namboole for AFCON"
+        }
+      ],
+      "nation": "Central",
+      "obscurity": 3,
+      "place": "Kampala to Mukono railway corridor",
+      "region": "Africa",
+      "signal": "medium",
+      "source": "Nile Post",
+      "summary": "Uganda Railways Corporation says it will begin evicting people and removing structures from its reserve through Lufula, Bugolobi, Nakawa, Banda, Kireka, Namboole and Namanve on 7 January. It wants the land for passenger halts, park-and-ride sites and beautification ahead of AFCON 2027, which runs from 19 June.",
+      "url": "https://nilepost.co.ug/news/397165/uganda-railways-sets-january-7-deadline-for-encroachers-along-kampala-mukono-line",
+      "watchFor": "Demolitions starting on 7 January, a court injunction or petition by occupants, or MPs or Mukono leaders demanding resettlement.",
+      "why": "Clearing a busy urban corridor in under ten days could displace traders and households along one of Kampala's main approaches, a likely flashpoint for MPs, KCCA and Mukono leaders as the deadline lands."
+    },
+    {
+      "bigScore": 1,
+      "category": "Health",
+      "country": "Uganda",
+      "date": "2026-12-29",
+      "firstFlagged": "2026-12-30",
+      "headline": "Kampala food-rights group sues to halt an East African model that would grade foods by sugar, salt and fat",
+      "id": "eac-nutrient-profile-lawsuit",
+      "lat": 0.32,
+      "lon": 32.58,
+      "missed": "The group objects to alleged conflicts of interest in the drafting, not to the tool itself, which it calls a scientific health tool; our search found no other outlet reporting the case.",
+      "momentum": [
+        {
+          "date": "2026-12-29",
+          "text": "CEFROHT files EACJ case seeking an injunction against the regional nutrient model"
+        }
+      ],
+      "nation": "Central",
+      "obscurity": 4,
+      "place": "Kampala",
+      "region": "Africa",
+      "signal": "low",
+      "source": "Nile Post",
+      "summary": "The Centre for Food and Adequate Living Rights (CEFROHT) filed a case at the East African Court of Justice in Kampala on 29 December, seeking a permanent injunction to stop an EAC standards committee developing a regional nutrient profile model. The model would set thresholds for sugar, salt, fat, sweeteners and caffeine to classify processed foods as healthy or unhealthy.",
+      "url": "https://nilepost.co.ug/court/397217/east-african-standards-body-sued-over-proposed-regional-food-nutrition-model",
+      "watchFor": "A first hearing date at the EACJ, a response from the EAC Secretariat, or Uganda's standards bureau taking a public position on the model.",
+      "why": "Once adopted the model would have regional effect, so a court fight over who drafts it could shape food labelling, marketing to children and food taxes across the EAC, including Uganda."
+    },
+    {
+      "bigScore": 1,
+      "category": "Society",
+      "country": "Uganda",
+      "date": "2026-12-30",
+      "firstFlagged": "2026-12-30",
+      "headline": "Cattle theft brings a 10pm curfew to Kitgum's Namokora, with herds kept in army-guarded kraals",
+      "id": "kitgum-namokora-curfew",
+      "lat": 3.33,
+      "lon": 33.1,
+      "missed": "Military intelligence says some Karamoja youths, including students returning to school, steal cattle to pay fees, and the army's 5th Division says it only enforces curfews that local leaders announce.",
+      "momentum": [
+        {
+          "date": "2026-12-30",
+          "text": "Namokora security committee imposes 10pm curfew in trading centres"
+        }
+      ],
+      "nation": "Northern",
+      "obscurity": 4,
+      "place": "Namokora, Kitgum",
+      "region": "Africa",
+      "signal": "low",
+      "source": "New Vision",
+      "summary": "Security officials in Namokora sub-county have ordered trading-centre shops to close by 10pm and told residents of all 16 villages to avoid moving at night and keep livestock in kraals guarded by UPDF soldiers. Leaders blame rustlers from Karamoja and South Sudan, and increasingly theft within communities.",
+      "url": "https://www.newvision.co.ug/category/news/rampant-cattle-theft-prompts-10pm-curfew-in-k-NV_246492_122026",
+      "watchFor": "Neighbouring sub-counties adopting curfews, a large raid, or a joint Acholi-Karamoja security meeting.",
+      "why": "If raids continue, curfews could spread to other Acholi sub-counties on the Karamoja border and renew pressure on the army and district leaders over cross-border cattle theft."
+    }
+  ],
+  "date": "2026-12-30",
+  "generatedAt": "2026-12-30T05:35:21Z",
+  "headlines": [
+    {
+      "category": "Politics",
+      "country": "Uganda",
+      "coveredBy": [
+        "Nile Post",
+        "ChimpReports"
+      ],
+      "date": "2026-12-29",
+      "headline": "Army chief Muhoozi plans a pro-Cuba march and threatens to switch off Starlink if US strikes continue",
+      "id": "ug-2026-12-30-muhoozi-cuba-demo",
+      "lat": 0.35,
+      "lon": 32.58,
+      "missed": "Nile Post's report gave no date or venue for the march and recorded no government or police response, and Muhoozi did not explain how a Starlink switch-off would be carried out.",
+      "nation": "Uganda-wide",
+      "place": "Kampala",
+      "region": "Africa",
+      "source": "Nile Post",
+      "summary": "Chief of Defence Forces Gen Muhoozi Kainerugaba says his Patriotic League of Uganda will stage what he called the biggest demonstration in Uganda's history in support of Cuba, after US strikes on Havana on 28 December. He also plans to visit the Cuban Embassy in Kampala in the coming days.",
+      "url": "https://nilepost.co.ug/news/397211/gen-muhoozi-joins-calls-for-pro-cuba-protests"
+    },
+    {
+      "category": "Politics",
+      "country": "Uganda",
+      "coveredBy": [
+        "New Vision",
+        "Daily Monitor",
+        "ChimpReports"
+      ],
+      "date": "2026-12-29",
+      "headline": "Museveni to issue a statement on the NRM executive's decisions after it backed Gen Muhoozi for 2031",
+      "id": "ug-2026-12-30-nrm-cec-statement",
+      "lat": 0.35,
+      "lon": 32.58,
+      "missed": "The process began on 27 October, when Museveni tabled a succession paper asking senior cadres to assess Muhoozi's suitability to lead beyond 2031; committee members then met him on 22 December.",
+      "nation": "Uganda-wide",
+      "place": "Kampala",
+      "region": "Africa",
+      "source": "New Vision",
+      "summary": "NRM official Emmanuel Dombo says party chairman Museveni will soon put out a written statement on decisions of the Central Executive Committee, which New Vision reports has endorsed Gen Muhoozi Kainerugaba to succeed him. No date has been given, and Dombo declined further comment until then.",
+      "url": "https://www.newvision.co.ug/category/news/museveni-to-announce-nrm-top-committee-decisi-NV_246472_122026"
+    },
+    {
+      "category": "Economy",
+      "country": "Uganda",
+      "coveredBy": [
+        "New Vision",
+        "Nile Post"
+      ],
+      "date": "2026-12-29",
+      "headline": "Digital number plate deadline moves to January 2028 for private vehicles and July 2027 for state cars",
+      "id": "ug-2026-12-30-number-plates",
+      "lat": 0.35,
+      "lon": 32.58,
+      "missed": "Replacing plates still costs UGX 150,000 per car and UGX 50,000 per motorcycle; new registrations still pay UGX 714,300, and the plates are made in Kawempe under a ten-year Russian contract.",
+      "nation": "Uganda-wide",
+      "place": "Kampala",
+      "region": "Africa",
+      "source": "New Vision",
+      "summary": "The Ministry of Works and Transport has pushed back the 5 January 2027 deadline for replacing existing plates: government vehicles now have until 1 July 2027 and all other vehicles, including private cars, until 5 January 2028. Vehicles on old plates may keep running in the meantime.",
+      "url": "https://www.newvision.co.ug/category/news/govt-extends-digital-number-plate-replacement-NV_246491_122026"
+    },
+    {
+      "category": "Politics",
+      "country": "Uganda",
+      "coveredBy": [
+        "New Vision",
+        "Nile Post",
+        "Uganda Radio Network"
+      ],
+      "date": "2026-12-29",
+      "headline": "Court upholds independent Magoola Matovu's Busiro East win after presiding officers disown petition forms",
+      "id": "ug-2026-12-30-busiro-east-petition",
+      "lat": 0.4,
+      "lon": 32.5,
+      "missed": "The judge refused the Electoral Commission its costs, naming it as the source of the dispute over the documents; official figures gave Matovu 45,625 votes to Kiyimba's 28,499.",
+      "nation": "Central",
+      "place": "Busiro East, Wakiso",
+      "region": "Africa",
+      "source": "New Vision",
+      "summary": "Justice George Okello of the High Court in Wakiso dismissed NRM candidate Abdu Kiyimba's petition on 29 December, ruling he had not proved he won. Three presiding officers said signatures and entries on his disputed declaration forms were not theirs, and the forms were struck out.",
+      "url": "https://www.newvision.co.ug/category/politics/court-upholds-matovus-election-as-busiro-east-NV_246483_122026"
+    }
+  ],
+  "note": "Gen Muhoozi's planned pro-Cuba march and Starlink threat lead, as Museveni's end-of-year address is due at 8pm tonight. Holiday-week local reporting stays thin, so the Margin carries three verified stories.",
+  "stories": [
+    {
+      "category": "Animals",
+      "country": "Uganda",
+      "date": "2026-12-29",
+      "headline": "A juvenile shoebill that a fisherman was reportedly keeping for sale is rescued from an Ngora homestead",
+      "id": "ug-2026-12-30-ngora-shoebill",
+      "lat": 1.46,
+      "lead": true,
+      "lon": 33.78,
+      "missed": "UWA did not say how the bird was caught or where it came from; it lists capture for the pet trade alongside wetland encroachment as the main threats to the species.",
+      "nation": "Eastern",
+      "obscurity": 4,
+      "place": "Kalengo village, Ngora",
+      "region": "Africa",
+      "source": "New Vision",
+      "summary": "The Uganda Wildlife Authority says a team recovered a young shoebill from Kalengo village in Ngora district, where a local fisherman was reportedly holding it to sell. The bird has been moved to a protection centre, and UWA has started talking to residents about guarding wetland birds and reporting wildlife incidents.",
+      "url": "https://www.newvision.co.ug/category/news/uwa-rescues-shoebill-from-ngora-homestead-NV_246462_122026",
+      "why": "Shoebills are a vulnerable emblem of Uganda's swamps, and one turning up in a village yard shows the pet trade reaching into eastern wetlands."
+    },
+    {
+      "category": "Mishaps",
+      "country": "Uganda",
+      "date": "2026-12-29",
+      "headline": "Lamwo's lost lab microscope resurfaces after eight months, via a drug shop and a clinic locked over rent",
+      "id": "ug-2026-12-30-lamwo-microscope",
+      "lat": 3.47,
+      "lon": 32.82,
+      "missed": "A similar lab item has also vanished from Palabek Kal Health Centre IV, and police are investigating both; the microscope's loss was confirmed against an 81-item equipment inventory only on 26 December.",
+      "nation": "Northern",
+      "obscurity": 5,
+      "place": "Padibe, Lamwo",
+      "region": "Africa",
+      "source": "New Vision",
+      "summary": "Lab managers at Padibe Health Centre IV in Lamwo found a bacteriology microscope missing in April. Investigators say it was used at a drug shop in Lamwo Town Council, then moved to a private clinic in Orom whose operator stopped paying rent, leaving it locked inside for about three months until officers recovered it on 28 December.",
+      "url": "https://www.newvision.co.ug/category/news/missing-government-microscope-recovered-after-NV_246458_122026",
+      "why": "One instrument's journey from a public lab into private practice shows how scarce health-centre equipment can quietly drift away."
+    },
+    {
+      "category": "Places",
+      "country": "Uganda",
+      "date": "2026-12-29",
+      "headline": "Termites are eating the timber bridge Zombo pupils cross, and villagers have rebuilt it every two years",
+      "id": "ug-2026-12-30-zombo-termite-bridge",
+      "lat": 2.58,
+      "lon": 30.93,
+      "missed": "The bridge is on a sub-county road, so repairs are the local government's job, yet the LCIII chairperson could not be reached; the report recalls a deadly November accident at Nyagak Bridge.",
+      "nation": "Northern",
+      "obscurity": 5,
+      "place": "Gombiri village, Zombo",
+      "region": "Africa",
+      "source": "Daily Express",
+      "summary": "The wooden bridge at Gombiri, the shortest link between Athuma and Jangokoro sub-counties, has broken and termite-weakened timbers, and some boda boda riders now avoid it. Residents say repairs come roughly every two years, paid mostly by community contributions, and want it fixed before schools reopen on 1 February.",
+      "url": "https://dailyexpress.co.ug/2026/12/29/zombo-residents-raise-alarm-over-deteriorating-bridge-as-schools-near-reopening/",
+      "why": "A crossing that villagers keep patching themselves shows how much of rural West Nile's daily movement rests on timber and whip-rounds."
+    }
+  ],
+  "track": {
+    "avgLeadDays": 7,
+    "flagged": 17,
+    "mainstream": 1,
+    "promoted": [
+      {
+        "date": "2026-12-17",
+        "flagged": "2026-12-10",
+        "id": "eudr-coffee-countdown"
+      }
+    ],
+    "since": "2026-12-08"
+  }
+}
