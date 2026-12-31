@@ -47,9 +47,9 @@
       "bigScore": 3,
       "category": "Environment",
       "country": "Philippines",
-      "date": "2026-12-29",
+      "date": "2026-12-31",
       "firstFlagged": "2026-12-24",
-      "headline": "Romblon's dead sea turtles reach 282 as two Senate resolutions seek an inquiry and metal tests are awaited",
+      "headline": "Romblon's dead sea turtles pass 300, and the first toxin tests find saxitoxin but no proof of cause",
       "id": "romblon-sea-turtle-deaths",
       "lat": 12.48,
       "lon": 122.51,
@@ -58,14 +58,6 @@
         {
           "date": "2026-12-21",
           "text": "Romblon toll reaches 247 green, hawksbill and olive ridley turtles in 10 towns"
-        },
-        {
-          "date": "2026-12-23",
-          "text": "Teacher asks Supreme Court for writ of kalikasan and a coastal protection perimeter"
-        },
-        {
-          "date": "2026-12-24",
-          "text": "Romblon toll reaches 263 across 11 towns; cause still undetermined"
         },
         {
           "date": "2026-12-24",
@@ -78,16 +70,24 @@
         {
           "date": "2026-12-28",
           "text": "Toll reaches 282 across 11 towns, 236 of them green turtles"
+        },
+        {
+          "date": "2026-12-30",
+          "text": "Toll reaches 306 across 14 towns, 260 of them green turtles"
+        },
+        {
+          "date": "2026-12-31",
+          "text": "Saxitoxin found in 4 turtles, below lethal levels; cause still unproven"
         }
       ],
       "obscurity": 3,
       "place": "Magdiwang, Sibuyan Island",
       "region": "Asia",
       "signal": "high",
-      "source": "GMA News",
-      "summary": "The Romblon provincial information office counted 282 dead turtles across 11 towns by 28 December, 236 of them green turtles, with Magdiwang and Romblon town accounting for more than 200. Senators Raffy and Erwin Tulfo have filed resolutions seeking an investigation, and DENR's probe has widened to seagrass and marine water sampling across the Mimaropa and Bicol regions, but no heavy-metal results have been reported.",
-      "url": "https://www.gmanetwork.com/news/topstories/regions/1013975/pawikan-death-toll-in-romblon-reaches-282/story/",
-      "watchFor": "DENR's heavy-metal results from Sibuyan's rivers, a Senate hearing date, or the Supreme Court's response to the writ of kalikasan petition.",
+      "source": "Philippine Daily Inquirer",
+      "summary": "Romblon's count of dead sea turtles reached 306 across 14 towns by 30 December, 260 of them green turtles, with Magdiwang and Romblon town at 105 each. DENR's first toxicology results found marine biotoxins, including saxitoxin, in four turtles, but below lethal levels, so the cause is still unproven; two Senate resolutions seek an inquiry.",
+      "url": "https://newsinfo.inquirer.net/2365914/toxins-detected-in-4-dead-sea-turtles-in-romblon-but-nothing-conclusive",
+      "watchFor": "DENR's results on more samples and its oceanographic backtracking, a Senate hearing date, or the Supreme Court's response to the writ of kalikasan petition.",
       "why": "If tests tie the deaths to mining waste or a toxin in seagrass, it could implicate mining on Sibuyan and raise food-safety questions for fishing grounds shared by Romblon and Masbate."
     },
     {
@@ -215,7 +215,7 @@
       "bigScore": 1,
       "category": "Politics",
       "country": "Chile",
-      "date": "2026-12-24",
+      "date": "2026-12-27",
       "firstFlagged": "2026-12-30",
       "headline": "Chile protests an Argentine gendarme patrol on an undrawn stretch of the Southern Patagonian Ice Field",
       "id": "chile-argentina-hielo-sur",
@@ -234,15 +234,19 @@
         {
           "date": "2026-12-24",
           "text": "Chile sends a diplomatic note; Senate sets a secret session for 4 January"
+        },
+        {
+          "date": "2026-12-27",
+          "text": "Foreign minister briefs MPs in secret; Carabineros open a summer post at Paso Marconi"
         }
       ],
       "obscurity": 4,
       "place": "Circo de los Altares, Southern Patagonian Ice Field",
       "region": "Americas",
       "signal": "medium",
-      "source": "Diario Río Negro",
+      "source": "La Prensa Austral",
       "summary": "A mountain unit of Argentina's Gendarmería patrolled Circo de los Altares from 11 to 14 December, in a sector of the ice field where the 1998 treaty left the border to be drawn later, and posted photos online. Chile sent a diplomatic note saying the treaty and practice require advance notice, after an earlier December complaint over Argentine-Italian army exercises in the same zone.",
-      "url": "https://www.rionegro.com.ar/politica/campos-de-hielo-sur-chile-envio-una-nota-a-argentina-por-gendarmeria-4848173/",
+      "url": "https://laprensaaustral.cl/2026/12/27/chile-envia-otra-nota-diplomatica-a-argentina-por-patrullaje-de-gendarmeria-en-campo-de-hielo-sur/",
       "watchFor": "The Chilean Senate's secret session on 4 January, or any public reply from Argentina's government.",
       "why": "Repeated incidents in the undrawn Fitz Roy to Cerro Murallón sector could harden into a wider sovereignty row between the neighbours, already at odds over the Strait of Magellan and a planned Punta Arenas to Falklands shipping route."
     }
@@ -657,7 +661,7 @@
       }
     ]
   },
-  "generatedAt": "2026-12-31T12:16:00Z",
+  "generatedAt": "2026-12-31T18:17:00Z",
   "headlines": [
     {
       "category": "Conflict",
@@ -675,8 +679,49 @@
       "place": "Strait of Hormuz",
       "region": "Middle East",
       "source": "Al Jazeera",
-      "summary": "Iran's navy says a seventh tanker caught fire within 24 hours after hitting mines east of the Strait of Hormuz, a claim not independently verified. Trump met his national security team at Mar-a-Lago on 30 December to weigh resuming major combat operations, with options ranging from a major or limited strike to keeping up sanctions and the naval blockade, but has not yet decided.",
+      "summary": "Iran's navy says a seventh tanker caught fire within 24 hours after hitting mines east of the Strait of Hormuz, a claim not independently verified. Trump has met his national security team at Mar-a-Lago to weigh resuming major combat operations but has not decided, while Iran's foreign minister warns any US attack threatens the whole region.",
       "url": "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines"
+    },
+    {
+      "category": "Conflict",
+      "country": "Ukraine",
+      "coveredBy": [
+        "AP",
+        "AFP",
+        "Al Jazeera",
+        "Reuters",
+        "CNN"
+      ],
+      "date": "2026-12-31",
+      "headline": "Russia and Ukraine complete a 700-a-side prisoner swap as their New Year truce largely holds",
+      "id": "ukraine-prisoner-swap",
+      "lat": 50.45,
+      "lon": 30.52,
+      "missed": "In Kryvyi Rih, the Russian strikes before the truce briefly trapped 223 miners underground; all were later brought to the surface.",
+      "place": "Kyiv",
+      "region": "Europe",
+      "source": "Al Jazeera",
+      "summary": "Russia and Ukraine exchanged another 350 prisoners of war each in Belarus on Thursday as a 48-hour New Year ceasefire, the second of three US-brokered holiday pauses, took hold. Russia's defence ministry claimed 420 Ukrainian violations while conceding front-line fighting had eased; a 500-a-side swap is planned around 7 January and a third truce for 6 to 8 January.",
+      "url": "https://www.aljazeera.com/news/2026/12/31/russia-ukraine-accuse-each-other-of-truce-breaches-swap-700-prisoners"
+    },
+    {
+      "category": "Disaster",
+      "country": "India",
+      "coveredBy": [
+        "Al Jazeera",
+        "Reuters"
+      ],
+      "date": "2026-12-31",
+      "headline": "An avalanche buries a Kashmir village near the Line of Control, with 31 bodies found and 25 missing",
+      "id": "kashmir-gurez-avalanche",
+      "lat": 34.65,
+      "lon": 74.8,
+      "missed": "Army Chinook helicopters were kept back from the site because their downdraft could set off further slides, and police had already evacuated 76 families from avalanche-prone parts of Gurez.",
+      "place": "Gurez, Bandipora district",
+      "region": "Asia",
+      "source": "Al Jazeera",
+      "summary": "An avalanche buried Gund Gul Sheikh in the Gurez valley; Kashmir police say 31 bodies have been recovered and 25 people are still missing, while one child was pulled out alive and more than 30 injured were taken for treatment. A week of the heaviest snowfall in decades had already killed at least 25 people in India-administered Kashmir, and Chief Minister Omar Abdullah has warned the toll could reach about 60.",
+      "url": "https://www.aljazeera.com/news/2026/12/31/heaviest-snowfall-in-decades-kills-at-least-25-people-in-kashmir"
     },
     {
       "category": "Conflict",
@@ -699,46 +744,6 @@
     },
     {
       "category": "Conflict",
-      "country": "Ukraine",
-      "coveredBy": [
-        "AP",
-        "AFP",
-        "Al Jazeera",
-        "Reuters"
-      ],
-      "date": "2026-12-31",
-      "headline": "Russia and Ukraine begin a two-day New Year truce midway through a 700-a-side prisoner swap",
-      "id": "ukraine-prisoner-swap",
-      "lat": 50.45,
-      "lon": 30.52,
-      "missed": "In Kryvyi Rih, the Russian strikes before the truce briefly trapped 223 miners underground; all were later brought to the surface.",
-      "place": "Kyiv",
-      "region": "Europe",
-      "source": "AP (via ABC News)",
-      "summary": "A two-day New Year ceasefire began at midnight Moscow time, after 350 prisoners of war from each side were exchanged on Wednesday, with another 350 each due to be swapped in Belarus on Thursday and 500 each planned around 7 January. A third holiday pause is set for 6 to 8 January, and Trump says he has spoken to Putin, with further talks planned in Abu Dhabi next month but no breakthrough on the main issues.",
-      "url": "https://abcnews.com/International/wireStory/russia-ukraine-enter-2-day-new-year-ceasefire-139277131"
-    },
-    {
-      "category": "Disaster",
-      "country": "India",
-      "coveredBy": [
-        "Al Jazeera",
-        "Reuters"
-      ],
-      "date": "2026-12-31",
-      "headline": "An avalanche buries a Kashmir village near the Line of Control as the heaviest snow in decades kills dozens",
-      "id": "kashmir-gurez-avalanche",
-      "lat": 34.65,
-      "lon": 74.8,
-      "missed": "Gund Gul Sheikh, about 200 km from Srinagar on the Line of Control, had been hit by smaller avalanches all week and was already cut off from electricity and phones.",
-      "place": "Gurez, Bandipora district",
-      "region": "Asia",
-      "source": "Al Jazeera",
-      "summary": "An avalanche hit the village of Gund Gul Sheikh in the Gurez valley on 31 December, and Chief Minister Omar Abdullah says the toll is likely to be around 60, though it is not yet confirmed. A week of the heaviest snowfall in decades had already killed at least 25 people in India-administered Kashmir, with about 396 cm recorded at Sonamarg, while three people died in avalanches in Pakistan's Astore district.",
-      "url": "https://www.aljazeera.com/news/2026/12/31/heaviest-snowfall-in-decades-kills-at-least-25-people-in-kashmir"
-    },
-    {
-      "category": "Conflict",
       "country": "Yemen",
       "coveredBy": [
         "Al Jazeera",
@@ -755,6 +760,27 @@
       "source": "Al Jazeera",
       "summary": "The Houthis say they hit energy storage sites in Najran and Jazan, an Aramco pumping station near Yanbu and Abha airport, and told shippers to cancel voyages to seven Saudi Red Sea ports including Jeddah and NEOM. The claims follow a Saudi airstrike on the Yemeni port of Mocha that the Houthi-run health ministry says killed 37 people and wounded 12.",
       "url": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports"
+    },
+    {
+      "category": "Conflict",
+      "country": "Lebanon",
+      "coveredBy": [
+        "Al Jazeera",
+        "AFP",
+        "CNN",
+        "Reuters"
+      ],
+      "date": "2026-12-31",
+      "headline": "UN peacekeepers' mandate in southern Lebanon expires after nearly 50 years, starting a year-long pull-out",
+      "id": "unifil-mandate-ends",
+      "lat": 33.12,
+      "lon": 35.14,
+      "missed": "The UN's peacekeeping chief calls the risk of a security vacuum real, noting Israeli strikes and controlled detonations still happen daily in the south; French-Italian talks on a successor force are unfinished.",
+      "place": "Naqoura",
+      "region": "Middle East",
+      "source": "Al Jazeera",
+      "summary": "UNIFIL's mandate expired on 31 December, and its roughly 7,500 personnel from 45 nations will leave Lebanon during 2027, meanwhile helping to clear mines and supporting the Lebanese army and navy. No successor force has been agreed, Beirut wants a temporary international presence, and the Security Council plans to decide on future support by the end of March.",
+      "url": "https://www.aljazeera.com/news/2026/12/31/guterres-praises-unifil-mission-in-lebanon-as-peacekeepers-mandate-ends"
     },
     {
       "category": "Politics",
@@ -795,7 +821,7 @@
       "url": "https://www.aljazeera.com/economy/2026/12/30/google-says-hackers-stole-code-from-gemini-ai-models"
     }
   ],
-  "note": "Today's edition leans on hidden nurseries: deep-sea skates incubating eggs in a seamount's warm water, and Vietnam's lobster cages stocked with wild Indonesian babies. On the watchlist, the EU's deforestation rules are now live for Uganda's coffee.",
+  "note": "This afternoon's finds came from looking twice: a sea slug lost since 1864 in a working Sicilian port, ancient footprints picked out from orbit in Patagonia, and Armenia's first dig behind a cave's stone doors. On the watchlist, Romblon's turtle toll has passed 300.",
   "stories": [
     {
       "category": "Animals",
@@ -933,6 +959,57 @@
       "summary": "Walailak University designers took five kinds of waste from Wat Phra Mahathat Woramahawihan, added to UNESCO's World Heritage list in July: Phra Bot cloth, candle wax, flowers, incense sticks and restoration debris. They turned it into eight prototypes, from 'Scent of Dharma' herbal inhalers to chedi-shaped vases of leftover wood and jewellery setting terracotta roof-tile fragments in nielloware, with net proceeds going back to the community.",
       "url": "https://www.khaosodenglish.com/sustain/2026/12/26/walailak-team-turns-temple-waste-into-eight-product-prototypes/",
       "why": "Even the leftovers of devotion at a newly listed World Heritage site are being turned into a local souvenir economy."
+    },
+    {
+      "category": "Animals",
+      "country": "Italy",
+      "date": "2026-12-24",
+      "headline": "A sea slug unseen since 1864 turned up in Siracusa's busy harbour, alongside one new to science",
+      "id": "siracusa-port-sea-slugs",
+      "lat": 37.07,
+      "lon": 15.29,
+      "missed": "About a quarter of the 34 species are non-native or of uncertain origin, and adults and juveniles of the new slug suggest a settled population: ports as quiet doorways for marine newcomers.",
+      "obscurity": 3,
+      "place": "Siracusa",
+      "region": "Europe",
+      "source": "Siracusa News",
+      "summary": "Divers sampling Siracusa's harbour in under three months collected 89 specimens of 34 sea slug and related mollusc species, including Phidiana viatrix, new to science and named 'traveller' for its uncertain origin. They also found Alderella comosa, described in 1864 from two Gulf of Naples specimens and not recorded since.",
+      "url": "https://www.siracusanews.it/siracusa-scoperta-nel-porto-una-nuova-specie-di-mollusco-e-la-phidiana-viatrix/",
+      "why": "A working Sicilian port, the kind of place biologists usually skip, held a lost species and three more possible new ones."
+    },
+    {
+      "category": "History",
+      "country": "Argentina",
+      "date": "2026-12-28",
+      "headline": "An algorithm scanning satellite images found Neuquén's first ancient human footprints, by dried-up lagoons",
+      "id": "neuquen-satellite-footprints",
+      "lat": -38.52,
+      "lon": -70.37,
+      "missed": "The same lagoon shores also hold Ice Age megafauna tracks and possible dinosaur prints, and the team is using the footprints to trace the area's slide into desert.",
+      "obscurity": 4,
+      "place": "Las Lajas, Neuquén",
+      "region": "Americas",
+      "source": "Neuquén Informa (Neuquén provincial government)",
+      "summary": "A Cornell-built algorithm flagged possible footprints in satellite images of the Río Agrio basin, and drones then confirmed them beside three former lagoons near Las Lajas, the first human footprints detected archaeologically in the province. Sediment at one lagoon dates them to 1,500-2,500 years ago, when maize and pottery were arriving in the region.",
+      "url": "https://www.neuqueninforma.gob.ar/noticias/2026/12/28/269572-fechan-las-huellas-humanas-mas-antiguas-detectadas-en-neuquen",
+      "why": "Archaeologists can now search for a few prints left in mud millennia ago from orbit, then send a drone to check."
+    },
+    {
+      "category": "History",
+      "country": "Armenia",
+      "date": "2026-12-30",
+      "headline": "Behind three stone doors in an Armenian hillside cave lay a 72 m² hall and 16 pits, in a first-ever dig",
+      "id": "aghdzk-stone-door-caves",
+      "lat": 40.4,
+      "lon": 44.2,
+      "missed": "None of the many stone-door caves on Aragats had been excavated before, and the work is meant to win them a place on Armenia's UNESCO World Heritage tentative list.",
+      "obscurity": 4,
+      "place": "Aghdzk, Aragatsotn",
+      "region": "Asia",
+      "source": "Panorama.am",
+      "summary": "Armenia's heritage research centre excavated one of the stone-door caves on Mount Aragats' southern slopes near Aghdzk, finding three chambers linked by tunnels, lime-mortar floors, 16 storage pits, pottery, glass and metal. The doors kept out animals and thieves and steadied temperature and humidity, but nobody agrees whether the caves are medieval or older.",
+      "url": "https://www.panorama.am/am/news/2026/12/30/%D5%A4%D5%BC%D5%B6%D5%A1%D5%BE%D5%B8%D6%80-%D6%84%D5%A1%D6%80%D5%A1%D5%B5%D6%80%D5%B6%D5%A5%D6%80-%D5%BA%D5%A5%D5%B2%D5%B8%D6%82%D5%B4%D5%B6%D5%A5%D6%80/3176846",
+      "why": "Whole villages on Aragats have hillside larders sealed by stone doors, and until this month no archaeologist had dug one."
     }
   ],
   "track": {
