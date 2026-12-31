@@ -1,0 +1,486 @@
+{
+  "bubbling": [
+    {
+      "bigScore": 2,
+      "category": "Technology",
+      "country": "United Kingdom",
+      "date": "2026-12-30",
+      "firstFlagged": "2026-12-30",
+      "headline": "Sanctioned Russian tankers loitered for days near the cable that carries Shetland and Orkney's internet",
+      "id": "shadow-fleet-shefa2-cable",
+      "lat": 60.4,
+      "lon": -2.5,
+      "missed": "Prisma briefly switched its tracker back on while heading for the cable, then went dark again; a monitoring firm says the cable may be an indirect target for mapping or intelligence.",
+      "momentum": [
+        {
+          "date": "2026-12-28",
+          "text": "Tankers Listiga and Prisma leave the Shefa-2 area after days loitering over Christmas"
+        },
+        {
+          "date": "2026-12-28",
+          "text": "Both ships switch off AIS after media reports; MoD gives only a general statement"
+        },
+        {
+          "date": "2026-12-29",
+          "text": "Shetland Times: Centre for Information Resilience calls the ships' behaviour suspicious"
+        },
+        {
+          "date": "2026-12-30",
+          "text": "Northern Isles MP Alistair Carmichael calls for security to be stepped up"
+        }
+      ],
+      "nation": "Scotland",
+      "obscurity": 4,
+      "place": "Off Shetland, towards the Faroe Islands",
+      "region": "Europe",
+      "signal": "medium",
+      "source": "The Shetland Times",
+      "summary": "The UK-sanctioned tankers Listiga and Prisma spent several days around Christmas near the Shefa-2 subsea cable between Shetland and the Faroes, then stopped broadcasting their positions on 28 December after media reports. The Ministry of Defence gave only a general statement, and Orkney and Shetland MP Alistair Carmichael is now calling for security to be stepped up.",
+      "url": "https://www.shetlandtimes.co.uk/news/suspicious-behaviour-russian-shadow-fleet-lingers-near-s-453667/",
+      "watchFor": "A specific Royal Navy or MoD statement on the two tankers, Commons questions when MPs return in January, or any new fault on Shefa-2.",
+      "why": "If ministers, the Navy or MPs respond, or the cable fails again, a Northern Isles security worry could become a national story about protecting undersea infrastructure from Russia."
+    },
+    {
+      "bigScore": 2,
+      "category": "Economy",
+      "country": "United Kingdom",
+      "date": "2026-12-30",
+      "firstFlagged": "2026-12-20",
+      "headline": "Holyrood will review island air links in the New Year while weighing a six-flight cap on islanders' discounts",
+      "id": "ads-flight-cap",
+      "lat": 58.21,
+      "lon": -6.39,
+      "missed": "Flynn's own letter confirms no island communities impact assessment has yet been done, though the cap sits in the draft budget MSPs vote on in the New Year.",
+      "momentum": [
+        {
+          "date": "2026-12-21",
+          "text": "Shetland MSP Goodlad seeks exemptions; constituents say that is not enough"
+        },
+        {
+          "date": "2026-12-22",
+          "text": "Flynn confirms a New Year review of isles air links; cap 'likely' six return flights"
+        },
+        {
+          "date": "2026-12-22",
+          "text": "Loganair says it is 'concerned' and will seek a meeting with ministers over the cap"
+        },
+        {
+          "date": "2026-12-22",
+          "text": "Western Isles MSP and MP call the review 'disingenuous'; no impact assessment yet"
+        },
+        {
+          "date": "2026-12-24",
+          "text": "Orkney MSP McArthur calls the impact assessment 'tick-box'; Orkney council wants evidence published"
+        },
+        {
+          "date": "2026-12-30",
+          "text": "Loganair publicly calls on ministers to drop the cap: 'a step in the wrong direction'"
+        }
+      ],
+      "nation": "Scotland",
+      "obscurity": 4,
+      "place": "Stornoway, Isle of Lewis",
+      "region": "Europe",
+      "signal": "medium",
+      "source": "The Orcadian",
+      "summary": "Transport Secretary Stephen Flynn plans to cap Air Discount Scheme use at six return flights a year to save about £3m, with the saving already built into a proposed £85.4m air services budget for 2027/28, and a review of island air links in the New Year. Orkney MSP Liam McArthur calls the island impact assessment 'the very definition of a tick-box exercise', and Orkney Islands Council is demanding the evidence on how many residents would be hit.",
+      "url": "https://orcadian.co.uk/island-impact-assessments-have-become-the-very-definition-of-a-tick-box-exercise-amid-air-discount-cap-plans/",
+      "watchFor": "Publication of the island communities impact assessment, the remit of the New Year air services review, and whether the cap survives the 2027/28 Scottish budget vote.",
+      "why": "With the islands' airline, the SNP's own island branch and MPs of several parties opposed, a cut to a lifeline subsidy could become a Scotland-wide budget row."
+    },
+    {
+      "bigScore": 2,
+      "category": "Economy",
+      "country": "United Kingdom",
+      "date": "2026-12-18",
+      "firstFlagged": "2026-12-25",
+      "headline": "Ministers freeze grid offers for post-2030 projects, leaving data centres and renewables in limbo",
+      "id": "grid-gate2-pause",
+      "lat": 51.5,
+      "lon": -0.13,
+      "missed": "The National found 28 data-centre connection bids in Scotland totalling about 8.9GW, more than twice Scotland's peak demand, yet NESO keeps no public register of demand connections.",
+      "momentum": [
+        {
+          "date": "2026-12-18",
+          "text": "DESNZ letter halts Gate 2 Phase 2 offers with immediate effect; NESO stops issuing them"
+        },
+        {
+          "date": "2026-12-18",
+          "text": "Trade press reports industry fury: 'getting coal for Christmas'"
+        },
+        {
+          "date": "2026-12-20",
+          "text": "Sunday National: 28 Scottish data-centre bids, about 8.9GW, face uncertainty"
+        },
+        {
+          "date": "2026-12-22",
+          "text": "Shetland News: island renewable developers seek clarification on the suspension"
+        }
+      ],
+      "nation": "UK-wide",
+      "obscurity": 3,
+      "place": "Westminster",
+      "region": "Europe",
+      "signal": "medium",
+      "source": "Solar Power Portal",
+      "summary": "Energy Security Secretary Miatta Fahnbulleh and minister Michael Shanks wrote to the National Energy System Operator on 18 December ordering an immediate halt to 'Gate 2 Phase 2' connection offers for projects due to connect from around 2030. Ministers say parts of that queue are oversubscribed and risk stranded assets paid for by bill payers; developers say viable, consented schemes are caught up, with no date for a new application window.",
+      "url": "https://www.solarpowerportal.co.uk/solar-planning/government-pauses-gate-2-phase-2-grid-connections-offers",
+      "watchFor": "When DESNZ sets out its further reforms and reopens an application window, and whether Ofgem, Holyrood ministers or MPs challenge the pause.",
+      "why": "If consented wind, solar and data-centre schemes cannot connect until well into the 2030s, a technical queue reset could become a national row over growth and clean-power targets."
+    },
+    {
+      "bigScore": 2,
+      "category": "Environment",
+      "country": "United Kingdom",
+      "date": "2026-12-22",
+      "firstFlagged": "2026-12-24",
+      "headline": "Wales' biggest opencast mine owes up to £120m in restoration, but its owner wants to do £15m",
+      "id": "ffos-y-fran-restoration",
+      "lat": 51.77,
+      "lon": -3.33,
+      "missed": "A 2024 Senedd committee report described 'epic mismanagement' at the mine, and residents say coal was dug illegally for 14 months after the licence expired in September 2022.",
+      "momentum": [
+        {
+          "date": "2026-12-22",
+          "text": "Welsh Government has already called in the scheme; Nation.Cymru reveals racehorse and car spending"
+        }
+      ],
+      "nation": "Wales",
+      "obscurity": 4,
+      "place": "Ffos-y-fran, Merthyr Tydfil",
+      "region": "Europe",
+      "signal": "low",
+      "source": "Nation.Cymru",
+      "summary": "The operator of Ffos-y-fran set aside £86.4m to restore the site but says it cannot afford a job now costed at up to £120m, and has proposed a £15m scheme that the Welsh Government has called in for its planning inspectorate to decide. A Nation.Cymru investigation says the parent company has run 13 racehorses in the past year and paid nearly £50m in dividends and royalties since 2017.",
+      "url": "https://nation.cymru/news/businessman-trying-to-avoid-mine-reclamation-under-scrutiny-over-spending-on-race-horses-and-cars",
+      "watchFor": "The Planning and Environment Decisions Wales ruling on the £15m restoration plan, and any Senedd or ministerial response to the spending revelations.",
+      "why": "A ruling letting the operator walk away from most of a £120m liability would set a precedent for every coal site left to restore across Wales and beyond."
+    },
+    {
+      "bigScore": 1,
+      "category": "Politics",
+      "country": "United Kingdom",
+      "date": "2026-12-28",
+      "firstFlagged": "2026-12-29",
+      "headline": "Wales will control £7.5m a year of youth justice funding from April, its first slice of justice powers",
+      "id": "wales-youth-justice-devolution",
+      "lat": 51.48,
+      "lon": -3.18,
+      "missed": "Welsh ministers get no power to raise the age of criminal responsibility or replace centralised custody, and the Ministry of Justice keeps setting national standards for England and Wales.",
+      "momentum": [
+        {
+          "date": "2026-12-28",
+          "text": "MoJ and Welsh Government agree youth justice funding handover from April 2027"
+        }
+      ],
+      "nation": "Wales",
+      "obscurity": 4,
+      "place": "Cardiff",
+      "region": "Europe",
+      "signal": "low",
+      "source": "Nation.Cymru",
+      "summary": "Under a deal with the Ministry of Justice, the Welsh Government will decide from April 2027 how about £7.5m a year in youth justice grants is structured and shared out, and will lead oversight of local youth justice services. Welsh ministers say only full devolution of justice and policing will do, and Andy Burnham says he is open to continuing the conversation.",
+      "url": "https://nation.cymru/news/welsh-government-secures-new-justice-responsibilities-despite-westminsters-resistance-to-further-devolution",
+      "watchFor": "A formal UK Government reply to the Senedd's call for full justice and policing devolution, and how the cut to 20 police forces treats Wales.",
+      "why": "With the Senedd voting 50 to 32 for wider devolution and police forces about to be merged, a first concession could turn Wales' justice settlement into a UK constitutional row."
+    },
+    {
+      "bigScore": 1,
+      "category": "Economy",
+      "country": "United Kingdom",
+      "date": "2026-12-27",
+      "firstFlagged": "2026-12-28",
+      "headline": "Dublin is pressed to seek mediation or arbitration in the Rockall fishing row with the UK",
+      "id": "rockall-fishing-row",
+      "lat": 57.6,
+      "lon": -13.69,
+      "missed": "Scotland's own Rockall haddock fishery has been recertified by the MSC until 2031, potentially putting an extra 8,600 tonnes on the market for its 30-boat fleet.",
+      "momentum": [
+        {
+          "date": "2026-12-27",
+          "text": "Donegal TD presses the Dáil on Rockall access; Irish minister won't comment on mediation"
+        }
+      ],
+      "nation": "Scotland",
+      "obscurity": 4,
+      "place": "Rockall, off the Western Isles",
+      "region": "Europe",
+      "signal": "low",
+      "source": "We Love Stornoway",
+      "summary": "Donegal TD Pádraig Mac Lochlainn asked in the Dáil before Christmas for an update on talks to restore Irish boats' access to the fishing grounds around Rockall, about 230 miles west of North Uist, and the Irish Government is being urged to consider international mediation or arbitration. Minister of State Timmy Dooley would not comment on mediation, saying only that he is committed to finding a way forward.",
+      "url": "https://welovestornoway.com/index.php/articles/44832-rockall-fishing-row-intensifies",
+      "watchFor": "Whether the Irish Government formally proposes mediation or arbitration, and any response from the UK or Scottish governments.",
+      "why": "If Dublin takes the dispute to international mediation or arbitration, a niche fishing quarrel could become a UK–Ireland diplomatic story."
+    }
+  ],
+  "date": "2026-12-31",
+  "generatedAt": "2026-12-31T05:55:38Z",
+  "headlines": [
+    {
+      "category": "Climate",
+      "country": "United Kingdom",
+      "coveredBy": [
+        "PA Media",
+        "BBC News",
+        "ITV News",
+        "The Independent",
+        "The Telegraph"
+      ],
+      "date": "2026-12-31",
+      "headline": "Storm Eric brings New Year's Day snow warnings to England and Wales and gusts up to 70mph in the south-west",
+      "id": "storm-eric-new-year",
+      "lat": 51.5,
+      "lon": -0.13,
+      "missed": "In mid Wales, Rhayader's sleet is forecast to turn to snow between 8am and 10am, while coastal Aberystwyth and Cardigan should largely escape with rain.",
+      "nation": "UK-wide",
+      "place": "Southern and central England and Wales",
+      "region": "Europe",
+      "source": "PA Media",
+      "summary": "Météo-France has named Storm Eric, and the Met Office has yellow warnings for up to 10cm of snow above 300m across southern, central and eastern England, including north London, and much of south and mid Wales from 3am to 3pm on Friday. A separate wind warning covers the far south-west, and UKHSA has a cold health alert for all of England until 4 January.",
+      "url": "https://www.kentonline.co.uk/news/national/cold-health-alerts-issued-ahead-of-snow-and-gales-on-new-year-s-day-176060/"
+    },
+    {
+      "category": "Society",
+      "country": "United Kingdom",
+      "coveredBy": [],
+      "date": "2026-12-30",
+      "headline": "Nick Park is knighted and Sarah Storey made a Dame Grand Cross in a New Year list of 1,171 people",
+      "id": "new-year-honours-2027",
+      "lat": 51.5,
+      "lon": -0.13,
+      "missed": "Among the quieter names, Orkney's Arthur Johnson gets a BEM for 27 years of daily Met Office weather readings, and 69.2% of all recipients live outside London and the South East.",
+      "nation": "UK-wide",
+      "place": "Across the UK",
+      "region": "Europe",
+      "source": "Sky Sports",
+      "summary": "The King's New Year Honours 2027 knight Wallace and Gromit creator Nick Park and raise Paralympian Sarah Storey to Dame Grand Cross for her active travel work, while Lando Norris, Shirley Ballas and Sarah Millican become MBEs. Of the 1,171 recipients, 1,030 are at BEM, MBE or OBE level, the oldest aged 102 and the youngest 20.",
+      "url": "https://www.skysports.com/f1/news/13628603/kings-new-years-honours-list-lando-norris-and-jonny-bairstow-among-sports-stars-recognised-in-2027-edition"
+    },
+    {
+      "category": "Climate",
+      "country": "United Kingdom",
+      "coveredBy": [
+        "PA Media",
+        "Sky News"
+      ],
+      "date": "2026-12-31",
+      "headline": "Hogmanay starts under a fresh snow and ice warning for Scotland, with snow already on the A9",
+      "id": "hogmanay-cold-snap-snow",
+      "lat": 57.48,
+      "lon": -4.22,
+      "missed": "Network Rail expects up to 8cm on higher stretches of the West Highland line, the Kyle of Lochalsh line and between Dalwhinnie and Blair Atholl, with more than 10cm possible.",
+      "nation": "Scotland",
+      "place": "Scottish Highlands and central Scotland",
+      "region": "Europe",
+      "source": "PA Media",
+      "summary": "A new Met Office warning for snow and ice covers Scotland and part of northern England from midnight to midday on New Year's Eve, with up to 5cm above 200m and 15cm at 400m and higher. Drivers met snow and difficult conditions at the A9's Slochd Summit on Wednesday.",
+      "url": "https://www.kentonline.co.uk/news/national/cold-health-alerts-issued-ahead-of-snow-and-gales-on-new-year-s-day-176060/"
+    },
+    {
+      "category": "Economy",
+      "country": "United Kingdom",
+      "coveredBy": [
+        "Sky News"
+      ],
+      "date": "2026-12-29",
+      "headline": "Ministers bring in restructuring advisers as Capita, now worth about £55m, plans a £190m share sale",
+      "id": "capita-cash-call-contingency",
+      "lat": 51.5,
+      "lon": -0.13,
+      "missed": "Capita inherited more than 80,000 civil service pension cases that grew to 120,000 by February, and employers lent £4m to retirees left unpaid, which is why its survival matters to pensioners.",
+      "nation": "UK-wide",
+      "place": "Westminster",
+      "region": "Europe",
+      "source": "Sky News",
+      "summary": "The Cabinet Office's Government Commercial Agency has spent weeks drawing up contingency plans with Teneo for Capita, which collects the TV licence fee, runs London's ULEZ scheme and carries out PIP assessments. The outsourcer's lenders have hired FTI Consulting, and it won £1.8bn of new contracts this year.",
+      "url": "https://uk.finance.yahoo.com/news/government-drafts-advisors-outsourcer-capita-094100277.html"
+    },
+    {
+      "category": "Economy",
+      "country": "United Kingdom",
+      "coveredBy": [
+        "Sky News",
+        "PA Media"
+      ],
+      "date": "2026-12-29",
+      "headline": "Poundstretcher moves towards administration, putting about 300 shops and 3,000 jobs at risk",
+      "id": "poundstretcher-administration",
+      "lat": 51.5,
+      "lon": -0.13,
+      "missed": "In Kirkwall the store sits in the former Woolworths, which traded there from 1958 to 2009; staff say stock is already thin and they 'do not have all the answers'.",
+      "nation": "UK-wide",
+      "place": "Across the UK",
+      "region": "Europe",
+      "source": "Sky News",
+      "summary": "The discount chain, owned by US private equity firm Fortress, has filed a notice of intention to appoint administrators, giving it 10 working days' protection from creditors while Teneo seeks a buyer. Its shops remain open, a month after rival Poundland collapsed and was rescued.",
+      "url": "https://uk.news.yahoo.com/poundstretcher-brink-administration-3000-jobs-122726634.html"
+    },
+    {
+      "category": "Politics",
+      "country": "United Kingdom",
+      "coveredBy": [
+        "PA Media",
+        "BBC News",
+        "The Independent"
+      ],
+      "date": "2026-12-30",
+      "headline": "Stormont files show ministers defended spending £120,000 of public money on George Best's 2005 funeral",
+      "id": "proni-files-best-funeral",
+      "lat": 54.6,
+      "lon": -5.83,
+      "missed": "The same release shows officials bought 'Titanic's little sister', the SS Nomadic, at a French auction where there were no other bidders, and sent a 'polite get lost' to would-be flag designers.",
+      "nation": "Northern Ireland",
+      "place": "Stormont, Belfast",
+      "region": "Europe",
+      "source": "PA Media",
+      "summary": "More than 850 files from 2005 and 2006, released under the 20-year rule, show Peter Hain and other ministers called the funeral spending fully justified after complaints reached MPs. Most of the money paid for safety for about 32,000 people who watched the cortege and service.",
+      "url": "https://uk.news.yahoo.com/george-best-funeral-complaints-over-000100154.html"
+    },
+    {
+      "category": "Politics",
+      "country": "United Kingdom",
+      "coveredBy": [
+        "ITV News",
+        "BBC News",
+        "PA Media"
+      ],
+      "date": "2026-12-29",
+      "headline": "Blair refused Ahern's call to search UK files on the 1972-73 Dublin bombings, Irish state papers show",
+      "id": "irish-state-papers-blair-dublin",
+      "lat": 54.6,
+      "lon": -5.93,
+      "missed": "The same release shows UK officials told Irish counterparts that the £26.5m Northern Bank raid in Belfast was 'not a brigade job' and named Bobby Storey as its organiser.",
+      "nation": "Northern Ireland",
+      "place": "Belfast and Dublin",
+      "region": "Europe",
+      "source": "ITV News",
+      "summary": "Newly released Irish files include a January 2005 letter in which Tony Blair told Bertie Ahern the UK had cooperated as fully as possible with the Barron inquiry and would hold no collusion inquiry of its own. The earlier Dublin bombings killed three bus workers and injured about 190 people.",
+      "url": "https://itv.com/news/2027-12-28/tony-blair-rejected-demands-to-examine-files-about-dublin-bombings"
+    }
+  ],
+  "note": "Storm Eric is on its way for New Year's Day, and the honours are out. In the margins: a Twatt weatherman, a £320 Welsh coal engine coming home, a Danish frigate in Lerwick, and a Labrador called Poppy.",
+  "stories": [
+    {
+      "category": "People",
+      "country": "United Kingdom",
+      "date": "2026-12-30",
+      "headline": "A Twatt man who has sent the Met Office a daily weather reading for 27 years is given a BEM",
+      "id": "twatt-weather-observer-bem",
+      "lat": 59.08,
+      "lead": true,
+      "lon": -3.24,
+      "missed": "His award lands as Storm Eric brings snow warnings, yet national honours coverage led on Nick Park and Lando Norris rather than the volunteers who keep the weather record.",
+      "nation": "Scotland",
+      "obscurity": 5,
+      "place": "Twatt, Orkney",
+      "region": "Europe",
+      "source": "Press and Journal",
+      "summary": "Arthur Johnson has volunteered as a weather observer at Loch of Hundland, in Orkney's West Mainland, for more than 27 years, sending daily climate data to the Met Office. Orkney's other names on the list include a Dounby woman who raised over £100,000 in 20 years, much of it through thousands of homemade fudge sales.",
+      "url": "https://pressandjournal.co.uk/fp/news/highlands-islands/7184959/kings-new-year-honours-2027-north-recipients",
+      "why": "Britain's climate record still leans on volunteers who read instruments by hand every day in places most people have never heard of."
+    },
+    {
+      "category": "History",
+      "country": "United Kingdom",
+      "date": "2026-12-30",
+      "headline": "Saved for £320 after its sister engines were scrapped, a 1900 Port Talbot coal engine is coming back to Wales",
+      "id": "gwr-813-port-talbot-return",
+      "lat": 52.97,
+      "lon": -3.17,
+      "missed": "The preservation fund set up in 1966 only wanted a covered van for spare parts; it now owns almost 100 vehicles, and 813 is the Severn Valley Railway's oldest working locomotive.",
+      "nation": "Wales",
+      "obscurity": 4,
+      "place": "Llangollen, Denbighshire",
+      "region": "Europe",
+      "source": "Nation.Cymru",
+      "summary": "Built by Hudswell Clarke in 1900 as Port Talbot Railway No. 26, the saddle tank hauled coal from valley collieries towards the docks before the GWR renumbered it 813 and sold it to a Northumberland colliery. Enthusiasts bought it for £320 in 1967, when every other engine of its type had gone, and it will star at the Llangollen and Corwen Railway's gala on 2-4 April 2027.",
+      "url": "https://nation.cymru/news/homecoming-for-victorian-steam-locomotive-that-hauled-welsh-coal",
+      "why": "A lone shunting engine is now the last working link to the line that carried the Llynfi and Garw valleys' coal to the sea."
+    },
+    {
+      "category": "Places",
+      "country": "United Kingdom",
+      "date": "2026-12-30",
+      "headline": "A Danish frigate that limped into Lerwick in 2007 after colliding with a trawler is back, unexplained",
+      "id": "danish-frigate-lerwick",
+      "lat": 60.15,
+      "lon": -1.15,
+      "missed": "The frigate sailed from the Faroes, the far end of the Shefa-2 cable that two sanctioned Russian-linked tankers circled days earlier before switching off their tracking signals.",
+      "nation": "Scotland",
+      "obscurity": 5,
+      "place": "Lerwick, Shetland",
+      "region": "Europe",
+      "source": "The Shetland Times",
+      "summary": "HDMS Hvidbjørnen, a Thetis-class patrol frigate that polices Arctic and North Atlantic waters around Greenland and the Faroes, arrived in Lerwick on Wednesday morning after sailing overnight from the Faroes. In 2007 it chased the French trawler Bruix off the Faroes over suspected illegal fishing; the two collided and the frigate limped into Lerwick for repairs.",
+      "url": "https://www.shetlandtimes.co.uk/news/danish-navy-vessel-arrives-in-lerwick-453774/",
+      "why": "Lerwick quietly works as a pit stop for North Atlantic navies, a role that matters more as the seas around it grow tenser."
+    },
+    {
+      "category": "People",
+      "country": "United Kingdom",
+      "date": "2026-12-30",
+      "headline": "Instead of retiring at 70, a Point man opened the village grocery; now he has a BEM",
+      "id": "point-lewis-grocer-bem",
+      "lat": 58.22,
+      "lon": -6.23,
+      "missed": "His citation surfaced only in the Press and Journal's regional round-up; the UK-wide honours coverage we read led on celebrities and sports stars, not the Western Isles' eight recipients.",
+      "nation": "Scotland",
+      "obscurity": 5,
+      "place": "Point, Isle of Lewis",
+      "region": "Europe",
+      "source": "Press and Journal",
+      "summary": "Norman MacLeod has spent more than 40 years supporting isolated residents in Point, on the Isle of Lewis, and came out of retirement at 70 to set up Bùth an Rubha, a local grocery. He is one of eight Western Isles names on the King's list, alongside a GP who has served Benbecula for more than 30 years.",
+      "url": "https://pressandjournal.co.uk/fp/news/highlands-islands/7184959/kings-new-year-honours-2027-north-recipients",
+      "why": "A pensioner opening a shop himself is a sharp sign of how thin basic services have become in island communities."
+    },
+    {
+      "category": "People",
+      "country": "United Kingdom",
+      "date": "2026-12-30",
+      "headline": "A Fermanagh man who has fostered 74 children since 1980 is made an MBE",
+      "id": "fermanagh-foster-74-children",
+      "lat": 54.34,
+      "lon": -7.64,
+      "missed": "Northern Ireland's 51 recipients were set out in a separate Northern Ireland Office release; none appeared in the UK-wide celebrity and sport roundups we checked.",
+      "nation": "Northern Ireland",
+      "obscurity": 4,
+      "place": "County Fermanagh",
+      "region": "Europe",
+      "source": "GOV.UK (Northern Ireland Office)",
+      "summary": "Robert Cranston, 77, has fostered 74 children over more than four decades and is made an MBE for services to foster care. He is one of 51 people from Northern Ireland on the list, about 5% of the total, alongside a 73-year-old County Antrim jazz and blues musician.",
+      "url": "https://www.gov.uk/government/news/uk-celebrates-recipients-from-northern-ireland-in-hm-the-kings-new-year-honours-list",
+      "why": "Seventy-four children through one home is a measure of how much of the care system rests on a few unusually dedicated families."
+    },
+    {
+      "category": "Animals",
+      "country": "United Kingdom",
+      "date": "2026-12-30",
+      "headline": "A former SAS paramedic and his black Labrador Poppy have set up a dog team to find missing people",
+      "id": "fort-william-k9-poppy",
+      "lat": 56.82,
+      "lon": -5.11,
+      "missed": "Only regional honours round-ups such as the Press and Journal's have reported his medal; the national honours coverage we read did not mention his search-dog team.",
+      "nation": "Scotland",
+      "obscurity": 5,
+      "place": "Fort William",
+      "region": "Europe",
+      "source": "Press and Journal",
+      "summary": "Steven Band, from Fort William, joined the Army at 16 in 1986, served 24 years and later worked as an SAS paramedic, before launching Central K-9 last year with his black Labrador, Poppy, to help search for missing people. He receives the King's Ambulance Medal.",
+      "url": "https://pressandjournal.co.uk/fp/news/highlands-islands/7184959/kings-new-year-honours-2027-north-recipients",
+      "why": "Volunteer search dogs are becoming a real part of how missing people are found, and one man and his Labrador are now officially recognised for it."
+    }
+  ],
+  "track": {
+    "avgLeadDays": 16,
+    "flagged": 13,
+    "mainstream": 1,
+    "promoted": [
+      {
+        "date": "2026-12-22",
+        "flagged": "2026-12-06",
+        "id": "stormont-budget-stalemate"
+      }
+    ],
+    "since": "2026-12-06"
+  }
+}
