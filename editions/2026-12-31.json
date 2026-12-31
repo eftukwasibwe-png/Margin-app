@@ -657,8 +657,27 @@
       }
     ]
   },
-  "generatedAt": "2026-12-31T06:15:00Z",
+  "generatedAt": "2026-12-31T12:16:00Z",
   "headlines": [
+    {
+      "category": "Conflict",
+      "country": "Oman",
+      "coveredBy": [
+        "Al Jazeera",
+        "New York Times"
+      ],
+      "date": "2026-12-31",
+      "headline": "Trump weighs resuming major strikes on Iran as Tehran says a seventh tanker has caught fire near Hormuz",
+      "id": "iran-hormuz-strikes",
+      "lat": 26.45,
+      "lon": 56.35,
+      "missed": "The Joint Maritime Information Center counts 22 vessels struck in Hormuz in December, and says official reports point to projectiles rather than the mines Iran blames.",
+      "place": "Strait of Hormuz",
+      "region": "Middle East",
+      "source": "Al Jazeera",
+      "summary": "Iran's navy says a seventh tanker caught fire within 24 hours after hitting mines east of the Strait of Hormuz, a claim not independently verified. Trump met his national security team at Mar-a-Lago on 30 December to weigh resuming major combat operations, with options ranging from a major or limited strike to keeping up sanctions and the naval blockade, but has not yet decided.",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines"
+    },
     {
       "category": "Conflict",
       "country": "Cuba",
@@ -682,41 +701,41 @@
       "category": "Conflict",
       "country": "Ukraine",
       "coveredBy": [
+        "AP",
         "AFP",
         "Al Jazeera",
-        "Reuters",
-        "AP"
+        "Reuters"
       ],
-      "date": "2026-12-30",
-      "headline": "Russia and Ukraine swap 1,400 prisoners as a New Year truce follows a mass strike on Ukraine's grid",
+      "date": "2026-12-31",
+      "headline": "Russia and Ukraine begin a two-day New Year truce midway through a 700-a-side prisoner swap",
       "id": "ukraine-prisoner-swap",
       "lat": 50.45,
       "lon": 30.52,
-      "missed": "In Kryvyi Rih the overnight strikes briefly trapped 223 miners underground, all later rescued, and a third pause is planned for Orthodox Christmas from 6 to 8 January.",
+      "missed": "In Kryvyi Rih, the Russian strikes before the truce briefly trapped 223 miners underground; all were later brought to the surface.",
       "place": "Kyiv",
       "region": "Europe",
-      "source": "AP (via CBS News)",
-      "summary": "Russia and Ukraine began exchanging 700 prisoners of war each on 30 December at the Ukraine-Belarus border, the largest swap of the war, bringing December's total to just over 3,400. It followed an overnight Russian attack of about 55 missiles and 350 drones on energy, heating and water sites that left more than 420,000 households without power, while a Ukrainian strike on Lgov in Kursk region killed 10.",
-      "url": "https://www.cbsnews.com/news/ukraine-russia-prisoner-of-war-exchange-deadly-strikes-ahead-of-truce/"
+      "source": "AP (via ABC News)",
+      "summary": "A two-day New Year ceasefire began at midnight Moscow time, after 350 prisoners of war from each side were exchanged on Wednesday, with another 350 each due to be swapped in Belarus on Thursday and 500 each planned around 7 January. A third holiday pause is set for 6 to 8 January, and Trump says he has spoken to Putin, with further talks planned in Abu Dhabi next month but no breakthrough on the main issues.",
+      "url": "https://abcnews.com/International/wireStory/russia-ukraine-enter-2-day-new-year-ceasefire-139277131"
     },
     {
-      "category": "Politics",
-      "country": "Bangladesh",
+      "category": "Disaster",
+      "country": "India",
       "coveredBy": [
         "Al Jazeera",
         "Reuters"
       ],
-      "date": "2026-12-30",
-      "headline": "At least 17 killed as Sheikh Hasina's bid to return from exile ends at Bangladesh's Benapole border",
-      "id": "bangladesh-hasina-return-clashes",
-      "lat": 23.04,
-      "lon": 88.9,
-      "missed": "The violence spread far from the border: in Chattogram's Fatikchhari, hundreds stormed a police station, burned three police vehicles and blocked the Khagrachhari highway for nearly six hours.",
-      "place": "Benapole and Narail",
+      "date": "2026-12-31",
+      "headline": "An avalanche buries a Kashmir village near the Line of Control as the heaviest snow in decades kills dozens",
+      "id": "kashmir-gurez-avalanche",
+      "lat": 34.65,
+      "lon": 74.8,
+      "missed": "Gund Gul Sheikh, about 200 km from Srinagar on the Line of Control, had been hit by smaller avalanches all week and was already cut off from electricity and phones.",
+      "place": "Gurez, Bandipora district",
       "region": "Asia",
       "source": "Al Jazeera",
-      "summary": "Ousted prime minister Sheikh Hasina tried to cross back into Bangladesh at Benapole on 28 December but was escorted back by Indian forces as armed crowds approached, and clashes across the country killed at least 17 people and injured nearly 200. Home Minister Salahuddin Ahmed has launched a nationwide army-led joint operation with troops in five districts including Gopalganj, and former cricket captain Mashrafe Bin Mortaza has been arrested.",
-      "url": "https://www.aljazeera.com/news/2026/12/30/bangladesh-launches-security-crackdown-after-sheikh-hasinas-failed-return"
+      "summary": "An avalanche hit the village of Gund Gul Sheikh in the Gurez valley on 31 December, and Chief Minister Omar Abdullah says the toll is likely to be around 60, though it is not yet confirmed. A week of the heaviest snowfall in decades had already killed at least 25 people in India-administered Kashmir, with about 396 cm recorded at Sonamarg, while three people died in avalanches in Pakistan's Astore district.",
+      "url": "https://www.aljazeera.com/news/2026/12/31/heaviest-snowfall-in-decades-kills-at-least-25-people-in-kashmir"
     },
     {
       "category": "Conflict",
@@ -738,22 +757,23 @@
       "url": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports"
     },
     {
-      "category": "Conflict",
-      "country": "Oman",
+      "category": "Politics",
+      "country": "Bangladesh",
       "coveredBy": [
-        "Al Jazeera"
+        "Al Jazeera",
+        "Reuters"
       ],
       "date": "2026-12-30",
-      "headline": "Iran says two 'smuggling' tankers caught fire in Hormuz and warns Seoul over its expanded naval mission",
-      "id": "hormuz-tankers-korea",
-      "lat": 26.45,
-      "lon": 56.35,
-      "missed": "The Korean unit grows from 320 to 395 personnel and gains unmanned mine-sweeping gear, though Seoul says it will clear mines only after hostilities end and with host-country approval.",
-      "place": "Strait of Hormuz",
-      "region": "Middle East",
+      "headline": "At least 17 killed as Sheikh Hasina's bid to return from exile ends at Bangladesh's Benapole border",
+      "id": "bangladesh-hasina-return-clashes",
+      "lat": 23.04,
+      "lon": 88.9,
+      "missed": "The violence spread far from the border: in Chattogram's Fatikchhari, hundreds stormed a police station, burned three police vehicles and blocked the Khagrachhari highway for nearly six hours.",
+      "place": "Benapole and Narail",
+      "region": "Asia",
       "source": "Al Jazeera",
-      "summary": "Iran's Revolutionary Guards said on 30 December that two oil tankers using unauthorised routes through the Strait of Hormuz exploded and caught fire, a claim not independently verified. A day earlier South Korea's parliament voted 215-14 to extend its Cheonghae naval unit and widen its patrols towards the Gulf of Oman, which Iran's foreign ministry said would bring consequences.",
-      "url": "https://www.aljazeera.com/news/2026/12/30/why-iran-has-warned-south-korea-over-naval-operations-near-hormuz"
+      "summary": "Ousted prime minister Sheikh Hasina tried to cross back into Bangladesh at Benapole on 28 December but was escorted back by Indian forces as armed crowds approached, and clashes across the country killed at least 17 people and injured nearly 200. Home Minister Salahuddin Ahmed has launched a nationwide army-led joint operation with troops in five districts including Gopalganj, and former cricket captain Mashrafe Bin Mortaza has been arrested.",
+      "url": "https://www.aljazeera.com/news/2026/12/30/bangladesh-launches-security-crackdown-after-sheikh-hasinas-failed-return"
     },
     {
       "category": "Technology",
