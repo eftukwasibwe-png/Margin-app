@@ -1,0 +1,522 @@
+{
+  "bubbling": [
+    {
+      "bigScore": 3,
+      "category": "Economy",
+      "country": "Uganda",
+      "date": "2026-12-30",
+      "firstFlagged": "2026-12-16",
+      "headline": "EU deforestation rules now apply, and Uganda has mapped 1.75 million coffee plots of about four million",
+      "id": "uganda-coffee-eudr",
+      "lat": 0.35,
+      "lon": 32.58,
+      "missed": "A coffee agency official concedes non-compliant exporters may have to seek other markets, and campaigners question how farmers' personal data gathered for registration will be protected.",
+      "momentum": [
+        {
+          "date": "2026-09-14",
+          "text": "Roadshow told 1.6m of 2.8m coffee farms mapped as of March; EU rules from 30 Dec"
+        },
+        {
+          "date": "2026-12-09",
+          "text": "Ministry: 1.65m of about 4m farms mapped, 40% of target; second phase deployed"
+        },
+        {
+          "date": "2026-12-17",
+          "text": "Deputy Speaker urges MPs to prepare farmers; ministry says $1.47bn a year at risk"
+        },
+        {
+          "date": "2026-12-23",
+          "text": "1.745m coffee plots mapped and 1.639m farmers registered; EU envoy says Uganda well placed"
+        },
+        {
+          "date": "2026-12-30",
+          "text": "EU deforestation rules now apply; Uganda's SYMOS traceability platform is nationwide"
+        }
+      ],
+      "obscurity": 4,
+      "place": "Kampala",
+      "region": "Africa",
+      "signal": "high",
+      "source": "Comunicaffè",
+      "summary": "The EU Deforestation Regulation began applying to large and medium operators on 30 December, after two postponements, requiring coffee to be traced to the plot where it grew. Ugandan officials said on 23 December that 1.745 million plots had been mapped and 1.639 million farmers registered, against an earlier estimate of about four million farms, and Comunicaffè reports the SYMOS registration and geolocation platform is now in use nationwide.",
+      "url": "https://www.comunicaffe.com/eu-deforestation-rules-kick-in-after-two-year-delay-reshaping-global-coffee-trade/",
+      "watchFor": "Whether EU importers turn away or discount Ugandan coffee lots in January, as the first shipments checked under the new rules arrive.",
+      "why": "Uganda supplies about 9% of the coffee entering the EU and Europe takes most of its exports, so hold-ups at EU borders could hit the country's biggest export and the smallholders who grow about 80% of it."
+    },
+    {
+      "bigScore": 3,
+      "category": "Environment",
+      "country": "Philippines",
+      "date": "2026-12-29",
+      "firstFlagged": "2026-12-24",
+      "headline": "Romblon's dead sea turtles reach 282 as two Senate resolutions seek an inquiry and metal tests are awaited",
+      "id": "romblon-sea-turtle-deaths",
+      "lat": 12.48,
+      "lon": 122.51,
+      "missed": "The Supreme Court petition says turtles are also dying in Oriental Mindoro and Masbate, and drift modelling points to waters off Magdiwang and Burias Island rather than Romblon's own shores.",
+      "momentum": [
+        {
+          "date": "2026-12-21",
+          "text": "Romblon toll reaches 247 green, hawksbill and olive ridley turtles in 10 towns"
+        },
+        {
+          "date": "2026-12-23",
+          "text": "Teacher asks Supreme Court for writ of kalikasan and a coastal protection perimeter"
+        },
+        {
+          "date": "2026-12-24",
+          "text": "Romblon toll reaches 263 across 11 towns; cause still undetermined"
+        },
+        {
+          "date": "2026-12-24",
+          "text": "Biotoxin results in but lack turtle benchmarks; heavy-metal tests still pending"
+        },
+        {
+          "date": "2026-12-27",
+          "text": "Toll reaches 271; a second Senate resolution seeks an inquiry into the deaths"
+        },
+        {
+          "date": "2026-12-28",
+          "text": "Toll reaches 282 across 11 towns, 236 of them green turtles"
+        }
+      ],
+      "obscurity": 3,
+      "place": "Magdiwang, Sibuyan Island",
+      "region": "Asia",
+      "signal": "high",
+      "source": "GMA News",
+      "summary": "The Romblon provincial information office counted 282 dead turtles across 11 towns by 28 December, 236 of them green turtles, with Magdiwang and Romblon town accounting for more than 200. Senators Raffy and Erwin Tulfo have filed resolutions seeking an investigation, and DENR's probe has widened to seagrass and marine water sampling across the Mimaropa and Bicol regions, but no heavy-metal results have been reported.",
+      "url": "https://www.gmanetwork.com/news/topstories/regions/1013975/pawikan-death-toll-in-romblon-reaches-282/story/",
+      "watchFor": "DENR's heavy-metal results from Sibuyan's rivers, a Senate hearing date, or the Supreme Court's response to the writ of kalikasan petition.",
+      "why": "If tests tie the deaths to mining waste or a toxin in seagrass, it could implicate mining on Sibuyan and raise food-safety questions for fishing grounds shared by Romblon and Masbate."
+    },
+    {
+      "bigScore": 2,
+      "category": "Economy",
+      "country": "Kyrgyzstan",
+      "date": "2026-12-24",
+      "firstFlagged": "2026-12-05",
+      "headline": "Kyrgyzstan's central bank sells $265m, its most this year, taking 2026's som defence to $3.12bn",
+      "id": "kyrgyz-som-interventions",
+      "lat": 42.87,
+      "lon": 74.59,
+      "missed": "All 17 of this year's interventions were dollar sales, about $618m of them in December alone, yet the bank gives no reason beyond smoothing sharp swings.",
+      "momentum": [
+        {
+          "date": "2026-12-02",
+          "text": "National Bank sells $218m, one of its largest interventions of the year"
+        },
+        {
+          "date": "2026-12-03",
+          "text": "Data show reserves fell about $200m in October; 2026 sales near $2.5bn"
+        },
+        {
+          "date": "2026-12-10",
+          "text": "Som holds at 87.45 per dollar; 2026 sales total about $2.72bn, with no purchases"
+        },
+        {
+          "date": "2026-12-15",
+          "text": "16th intervention: $135m sold; 2026 total $2.85bn, 3.35 times 2025's"
+        },
+        {
+          "date": "2026-12-18",
+          "text": "17th intervention: $264.9m sold, the year's largest; 2026 total reaches $3.12bn"
+        },
+        {
+          "date": "2026-12-24",
+          "text": "Dollar shortage reports grow; National Bank says banks hold enough cash and non-cash FX"
+        }
+      ],
+      "obscurity": 4,
+      "place": "Bishkek",
+      "region": "Asia",
+      "signal": "high",
+      "source": "Economist.kg",
+      "summary": "Reports of dollar shortages on Kyrgyzstan's domestic market are growing more frequent, prompting the National Bank to insist commercial banks hold enough cash and non-cash dollars. It has sold $617.9m since 1 December, including a record $264.9m on 18 December, taking 2026's 17 interventions, all sales, to $3.12bn.",
+      "url": "https://economist.kg/dengi/2026/12/24/natsbank-prokommentiroval-soobshcheniia-o-nekhvatke-dollarov-v-kyrgyzstane/",
+      "watchFor": "Further large dollar sales before the year ends, visible queues or rationing at exchange offices, or a sharp fall in the som.",
+      "why": "Selling on this scale steadily drains reserves; if the pressure behind it persists, it could end in a sharper adjustment of the som, which would ripple through a small, import-dependent economy."
+    },
+    {
+      "bigScore": 2,
+      "category": "Environment",
+      "country": "Zambia",
+      "date": "2026-12-25",
+      "firstFlagged": "2026-12-26",
+      "headline": "A Copperbelt tailings dam has failed twice this year, the latest breach sending mine waste towards the Kafue",
+      "id": "zambia-kitwe-tailings-collapse",
+      "lat": -12.8,
+      "lon": 28.21,
+      "missed": "Kitwe's water utility says its supply is safe only because the Chibuluma joins the Kafue downstream of its intakes, and the government has not said which substances were released.",
+      "momentum": [
+        {
+          "date": "2026-03-30",
+          "text": "Earlier partial collapse reported at the TD33C waste facility near Kitwe"
+        },
+        {
+          "date": "2026-12-17",
+          "text": "TD33C walls break; Chibuluma Stream samples come back brown and highly turbid"
+        },
+        {
+          "date": "2026-12-19",
+          "text": "Three ministers inspect; Krisos ordered to contain the spill at its own cost"
+        },
+        {
+          "date": "2026-12-21",
+          "text": "Joint statement warns against using stream water; Nkana Water says supply safe"
+        },
+        {
+          "date": "2026-12-25",
+          "text": "Heavy-metal results still unpublished; ministry gives no date for them"
+        }
+      ],
+      "obscurity": 4,
+      "place": "Kitwe, Copperbelt Province",
+      "region": "Africa",
+      "signal": "medium",
+      "source": "Mongabay",
+      "summary": "The walls of the TD33C waste facility near Kitwe, owned by Krisos Manufacturing, gave way on 17 December, turning the Chibuluma Stream, a Kafue tributary, brown and highly turbid. The government has told residents not to drink, cook with, bathe in or fish from the stream and ordered the firm to contain the spill at its own cost, but heavy-metal results have not been released.",
+      "url": "https://news.mongabay.com/short-article/2026/12/latest-mining-waste-spill-in-zambia-raises-concerns-over-environmental-oversight/",
+      "watchFor": "The heavy-metal test results the government has promised, or signs of contamination further down the Kafue.",
+      "why": "A 2025 acid spill into the Kafue from a Chinese-owned mine became an international story; if tests show toxic metals, this repeat failure at a dam that partly collapsed in March could reopen questions about how Copperbelt waste dams are overseen."
+    },
+    {
+      "bigScore": 2,
+      "category": "Politics",
+      "country": "Taiwan",
+      "date": "2026-12-28",
+      "firstFlagged": "2026-12-29",
+      "headline": "A 5-metre orange underwater drone marked with a Chinese defence firm's name washed up on Penghu",
+      "id": "penghu-underwater-drone",
+      "lat": 23.58,
+      "lon": 119.48,
+      "missed": "The name on the hull links it to Xi'an Tianhe Defense Technology, a publicly listed Chinese maker of reconnaissance and command systems; no major international outlet had reported the find in our searches.",
+      "momentum": [
+        {
+          "date": "2026-12-27",
+          "text": "Coast guard finds 5 m, one-tonne drone marked 'Tianhe Defense' on a Penghu shore"
+        },
+        {
+          "date": "2026-12-28",
+          "text": "Security units notified; defence analyst says such drones chart the seabed"
+        }
+      ],
+      "obscurity": 4,
+      "place": "Yuwengdao, Penghu County",
+      "region": "Asia",
+      "signal": "medium",
+      "source": "Liberty Times",
+      "summary": "A coast guard patrol found a streamlined orange vehicle about 5 m long and 1 m wide by a pier near the Yuwengdao Visitor Center on 27 December, marked in simplified Chinese with the name of Xi'an Tianhe Defense. National security units were notified and it is being taken away for examination; a defence analyst told the Liberty Times it carried measuring gear but no weapons and was most likely mapping the seabed.",
+      "url": "https://news.ltn.com.tw/news/politics/paper/1783898",
+      "watchFor": "The result of the examination in Taipei, or an official statement on whether the vehicle is military or a survey drone.",
+      "why": "If examination confirms a Chinese military or survey drone, it could become evidence of undersea activity around Taiwan's frontline islands just as Taipei and Washington protest Chinese maritime operations east of Taiwan."
+    },
+    {
+      "bigScore": 1,
+      "category": "Politics",
+      "country": "Chile",
+      "date": "2026-12-24",
+      "firstFlagged": "2026-12-30",
+      "headline": "Chile protests an Argentine gendarme patrol on an undrawn stretch of the Southern Patagonian Ice Field",
+      "id": "chile-argentina-hielo-sur",
+      "lat": -49.3,
+      "lon": -73.25,
+      "missed": "Chile's Senate has scheduled a secret session on the incursions for 4 January, and Carabineros have set up a temporary post at Paso Marconi to watch the area.",
+      "momentum": [
+        {
+          "date": "2026-12-09",
+          "text": "Chile confirms a complaint over Argentine-Italian army exercises in the zone"
+        },
+        {
+          "date": "2026-12-14",
+          "text": "Argentine gendarmes end a four-day patrol of Circo de los Altares"
+        },
+        {
+          "date": "2026-12-24",
+          "text": "Chile sends a diplomatic note; Senate sets a secret session for 4 January"
+        }
+      ],
+      "obscurity": 4,
+      "place": "Circo de los Altares, Southern Patagonian Ice Field",
+      "region": "Americas",
+      "signal": "medium",
+      "source": "Diario Río Negro",
+      "summary": "A mountain unit of Argentina's Gendarmería patrolled Circo de los Altares from 11 to 14 December, in a sector of the ice field where the 1998 treaty left the border to be drawn later, and posted photos online. Chile sent a diplomatic note saying the treaty and practice require advance notice, after an earlier December complaint over Argentine-Italian army exercises in the same zone.",
+      "url": "https://www.rionegro.com.ar/politica/campos-de-hielo-sur-chile-envio-una-nota-a-argentina-por-gendarmeria-4848173/",
+      "watchFor": "The Chilean Senate's secret session on 4 January, or any public reply from Argentina's government.",
+      "why": "Repeated incidents in the undrawn Fitz Roy to Cerro Murallón sector could harden into a wider sovereignty row between the neighbours, already at odds over the Strait of Magellan and a planned Punta Arenas to Falklands shipping route."
+    }
+  ],
+  "date": "2026-12-31",
+  "generatedAt": "2026-12-31T06:15:00Z",
+  "headlines": [
+    {
+      "category": "Conflict",
+      "country": "Cuba",
+      "coveredBy": [
+        "Al Jazeera",
+        "Reuters"
+      ],
+      "date": "2026-12-30",
+      "headline": "Díaz-Canel calls the US drone-threat claim 'ridiculous' as Trump says Rubio is delivering terms to Cuba",
+      "id": "us-strikes-havana",
+      "lat": 23.13,
+      "lon": -82.35,
+      "missed": "Rights group Cubalex logged 73 incidents of repression across 10 provinces from 28 to 30 December, and a UN committee has demanded Cuba locate a detained opposition leader.",
+      "place": "Havana",
+      "region": "Americas",
+      "source": "Al Jazeera",
+      "summary": "Cuban President Miguel Díaz-Canel called US claims of a drone threat 'completely ridiculous', saying many of the drones were commercial and that the Havana port site struck on 28 December assembled kitchen appliances and household goods. Trump says he has dispatched Marco Rubio to deliver US terms, but Cuba's UN envoy says there have been no talks since the attack.",
+      "url": "https://www.aljazeera.com/news/2026/12/30/cuban-president-says-us-claims-of-drone-threat-completely-ridiculous"
+    },
+    {
+      "category": "Conflict",
+      "country": "Ukraine",
+      "coveredBy": [
+        "AFP",
+        "Al Jazeera",
+        "Reuters",
+        "AP"
+      ],
+      "date": "2026-12-30",
+      "headline": "Russia and Ukraine swap 1,400 prisoners as a New Year truce follows a mass strike on Ukraine's grid",
+      "id": "ukraine-prisoner-swap",
+      "lat": 50.45,
+      "lon": 30.52,
+      "missed": "In Kryvyi Rih the overnight strikes briefly trapped 223 miners underground, all later rescued, and a third pause is planned for Orthodox Christmas from 6 to 8 January.",
+      "place": "Kyiv",
+      "region": "Europe",
+      "source": "AP (via CBS News)",
+      "summary": "Russia and Ukraine began exchanging 700 prisoners of war each on 30 December at the Ukraine-Belarus border, the largest swap of the war, bringing December's total to just over 3,400. It followed an overnight Russian attack of about 55 missiles and 350 drones on energy, heating and water sites that left more than 420,000 households without power, while a Ukrainian strike on Lgov in Kursk region killed 10.",
+      "url": "https://www.cbsnews.com/news/ukraine-russia-prisoner-of-war-exchange-deadly-strikes-ahead-of-truce/"
+    },
+    {
+      "category": "Politics",
+      "country": "Bangladesh",
+      "coveredBy": [
+        "Al Jazeera",
+        "Reuters"
+      ],
+      "date": "2026-12-30",
+      "headline": "At least 17 killed as Sheikh Hasina's bid to return from exile ends at Bangladesh's Benapole border",
+      "id": "bangladesh-hasina-return-clashes",
+      "lat": 23.04,
+      "lon": 88.9,
+      "missed": "The violence spread far from the border: in Chattogram's Fatikchhari, hundreds stormed a police station, burned three police vehicles and blocked the Khagrachhari highway for nearly six hours.",
+      "place": "Benapole and Narail",
+      "region": "Asia",
+      "source": "Al Jazeera",
+      "summary": "Ousted prime minister Sheikh Hasina tried to cross back into Bangladesh at Benapole on 28 December but was escorted back by Indian forces as armed crowds approached, and clashes across the country killed at least 17 people and injured nearly 200. Home Minister Salahuddin Ahmed has launched a nationwide army-led joint operation with troops in five districts including Gopalganj, and former cricket captain Mashrafe Bin Mortaza has been arrested.",
+      "url": "https://www.aljazeera.com/news/2026/12/30/bangladesh-launches-security-crackdown-after-sheikh-hasinas-failed-return"
+    },
+    {
+      "category": "Conflict",
+      "country": "Yemen",
+      "coveredBy": [
+        "Al Jazeera",
+        "Reuters"
+      ],
+      "date": "2026-12-30",
+      "headline": "Houthis claim strikes on Saudi energy sites and tell Red Sea ports to clear after a Mocha raid kills 37",
+      "id": "houthi-saudi-escalation",
+      "lat": 13.32,
+      "lon": 43.25,
+      "missed": "Hours after the port warning, a projectile hit a tanker at Saudi Arabia's Jazan refinery, about 70 km from Yemen; UKMTO said the crew was safe and found no environmental damage.",
+      "place": "Mocha",
+      "region": "Middle East",
+      "source": "Al Jazeera",
+      "summary": "The Houthis say they hit energy storage sites in Najran and Jazan, an Aramco pumping station near Yanbu and Abha airport, and told shippers to cancel voyages to seven Saudi Red Sea ports including Jeddah and NEOM. The claims follow a Saudi airstrike on the Yemeni port of Mocha that the Houthi-run health ministry says killed 37 people and wounded 12.",
+      "url": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports"
+    },
+    {
+      "category": "Conflict",
+      "country": "Oman",
+      "coveredBy": [
+        "Al Jazeera"
+      ],
+      "date": "2026-12-30",
+      "headline": "Iran says two 'smuggling' tankers caught fire in Hormuz and warns Seoul over its expanded naval mission",
+      "id": "hormuz-tankers-korea",
+      "lat": 26.45,
+      "lon": 56.35,
+      "missed": "The Korean unit grows from 320 to 395 personnel and gains unmanned mine-sweeping gear, though Seoul says it will clear mines only after hostilities end and with host-country approval.",
+      "place": "Strait of Hormuz",
+      "region": "Middle East",
+      "source": "Al Jazeera",
+      "summary": "Iran's Revolutionary Guards said on 30 December that two oil tankers using unauthorised routes through the Strait of Hormuz exploded and caught fire, a claim not independently verified. A day earlier South Korea's parliament voted 215-14 to extend its Cheonghae naval unit and widen its patrols towards the Gulf of Oman, which Iran's foreign ministry said would bring consequences.",
+      "url": "https://www.aljazeera.com/news/2026/12/30/why-iran-has-warned-south-korea-over-naval-operations-near-hormuz"
+    },
+    {
+      "category": "Technology",
+      "country": "United States",
+      "coveredBy": [
+        "Al Jazeera",
+        "Bloomberg"
+      ],
+      "date": "2026-12-30",
+      "headline": "Google says a hacker stole code from two Gemini 4 AI models by exploiting an employee credential",
+      "id": "google-gemini-code-breach",
+      "lat": 37.42,
+      "lon": -122.08,
+      "missed": "The intrusion ran over 24 and 25 December in a standalone cloud testing environment, and Google has named no attacker while describing wider attempts to distil or exfiltrate AI models.",
+      "place": "Mountain View, California",
+      "region": "Americas",
+      "source": "Al Jazeera",
+      "summary": "Google disclosed on 29 December that an attacker exploited a flaw involving an employee's credentials to copy code from Gemini 4 Hydrogen and Gemini 4 Carbon, both released last month. It says it found no tampering and no access to customer, user or training data and has contacted law enforcement, but it has not said whether model weights were taken.",
+      "url": "https://www.aljazeera.com/economy/2026/12/30/google-says-hackers-stole-code-from-gemini-ai-models"
+    }
+  ],
+  "note": "Today's edition leans on hidden nurseries: deep-sea skates incubating eggs in a seamount's warm water, and Vietnam's lobster cages stocked with wild Indonesian babies. On the watchlist, the EU's deforestation rules are now live for Uganda's coffee.",
+  "stories": [
+    {
+      "category": "Animals",
+      "country": "Canada",
+      "date": "2026-12-30",
+      "headline": "Two seamounts off British Columbia each hold about 2 million skate eggs, a nursery found by accident",
+      "id": "bc-seamount-skate-nurseries",
+      "lat": 50,
+      "lead": true,
+      "lon": -130.5,
+      "missed": "Ts'íidaa, the warm-water nursery, has no protection, and these are described as Canada's only seamounts still open to bottom-contact fishing.",
+      "obscurity": 4,
+      "place": "Ts'íidaa and Endeavour seamounts, off British Columbia",
+      "region": "Americas",
+      "source": "Mongabay",
+      "summary": "Canada's NorthEast Pacific Deep-sea Exploration Project, run by Fisheries and Oceans Canada with the Council of the Haida Nation, the Nuu-chah-nulth Tribal Council and the Royal BC Museum, found nearly 2 million skate egg cases on each of two seamount summits more than 1.5 km down, about 80% of them Pacific white skate. Warm water venting at Ts'íidaa appears to cut gestation to about 5.5 years, against nearly 10 without it, and egg-laying by a deep-sea skate was recorded for the first time.",
+      "url": "https://news.mongabay.com/2026/12/millions-of-skate-eggs-reveal-remarkable-deep-sea-nurseries-off-canada/",
+      "why": "Deep-sea skates appear to be using a seamount's warm seepage as an incubator, roughly halving one of the slowest reproductive cycles in the ocean."
+    },
+    {
+      "category": "History",
+      "country": "Romania",
+      "date": "2026-12-29",
+      "headline": "Testing a faulty metal detector in a Romanian forest, a man found two silver hoards 20 metres apart",
+      "id": "alba-twin-silver-hoards",
+      "lat": 46.07,
+      "lon": 23.58,
+      "missed": "He credits drought-dried soil, and he is still in a legal dispute over unpaid rewards for two hoards found in 2022, although Romanian law promises finders at least 30%.",
+      "obscurity": 4,
+      "place": "Alba County",
+      "region": "Europe",
+      "source": "AGERPRES",
+      "summary": "Authorised detectorist Kolozsvari Csaba went out in August only to test a malfunctioning detector he was repairing, and it led him to more than 260 Roman coins dating from about 150 BC to the 3rd century AD, with a silver ring, a fibula and a silver ingot. About 20 m away on the same slope lay a second deposit including a Macedonian-type tetradrachm; he handed the finds to the town hall the next day, and Alba Iulia museum archaeologists recovered more items in December.",
+      "url": "https://agerpres.ro/cultura-media/2026/12/29/alba-doua-tezaure-antice-descoperite-in-aceeasi-zi-de-un-detectorist-autorizat--1626225",
+      "why": "The coins run from the Roman Republic through the conquest of Dacia, and the finder thinks the two deposits were buried centuries apart in almost the same spot."
+    },
+    {
+      "category": "Culture",
+      "country": "United Kingdom",
+      "date": "2026-12-29",
+      "headline": "A Dubai-bound suitcase at Heathrow held the stone head of Pazuzu, the ancient demon from The Exorcist",
+      "id": "heathrow-pazuzu-head",
+      "lat": 51.47,
+      "lon": -0.45,
+      "missed": "The Art Newspaper ties the case to a 2023 Financial Action Task Force report on organised crime in the art market; no charges or plans to return the head have been reported.",
+      "obscurity": 4,
+      "place": "Heathrow Airport, London",
+      "region": "Europe",
+      "source": "The Art Newspaper",
+      "summary": "UK Border Force officers seized a 10 cm stone head of Pazuzu, a Mesopotamian wind demon, from a passenger's suitcase at Heathrow on 20 November; the traveller, heading to Dubai, said it came from a market stall. British Museum curators dated it to 800-500 BC, and it is valued at about £100,000.",
+      "url": "https://www.theartnewspaper.com/2026/12/29/uk-customs-confiscate-dubai-bound-ancient-demon-head",
+      "why": "A souvenir supposedly bought from a stall turned out to be a figure some 2,500 years old, a small window on how antiquities travel in ordinary luggage."
+    },
+    {
+      "category": "Animals",
+      "country": "Australia",
+      "date": "2026-12-24",
+      "headline": "Vietnam's caged lobsters, raised from wild Indonesian babies, now outsell Australia's in China three to one",
+      "id": "geraldton-vietnam-farmed-lobster",
+      "lat": -28.78,
+      "lon": 114.61,
+      "missed": "Indonesia has banned exports of the juvenile lobsters the farms rely on and is cracking down on smuggling, a weak link in Vietnam's supply chain.",
+      "obscurity": 5,
+      "place": "Geraldton, Western Australia",
+      "region": "Oceania",
+      "source": "ABC Midwest & Wheatbelt",
+      "summary": "China imported 21,350 tonnes of spiny lobster from Vietnam in 2025, more than double the year before, against 6,950 tonnes from Australia, so Geraldton fishers and their cooperative went to Vietnam to see the sea-cage farms. The lobsters start as wild juveniles caught in Indonesia and are grown for about 10 months on small local fish, and prices for smaller Australian lobsters have fallen by about A$20 a kilogram.",
+      "url": "https://www.abc.net.au/news/2026-12-24/vietnam-lobster-growth-australian-fishers-investigating/107529638",
+      "why": "No one has yet bred lobsters in captivity, so this booming 'farmed' trade still runs on wild-caught babies and roughly 15 kg of live feed per kilo of lobster."
+    },
+    {
+      "category": "Culture",
+      "country": "Falkland Islands",
+      "date": "2026-12-30",
+      "headline": "An Argentine director spent eight years filming Falkland Islanders, and their only cinema is showing it",
+      "id": "falklands-los-vencedores-film",
+      "lat": -51.69,
+      "lon": -57.86,
+      "missed": "Aparo says Argentine social media users have branded him a traitor and a 'British spy', and he calls President Milei's recent rhetoric on the Islands 'a disaster'.",
+      "obscurity": 3,
+      "place": "Stanley",
+      "region": "Americas",
+      "source": "MercoPress",
+      "summary": "Pablo Aparo's 99-minute documentary Los Vencedores (The Victors) follows his efforts to win the trust of the Islands' roughly 3,600 residents, then his stay on the farm of Matt McMullen, who as a four-month-old was held by Argentine forces at Goose Green in 1982. It won the Buenos Aires city grand prize at the BAFICI festival, premiered in Stanley and is still playing at the Islands' only cinema.",
+      "url": "https://en.mercopress.com/2026/12/30/argentine-film-maker-s-the-victors-portrays-falkland-islanders-as-they-are",
+      "why": "A film about the people on the other side of a live sovereignty dispute is being watched by the very community it portrays."
+    },
+    {
+      "category": "Animals",
+      "country": "Taiwan",
+      "date": "2026-12-31",
+      "headline": "Taiwan's pink-white dolphins are down to about 50, and their calls off Miaoli have nearly fallen silent",
+      "id": "taiwan-white-dolphins-wind",
+      "lat": 24.6,
+      "lon": 120.65,
+      "missed": "The Cabinet approved a habitat restoration programme on 17 December, but wildlife law makes tagging the dolphins so hard that checking whether it works will be difficult.",
+      "obscurity": 4,
+      "place": "Miaoli coast",
+      "region": "Asia",
+      "source": "Mongabay",
+      "summary": "About 50 Taiwanese white dolphins, a critically endangered subspecies first identified in 2002 with at least 100 animals, remain in waters under 30 m deep off Taiwan's west coast, where more than 500 wind turbines now stand. An acoustic researcher logged about 3,000 of their calls in 2017, but by 2022 detections had fallen more than 85% and sightings about 95%, though he says this does not prove the turbines are to blame.",
+      "url": "https://news.mongabay.com/2026/12/taiwans-wind-energy-ambition-collides-with-islands-endangered-white-dolphins/",
+      "why": "One of the world's smallest dolphin populations sits in the path of Taiwan's offshore wind boom, the fifth-largest market in the world."
+    },
+    {
+      "category": "Science",
+      "country": "Rwanda",
+      "date": "2026-12-29",
+      "headline": "Satellites counted 5.25 billion trees in Rwanda and Tanzania, and over half grow outside mapped forest",
+      "id": "rwanda-tanzania-tree-count",
+      "lat": -1.98,
+      "lon": 29.98,
+      "missed": "The model works nearly as well with only free Sentinel images, so countries need not pay for commercial imagery that starts at about $2.25 per square kilometre.",
+      "obscurity": 4,
+      "place": "Nyabarongo River area",
+      "region": "Africa",
+      "source": "Mongabay",
+      "summary": "A team including Rwandan researcher Maurice Mugabowindekwe of the University of Copenhagen trained a machine-learning model on PlanetScope and free Sentinel satellite images to count individual trees, finding about 213 million in Rwanda and 5 billion in Tanzania. Checked against national forest inventories, the count put 51.2% of the trees outside land classified as forest cover.",
+      "url": "https://news.mongabay.com/2026/12/study-in-rwanda-and-tanzania-develops-a-more-equitable-way-to-count-trees/",
+      "why": "Most of these countries' trees stand on farms and open land that forest maps leave out, which matters for farmers who grow trees among their crops."
+    },
+    {
+      "category": "Culture",
+      "country": "Thailand",
+      "date": "2026-12-26",
+      "headline": "A Thai temple's spent candles, cloth and broken roof tiles have become jewellery, inhalers and new candles",
+      "id": "nakhon-si-thammarat-temple-waste",
+      "lat": 8.41,
+      "lon": 99.97,
+      "missed": "The products were chosen as gifts for a UNESCO delegation, and the team plans to register intellectual property and offer the model to other religious sites.",
+      "obscurity": 5,
+      "place": "Nakhon Si Thammarat",
+      "region": "Asia",
+      "source": "Khaosod English",
+      "summary": "Walailak University designers took five kinds of waste from Wat Phra Mahathat Woramahawihan, added to UNESCO's World Heritage list in July: Phra Bot cloth, candle wax, flowers, incense sticks and restoration debris. They turned it into eight prototypes, from 'Scent of Dharma' herbal inhalers to chedi-shaped vases of leftover wood and jewellery setting terracotta roof-tile fragments in nielloware, with net proceeds going back to the community.",
+      "url": "https://www.khaosodenglish.com/sustain/2026/12/26/walailak-team-turns-temple-waste-into-eight-product-prototypes/",
+      "why": "Even the leftovers of devotion at a newly listed World Heritage site are being turned into a local souvenir economy."
+    }
+  ],
+  "track": {
+    "avgLeadDays": 3,
+    "flagged": 19,
+    "mainstream": 1,
+    "promoted": [
+      {
+        "date": "2026-12-21",
+        "flagged": "2026-12-18",
+        "id": "chile-los-bronces-spill"
+      }
+    ],
+    "since": "2026-12-06"
+  }
+}
