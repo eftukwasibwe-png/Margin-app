@@ -1,0 +1,377 @@
+{
+  "bubbling": [
+    {
+      "bigScore": 2,
+      "category": "Health",
+      "country": "Uganda",
+      "date": "2026-12-27",
+      "firstFlagged": "2026-12-27",
+      "headline": "A woman dies in a stampede as Arua police break up a banned disco, as Ebola gathering rules bite in West Nile",
+      "id": "west-nile-ebola-enforcement",
+      "lat": 3.02,
+      "lon": 30.91,
+      "missed": "In Nebbi, police reportedly dispersed children at a daytime show, confiscated music equipment and caned organisers, while night discos still run in some towns, fuelling accusations of selective enforcement.",
+      "momentum": [
+        {
+          "date": "2026-11-19",
+          "text": "Written Health ministry clearance required for mass gatherings in border districts"
+        },
+        {
+          "date": "2026-12-07",
+          "text": "Directive keeps concerts, festivals and music shows suspended"
+        },
+        {
+          "date": "2026-12-22",
+          "text": "Arua district orders 10pm curfew to 29 Dec and bans fireworks without IGP clearance"
+        },
+        {
+          "date": "2026-12-26",
+          "text": "Woman trampled as revellers flee police at an unauthorised Arua disco"
+        }
+      ],
+      "nation": "Northern",
+      "obscurity": 3,
+      "place": "Ayivu West, Arua City",
+      "region": "Africa",
+      "signal": "medium",
+      "source": "Nile Post",
+      "summary": "A 20-year-old woman was trampled at about 1am on 26 December when revellers fled a police patrol enforcing Health ministry rules at an unauthorised disco at Andelizua Trading Centre in Arua City. Since 19 November, mass gatherings in high-risk border districts have needed written ministry clearance, and a 7 December directive keeps concerts and festivals suspended.",
+      "url": "https://nilepost.co.ug/crime/397022/woman-dies-in-stampede-as-revellers-flee-police-enforcing-ebola-restrictions-in-arua",
+      "watchFor": "A post-mortem result or arrests in the Arua case, complaints to the Human Rights Commission over the Nebbi canings, or a Health ministry decision on New Year gatherings.",
+      "why": "With New Year events still banned and enforcement described as uneven, further injuries or complaints could push the Health ministry and police to explain publicly how the Ebola restrictions are policed."
+    },
+    {
+      "bigScore": 2,
+      "category": "Economy",
+      "country": "Uganda",
+      "date": "2026-12-24",
+      "firstFlagged": "2026-12-24",
+      "headline": "Foot-and-mouth vaccination stalls in Ankole: Ntungamo reaches 5% of herds, Kazo threatens arrests",
+      "id": "ankole-fmd-vaccination-gap",
+      "lat": -0.88,
+      "lon": 30.26,
+      "missed": "Ntungamo leaders say cattle are being moved at night to Rukiga to dodge the quarantine and allege some enforcement staff are corrupt, a route by which the disease could reach Kigezi.",
+      "momentum": [
+        {
+          "date": "2026-12-21",
+          "text": "Groundbreaking for a national foot-and-mouth vaccine factory at Nakyesasa"
+        },
+        {
+          "date": "2026-12-23",
+          "text": "Ntungamo: about 5% of animals vaccinated; Ngoma raises UGX 4m of UGX 70m target"
+        },
+        {
+          "date": "2026-12-24",
+          "text": "Kazo council threatens action against farmers resisting vaccination"
+        }
+      ],
+      "nation": "Western",
+      "obscurity": 3,
+      "place": "Ntungamo and Kazo",
+      "region": "Africa",
+      "signal": "medium",
+      "source": "Nile Post",
+      "summary": "Ntungamo, under foot-and-mouth quarantine since February with livestock markets closed, has vaccinated about 32,000 of 632,000 animals, and its Ngoma sub-county has collected UGX 4 million of a UGX 70 million livestock revenue target. In neighbouring Kazo, where the disease is in nine sub-counties, the council has resolved to act against farmers who refuse to pay UGX 8,000 a cow, some of whom say vaccinated animals still died.",
+      "url": "https://nilepost.co.ug/news/396524/fmd-quarantine-leaves-ntungamo-sub-county-with-shs4m-in-livestock-revenue-against-shs70m-target",
+      "watchFor": "Arrests of farmers in Kazo, the Ntungamo vaccination drive planned for early January, the quarantine being extended, or foot-and-mouth reported in Rukiga.",
+      "why": "With markets shut across two cattle districts and vaccination far below target, a prolonged quarantine or arrests of farmers could turn a local animal-health problem into a national question over the vaccination programme."
+    },
+    {
+      "bigScore": 1,
+      "category": "Environment",
+      "country": "Uganda",
+      "date": "2026-12-24",
+      "firstFlagged": "2026-12-25",
+      "headline": "Mature rice is slashed and burned days before harvest in a Pallisa wetland crackdown",
+      "id": "pallisa-oladot-wetland-crackdown",
+      "lat": 1.22,
+      "lon": 33.76,
+      "missed": "Farmers say they asked to harvest before the operation and were refused, and no compensation is mentioned; our search found no national outlet reporting the raid.",
+      "momentum": [
+        {
+          "date": "2026-12-18",
+          "text": "Water ministry begins marking river buffer zones in Buliisa"
+        },
+        {
+          "date": "2026-12-22",
+          "text": "Joint team destroys mature rice in Oladot wetland on the Pallisa-Kumi border"
+        },
+        {
+          "date": "2026-12-24",
+          "text": "Daily Express reports farmers' losses; no compensation mentioned"
+        }
+      ],
+      "nation": "Eastern",
+      "obscurity": 4,
+      "place": "Oladot wetland, Pallisa",
+      "region": "Africa",
+      "signal": "low",
+      "source": "Daily Express",
+      "summary": "A joint team from Pallisa district, NEMA, the environment protection police and the water ministry slashed and set fire to rice gardens in the Oladot wetland on the Pallisa-Kumi border on 22 December. One farmer says he expected about UGX 4 million from a tonne of rice; another borrowed UGX 700,000 from millers to grow hers.",
+      "url": "https://dailyexpress.co.ug/2026/12/24/pallisa-rice-farmers-count-losses-in-oladot-wetland-crackdown/",
+      "watchFor": "Similar raids in other Bukedi or Teso wetlands, a NEMA or district statement on compensation, or MPs raising the destruction in Parliament.",
+      "why": "Rice is grown widely in eastern Uganda's wetlands, so destroying standing crops without compensation could build pressure on NEMA as similar enforcement gets under way elsewhere, including along Buliisa's rivers."
+    },
+    {
+      "bigScore": 2,
+      "category": "Society",
+      "country": "Uganda",
+      "date": "2026-12-19",
+      "firstFlagged": "2026-12-21",
+      "headline": "In Zombo, dead pensioners' grants sit unclaimed in the bank while the living wait for a promised lower age",
+      "id": "sage-unclaimed-zombo",
+      "lat": 2.51,
+      "lon": 30.91,
+      "missed": "Census figures cited by Nile Post show Zombo has 18,563 people aged 60 or over but only 3,288 aged 80 or over; our search found no other outlet reporting the unclaimed money.",
+      "momentum": [
+        {
+          "date": "2026-09-30",
+          "text": "Minister: cut in SAGE age to 65 is stalled by a UGX 252bn funding gap"
+        },
+        {
+          "date": "2026-12-19",
+          "text": "SAGE officer reveals about UGX 375m unclaimed for Zombo's deceased beneficiaries"
+        },
+        {
+          "date": "2026-12-26",
+          "text": "Older persons' council meets in Zombo, urges NGOs to fill gaps; UGX 252bn gap still cited"
+        }
+      ],
+      "nation": "Northern",
+      "obscurity": 4,
+      "place": "Zombo",
+      "region": "Africa",
+      "signal": "medium",
+      "source": "Nile Post",
+      "summary": "An officer for SAGE, the state grant for older people, says about UGX 375 million owed to deceased beneficiaries in Zombo is unclaimed at Centenary Bank, and the total could near UGX 1 billion, because paperwork is delayed, especially by parish chiefs. Older residents there also want the age for the state grant cut from 80 to 60.",
+      "url": "https://nilepost.co.ug/news/395830/zombo-elders-want-sage-eligibility-age-reduced-from-80-to-60",
+      "watchFor": "Figures for unclaimed SAGE money from other districts, action against parish chiefs, or funding for the lower qualifying age in the 2027/28 budget.",
+      "why": "If the same paperwork problem exists in other districts, families nationwide could be owed grant money, adding pressure over a cut in the qualifying age to 65 that Cabinet approved but did not fund."
+    },
+    {
+      "bigScore": 1,
+      "category": "Health",
+      "country": "Uganda",
+      "date": "2026-12-29",
+      "firstFlagged": "2026-12-30",
+      "headline": "Kampala food-rights group sues to halt an East African model that would grade foods by sugar, salt and fat",
+      "id": "eac-nutrient-profile-lawsuit",
+      "lat": 0.32,
+      "lon": 32.58,
+      "missed": "The group objects to alleged conflicts of interest in the drafting, not to the tool itself, which it calls a scientific health tool; our search found no other outlet reporting the case.",
+      "momentum": [
+        {
+          "date": "2026-12-29",
+          "text": "CEFROHT files EACJ case seeking an injunction against the regional nutrient model"
+        }
+      ],
+      "nation": "Central",
+      "obscurity": 4,
+      "place": "Kampala",
+      "region": "Africa",
+      "signal": "low",
+      "source": "Nile Post",
+      "summary": "The Centre for Food and Adequate Living Rights (CEFROHT) filed a case at the East African Court of Justice in Kampala on 29 December, seeking a permanent injunction to stop an EAC standards committee developing a regional nutrient profile model. The model would set thresholds for sugar, salt, fat, sweeteners and caffeine to classify processed foods as healthy or unhealthy.",
+      "url": "https://nilepost.co.ug/court/397217/east-african-standards-body-sued-over-proposed-regional-food-nutrition-model",
+      "watchFor": "A first hearing date at the EACJ, a response from the EAC Secretariat, or Uganda's standards bureau taking a public position on the model.",
+      "why": "Once adopted the model would have regional effect, so a court fight over who drafts it could shape food labelling, marketing to children and food taxes across the EAC, including Uganda."
+    },
+    {
+      "bigScore": 1,
+      "category": "Society",
+      "country": "Uganda",
+      "date": "2026-12-30",
+      "firstFlagged": "2026-12-30",
+      "headline": "Cattle theft brings a 10pm curfew to Kitgum's Namokora, with herds kept in army-guarded kraals",
+      "id": "kitgum-namokora-curfew",
+      "lat": 3.33,
+      "lon": 33.1,
+      "missed": "Military intelligence says some Karamoja youths, including students returning to school, steal cattle to pay fees, and the army's 5th Division says it only enforces curfews that local leaders announce.",
+      "momentum": [
+        {
+          "date": "2026-12-30",
+          "text": "Namokora security committee imposes 10pm curfew in trading centres"
+        }
+      ],
+      "nation": "Northern",
+      "obscurity": 4,
+      "place": "Namokora, Kitgum",
+      "region": "Africa",
+      "signal": "low",
+      "source": "New Vision",
+      "summary": "Security officials in Namokora sub-county have ordered trading-centre shops to close by 10pm and told residents of all 16 villages to avoid moving at night and keep livestock in kraals guarded by UPDF soldiers. Leaders blame rustlers from Karamoja and South Sudan, and increasingly theft within communities.",
+      "url": "https://www.newvision.co.ug/category/news/rampant-cattle-theft-prompts-10pm-curfew-in-k-NV_246492_122026",
+      "watchFor": "Neighbouring sub-counties adopting curfews, a large raid, or a joint Acholi-Karamoja security meeting.",
+      "why": "If raids continue, curfews could spread to other Acholi sub-counties on the Karamoja border and renew pressure on the army and district leaders over cross-border cattle theft."
+    }
+  ],
+  "date": "2026-12-31",
+  "generatedAt": "2026-12-31T05:40:19Z",
+  "headlines": [
+    {
+      "category": "Politics",
+      "country": "Uganda",
+      "coveredBy": [
+        "Nile Post",
+        "ChimpReports"
+      ],
+      "date": "2026-12-30",
+      "headline": "Museveni uses his end-of-year address to defend opposition arrests and float a review of the 48-hour rule",
+      "id": "museveni-end-of-year-2026",
+      "lat": 0.35,
+      "lon": 32.58,
+      "missed": "A day earlier in Alebtong, residents told Local Government Minister Balaam Barugahara they were listed as PDM recipients but never paid, prompting him to order parish chiefs to verify beneficiaries publicly.",
+      "nation": "Uganda-wide",
+      "place": "Kampala",
+      "region": "Africa",
+      "source": "Nile Post",
+      "summary": "In his 30 December address, President Museveni said procedures for bringing suspects to court within 48 hours may need review, and defended the detention of figures including Erias Lukwago and Gen Mugisha Muntu. He also told MPs to audit Parish Development Model payments parish by parish and blamed corruption, raw coffee exports and drought for 2026's economic strain, projecting 5.8% growth.",
+      "url": "https://nilepost.co.ug/news/397476/museveni-defends-arrests-of-opposition-figures-questions-48-hour-rule"
+    },
+    {
+      "calledIt": {
+        "flagged": "2026-12-29",
+        "headline": "Railway corporation gives Kampala-Mukono line occupants until 7 January before evictions for AFCON halts",
+        "id": "kampala-mukono-railway-evictions"
+      },
+      "category": "Society",
+      "country": "Uganda",
+      "coveredBy": [
+        "The Observer",
+        "Nile Post",
+        "Uganda Radio Network (URN)"
+      ],
+      "date": "2026-12-30",
+      "headline": "Kampala-Mukono railway occupants face eviction from 7 January as land is cleared for AFCON passenger halts",
+      "id": "kampala-mukono-railway-evictions",
+      "lat": 0.35,
+      "lon": 32.66,
+      "missed": "Occupants registered for possible compensation under a 2022 resettlement plan were never funded, and the corridor is one of 28,486 railway encroachment cases identified nationwide after a September Cabinet directive.",
+      "nation": "Central",
+      "place": "Kampala to Mukono railway corridor",
+      "region": "Africa",
+      "source": "The Observer",
+      "summary": "Uganda Railways Corporation's 28 December notice gives occupants of its reserve through Lufula, Bugolobi, Nakawa, Banda, Kireka, Namboole, Namanve and Mukono until 7 January, when physical evictions begin. It wants the land for park-and-ride passenger halts and beautification before AFCON 2027.",
+      "url": "https://observer.ug/news/railway-land-encroachers-ordered-to-vacate-kampala-mukono-corridor-by-jan-7/"
+    },
+    {
+      "category": "Technology",
+      "country": "Uganda",
+      "coveredBy": [
+        "New Vision",
+        "Daily Monitor",
+        "Nile Post"
+      ],
+      "date": "2026-12-30",
+      "headline": "Regulator suspends Airtel Uganda's SIM registrations, swaps and replacements nationwide",
+      "id": "ucc-airtel-sim-suspension",
+      "lat": 0.35,
+      "lon": 32.58,
+      "missed": "Airtel calls the halt a system upgrade within an ongoing regulatory process, while UCC has not named the compliance failure; customers are told to dial *197# to check SIMs on their ID.",
+      "nation": "Uganda-wide",
+      "place": "Kampala",
+      "region": "Africa",
+      "source": "New Vision",
+      "summary": "A Uganda Communications Commission notice dated 29 December halts new registrations, edits, upgrades, swaps and replacements of Airtel SIM cards for all customer categories, citing failure to meet regulatory requirements and safeguard customers. No date has been given for the services to resume.",
+      "url": "https://www.newvision.co.ug/category/business/ucc-suspends-airtel-sim-card-registration-ser-NV_246530_122026"
+    },
+    {
+      "category": "Society",
+      "country": "Uganda",
+      "coveredBy": [
+        "New Vision",
+        "Nile Post"
+      ],
+      "date": "2026-12-30",
+      "headline": "Police receive 3,846 fireworks applications and cap New Year displays at five minutes",
+      "id": "new-year-fireworks-rules-2027",
+      "lat": 0.35,
+      "lon": 32.58,
+      "missed": "The national guidelines say nothing of the 34 Ebola-risk border districts where concerts and mass gatherings have been banned since 19 November; Arua promoters say at least five major shows were cancelled.",
+      "nation": "Uganda-wide",
+      "place": "Kampala",
+      "region": "Africa",
+      "source": "New Vision",
+      "summary": "Police say only licensed blasters may set off fireworks for approved hotels, venues and places of worship, under counter-terrorism police supervision, and district commanders can halt displays that break the rules. They also warned against celebratory gunfire and tyre burning, and urged care on the roads as people travel upcountry.",
+      "url": "https://www.newvision.co.ug/category/news/police-receive-3846-fireworks-applications-ah-NV_246495_122026"
+    },
+    {
+      "category": "Politics",
+      "country": "Uganda",
+      "coveredBy": [
+        "The Observer",
+        "Uganda Radio Network (URN)"
+      ],
+      "date": "2026-12-30",
+      "headline": "High Court orders army and police chiefs to produce detained analyst Ronald Egesa within 10 days",
+      "id": "egesa-habeas-corpus",
+      "lat": 0.32,
+      "lon": 32.58,
+      "missed": "A separate Uganda Law Society application also covers political activist David Musiri and trainee advocate Prosper Julian Ahabwe, who both went missing on 14 November.",
+      "nation": "Central",
+      "place": "Kampala",
+      "region": "Africa",
+      "source": "The Observer",
+      "summary": "Justice Simon Peter Kinobe issued a writ of habeas corpus directing the Attorney General, military intelligence, the police chief and the Chief of Defence Forces to produce Egesa, who was taken by armed men from the Radio One/Akaboozi premises on 13 November. Police confirmed an arrest on 16 November but have not said who holds him or why, and the order makes no finding on the detention's legality.",
+      "url": "https://observer.ug/news/court-orders-army-police-to-produce-analyst-egesa-within-10-days/"
+    }
+  ],
+  "note": "Museveni's end-of-year address leads, defending opposition detentions and ordering a PDM audit. The Kampala-Mukono railway evictions we flagged on 29 December are now national news. A thin holiday week yields two verified Margin stories.",
+  "stories": [
+    {
+      "category": "History",
+      "country": "Uganda",
+      "date": "2026-12-30",
+      "headline": "Army builds a Napak memorial to Karimojong killed in 1972 for resisting Amin's ban on skins and beads",
+      "id": "nawoikorot-1972-memorial",
+      "lat": 2.24,
+      "lead": true,
+      "lon": 34.3,
+      "missed": "Survivors told Karamoja's Radio Etoil in 2023 that death estimates range from about ten to hundreds, that fewer than 30 survivors remain, and that they want compensation.",
+      "nation": "Northern",
+      "obscurity": 4,
+      "place": "Nawoikorot, Ngoleriet, Napak",
+      "region": "Africa",
+      "source": "New Vision",
+      "summary": "The UPDF is building a monument at Nawoikorot village in Napak's Ngoleriet sub-county as part of its 46th Tarehe Sita anniversary, held this year across nine Karamoja districts. Karamoja Affairs minister Esther Davinia Anyakun says more than 300 people died there in 1972 after resisting an Idi Amin directive to swap traditional attire such as animal skins and beads for modern clothes.",
+      "url": "https://www.newvision.co.ug/category/news/updf-to-honour-victims-of-1972-karimojong-mas-NV_246505_122026",
+      "why": "Uganda's army is commemorating a killing by an earlier army, over a dress code, more than half a century on."
+    },
+    {
+      "category": "Science",
+      "country": "Uganda",
+      "date": "2026-12-29",
+      "headline": "Uganda's 2019 ban emptied shops of alcohol sachets, and drinkers moved to 200ml plastic bottles",
+      "id": "alcohol-sachet-ban-200ml-bottles",
+      "lat": 0.35,
+      "lon": 32.58,
+      "missed": "Participants said the small bottles were often sold without age checks, though the researchers stress these were community accounts and the products were never independently tested.",
+      "nation": "Uganda-wide",
+      "obscurity": 3,
+      "place": "Wakiso and Gulu",
+      "region": "Africa",
+      "source": "New Vision",
+      "summary": "Researchers from the University of Stirling, Makerere and the University of Malawi held 18 focus groups with 159 people in Wakiso, Gulu and two Malawian districts in 2023-2024. Participants said the bans first cut drinking, especially among the young, but cheap small bottles of spirits and homebrews soon filled the gap.",
+      "url": "https://www.newvision.co.ug/category/news/ugandans-turn-to-cheap-spirits-as-alcohol-sac-NV_246445_122026",
+      "why": "It suggests the headline alcohol control changed the container more than the habit, in a country where only 14.6% of districts have their own alcohol rules."
+    }
+  ],
+  "track": {
+    "avgLeadDays": 4.5,
+    "flagged": 17,
+    "mainstream": 2,
+    "promoted": [
+      {
+        "date": "2026-12-17",
+        "flagged": "2026-12-10",
+        "id": "eudr-coffee-countdown"
+      },
+      {
+        "date": "2026-12-31",
+        "flagged": "2026-12-29",
+        "id": "kampala-mukono-railway-evictions"
+      }
+    ],
+    "since": "2026-12-08"
+  }
+}
