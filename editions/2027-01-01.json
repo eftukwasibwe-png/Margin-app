@@ -252,6 +252,522 @@
     }
   ],
   "date": "2027-01-01",
+  "degrees": {
+    "anchors": [
+      {
+        "id": "ug-bonds",
+        "kind": "money",
+        "label": "Uganda bonds"
+      },
+      {
+        "id": "commute",
+        "kind": "place",
+        "label": "Commute"
+      },
+      {
+        "id": "work",
+        "kind": "work",
+        "label": "Work"
+      },
+      {
+        "id": "my-weekly-shop",
+        "kind": "money",
+        "label": "My weekly shop"
+      }
+    ],
+    "anchorsAt": "2026-12-08T00:02:41.034Z",
+    "basedOn": {
+      "ug": "2027-01-01T05:44:57Z",
+      "uk": "2027-01-01T06:02:38Z",
+      "world": "2027-01-01T06:11:00Z"
+    },
+    "generatedAt": "2027-01-01T06:49:00Z",
+    "quiet": [],
+    "v": 2,
+    "week": {
+      "byAnchor": {
+        "commute": {
+          "cost": 1,
+          "favour": 0,
+          "watch": 2
+        },
+        "my-weekly-shop": {
+          "cost": 7,
+          "favour": 0,
+          "watch": 7
+        },
+        "ug-bonds": {
+          "cost": 0,
+          "favour": 0,
+          "watch": 9
+        },
+        "work": {
+          "cost": 0,
+          "favour": 0,
+          "watch": 28
+        }
+      },
+      "days": 7,
+      "line": "Work took the most routes this week, all to watch; the weekly shop had the most likely costs, from rising prices."
+    },
+    "you": [
+      {
+        "anchor": "commute",
+        "category": "Climate",
+        "ed": "uk",
+        "headline": "Storm Eric greets 2027 with 70mph gusts in the far south-west and snow warnings from Wales to north London",
+        "id": "storm-eric-new-year",
+        "impact": {
+          "dir": "watch",
+          "horizon": "now",
+          "size": "small",
+          "sure": 2,
+          "tag": "Delays",
+          "text": "London rail and road journeys today could be slower in snow and ice",
+          "when": "today"
+        },
+        "place": "Cornwall, Isles of Scilly and southern England",
+        "route": [
+          {
+            "node": "The story: Storm Eric snow warning",
+            "source": "Evening Standard (via AOL)",
+            "str": "s",
+            "type": "CLIMATE",
+            "url": "https://www.aol.co.uk/articles/weather-map-suggests-snow-london-070256000.html",
+            "verb": "can delay",
+            "why": "A Met Office yellow warning covers part of London 3am-3pm Friday, with snow mainly on hills above 100-150m."
+          },
+          {
+            "node": "London rail, roads and flights",
+            "source": "Newbury Today",
+            "str": "s",
+            "type": "PEOPLE",
+            "url": "https://www.newburytoday.co.uk/news/yellow-snow-warning-issued-as-storm-eric-approaches-9497483/",
+            "verb": "can slow",
+            "why": "The Met Office warns of possible delayed or cancelled rail and air travel and some stranded vehicles."
+          }
+        ],
+        "sec": "head",
+        "short": "Storm Eric snow",
+        "source": "PA Media",
+        "url": "https://www.irishnews.com/news/uk/cold-health-alerts-issued-ahead-of-snow-and-gales-on-new-years-day-S2ZZXV7OVBOHZPCKQPLU7Q3Q7Q/"
+      },
+      {
+        "anchor": "my-weekly-shop",
+        "category": "Economy",
+        "ed": "uk",
+        "headline": "Energy bills jump 26% today as Ofgem's cap reaches £2,166, and April may bring only an £18 cut",
+        "id": "price-cap-26pc-january",
+        "impact": {
+          "dir": "cost",
+          "horizon": "weeks",
+          "size": "noticeable",
+          "sure": 3,
+          "tag": "Prices",
+          "text": "Dearer energy and rising prices could squeeze household food budgets",
+          "when": "this winter"
+        },
+        "place": "Great Britain",
+        "route": [
+          {
+            "node": "The story: energy cap up 26% today",
+            "source": "PA Media",
+            "str": "s",
+            "type": "MONEY",
+            "url": "https://www.irishnews.com/news/uk/soaring-energy-price-cap-to-fall-by-just-1-from-april-latest-forecast-GOEQZSSS55P6RLIBEVKII6CXOM/",
+            "verb": "adds £443 a year to",
+            "why": "Ofgem's cap rises £443 to £2,166 a year for a typical dual-fuel household from 1 January."
+          },
+          {
+            "node": "A typical household's energy bill",
+            "source": "City AM",
+            "str": "s",
+            "type": "MONEY",
+            "url": "https://cityam.com/households-set-for-443-increase-on-energy-bills",
+            "verb": "adds to",
+            "why": "City AM says the rise brings a risk of higher inflation; the Bank of England sees nearly 5% by mid-2027."
+          },
+          {
+            "node": "UK inflation",
+            "str": "l",
+            "type": "MONEY",
+            "verb": "raises the cost of",
+            "weak": true,
+            "why": "Higher bills plus rising prices can leave less room for food and holidays, so the same basket stretches less."
+          }
+        ],
+        "sec": "head",
+        "short": "Energy cap +26%",
+        "source": "PA Media",
+        "url": "https://www.irishnews.com/news/uk/soaring-energy-price-cap-to-fall-by-just-1-from-april-latest-forecast-GOEQZSSS55P6RLIBEVKII6CXOM/"
+      },
+      {
+        "anchor": "my-weekly-shop",
+        "category": "Conflict",
+        "ed": "world",
+        "headline": "Iran says 13 ships hit its mines near Hormuz in two nights as Trump weighs new strikes and oil jumps 5%",
+        "id": "iran-hormuz-strikes",
+        "impact": {
+          "dir": "watch",
+          "horizon": "weeks",
+          "size": "small",
+          "sure": 2,
+          "tag": "Fuel",
+          "text": "Fuel, travel and grocery costs could edge up if oil stays higher",
+          "when": "coming weeks"
+        },
+        "place": "Strait of Hormuz",
+        "route": [
+          {
+            "node": "The story: Hormuz mine strikes",
+            "source": "Al Jazeera",
+            "str": "s",
+            "type": "SUPPLY",
+            "url": "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines",
+            "verb": "lifts the price of",
+            "why": "After Iran said 13 ships hit mines east of Hormuz, Brent crude rose 5.4% to $88.85 a barrel."
+          },
+          {
+            "node": "Brent crude oil",
+            "source": "AOL",
+            "str": "s",
+            "type": "MONEY",
+            "url": "https://www.aol.com/news/uk-petrol-prices-affected-us-120014644.html",
+            "verb": "feeds through to",
+            "why": "Oil moves reach UK pumps gradually; analysis cited by AOL says $100 oil typically means petrol near 150p."
+          },
+          {
+            "node": "UK petrol and diesel prices",
+            "str": "l",
+            "type": "SUPPLY",
+            "verb": "can add to the cost of",
+            "weak": true,
+            "why": "Dearer fuel can lift transport costs and fares, which can show up in grocery and travel prices if oil stays high."
+          }
+        ],
+        "sec": "head",
+        "short": "Hormuz oil jump",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines"
+      },
+      {
+        "anchor": "ug-bonds",
+        "category": "Economy",
+        "ed": "world",
+        "headline": "EU deforestation rules now apply, and Uganda has mapped 1.75 million coffee plots of about four million",
+        "id": "uganda-coffee-eudr",
+        "impact": {
+          "dir": "watch",
+          "horizon": "months",
+          "size": "small",
+          "sure": 1,
+          "tag": "Shilling",
+          "text": "Coffee export hold-ups could weigh on the Uganda shilling",
+          "when": "1-3 months"
+        },
+        "place": "Kampala",
+        "route": [
+          {
+            "node": "The story: EU coffee rules from 30 Dec",
+            "source": "EEAS",
+            "str": "s",
+            "type": "LAW",
+            "url": "https://www.eeas.europa.eu/delegations/south-korea/eu-deforestation-regulation-enters-application-30-december-2026_en",
+            "verb": "could hold up",
+            "why": "The EU confirms the deforestation rules apply from 30 December; Uganda has mapped 1.745m plots of about 4m farms."
+          },
+          {
+            "node": "Uganda's coffee sales to Europe",
+            "source": "Uganda Broadcasting Corporation",
+            "str": "s",
+            "type": "MONEY",
+            "url": "https://ubc.go.ug/2026/12/23/uganda-on-course-to-meet-eu-coffee-export-requirements-ahead-of-december-30-deadline",
+            "verb": "bring dollars that support",
+            "why": "Europe takes most of Uganda's coffee exports, and the ministry says $1.47bn a year could be at risk."
+          },
+          {
+            "node": "The Uganda shilling",
+            "str": "l",
+            "type": "MONEY",
+            "verb": "sets the overseas value of",
+            "weak": true,
+            "why": "If coffee dollars slow, the shilling could weaken, which changes the value of shilling bonds in other currencies."
+          }
+        ],
+        "sec": "bub",
+        "short": "EU coffee rules",
+        "source": "Comunicaffè",
+        "url": "https://www.comunicaffe.com/eu-deforestation-rules-kick-in-after-two-year-delay-reshaping-global-coffee-trade/"
+      },
+      {
+        "anchor": "work",
+        "category": "Economy",
+        "ed": "uk",
+        "headline": "Ministers freeze grid offers for post-2030 projects, leaving data centres and renewables in limbo",
+        "id": "grid-gate2-pause",
+        "impact": {
+          "dir": "watch",
+          "horizon": "year",
+          "size": "small",
+          "sure": 2,
+          "tag": "Grid rules",
+          "text": "New grid-queue rules could draw legal challenges in 2027",
+          "when": "2027"
+        },
+        "place": "Westminster",
+        "route": [
+          {
+            "node": "The story: grid offers frozen past 2030",
+            "source": "Solar Power Portal",
+            "str": "s",
+            "type": "LAW",
+            "url": "https://www.solarpowerportal.co.uk/solar-planning/government-pauses-gate-2-phase-2-grid-connections-offers",
+            "verb": "is to be followed by",
+            "why": "Ministers halted Gate 2 Phase 2 connection offers on 18 December, with no date yet for a new window."
+          },
+          {
+            "node": "Reform under the 2025 Planning Act",
+            "source": "Eversheds Sutherland",
+            "str": "s",
+            "type": "LAW",
+            "url": "https://www.eversheds-sutherland.com/en/united-kingdom/insights/reset-and-reform-uk-government-halts-gate-2-phase-2-connection-offers",
+            "verb": "will write",
+            "why": "DESNZ says it will use Planning and Infrastructure Act 2025 powers to bring in further connection reform."
+          },
+          {
+            "node": "New rules for the grid queue",
+            "str": "l",
+            "type": "LAW",
+            "verb": "could bring disputes to",
+            "weak": true,
+            "why": "Rules that reorder a crowded queue can be challenged by developers who lose out, often by judicial review."
+          }
+        ],
+        "sec": "bub",
+        "short": "Grid freeze",
+        "source": "Solar Power Portal",
+        "url": "https://www.solarpowerportal.co.uk/solar-planning/government-pauses-gate-2-phase-2-grid-connections-offers"
+      },
+      {
+        "anchor": "work",
+        "category": "Environment",
+        "ed": "uk",
+        "headline": "Wales' biggest opencast mine owes up to £120m in restoration, but its owner wants to do £15m",
+        "id": "ffos-y-fran-restoration",
+        "impact": {
+          "dir": "watch",
+          "horizon": "years",
+          "size": "small",
+          "sure": 2,
+          "tag": "Planning",
+          "text": "A test case on who pays to restore old mines could follow a ruling",
+          "when": "1-2 years"
+        },
+        "place": "Ffos-y-fran, Merthyr Tydfil",
+        "route": [
+          {
+            "node": "The story: Ffos-y-fran's £15m clean-up bid",
+            "source": "Nation.Cymru",
+            "str": "s",
+            "type": "LAW",
+            "url": "https://nation.cymru/news/businessman-trying-to-avoid-mine-reclamation-under-scrutiny-over-spending-on-race-horses-and-cars",
+            "verb": "puts before ministers",
+            "why": "Welsh ministers called in the operator's £15m plan for a site whose restoration is costed at up to £120m."
+          },
+          {
+            "node": "A called-in ruling on restoration duty",
+            "str": "l",
+            "type": "LAW",
+            "verb": "could bring a test case to",
+            "weak": true,
+            "why": "A call-in ruling letting an operator shed most of a liability is the kind of decision often tested by judicial review."
+          }
+        ],
+        "sec": "bub",
+        "short": "Mine restoration",
+        "source": "Nation.Cymru",
+        "url": "https://nation.cymru/news/businessman-trying-to-avoid-mine-reclamation-under-scrutiny-over-spending-on-race-horses-and-cars"
+      },
+      {
+        "anchor": "work",
+        "category": "Politics",
+        "ed": "uk",
+        "headline": "Wales will control £7.5m a year of youth justice funding from April, its first slice of justice powers",
+        "id": "wales-youth-justice-devolution",
+        "impact": {
+          "dir": "watch",
+          "horizon": "months",
+          "size": "small",
+          "sure": 2,
+          "tag": "Devolution",
+          "text": "Wales takes its first justice powers in April, shifting who decides",
+          "when": "April"
+        },
+        "place": "Cardiff",
+        "route": [
+          {
+            "node": "The story: Wales takes youth justice funds",
+            "source": "Nation.Cymru",
+            "str": "s",
+            "type": "LAW",
+            "url": "https://nation.cymru/news/welsh-government-secures-new-justice-responsibilities-despite-westminsters-resistance-to-further-devolution",
+            "verb": "moves powers to",
+            "why": "From April 2027 Welsh ministers will share out about £7.5m a year of youth justice grants and lead oversight of local services."
+          },
+          {
+            "node": "A new Wales-Westminster justice split",
+            "str": "l",
+            "type": "LAW",
+            "verb": "could bring new work to",
+            "weak": true,
+            "why": "Splitting funding and oversight between two governments can need new agreements, guidance and legal advice on who does what."
+          }
+        ],
+        "sec": "bub",
+        "short": "Welsh youth justice",
+        "source": "Nation.Cymru",
+        "url": "https://nation.cymru/news/welsh-government-secures-new-justice-responsibilities-despite-westminsters-resistance-to-further-devolution"
+      },
+      {
+        "anchor": "work",
+        "category": "Economy",
+        "ed": "uk",
+        "headline": "Holyrood will review island air links in the New Year while weighing a six-flight cap on islanders' discounts",
+        "id": "ads-flight-cap",
+        "impact": {
+          "dir": "watch",
+          "horizon": "months",
+          "size": "small",
+          "sure": 1,
+          "tag": "Duty",
+          "text": "A missing island impact assessment could prompt a legal challenge",
+          "when": "early 2027"
+        },
+        "place": "Stornoway, Isle of Lewis",
+        "route": [
+          {
+            "node": "The story: cap on island flight discounts",
+            "source": "The Orcadian",
+            "str": "s",
+            "type": "LAW",
+            "url": "https://orcadian.co.uk/island-impact-assessments-have-become-the-very-definition-of-a-tick-box-exercise-amid-air-discount-cap-plans/",
+            "verb": "has yet to meet",
+            "why": "Flynn's own letter confirms no island communities impact assessment has yet been done for the six-flight cap."
+          },
+          {
+            "node": "An island impact assessment duty",
+            "str": "l",
+            "type": "LAW",
+            "verb": "could prompt a challenge in",
+            "weak": true,
+            "why": "Scotland's Islands Act expects such assessments for policies that hit islands harder, so a gap can invite challenge."
+          }
+        ],
+        "sec": "bub",
+        "short": "Island flights",
+        "source": "The Orcadian",
+        "url": "https://orcadian.co.uk/island-impact-assessments-have-become-the-very-definition-of-a-tick-box-exercise-amid-air-discount-cap-plans/"
+      },
+      {
+        "anchor": "ug-bonds",
+        "category": "Economy",
+        "ed": "ug",
+        "headline": "Museveni sets 22 January for Uganda's first commercial oil, two decades after crude was found",
+        "id": "first-oil-jan-22",
+        "impact": {
+          "dir": "watch",
+          "horizon": "months",
+          "size": "small",
+          "sure": 2,
+          "tag": "Shilling",
+          "text": "Early oil dollars could help steady the Uganda shilling",
+          "when": "1-6 months"
+        },
+        "place": "Hoima and the Lake Albert fields",
+        "route": [
+          {
+            "node": "The story: first oil on 22 January",
+            "source": "New Vision",
+            "str": "s",
+            "type": "MONEY",
+            "url": "https://www.newvision.co.ug/category/news/uganda-sets-january-22-for-first-oil-NV_246558_012027",
+            "verb": "starts export earnings for",
+            "why": "Museveni says Kingfisher's crude will start flowing on 22 January, for export through the pipeline to Tanga."
+          },
+          {
+            "node": "Uganda's oil-export dollars",
+            "source": "allAfrica",
+            "str": "s",
+            "type": "MONEY",
+            "url": "https://allafrica.com/stories/202611120303.html",
+            "verb": "can support",
+            "why": "In November the Bank of Uganda governor said oil inflows would help a shilling that slid from 3,700 to 4,100 per dollar."
+          },
+          {
+            "node": "The Uganda shilling",
+            "str": "l",
+            "type": "MONEY",
+            "verb": "sets the overseas value of",
+            "weak": true,
+            "why": "A steadier shilling would hold up the value of shilling bonds in other currencies, though the first field is small."
+          }
+        ],
+        "sec": "head",
+        "short": "First oil 22 Jan",
+        "source": "New Vision",
+        "url": "https://www.newvision.co.ug/category/news/uganda-sets-january-22-for-first-oil-NV_246558_012027"
+      },
+      {
+        "anchor": "ug-bonds",
+        "category": "Economy",
+        "ed": "ug",
+        "headline": "Foot-and-mouth vaccination stalls in Ankole: Ntungamo reaches 5% of herds, Kazo threatens arrests",
+        "id": "ankole-fmd-vaccination-gap",
+        "impact": {
+          "dir": "watch",
+          "horizon": "months",
+          "size": "small",
+          "sure": 1,
+          "tag": "Beef",
+          "text": "Long cattle quarantines can add a little to Uganda's inflation and trim real bond returns",
+          "when": "coming months"
+        },
+        "place": "Ntungamo and Kazo",
+        "route": [
+          {
+            "node": "The story: FMD jabs stall in Ankole",
+            "source": "Nile Post",
+            "str": "s",
+            "type": "SUPPLY",
+            "url": "https://nilepost.co.ug/news/396524/fmd-quarantine-leaves-ntungamo-sub-county-with-shs4m-in-livestock-revenue-against-shs70m-target",
+            "verb": "keeps markets shut, cutting",
+            "why": "Ntungamo has been under quarantine with livestock markets shut since February, with about 5% of animals vaccinated."
+          },
+          {
+            "node": "Cattle reaching abattoirs",
+            "source": "allAfrica",
+            "str": "s",
+            "type": "SUPPLY",
+            "url": "https://allafrica.com/stories/202606050409.html",
+            "verb": "pushes up",
+            "why": "In June a Kalerwe abattoir leader said FMD quarantines cut cattle supply; beef rose from UGX 16,000 to 20-22,000 a kilo."
+          },
+          {
+            "node": "Beef prices in Uganda",
+            "str": "l",
+            "type": "MONEY",
+            "verb": "can trim the real return on",
+            "weak": true,
+            "why": "Beef is a staple, so dearer meat can add a little to inflation and shrink what a fixed coupon buys."
+          }
+        ],
+        "sec": "bub",
+        "short": "Cattle quarantine",
+        "source": "Nile Post",
+        "url": "https://nilepost.co.ug/news/396524/fmd-quarantine-leaves-ntungamo-sub-county-with-shs4m-in-livestock-revenue-against-shs70m-target"
+      }
+    ]
+  },
   "generatedAt": "2027-01-01T06:11:00Z",
   "headlines": [
     {
