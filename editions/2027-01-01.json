@@ -1,0 +1,530 @@
+{
+  "bubbling": [
+    {
+      "bigScore": 3,
+      "category": "Economy",
+      "country": "Uganda",
+      "date": "2026-12-30",
+      "firstFlagged": "2026-12-16",
+      "headline": "EU deforestation rules now apply, and Uganda has mapped 1.75 million coffee plots of about four million",
+      "id": "uganda-coffee-eudr",
+      "lat": 0.35,
+      "lon": 32.58,
+      "missed": "A coffee agency official concedes non-compliant exporters may have to seek other markets, and campaigners question how farmers' personal data gathered for registration will be protected.",
+      "momentum": [
+        {
+          "date": "2026-09-14",
+          "text": "Roadshow told 1.6m of 2.8m coffee farms mapped as of March; EU rules from 30 Dec"
+        },
+        {
+          "date": "2026-12-09",
+          "text": "Ministry: 1.65m of about 4m farms mapped, 40% of target; second phase deployed"
+        },
+        {
+          "date": "2026-12-17",
+          "text": "Deputy Speaker urges MPs to prepare farmers; ministry says $1.47bn a year at risk"
+        },
+        {
+          "date": "2026-12-23",
+          "text": "1.745m coffee plots mapped and 1.639m farmers registered; EU envoy says Uganda well placed"
+        },
+        {
+          "date": "2026-12-30",
+          "text": "EU deforestation rules now apply; Uganda's SYMOS traceability platform is nationwide"
+        }
+      ],
+      "obscurity": 4,
+      "place": "Kampala",
+      "region": "Africa",
+      "signal": "high",
+      "source": "Comunicaffè",
+      "summary": "The EU Deforestation Regulation began applying to large and medium operators on 30 December, after two postponements, requiring coffee to be traced to the plot where it grew. Ugandan officials said on 23 December that 1.745 million plots had been mapped and 1.639 million farmers registered, against an earlier estimate of about four million farms, and Comunicaffè reports the SYMOS registration and geolocation platform is now in use nationwide.",
+      "url": "https://www.comunicaffe.com/eu-deforestation-rules-kick-in-after-two-year-delay-reshaping-global-coffee-trade/",
+      "watchFor": "Whether EU importers turn away or discount Ugandan coffee lots in January, as the first shipments checked under the new rules arrive.",
+      "why": "Uganda supplies about 9% of the coffee entering the EU and Europe takes most of its exports, so hold-ups at EU borders could hit the country's biggest export and the smallholders who grow about 80% of it."
+    },
+    {
+      "bigScore": 3,
+      "category": "Environment",
+      "country": "Philippines",
+      "date": "2026-12-31",
+      "firstFlagged": "2026-12-24",
+      "headline": "Romblon's dead sea turtles pass 300, and the first toxin tests find saxitoxin but no proof of cause",
+      "id": "romblon-sea-turtle-deaths",
+      "lat": 12.48,
+      "lon": 122.51,
+      "missed": "The Supreme Court petition says turtles are also dying in Oriental Mindoro and Masbate, and drift modelling points to waters off Magdiwang and Burias Island rather than Romblon's own shores.",
+      "momentum": [
+        {
+          "date": "2026-12-21",
+          "text": "Romblon toll reaches 247 green, hawksbill and olive ridley turtles in 10 towns"
+        },
+        {
+          "date": "2026-12-24",
+          "text": "Biotoxin results in but lack turtle benchmarks; heavy-metal tests still pending"
+        },
+        {
+          "date": "2026-12-27",
+          "text": "Toll reaches 271; a second Senate resolution seeks an inquiry into the deaths"
+        },
+        {
+          "date": "2026-12-28",
+          "text": "Toll reaches 282 across 11 towns, 236 of them green turtles"
+        },
+        {
+          "date": "2026-12-30",
+          "text": "Toll reaches 306 across 14 towns, 260 of them green turtles"
+        },
+        {
+          "date": "2026-12-31",
+          "text": "Saxitoxin found in 4 turtles, below lethal levels; cause still unproven"
+        }
+      ],
+      "obscurity": 3,
+      "place": "Magdiwang, Sibuyan Island",
+      "region": "Asia",
+      "signal": "high",
+      "source": "Philippine Daily Inquirer",
+      "summary": "Romblon's count of dead sea turtles reached 306 across 14 towns by 30 December, 260 of them green turtles, with Magdiwang and Romblon town at 105 each. DENR's first toxicology results found marine biotoxins, including saxitoxin, in four turtles, but below lethal levels, so the cause is still unproven; two Senate resolutions seek an inquiry.",
+      "url": "https://newsinfo.inquirer.net/2365914/toxins-detected-in-4-dead-sea-turtles-in-romblon-but-nothing-conclusive",
+      "watchFor": "DENR's results on more samples and its oceanographic backtracking, a Senate hearing date, or the Supreme Court's response to the writ of kalikasan petition.",
+      "why": "If tests tie the deaths to mining waste or a toxin in seagrass, it could implicate mining on Sibuyan and raise food-safety questions for fishing grounds shared by Romblon and Masbate."
+    },
+    {
+      "bigScore": 2,
+      "category": "Economy",
+      "country": "Kyrgyzstan",
+      "date": "2026-12-24",
+      "firstFlagged": "2026-12-05",
+      "headline": "Kyrgyzstan's central bank sells $265m, its most this year, taking 2026's som defence to $3.12bn",
+      "id": "kyrgyz-som-interventions",
+      "lat": 42.87,
+      "lon": 74.59,
+      "missed": "All 17 of this year's interventions were dollar sales, about $618m of them in December alone, yet the bank gives no reason beyond smoothing sharp swings.",
+      "momentum": [
+        {
+          "date": "2026-12-02",
+          "text": "National Bank sells $218m, one of its largest interventions of the year"
+        },
+        {
+          "date": "2026-12-03",
+          "text": "Data show reserves fell about $200m in October; 2026 sales near $2.5bn"
+        },
+        {
+          "date": "2026-12-10",
+          "text": "Som holds at 87.45 per dollar; 2026 sales total about $2.72bn, with no purchases"
+        },
+        {
+          "date": "2026-12-15",
+          "text": "16th intervention: $135m sold; 2026 total $2.85bn, 3.35 times 2025's"
+        },
+        {
+          "date": "2026-12-18",
+          "text": "17th intervention: $264.9m sold, the year's largest; 2026 total reaches $3.12bn"
+        },
+        {
+          "date": "2026-12-24",
+          "text": "Dollar shortage reports grow; National Bank says banks hold enough cash and non-cash FX"
+        }
+      ],
+      "obscurity": 4,
+      "place": "Bishkek",
+      "region": "Asia",
+      "signal": "high",
+      "source": "Economist.kg",
+      "summary": "Reports of dollar shortages on Kyrgyzstan's domestic market are growing more frequent, prompting the National Bank to insist commercial banks hold enough cash and non-cash dollars. It has sold $617.9m since 1 December, including a record $264.9m on 18 December, taking 2026's 17 interventions, all sales, to $3.12bn.",
+      "url": "https://economist.kg/dengi/2026/12/24/natsbank-prokommentiroval-soobshcheniia-o-nekhvatke-dollarov-v-kyrgyzstane/",
+      "watchFor": "Further large dollar sales in January, visible queues or rationing at exchange offices, or a sharp fall in the som.",
+      "why": "Selling on this scale steadily drains reserves; if the pressure behind it persists, it could end in a sharper adjustment of the som, which would ripple through a small, import-dependent economy."
+    },
+    {
+      "bigScore": 2,
+      "category": "Environment",
+      "country": "Zambia",
+      "date": "2026-12-25",
+      "firstFlagged": "2026-12-26",
+      "headline": "A Copperbelt tailings dam has failed twice this year, the latest breach sending mine waste towards the Kafue",
+      "id": "zambia-kitwe-tailings-collapse",
+      "lat": -12.8,
+      "lon": 28.21,
+      "missed": "Kitwe's water utility says its supply is safe only because the Chibuluma joins the Kafue downstream of its intakes, and the government has not said which substances were released.",
+      "momentum": [
+        {
+          "date": "2026-03-30",
+          "text": "Earlier partial collapse reported at the TD33C waste facility near Kitwe"
+        },
+        {
+          "date": "2026-12-17",
+          "text": "TD33C walls break; Chibuluma Stream samples come back brown and highly turbid"
+        },
+        {
+          "date": "2026-12-19",
+          "text": "Three ministers inspect; Krisos ordered to contain the spill at its own cost"
+        },
+        {
+          "date": "2026-12-21",
+          "text": "Joint statement warns against using stream water; Nkana Water says supply safe"
+        },
+        {
+          "date": "2026-12-25",
+          "text": "Heavy-metal results still unpublished; ministry gives no date for them"
+        }
+      ],
+      "obscurity": 4,
+      "place": "Kitwe, Copperbelt Province",
+      "region": "Africa",
+      "signal": "medium",
+      "source": "Mongabay",
+      "summary": "The walls of the TD33C waste facility near Kitwe, owned by Krisos Manufacturing, gave way on 17 December, turning the Chibuluma Stream, a Kafue tributary, brown and highly turbid. The government has told residents not to drink, cook with, bathe in or fish from the stream and ordered the firm to contain the spill at its own cost, but heavy-metal results have not been released.",
+      "url": "https://news.mongabay.com/short-article/2026/12/latest-mining-waste-spill-in-zambia-raises-concerns-over-environmental-oversight/",
+      "watchFor": "The heavy-metal test results the government has promised, or signs of contamination further down the Kafue.",
+      "why": "A 2025 acid spill into the Kafue from a Chinese-owned mine became an international story; if tests show toxic metals, this repeat failure at a dam that partly collapsed in March could reopen questions about how Copperbelt waste dams are overseen."
+    },
+    {
+      "bigScore": 2,
+      "category": "Politics",
+      "country": "Taiwan",
+      "date": "2026-12-28",
+      "firstFlagged": "2026-12-29",
+      "headline": "A 5-metre orange underwater drone marked with a Chinese defence firm's name washed up on Penghu",
+      "id": "penghu-underwater-drone",
+      "lat": 23.58,
+      "lon": 119.48,
+      "missed": "The name on the hull links it to Xi'an Tianhe Defense Technology, a publicly listed Chinese maker of reconnaissance and command systems; no major international outlet had reported the find in our searches.",
+      "momentum": [
+        {
+          "date": "2026-12-27",
+          "text": "Coast guard finds 5 m, one-tonne drone marked 'Tianhe Defense' on a Penghu shore"
+        },
+        {
+          "date": "2026-12-28",
+          "text": "Security units notified; defence analyst says such drones chart the seabed"
+        }
+      ],
+      "obscurity": 4,
+      "place": "Yuwengdao, Penghu County",
+      "region": "Asia",
+      "signal": "medium",
+      "source": "Liberty Times",
+      "summary": "A coast guard patrol found a streamlined orange vehicle about 5 m long and 1 m wide by a pier near the Yuwengdao Visitor Center on 27 December, marked in simplified Chinese with the name of Xi'an Tianhe Defense. National security units were notified and it is being taken away for examination; a defence analyst told the Liberty Times it carried measuring gear but no weapons and was most likely mapping the seabed.",
+      "url": "https://news.ltn.com.tw/news/politics/paper/1783898",
+      "watchFor": "The result of the examination in Taipei, or an official statement on whether the vehicle is military or a survey drone.",
+      "why": "If examination confirms a Chinese military or survey drone, it could become evidence of undersea activity around Taiwan's frontline islands just as Taipei and Washington protest Chinese maritime operations east of Taiwan."
+    },
+    {
+      "bigScore": 1,
+      "category": "Politics",
+      "country": "Chile",
+      "date": "2026-12-27",
+      "firstFlagged": "2026-12-30",
+      "headline": "Chile protests an Argentine gendarme patrol on an undrawn stretch of the Southern Patagonian Ice Field",
+      "id": "chile-argentina-hielo-sur",
+      "lat": -49.3,
+      "lon": -73.25,
+      "missed": "Chile's Senate has scheduled a secret session on the incursions for 4 January, and Carabineros have set up a temporary post at Paso Marconi to watch the area.",
+      "momentum": [
+        {
+          "date": "2026-12-09",
+          "text": "Chile confirms a complaint over Argentine-Italian army exercises in the zone"
+        },
+        {
+          "date": "2026-12-14",
+          "text": "Argentine gendarmes end a four-day patrol of Circo de los Altares"
+        },
+        {
+          "date": "2026-12-24",
+          "text": "Chile sends a diplomatic note; Senate sets a secret session for 4 January"
+        },
+        {
+          "date": "2026-12-27",
+          "text": "Foreign minister briefs MPs in secret; Carabineros open a summer post at Paso Marconi"
+        }
+      ],
+      "obscurity": 4,
+      "place": "Circo de los Altares, Southern Patagonian Ice Field",
+      "region": "Americas",
+      "signal": "medium",
+      "source": "La Prensa Austral",
+      "summary": "A mountain unit of Argentina's Gendarmería patrolled Circo de los Altares from 11 to 14 December, in a sector of the ice field where the 1998 treaty left the border to be drawn later, and posted photos online. Chile sent a diplomatic note saying the treaty and practice require advance notice, after an earlier December complaint over Argentine-Italian army exercises in the same zone.",
+      "url": "https://laprensaaustral.cl/2026/12/27/chile-envia-otra-nota-diplomatica-a-argentina-por-patrullaje-de-gendarmeria-en-campo-de-hielo-sur/",
+      "watchFor": "The Chilean Senate's secret session on 4 January, or any public reply from Argentina's government.",
+      "why": "Repeated incidents in the undrawn Fitz Roy to Cerro Murallón sector could harden into a wider sovereignty row between the neighbours, already at odds over the Strait of Magellan and a planned Punta Arenas to Falklands shipping route."
+    }
+  ],
+  "date": "2027-01-01",
+  "generatedAt": "2027-01-01T06:11:00Z",
+  "headlines": [
+    {
+      "category": "Conflict",
+      "country": "Oman",
+      "coveredBy": [
+        "Al Jazeera",
+        "Reuters",
+        "AP",
+        "New York Times"
+      ],
+      "date": "2026-12-31",
+      "headline": "Iran says 13 ships hit its mines near Hormuz in two nights as Trump weighs new strikes and oil jumps 5%",
+      "id": "iran-hormuz-strikes",
+      "lat": 26.45,
+      "lon": 56.35,
+      "missed": "The Saudi-led coalition says the Houthis have begun laying floating mines in the southern Red Sea as well, and that its forces have already removed 26, putting a second shipping chokepoint at risk.",
+      "place": "Strait of Hormuz",
+      "region": "Middle East",
+      "source": "Al Jazeera",
+      "summary": "Iran's army says 13 ships struck naval mines in a zone east of the Strait of Hormuz over two nights, seven of them late on 30 December, a claim Reuters could not verify, and Brent crude rose 5.4% to $88.85 a barrel. Trump met senior security officials at Mar-a-Lago as he weighs resuming strikes, while Foreign Minister Abbas Araghchi said Iran was more ready for war than ever.",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines"
+    },
+    {
+      "category": "Conflict",
+      "country": "Ukraine",
+      "coveredBy": [
+        "AFP",
+        "Al Jazeera",
+        "AP",
+        "Reuters"
+      ],
+      "date": "2027-01-01",
+      "headline": "Russia-Ukraine New Year truce largely holds after a 700-prisoner swap, though a Kharkiv drone kills a teenager",
+      "id": "ukraine-prisoner-swap",
+      "lat": 50.45,
+      "lon": 30.52,
+      "missed": "The Moscow Times notes that Jared Kushner had hoped to secure 3,400 releases before the holidays, and that he and Steve Witkoff went to Belarus to oversee an earlier leg of the exchanges.",
+      "place": "Kyiv",
+      "region": "Europe",
+      "source": "AFP",
+      "summary": "A 48-hour US-brokered ceasefire that began at 21:01 GMT on 31 December appeared largely to hold, with no air raid alerts in Kyiv, after the sides swapped 350 prisoners each in Belarus; Russia still claims 420 violations and Ukraine says Russian fire killed three civilians, including a teenager in Kharkiv. Kyiv says a 500-a-side swap is planned around 7 January, and a Kremlin aide says new US-mediated talks could come that month.",
+      "url": "https://www.newarab.com/news/russia-ukraine-new-year-truce-appears-hold"
+    },
+    {
+      "category": "Disaster",
+      "country": "India",
+      "coveredBy": [
+        "Al Jazeera",
+        "Reuters",
+        "AP"
+      ],
+      "date": "2026-12-31",
+      "headline": "A Kashmir avalanche buried a village near the Line of Control; 31 bodies found, 25 people still trapped",
+      "id": "kashmir-gurez-avalanche",
+      "lat": 34.6,
+      "lon": 75,
+      "missed": "Most of the village's roughly 400 people leave for winter; about 120 were home and 63 were buried, and with mobile towers down since 27 December the news took days to get out.",
+      "place": "Gund Gul Sheikh, Tulail valley, Gurez",
+      "region": "Asia",
+      "source": "Al Jazeera",
+      "summary": "Rescuers have recovered 31 bodies and saved 14 people from Gund Gul Sheikh in Bandipora district, with 25 still under the snow and the chief minister warning the toll could pass 60. Kashmir's heaviest snowfall in decades, up to about 4 m in places, had already killed more than 20 people across the region.",
+      "url": "https://www.aljazeera.com/news/2026/12/31/heaviest-snowfall-in-decades-kills-at-least-25-people-in-kashmir"
+    },
+    {
+      "category": "Economy",
+      "country": "United States",
+      "coveredBy": [
+        "Reuters",
+        "Bloomberg"
+      ],
+      "date": "2026-12-31",
+      "headline": "US raises its tariff on Canadian cars and core car parts to 35% as the trade row with Ottawa deepens",
+      "id": "us-canada-auto-tariff-35",
+      "lat": 38.9,
+      "lon": -77.04,
+      "missed": "Overshadowed by the car news, a separate 15% US tariff on refined copper imports begins on 1 January and is set to double to 30% from January 2028.",
+      "place": "Washington",
+      "region": "Americas",
+      "source": "Reuters",
+      "summary": "Trump signed a proclamation on 31 December lifting the tariff on Canadian passenger vehicles and core car parts from 25% to 35%, taking effect within a week of a Federal Register notice; goods that qualify under USMCA pay only on their non-US content. Prime Minister Mark Carney called the move entirely unjustified and a breach of US trade obligations, and said Canada would act if it is implemented.",
+      "url": "https://www.investing.com/news/economy-news/us-raises-tariff-on-canadian-passenger-vehicles-to-35-from-25-5109303"
+    },
+    {
+      "category": "Politics",
+      "country": "Bangladesh",
+      "coveredBy": [
+        "Al Jazeera",
+        "Reuters"
+      ],
+      "date": "2026-12-30",
+      "headline": "Bangladesh sends troops into five districts after Sheikh Hasina's failed return left at least 17 dead",
+      "id": "bangladesh-hasina-crackdown",
+      "lat": 23.01,
+      "lon": 89.82,
+      "missed": "The arrests have reached sport: former cricket captain Mashrafe Bin Mortaza, once an Awami League MP for Narail, has been remanded with his father over an alleged bomb attack on police.",
+      "place": "Gopalganj and Narail",
+      "region": "Asia",
+      "source": "Al Jazeera",
+      "summary": "Bangladesh has launched a nationwide army-led security operation after clashes over ousted leader Sheikh Hasina's attempt to cross back from India at Benapole killed at least 17 people and injured nearly 200. At least nine died near the bridge linking Gopalganj and Narail, where forces blocked her supporters.",
+      "url": "https://www.aljazeera.com/news/2026/12/30/bangladesh-launches-security-crackdown-after-sheikh-hasinas-failed-return"
+    },
+    {
+      "category": "Disaster",
+      "country": "Turkey",
+      "coveredBy": [
+        "AFP",
+        "AP"
+      ],
+      "date": "2026-12-31",
+      "headline": "A New Year tour bus bound for Tbilisi skidded off an icy road in eastern Turkey, killing 23",
+      "id": "turkey-erzurum-bus-crash",
+      "lat": 40.3,
+      "lon": 41.55,
+      "missed": "Turkish outlets report that the tour company's owner, Ahmet Aslan, was among the dead, that his bus was one of seven in the convoy, and that a three-expert panel will examine the crash.",
+      "place": "Tortum, Erzurum province",
+      "region": "Middle East",
+      "source": "AFP",
+      "summary": "A coach carrying tourists from Diyarbakır to Tbilisi for New Year left the icy Erzurum-Tortum highway in the early hours of 31 December and fell about 50 m, killing 23 and injuring 25. Prosecutors have opened an investigation, and survivors allege the coach was speeding.",
+      "url": "https://www.arabnews.com/middle-east/23-dead-as-tour-bus-plunges-off-road-in-eastern-turkiye-3018369"
+    }
+  ],
+  "note": "A new year opens with things the ground and sea gave back: a buried car on Nantucket, a Roman camp under a Baden housing plot, and a trawler whose lost cargo became Brazil's 'Summer of the Cans'.",
+  "stories": [
+    {
+      "category": "History",
+      "country": "Australia",
+      "date": "2026-12-28",
+      "headline": "A trawler stranded at Geraldton in 1976 played a TV villain, then dumped 15,000 cans of cannabis off Rio",
+      "id": "solana-star-summer-of-cans",
+      "lat": -28.78,
+      "lead": true,
+      "lon": 114.61,
+      "missed": "The ship's last name was Tunamar: it capsized as a tuna boat in 1994 and now lies about 60 m down off Arraial do Cabo, where divers visit it.",
+      "obscurity": 4,
+      "place": "Geraldton, Western Australia",
+      "region": "Oceania",
+      "source": "ABC News (Australia)",
+      "summary": "The Taiwanese trawler Fu Long No.11 ran aground at Geraldton in 1976, was rebuilt in Fremantle and, as the Geraldton Endeavour, played an illegal fishing boat in the ABC series Patrol Boat. Renamed Solana Star, in 1987 it left Australia for Miami with about 22 tonnes of marijuana in 15,000 tins, which the crew threw overboard near Rio de Janeiro, where only about 2,500 were recovered.",
+      "url": "https://www.abc.net.au/news/2026-12-28/ships-life-from-fu-long-to-solana-star-to-brazil-cannabis-cans/107238494",
+      "why": "Brazil still remembers that windfall as the 'Summer of the Cans', and it all traces back to one unlucky boat from a West Australian beach."
+    },
+    {
+      "category": "Mishaps",
+      "country": "United States",
+      "date": "2026-12-27",
+      "headline": "A Christmas Eve storm peeled back a Nantucket dune and exposed a rusted car, possibly a 1950s Studebaker",
+      "id": "nantucket-studebaker-dune",
+      "lat": 41.25,
+      "lon": -69.98,
+      "missed": "The Nantucket Current asks whether US Navy personnel abandoned it while Tom Nevers was an active base, from 1955 to 1976; nobody has yet explained how it got into the dune.",
+      "obscurity": 4,
+      "place": "Tom Nevers, Nantucket",
+      "region": "Americas",
+      "source": "Nantucket Current",
+      "summary": "Walking a remote beach south of Tom Nevers Pond on 27 December, resident Imad Mouline found the badly corroded remains of an old vehicle sticking out of a dune eroded by the latest storm. He thinks it may be a 1950s Studebaker, and readers have suggested a 1952 Studebaker Land Cruiser.",
+      "url": "https://nantucketcurrent.com/news/erosion-exposes-antique-car-in-dune-along-nantuckets-south-shore",
+      "why": "Coastal erosion usually gives up shipwrecks and bones; this time the sea handed back a family saloon nobody remembers parking."
+    },
+    {
+      "category": "Animals",
+      "country": "Australia",
+      "date": "2026-12-26",
+      "headline": "Two dogs sniff bags at an island airport to keep the last toad-free refuge in Australia's north clear",
+      "id": "groote-eylandt-toad-dogs",
+      "lat": -13.97,
+      "lon": 136.46,
+      "missed": "The scare that matters came in October: a dead cane toad in a shipping container that had returned to Darwin from the island, after which mining company GEMCO's monitoring found no toads on Groote.",
+      "obscurity": 4,
+      "place": "Groote Eylandt, Northern Territory",
+      "region": "Oceania",
+      "source": "ABC News (Australia)",
+      "summary": "Detection dogs Tex and Icon work with the Anindilyakwa Land and Sea Rangers, checking travellers' luggage at Groote Eylandt's airport for cane toads. The largest island in the Gulf of Carpentaria is the last proven toad-free stronghold in the north, almost a century after the toads were released in Australia in the 1930s.",
+      "url": "https://www.abc.net.au/news/2026-12-26/nt-groote-eylandt-cane-toad-detection-dogs-protect-biosecurity/107497172",
+      "why": "An entire island's native wildlife may depend on two dogs' noses and one stowaway toad going unnoticed."
+    },
+    {
+      "category": "History",
+      "country": "Germany",
+      "date": "2026-12-28",
+      "headline": "A Baden housing plot hid the region's first Roman marching camp, beside a Celtic village's 9 by 15 m hall",
+      "id": "bad-schoenborn-roman-camp",
+      "lat": 49.2,
+      "lon": 8.65,
+      "missed": "The state heritage office says the camp's full size and how many soldiers it held are unknown, and that detailed excavation will be needed if the planned building goes ahead.",
+      "obscurity": 4,
+      "place": "Langenbrücken, Bad Schönborn",
+      "region": "Europe",
+      "source": "Regierungspräsidium Stuttgart (State Office for Monument Preservation)",
+      "summary": "Archaeologists surveying 13 hectares ahead of development at Langenbrücken West found the double ditches of a first-century Roman marching camp, at least 160 m by 90 m, dated by coins and brooches partly recovered by volunteers. Beside it lay a late Celtic settlement with a large building, a 20 m Iron Age burial mound and traces of 3,000 years of use.",
+      "url": "https://rps.baden-wuerttemberg.de/presse/artikel/archaeologische-sensationen-in-bad-schoenborn-landkreis-karlsruhe/",
+      "why": "The site sat on dry rises beside the marshy Kraichbach, and the village's own name, 'long bridges', comes from a medieval causeway over that marsh."
+    },
+    {
+      "category": "Science",
+      "country": "Russia",
+      "date": "2026-12-30",
+      "headline": "Stone Age Volga craftspeople used beavers' front teeth as tiny chisels for wood, bone and antler",
+      "id": "zamostye-beaver-teeth-tools",
+      "lat": 56.75,
+      "lon": 37.75,
+      "missed": "Six of the tools showed wear that only woodworking explains and ten more suggest both wood and harder materials, so the teeth were general-purpose kit, not just decoration tools.",
+      "obscurity": 4,
+      "place": "Zamostye 2, Dubna River",
+      "region": "Europe",
+      "source": "HeritageDaily",
+      "summary": "Researchers from the Russian Academy of Sciences examined 36 tools made from beaver incisors at Zamostye 2, a settlement in the Upper Volga basin occupied from about 6600 to 4300 BC. Replica tools made from beaver jaws, tried on bone and antler, left marks matching those on the ancient pieces.",
+      "url": "https://www.heritagedaily.com/2026/12/stone-age-craftspeople-used-beaver-teeth-to-decorate-jewellery-8000-years-ago/160538",
+      "why": "The animal famous for gnawing through trees lent its own self-sharpening teeth to the people who hunted it."
+    },
+    {
+      "category": "History",
+      "country": "Egypt",
+      "date": "2026-12-29",
+      "headline": "On Alexandria's 'Tax Authority Land', Ptolemaic and Roman dead lay with a Bes figure and 'tear bottles'",
+      "id": "alexandria-tax-land-tombs",
+      "lat": 31.19,
+      "lon": 29.88,
+      "missed": "The so-called tear bottles among the grave goods probably held perfumes or oils rather than mourners' tears, and the site is named after the tax authority that holds the land today.",
+      "obscurity": 4,
+      "place": "Western necropolis, Alexandria",
+      "region": "Africa",
+      "source": "HeritageDaily",
+      "summary": "An Egyptian mission in Alexandria's western necropolis found Ptolemaic and Roman burials in stone sarcophagi, rock-cut chambers and niches, with four hydria urns for cremated remains. Finds include plaster heads of a child and a man, a marble head, a faience statuette of the household god Bes and a sphinx-shaped female figure.",
+      "url": "https://www.heritagedaily.com/2026/12/ptolemaic-and-roman-tombs-containing-rare-funerary-artefacts-unearthed-in-alexandria/160527",
+      "why": "It shows Greek-style cremation urns and funeral couches sharing a cemetery with Egyptian gods, in the city where the two cultures fused."
+    },
+    {
+      "category": "Science",
+      "country": "India",
+      "date": "2026-12-30",
+      "headline": "A purple fungus branched like a coral reef is recorded in Northeast India for the first time",
+      "id": "assam-violet-coral-fungus",
+      "lat": 26.55,
+      "lon": 93.4,
+      "missed": "A Karbi resident told the survey team the fungus comes up in the area every monsoon: local people knew it long before it entered the scientific record.",
+      "obscurity": 5,
+      "place": "Kohora river basin, Karbi Anglong",
+      "region": "Asia",
+      "source": "Northeast Today",
+      "summary": "A community biodiversity survey of about 31.5 square kilometres found Clavulinopsis zollingeri on a bamboo-covered slope at 238 m in the Kaziranga-Karbi Anglong landscape. The species, listed as Vulnerable, is described in a Journal of Threatened Taxa paper published on 26 December.",
+      "url": "https://northeasttoday.in/northeast/assam/rare-violet-coral-fungus-recorded-for-first-time-in-assam/",
+      "why": "A fungus that looks like coral on a forest floor extends its known range into the Indo-Burma biodiversity hotspot."
+    },
+    {
+      "category": "Science",
+      "country": "Switzerland",
+      "date": "2026-12-30",
+      "headline": "Swiss scientists let a fungus rot maple for nine months, then made a necklace that glows blue-green",
+      "id": "empa-glowing-wood-necklace",
+      "lat": 47.4,
+      "lon": 8.62,
+      "missed": "The glow costs the wood: beech lost nearly 12% of its mass in nine months, and outside experts disagree on whether glowing timber could ever light a building.",
+      "obscurity": 2,
+      "place": "Dübendorf",
+      "region": "Europe",
+      "source": "Smithsonian Magazine",
+      "summary": "Empa biologist Francis Schwarze's team grew Desarmillaria tabescens, a foxfire fungus, inside ash, beech, Norway maple and Scots pine; each wood glowed brightest at a different point, from three months for ash to nine for maple. Some pieces still glowed after two years of soaking and drying, and the team made a maple necklace as a demonstration.",
+      "url": "https://www.smithsonianmag.com/smart-news/you-could-one-day-light-up-a-room-by-wearing-wooden-jewelry-that-glows-thanks-to-a-bioluminescent-fungus-180990122/",
+      "why": "Foxfire, the eerie light of rotting logs, is being turned from folklore into a material."
+    }
+  ],
+  "track": {
+    "avgLeadDays": 3,
+    "flagged": 19,
+    "mainstream": 1,
+    "promoted": [
+      {
+        "date": "2026-12-21",
+        "flagged": "2026-12-18",
+        "id": "chile-los-bronces-spill"
+      }
+    ],
+    "since": "2026-12-06"
+  }
+}

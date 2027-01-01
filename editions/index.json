@@ -1,6 +1,14 @@
 {
   "editions": [
     {
+      "date": "2027-01-01",
+      "count": 8,
+      "bubbling": 6,
+      "headlines": 6,
+      "updated": "2027-01-01T06:11:00Z",
+      "lead": "A trawler stranded at Geraldton in 1976 played a TV villain, then dumped 15,000 cans of cannabis off Rio"
+    },
+    {
       "date": "2026-12-31",
       "count": 8,
       "bubbling": 6,
@@ -249,5 +257,5 @@
       "lead": "An entire island in Kiribati was told to pack up within 24 hours"
     }
   ],
-  "updated": "2026-12-31T18:17:18Z"
+  "updated": "2027-01-01T06:11:40Z"
 }
