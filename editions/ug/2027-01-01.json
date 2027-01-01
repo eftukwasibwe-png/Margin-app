@@ -1,0 +1,315 @@
+{
+  "bubbling": [
+    {
+      "bigScore": 2,
+      "category": "Health",
+      "country": "Uganda",
+      "date": "2026-12-27",
+      "firstFlagged": "2026-12-27",
+      "headline": "A woman dies in a stampede as Arua police break up a banned disco, as Ebola gathering rules bite in West Nile",
+      "id": "west-nile-ebola-enforcement",
+      "lat": 3.02,
+      "lon": 30.91,
+      "missed": "In Nebbi, police reportedly dispersed children at a daytime show, confiscated music equipment and caned organisers, while night discos still run in some towns, fuelling accusations of selective enforcement.",
+      "momentum": [
+        {
+          "date": "2026-11-19",
+          "text": "Written Health ministry clearance required for mass gatherings in border districts"
+        },
+        {
+          "date": "2026-12-07",
+          "text": "Directive keeps concerts, festivals and music shows suspended"
+        },
+        {
+          "date": "2026-12-22",
+          "text": "Arua district orders 10pm curfew to 29 Dec and bans fireworks without IGP clearance"
+        },
+        {
+          "date": "2026-12-26",
+          "text": "Woman trampled as revellers flee police at an unauthorised Arua disco"
+        }
+      ],
+      "nation": "Northern",
+      "obscurity": 3,
+      "place": "Ayivu West, Arua City",
+      "region": "Africa",
+      "signal": "medium",
+      "source": "Nile Post",
+      "summary": "A 20-year-old woman was trampled at about 1am on 26 December when revellers fled a police patrol enforcing Health ministry rules at an unauthorised disco at Andelizua Trading Centre in Arua City. Since 19 November, mass gatherings in high-risk border districts have needed written ministry clearance, and a 7 December directive keeps concerts and festivals suspended.",
+      "url": "https://nilepost.co.ug/crime/397022/woman-dies-in-stampede-as-revellers-flee-police-enforcing-ebola-restrictions-in-arua",
+      "watchFor": "A post-mortem result or arrests in the Arua case, complaints to the Human Rights Commission over the Nebbi canings, or a Health ministry decision on New Year gatherings.",
+      "why": "With New Year events still banned and enforcement described as uneven, further injuries or complaints could push the Health ministry and police to explain publicly how the Ebola restrictions are policed."
+    },
+    {
+      "bigScore": 2,
+      "category": "Economy",
+      "country": "Uganda",
+      "date": "2026-12-24",
+      "firstFlagged": "2026-12-24",
+      "headline": "Foot-and-mouth vaccination stalls in Ankole: Ntungamo reaches 5% of herds, Kazo threatens arrests",
+      "id": "ankole-fmd-vaccination-gap",
+      "lat": -0.88,
+      "lon": 30.26,
+      "missed": "Ntungamo leaders say cattle are being moved at night to Rukiga to dodge the quarantine and allege some enforcement staff are corrupt, a route by which the disease could reach Kigezi.",
+      "momentum": [
+        {
+          "date": "2026-12-21",
+          "text": "Groundbreaking for a national foot-and-mouth vaccine factory at Nakyesasa"
+        },
+        {
+          "date": "2026-12-23",
+          "text": "Ntungamo: about 5% of animals vaccinated; Ngoma raises UGX 4m of UGX 70m target"
+        },
+        {
+          "date": "2026-12-24",
+          "text": "Kazo council threatens action against farmers resisting vaccination"
+        }
+      ],
+      "nation": "Western",
+      "obscurity": 3,
+      "place": "Ntungamo and Kazo",
+      "region": "Africa",
+      "signal": "medium",
+      "source": "Nile Post",
+      "summary": "Ntungamo, under foot-and-mouth quarantine since February with livestock markets closed, has vaccinated about 32,000 of 632,000 animals, and its Ngoma sub-county has collected UGX 4 million of a UGX 70 million livestock revenue target. In neighbouring Kazo, where the disease is in nine sub-counties, the council has resolved to act against farmers who refuse to pay UGX 8,000 a cow, some of whom say vaccinated animals still died.",
+      "url": "https://nilepost.co.ug/news/396524/fmd-quarantine-leaves-ntungamo-sub-county-with-shs4m-in-livestock-revenue-against-shs70m-target",
+      "watchFor": "Arrests of farmers in Kazo, the Ntungamo vaccination drive planned for early January, the quarantine being extended, or foot-and-mouth reported in Rukiga.",
+      "why": "With markets shut across two cattle districts and vaccination far below target, a prolonged quarantine or arrests of farmers could turn a local animal-health problem into a national question over the vaccination programme."
+    },
+    {
+      "bigScore": 2,
+      "category": "Society",
+      "country": "Uganda",
+      "date": "2026-12-19",
+      "firstFlagged": "2026-12-21",
+      "headline": "In Zombo, dead pensioners' grants sit unclaimed in the bank while the living wait for a promised lower age",
+      "id": "sage-unclaimed-zombo",
+      "lat": 2.51,
+      "lon": 30.91,
+      "missed": "Census figures cited by Nile Post show Zombo has 18,563 people aged 60 or over but only 3,288 aged 80 or over; our search found no other outlet reporting the unclaimed money.",
+      "momentum": [
+        {
+          "date": "2026-09-30",
+          "text": "Minister: cut in SAGE age to 65 is stalled by a UGX 252bn funding gap"
+        },
+        {
+          "date": "2026-12-19",
+          "text": "SAGE officer reveals about UGX 375m unclaimed for Zombo's deceased beneficiaries"
+        },
+        {
+          "date": "2026-12-26",
+          "text": "Older persons' council meets in Zombo, urges NGOs to fill gaps; UGX 252bn gap still cited"
+        }
+      ],
+      "nation": "Northern",
+      "obscurity": 4,
+      "place": "Zombo",
+      "region": "Africa",
+      "signal": "medium",
+      "source": "Nile Post",
+      "summary": "An officer for SAGE, the state grant for older people, says about UGX 375 million owed to deceased beneficiaries in Zombo is unclaimed at Centenary Bank, and the total could near UGX 1 billion, because paperwork is delayed, especially by parish chiefs. Older residents there also want the age for the state grant cut from 80 to 60.",
+      "url": "https://nilepost.co.ug/news/395830/zombo-elders-want-sage-eligibility-age-reduced-from-80-to-60",
+      "watchFor": "Figures for unclaimed SAGE money from other districts, action against parish chiefs, or funding for the lower qualifying age in the 2027/28 budget.",
+      "why": "If the same paperwork problem exists in other districts, families nationwide could be owed grant money, adding pressure over a cut in the qualifying age to 65 that Cabinet approved but did not fund."
+    },
+    {
+      "bigScore": 1,
+      "category": "Health",
+      "country": "Uganda",
+      "date": "2026-12-29",
+      "firstFlagged": "2026-12-30",
+      "headline": "Kampala food-rights group sues to halt an East African model that would grade foods by sugar, salt and fat",
+      "id": "eac-nutrient-profile-lawsuit",
+      "lat": 0.32,
+      "lon": 32.58,
+      "missed": "The group objects to alleged conflicts of interest in the drafting, not to the tool itself, which it calls a scientific health tool; our search found no other outlet reporting the case.",
+      "momentum": [
+        {
+          "date": "2026-12-29",
+          "text": "CEFROHT files EACJ case seeking an injunction against the regional nutrient model"
+        }
+      ],
+      "nation": "Central",
+      "obscurity": 4,
+      "place": "Kampala",
+      "region": "Africa",
+      "signal": "low",
+      "source": "Nile Post",
+      "summary": "The Centre for Food and Adequate Living Rights (CEFROHT) filed a case at the East African Court of Justice in Kampala on 29 December, seeking a permanent injunction to stop an EAC standards committee developing a regional nutrient profile model. The model would set thresholds for sugar, salt, fat, sweeteners and caffeine to classify processed foods as healthy or unhealthy.",
+      "url": "https://nilepost.co.ug/court/397217/east-african-standards-body-sued-over-proposed-regional-food-nutrition-model",
+      "watchFor": "A first hearing date at the EACJ, a response from the EAC Secretariat, or Uganda's standards bureau taking a public position on the model.",
+      "why": "Once adopted the model would have regional effect, so a court fight over who drafts it could shape food labelling, marketing to children and food taxes across the EAC, including Uganda."
+    },
+    {
+      "bigScore": 1,
+      "category": "Society",
+      "country": "Uganda",
+      "date": "2026-12-30",
+      "firstFlagged": "2026-12-30",
+      "headline": "Cattle theft brings a 10pm curfew to Kitgum's Namokora, with herds kept in army-guarded kraals",
+      "id": "kitgum-namokora-curfew",
+      "lat": 3.33,
+      "lon": 33.1,
+      "missed": "Military intelligence says some Karamoja youths, including students returning to school, steal cattle to pay fees, and the army's 5th Division says it only enforces curfews that local leaders announce.",
+      "momentum": [
+        {
+          "date": "2026-12-30",
+          "text": "Namokora security committee imposes 10pm curfew in trading centres"
+        }
+      ],
+      "nation": "Northern",
+      "obscurity": 4,
+      "place": "Namokora, Kitgum",
+      "region": "Africa",
+      "signal": "low",
+      "source": "New Vision",
+      "summary": "Security officials in Namokora sub-county have ordered trading-centre shops to close by 10pm and told residents of all 16 villages to avoid moving at night and keep livestock in kraals guarded by UPDF soldiers. Leaders blame rustlers from Karamoja and South Sudan, and increasingly theft within communities.",
+      "url": "https://www.newvision.co.ug/category/news/rampant-cattle-theft-prompts-10pm-curfew-in-k-NV_246492_122026",
+      "watchFor": "Neighbouring sub-counties adopting curfews, a large raid, or a joint Acholi-Karamoja security meeting.",
+      "why": "If raids continue, curfews could spread to other Acholi sub-counties on the Karamoja border and renew pressure on the army and district leaders over cross-border cattle theft."
+    },
+    {
+      "bigScore": 1,
+      "category": "Society",
+      "country": "Uganda",
+      "date": "2026-12-30",
+      "firstFlagged": "2027-01-01",
+      "headline": "Apac councillors vote to halt highway works until families of people killed by contractor trucks are paid",
+      "id": "apac-masindi-port-road-deaths",
+      "lat": 1.93,
+      "lon": 32.5,
+      "missed": "Only Daily Express has reported the councillors' resolution; our search found no national outlet covering it, and police findings on the crashes have not been made public.",
+      "momentum": [
+        {
+          "date": "2026-12-16",
+          "text": "Ibuje LC3 chairperson Alex Ogota killed by a truck on the road works"
+        },
+        {
+          "date": "2026-12-28",
+          "text": "Joint council resolves to seek suspension of works until victims' families are paid"
+        },
+        {
+          "date": "2026-12-30",
+          "text": "Maruzi MP pledges to raise the deaths in Parliament"
+        }
+      ],
+      "nation": "Northern",
+      "obscurity": 4,
+      "place": "Ibuje, Apac",
+      "region": "Africa",
+      "signal": "low",
+      "source": "Daily Express",
+      "summary": "A joint council meeting in Ibuje resolved to ask for a temporary suspension of Sadeem Al Kuwait's works on the Apac-Masindi Port highway after sub-county chairperson Alex Ogota was struck and killed by a truck on 16 December. Councillors say about five people have died in crashes since the works began, and Maruzi MP Peter Obong Acuda says he will raise the matter in Parliament.",
+      "url": "https://dailyexpress.co.ug/2026/12/30/apac-leaders-want-roadworks-halted-after-series-of-fatal-accidents/",
+      "watchFor": "The contractor's response, police findings on the crashes, the MP raising it in Parliament, or the works ministry suspending the works.",
+      "why": "A council resolution against a national road contractor, backed by an MP, could draw the works ministry and Parliament into questions of safety and compensation on a major northern route."
+    }
+  ],
+  "date": "2027-01-01",
+  "generatedAt": "2027-01-01T05:44:57Z",
+  "headlines": [
+    {
+      "category": "Economy",
+      "country": "Uganda",
+      "coveredBy": [
+        "New Vision",
+        "The Independent (Uganda)",
+        "Uganda Radio Network"
+      ],
+      "date": "2026-12-31",
+      "headline": "Museveni sets 22 January for Uganda's first commercial oil, two decades after crude was found",
+      "id": "first-oil-jan-22",
+      "lat": 1.43,
+      "lon": 31.35,
+      "missed": "Tanzania's planning had assumed pumping from Hoima would begin in December, and reports of Kingfisher's opening rate differ: New Vision says about 20,000 barrels a day, the Independent 40,000.",
+      "nation": "Western",
+      "place": "Hoima and the Lake Albert fields",
+      "region": "Africa",
+      "source": "New Vision",
+      "summary": "President Museveni says he will switch on Uganda's first commercial crude flow on 22 January, starting with CNOOC's Kingfisher field, with TotalEnergies' larger Tilenga project due by 30 April. He warned pump prices will not fall soon because the crude will be exported through the 1,443 km pipeline to Tanga, which was 97.5% complete on 28 December.",
+      "url": "https://www.newvision.co.ug/category/news/uganda-sets-january-22-for-first-oil-NV_246558_012027"
+    },
+    {
+      "category": "Society",
+      "country": "Uganda",
+      "coveredBy": [
+        "Nile Post",
+        "New Vision",
+        "Uganda Radio Network"
+      ],
+      "date": "2026-12-31",
+      "headline": "Police arrest Pallaso and 10 of his entourage at Enkuuka as court orders Alien Skin's arrest",
+      "id": "eggaali-entourage-crackdown",
+      "lat": 0.3,
+      "lon": 32.56,
+      "missed": "Police had also barred political attire and messages at Enkuuka, and about two-thirds of the 32 remanded from Alien Skin's group are in their twenties.",
+      "nation": "Central",
+      "place": "Lubiri, Mengo, and Makindye, Kampala",
+      "region": "Africa",
+      "source": "Nile Post",
+      "summary": "Police arrested musician Pallaso (Pius Mayanja) and 10 members of his Eggaali group at CBS FM's Enkuuka New Year event at Lubiri, Mengo, saying they defied festive-season directives on such entourages at public events. The same day Makindye court issued an arrest warrant for musician Alien Skin and remanded 32 alleged members of his Fangone Forest group to Luzira until 19 January over a 27 December clash in which a police officer was allegedly assaulted.",
+      "url": "https://nilepost.co.ug/news/397610/pallaso-10-group-members-arrested-over-eggaali-at-enkuuka"
+    },
+    {
+      "category": "Society",
+      "country": "Uganda",
+      "coveredBy": [
+        "New Vision",
+        "Nile Post",
+        "Daily Monitor"
+      ],
+      "date": "2026-12-31",
+      "headline": "Ugandans cross into 2027 at overnight prayers and fireworks sites under heightened security",
+      "id": "new-year-crossover-2027",
+      "lat": 0.35,
+      "lon": 32.58,
+      "missed": "In Yumbe, the security committee kept its ban on night discos through New Year, citing break-ins, robberies and defilement, and cleared only two venues for fireworks.",
+      "nation": "Uganda-wide",
+      "place": "Kampala and across Uganda",
+      "region": "Africa",
+      "source": "New Vision",
+      "summary": "Crowds marked the new year at overnight services from Namirembe and Rubaga to the Kiwamirembe shrine in Wakiso, and at fireworks sites from Anaka in Nwoya to Lira City, after Presidency minister Milly Babalanda told district commissioners and security agencies to step up vigilance. At Namirembe, Bishop Moses Banja used his sermon to raise kidnappings, suspected ritual killings of children and detentions of young people.",
+      "url": "https://www.newvision.co.ug/category/news/ugandans-usher-in-2027-with-prayers-and-firew-NV_246578_012027"
+    }
+  ],
+  "note": "Museveni's 22 January date for first oil leads a quiet New Year's Day. A new watchlist item follows deadly highway works in Apac, and a thin holiday news week yields one verified Margin story.",
+  "stories": [
+    {
+      "category": "Culture",
+      "country": "Uganda",
+      "date": "2026-12-30",
+      "headline": "Lango's paramount chief asks clergy to promote Lango names at baptisms so faith doesn't estrange people",
+      "id": "lango-baptism-names",
+      "lat": 1.93,
+      "lead": true,
+      "lon": 32.5,
+      "missed": "He placed indigenous traditional science alongside names among the knowledge he fears is being lost, and told clan heads to enforce cultural norms rather than be 'leaders in name only'.",
+      "nation": "Northern",
+      "obscurity": 4,
+      "place": "Ibuje, Apac",
+      "region": "Africa",
+      "source": "Daily Express",
+      "summary": "At an end-of-year press conference at his home in Ibuje, Apac, on 29 December, Lango Paramount Chief Michael Moses Odongo Okune asked religious leaders to promote authentic Lango names at baptisms and other ceremonies. He argued that Christianity should not leave people cut off from their own culture, and set out a 2027 agenda that includes a Lango Cultural Palace and a Milton Obote Memorial Airport.",
+      "url": "https://dailyexpress.co.ug/2026/12/30/lango-demands-billions-in-govt-pledges-sets-cultural-agenda-for-2027/",
+      "why": "It shows a cultural institution trying to slow the quiet loss of local names through the font rather than through law or politics."
+    }
+  ],
+  "track": {
+    "avgLeadDays": 4.5,
+    "flagged": 18,
+    "mainstream": 2,
+    "promoted": [
+      {
+        "date": "2026-12-17",
+        "flagged": "2026-12-10",
+        "id": "eudr-coffee-countdown"
+      },
+      {
+        "date": "2026-12-31",
+        "flagged": "2026-12-29",
+        "id": "kampala-mukono-railway-evictions"
+      }
+    ],
+    "since": "2026-12-08"
+  }
+}
