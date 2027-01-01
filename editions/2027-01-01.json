@@ -768,7 +768,7 @@
       }
     ]
   },
-  "generatedAt": "2027-01-01T06:11:00Z",
+  "generatedAt": "2027-01-01T12:11:00Z",
   "headlines": [
     {
       "category": "Conflict",
@@ -779,8 +779,8 @@
         "AP",
         "New York Times"
       ],
-      "date": "2026-12-31",
-      "headline": "Iran says 13 ships hit its mines near Hormuz in two nights as Trump weighs new strikes and oil jumps 5%",
+      "date": "2027-01-01",
+      "headline": "Oil tops $90 as more tankers are hit near Hormuz and Israel opens shelters over possible US strikes",
       "id": "iran-hormuz-strikes",
       "lat": 26.45,
       "lon": 56.35,
@@ -788,8 +788,27 @@
       "place": "Strait of Hormuz",
       "region": "Middle East",
       "source": "Al Jazeera",
-      "summary": "Iran's army says 13 ships struck naval mines in a zone east of the Strait of Hormuz over two nights, seven of them late on 30 December, a claim Reuters could not verify, and Brent crude rose 5.4% to $88.85 a barrel. Trump met senior security officials at Mar-a-Lago as he weighs resuming strikes, while Foreign Minister Abbas Araghchi said Iran was more ready for war than ever.",
+      "summary": "Iran's Revolutionary Guards say four tankers were hit after entering a zone Iran has barred, and India says three seafarers from the MT Al Faya, two of them Indian, are missing; oil rose above $90 a barrel on 1 January, Reuters reported. Trump said nothing was imminent after meeting security officials, while Israeli cities opened shelters and Iran prepared to host foreign ministers from Pakistan, Qatar, Turkey, Saudi Arabia and Egypt on 3 January.",
       "url": "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines"
+    },
+    {
+      "category": "Conflict",
+      "country": "Cuba",
+      "coveredBy": [
+        "Al Jazeera",
+        "AP"
+      ],
+      "date": "2026-12-31",
+      "headline": "Cuba cuts ties with Washington after US jets bomb a naval site in Havana's port, the gravest since 1961",
+      "id": "us-strike-cuba-havana",
+      "lat": 23.13,
+      "lon": -82.35,
+      "missed": "Homes about 200 m from the targets had windows and roofs smashed, and Foreign Minister Bruno Rodríguez says the strike endangered roughly 6,000 people living nearby.",
+      "place": "Port of Havana",
+      "region": "Americas",
+      "source": "Al Jazeera",
+      "summary": "US F-35s dropped 32 bombs on a naval facility in Havana's port before dawn on 28 December, with Trump claiming without evidence that it held offensive drones and missiles; Cuba, which reports one person wounded, broke off diplomatic relations. On 31 December Deputy Foreign Minister Carlos Fernández de Cossío said talks with the US were still possible, as Cuba's military stepped up its presence in the capital.",
+      "url": "https://aljazeera.com/news/2026/12/28/us-launches-strike-on-cuba-what-we-know"
     },
     {
       "category": "Conflict",
@@ -801,7 +820,7 @@
         "Reuters"
       ],
       "date": "2027-01-01",
-      "headline": "Russia-Ukraine New Year truce largely holds after a 700-prisoner swap, though a Kharkiv drone kills a teenager",
+      "headline": "Russia-Ukraine New Year truce largely holds after a 700-prisoner swap, though a Kharkiv drone kills a teen",
       "id": "ukraine-prisoner-swap",
       "lat": 50.45,
       "lon": 30.52,
