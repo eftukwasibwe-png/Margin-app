@@ -1,0 +1,480 @@
+{
+ "bubbling": [
+  {
+   "bigScore": 2,
+   "category": "Technology",
+   "country": "United Kingdom",
+   "date": "2026-12-30",
+   "firstFlagged": "2026-12-30",
+   "headline": "Sanctioned Russian tankers loitered for days near the cable that carries Shetland and Orkney's internet",
+   "id": "shadow-fleet-shefa2-cable",
+   "lat": 60.4,
+   "lon": -2.5,
+   "missed": "Prisma briefly switched its tracker back on while heading for the cable, then went dark again; a monitoring firm says the cable may be an indirect target for mapping or intelligence.",
+   "momentum": [
+    {
+     "date": "2026-12-28",
+     "text": "Tankers Listiga and Prisma leave the Shefa-2 area after days loitering over Christmas"
+    },
+    {
+     "date": "2026-12-28",
+     "text": "Both ships switch off AIS after media reports; MoD gives only a general statement"
+    },
+    {
+     "date": "2026-12-29",
+     "text": "Shetland Times: Centre for Information Resilience calls the ships' behaviour suspicious"
+    },
+    {
+     "date": "2026-12-30",
+     "text": "Northern Isles MP Alistair Carmichael calls for security to be stepped up"
+    }
+   ],
+   "nation": "Scotland",
+   "obscurity": 4,
+   "place": "Off Shetland, towards the Faroe Islands",
+   "region": "Europe",
+   "signal": "medium",
+   "source": "The Shetland Times",
+   "summary": "The UK-sanctioned tankers Listiga and Prisma spent several days around Christmas near the Shefa-2 subsea cable between Shetland and the Faroes, then stopped broadcasting their positions on 28 December after media reports. The Ministry of Defence gave only a general statement, and Orkney and Shetland MP Alistair Carmichael is now calling for security to be stepped up.",
+   "url": "https://www.shetlandtimes.co.uk/news/suspicious-behaviour-russian-shadow-fleet-lingers-near-s-453667/",
+   "watchFor": "A specific Royal Navy or MoD statement on the two tankers, Commons questions when MPs return in January, or any new fault on Shefa-2.",
+   "why": "If ministers, the Navy or MPs respond, or the cable fails again, a Northern Isles security worry could become a national story about protecting undersea infrastructure from Russia."
+  },
+  {
+   "bigScore": 2,
+   "category": "Economy",
+   "country": "United Kingdom",
+   "date": "2026-12-30",
+   "firstFlagged": "2026-12-20",
+   "headline": "Holyrood will review island air links in the New Year while weighing a six-flight cap on islanders' discounts",
+   "id": "ads-flight-cap",
+   "lat": 58.21,
+   "lon": -6.39,
+   "missed": "Flynn's own letter confirms no island communities impact assessment has yet been done, though the cap sits in the draft budget MSPs vote on in the New Year.",
+   "momentum": [
+    {
+     "date": "2026-12-21",
+     "text": "Shetland MSP Goodlad seeks exemptions; constituents say that is not enough"
+    },
+    {
+     "date": "2026-12-22",
+     "text": "Flynn confirms a New Year review of isles air links; cap 'likely' six return flights"
+    },
+    {
+     "date": "2026-12-22",
+     "text": "Loganair says it is 'concerned' and will seek a meeting with ministers over the cap"
+    },
+    {
+     "date": "2026-12-22",
+     "text": "Western Isles MSP and MP call the review 'disingenuous'; no impact assessment yet"
+    },
+    {
+     "date": "2026-12-24",
+     "text": "Orkney MSP McArthur calls the impact assessment 'tick-box'; Orkney council wants evidence published"
+    },
+    {
+     "date": "2026-12-30",
+     "text": "Loganair publicly calls on ministers to drop the cap: 'a step in the wrong direction'"
+    }
+   ],
+   "nation": "Scotland",
+   "obscurity": 4,
+   "place": "Stornoway, Isle of Lewis",
+   "region": "Europe",
+   "signal": "medium",
+   "source": "The Orcadian",
+   "summary": "Transport Secretary Stephen Flynn plans to cap Air Discount Scheme use at six return flights a year to save about £3m, with the saving already built into a proposed £85.4m air services budget for 2027/28, and a review of island air links in the New Year. Orkney MSP Liam McArthur calls the island impact assessment 'the very definition of a tick-box exercise', and Orkney Islands Council is demanding the evidence on how many residents would be hit.",
+   "url": "https://orcadian.co.uk/island-impact-assessments-have-become-the-very-definition-of-a-tick-box-exercise-amid-air-discount-cap-plans/",
+   "watchFor": "Publication of the island communities impact assessment, the remit of the New Year air services review, and whether the cap survives the 2027/28 Scottish budget vote.",
+   "why": "With the islands' airline, the SNP's own island branch and MPs of several parties opposed, a cut to a lifeline subsidy could become a Scotland-wide budget row."
+  },
+  {
+   "bigScore": 2,
+   "category": "Economy",
+   "country": "United Kingdom",
+   "date": "2026-12-18",
+   "firstFlagged": "2026-12-25",
+   "headline": "Ministers freeze grid offers for post-2030 projects, leaving data centres and renewables in limbo",
+   "id": "grid-gate2-pause",
+   "lat": 51.5,
+   "lon": -0.13,
+   "missed": "The National found 28 data-centre connection bids in Scotland totalling about 8.9GW, more than twice Scotland's peak demand, yet NESO keeps no public register of demand connections.",
+   "momentum": [
+    {
+     "date": "2026-12-18",
+     "text": "DESNZ letter halts Gate 2 Phase 2 offers with immediate effect; NESO stops issuing them"
+    },
+    {
+     "date": "2026-12-18",
+     "text": "Trade press reports industry fury: 'getting coal for Christmas'"
+    },
+    {
+     "date": "2026-12-20",
+     "text": "Sunday National: 28 Scottish data-centre bids, about 8.9GW, face uncertainty"
+    },
+    {
+     "date": "2026-12-22",
+     "text": "Shetland News: island renewable developers seek clarification on the suspension"
+    }
+   ],
+   "nation": "UK-wide",
+   "obscurity": 3,
+   "place": "Westminster",
+   "region": "Europe",
+   "signal": "medium",
+   "source": "Solar Power Portal",
+   "summary": "Energy Security Secretary Miatta Fahnbulleh and minister Michael Shanks wrote to the National Energy System Operator on 18 December ordering an immediate halt to 'Gate 2 Phase 2' connection offers for projects due to connect from around 2030. Ministers say parts of that queue are oversubscribed and risk stranded assets paid for by bill payers; developers say viable, consented schemes are caught up, with no date for a new application window.",
+   "url": "https://www.solarpowerportal.co.uk/solar-planning/government-pauses-gate-2-phase-2-grid-connections-offers",
+   "watchFor": "When DESNZ sets out its further reforms and reopens an application window, and whether Ofgem, Holyrood ministers or MPs challenge the pause.",
+   "why": "If consented wind, solar and data-centre schemes cannot connect until well into the 2030s, a technical queue reset could become a national row over growth and clean-power targets."
+  },
+  {
+   "bigScore": 2,
+   "category": "Environment",
+   "country": "United Kingdom",
+   "date": "2026-12-22",
+   "firstFlagged": "2026-12-24",
+   "headline": "Wales' biggest opencast mine owes up to £120m in restoration, but its owner wants to do £15m",
+   "id": "ffos-y-fran-restoration",
+   "lat": 51.77,
+   "lon": -3.33,
+   "missed": "A 2024 Senedd committee report described 'epic mismanagement' at the mine, and residents say coal was dug illegally for 14 months after the licence expired in September 2022.",
+   "momentum": [
+    {
+     "date": "2026-12-22",
+     "text": "Welsh Government has already called in the scheme; Nation.Cymru reveals racehorse and car spending"
+    }
+   ],
+   "nation": "Wales",
+   "obscurity": 4,
+   "place": "Ffos-y-fran, Merthyr Tydfil",
+   "region": "Europe",
+   "signal": "low",
+   "source": "Nation.Cymru",
+   "summary": "The operator of Ffos-y-fran set aside £86.4m to restore the site but says it cannot afford a job now costed at up to £120m, and has proposed a £15m scheme that the Welsh Government has called in for its planning inspectorate to decide. A Nation.Cymru investigation says the parent company has run 13 racehorses in the past year and paid nearly £50m in dividends and royalties since 2017.",
+   "url": "https://nation.cymru/news/businessman-trying-to-avoid-mine-reclamation-under-scrutiny-over-spending-on-race-horses-and-cars",
+   "watchFor": "The Planning and Environment Decisions Wales ruling on the £15m restoration plan, and any Senedd or ministerial response to the spending revelations.",
+   "why": "A ruling letting the operator walk away from most of a £120m liability would set a precedent for every coal site left to restore across Wales and beyond."
+  },
+  {
+   "bigScore": 1,
+   "category": "Politics",
+   "country": "United Kingdom",
+   "date": "2026-12-28",
+   "firstFlagged": "2026-12-29",
+   "headline": "Wales will control £7.5m a year of youth justice funding from April, its first slice of justice powers",
+   "id": "wales-youth-justice-devolution",
+   "lat": 51.48,
+   "lon": -3.18,
+   "missed": "Welsh ministers get no power to raise the age of criminal responsibility or replace centralised custody, and the Ministry of Justice keeps setting national standards for England and Wales.",
+   "momentum": [
+    {
+     "date": "2026-12-28",
+     "text": "MoJ and Welsh Government agree youth justice funding handover from April 2027"
+    }
+   ],
+   "nation": "Wales",
+   "obscurity": 4,
+   "place": "Cardiff",
+   "region": "Europe",
+   "signal": "low",
+   "source": "Nation.Cymru",
+   "summary": "Under a deal with the Ministry of Justice, the Welsh Government will decide from April 2027 how about £7.5m a year in youth justice grants is structured and shared out, and will lead oversight of local youth justice services. Welsh ministers say only full devolution of justice and policing will do, and Andy Burnham says he is open to continuing the conversation.",
+   "url": "https://nation.cymru/news/welsh-government-secures-new-justice-responsibilities-despite-westminsters-resistance-to-further-devolution",
+   "watchFor": "A formal UK Government reply to the Senedd's call for full justice and policing devolution, and how the cut to 20 police forces treats Wales.",
+   "why": "With the Senedd voting 50 to 32 for wider devolution and police forces about to be merged, a first concession could turn Wales' justice settlement into a UK constitutional row."
+  },
+  {
+   "bigScore": 1,
+   "category": "Economy",
+   "country": "United Kingdom",
+   "date": "2026-12-27",
+   "firstFlagged": "2026-12-28",
+   "headline": "Dublin is pressed to seek mediation or arbitration in the Rockall fishing row with the UK",
+   "id": "rockall-fishing-row",
+   "lat": 57.6,
+   "lon": -13.69,
+   "missed": "Scotland's own Rockall haddock fishery has been recertified by the MSC until 2031, potentially putting an extra 8,600 tonnes on the market for its 30-boat fleet.",
+   "momentum": [
+    {
+     "date": "2026-12-27",
+     "text": "Donegal TD presses the Dáil on Rockall access; Irish minister won't comment on mediation"
+    }
+   ],
+   "nation": "Scotland",
+   "obscurity": 4,
+   "place": "Rockall, off the Western Isles",
+   "region": "Europe",
+   "signal": "low",
+   "source": "We Love Stornoway",
+   "summary": "Donegal TD Pádraig Mac Lochlainn asked in the Dáil before Christmas for an update on talks to restore Irish boats' access to the fishing grounds around Rockall, about 230 miles west of North Uist, and the Irish Government is being urged to consider international mediation or arbitration. Minister of State Timmy Dooley would not comment on mediation, saying only that he is committed to finding a way forward.",
+   "url": "https://welovestornoway.com/index.php/articles/44832-rockall-fishing-row-intensifies",
+   "watchFor": "Whether the Irish Government formally proposes mediation or arbitration, and any response from the UK or Scottish governments.",
+   "why": "If Dublin takes the dispute to international mediation or arbitration, a niche fishing quarrel could become a UK–Ireland diplomatic story."
+  },
+  {
+   "bigScore": 2,
+   "category": "Environment",
+   "country": "United Kingdom",
+   "date": "2026-12-31",
+   "firstFlagged": "2027-01-01",
+   "headline": "A 44-point report on Welsh water pollution reaches ministers as Dŵr Cymru's serious incidents rise 50%",
+   "id": "wales-water-pollution-report",
+   "lat": 51.48,
+   "lon": -3.18,
+   "missed": "Welsh Water blames four of its nine serious 2025 incidents on repeated failures of one south Wales pipe, the Marlas rising main, now being replaced for £30m.",
+   "momentum": [
+    {
+     "date": "2026-10-30",
+     "text": "NRW data: Welsh Water serious pollution incidents up from six to nine in 2025"
+    },
+    {
+     "date": "2026-12-31",
+     "text": "Environmental protection assessor's report with 44 recommendations sent to ministers"
+    }
+   ],
+   "nation": "Wales",
+   "obscurity": 4,
+   "place": "Cardiff",
+   "region": "Europe",
+   "signal": "medium",
+   "source": "Nation.Cymru",
+   "summary": "The Interim Environmental Protection Assessor for Wales has sent ministers an independent report on sewage, farm and chemical pollution and on whether Natural Resources Wales can regulate effectively; its 44 recommendations are due to be published in January. Serious pollution incidents involving Dŵr Cymru rose from six in 2024 to nine in 2025, the most under the current assessment system.",
+   "url": "https://nation.cymru/news/report-on-water-pollution-crisis-submitted-to-welsh-ministers",
+   "watchFor": "Publication of the assessor's 44 recommendations in January, and whether ministers or the Senedd act on NRW's regulatory capacity.",
+   "why": "If the report finds Wales' regulator lacks the capacity to police its water company, it could feed into the UK-wide row over failing water firms and public ownership."
+  }
+ ],
+ "date": "2027-01-01",
+ "generatedAt": "2027-01-01T06:02:38Z",
+ "headlines": [
+  {
+   "category": "Climate",
+   "country": "United Kingdom",
+   "coveredBy": [
+    "PA Media",
+    "The Independent",
+    "BBC News",
+    "ITV News",
+    "The Telegraph"
+   ],
+   "date": "2027-01-01",
+   "headline": "Storm Eric greets 2027 with 70mph gusts in the far south-west and snow warnings from Wales to north London",
+   "id": "storm-eric-new-year",
+   "lat": 50.26,
+   "lon": -5.05,
+   "missed": "Cornish coverage noted the RNLI had urged people to postpone New Year's Day sea swims because of the large waves forecast along the coast.",
+   "nation": "UK-wide",
+   "place": "Cornwall, Isles of Scilly and southern England",
+   "region": "Europe",
+   "source": "PA Media",
+   "summary": "A Met Office wind warning covers Cornwall, Devon and Scilly from 3am to midday, with a small chance of gusts above 80mph, while yellow snow warnings run until 3pm across much of southern and mid Wales and southern, central and eastern England. Ice warnings cover Scotland down to the Midlands, and Northern Ireland, until 11am, and England is under a cold health alert until 4 January.",
+   "url": "https://www.irishnews.com/news/uk/cold-health-alerts-issued-ahead-of-snow-and-gales-on-new-years-day-S2ZZXV7OVBOHZPCKQPLU7Q3Q7Q/"
+  },
+  {
+   "category": "Economy",
+   "country": "United Kingdom",
+   "coveredBy": [
+    "PA Media",
+    "The Independent"
+   ],
+   "date": "2026-12-31",
+   "headline": "Energy bills jump 26% today as Ofgem's cap reaches £2,166, and April may bring only an £18 cut",
+   "id": "price-cap-26pc-january",
+   "lat": 51.5,
+   "lon": -0.13,
+   "missed": "The £100 Household Energy Payment going to bands A to D households this month covers England only so far, and Northern Ireland sits outside Ofgem's cap altogether.",
+   "nation": "UK-wide",
+   "place": "Great Britain",
+   "region": "Europe",
+   "source": "PA Media",
+   "summary": "Ofgem's price cap rises £443 to £2,166 a year for a typical dual-fuel household in England, Scotland and Wales from 1 January, with the gas unit rate above its 2022-23 peak. Cornwall Insight forecasts a fall of just 1% in April because rising grid costs will swallow most of a £130 drop in wholesale costs.",
+   "url": "https://www.irishnews.com/news/uk/soaring-energy-price-cap-to-fall-by-just-1-from-april-latest-forecast-GOEQZSSS55P6RLIBEVKII6CXOM/"
+  },
+  {
+   "category": "Society",
+   "country": "United Kingdom",
+   "coveredBy": [
+    "PA Media",
+    "ITV News"
+   ],
+   "date": "2026-12-31",
+   "headline": "New Mexico inquiry hears Epstein trafficked a woman from Britain and that Andrew stayed at his ranch",
+   "id": "epstein-ranch-british-woman",
+   "lat": 51.5,
+   "lon": -0.13,
+   "missed": "The commission's wider finding was that New Mexico authorities kept deferring to New York, Palm Beach and Virgin Islands inquiries; it makes 18 recommendations, including longer limitation periods.",
+   "nation": "UK-wide",
+   "place": "Zorro Ranch, New Mexico (UK angle)",
+   "region": "Europe",
+   "source": "PA Media",
+   "summary": "A New Mexico truth commission report includes a mother's account that her mostly non-verbal daughter was trafficked from Britain to Epstein's Zorro Ranch, and a former housekeeper's recollection that Andrew Mountbatten-Windsor stayed about three days around 2000 or 2001. The report makes no accusation against Andrew over the visit, and he has consistently denied Virginia Giuffre's allegations.",
+   "url": "https://www.irishnews.com/news/uk/epstein-trafficked-woman-from-britain-to-new-mexico-ranch-AF6SXGJKPVLFJIYEQ7FJGDPAZU/"
+  },
+  {
+   "category": "Society",
+   "country": "United Kingdom",
+   "coveredBy": [
+    "PA Media"
+   ],
+   "date": "2026-12-30",
+   "headline": "Nick Park is knighted and Sarah Storey made a Dame Grand Cross in a New Year list of 1,171 people",
+   "id": "new-year-honours-2027",
+   "lat": 51.5,
+   "lon": -0.13,
+   "missed": "Among the quieter names, Orkney's Arthur Johnson gets a BEM for 27 years of daily Met Office weather readings, and 69.2% of all recipients live outside London and the South East.",
+   "nation": "UK-wide",
+   "place": "Across the UK",
+   "region": "Europe",
+   "source": "Sky Sports",
+   "summary": "The King's New Year Honours 2027 knight Wallace and Gromit creator Nick Park and raise Paralympian Sarah Storey to Dame Grand Cross for her active travel work, while Lando Norris, Shirley Ballas and Sarah Millican become MBEs. Of the 1,171 recipients, 1,030 are at BEM, MBE or OBE level, the oldest aged 102 and the youngest 20.",
+   "url": "https://www.skysports.com/f1/news/13628603/kings-new-years-honours-list-lando-norris-and-jonny-bairstow-among-sports-stars-recognised-in-2027-edition"
+  },
+  {
+   "category": "Politics",
+   "country": "United Kingdom",
+   "coveredBy": [
+    "PA Media",
+    "BBC News",
+    "The Independent"
+   ],
+   "date": "2026-12-30",
+   "headline": "Stormont files show ministers defended spending £120,000 of public money on George Best's 2005 funeral",
+   "id": "proni-files-best-funeral",
+   "lat": 54.6,
+   "lon": -5.83,
+   "missed": "The same release shows officials bought 'Titanic's little sister', the SS Nomadic, at a French auction where there were no other bidders, and sent a 'polite get lost' to would-be flag designers.",
+   "nation": "Northern Ireland",
+   "place": "Stormont, Belfast",
+   "region": "Europe",
+   "source": "PA Media",
+   "summary": "More than 850 files from 2005 and 2006, released under the 20-year rule, show Peter Hain and other ministers called the funeral spending fully justified after complaints reached MPs. Most of the money paid for safety for about 32,000 people who watched the cortege and service.",
+   "url": "https://uk.news.yahoo.com/george-best-funeral-complaints-over-000100154.html"
+  }
+ ],
+ "note": "2027 opens with Storm Eric and a 26% jump in energy bills. In the margins: Kirkwall's ba' maker signs off, a pine marten in Glasgow, a first-for-Britain slime mould, and a Conwy Valley cherry that thinks it's spring.",
+ "stories": [
+  {
+   "category": "Culture",
+   "country": "United Kingdom",
+   "date": "2026-12-30",
+   "headline": "Kirkwall's ba' maker, who once ground cork in a butcher's mincer, sees his 43rd and last ba' thrown today",
+   "id": "orkney-last-ba-edgar-gibson",
+   "lat": 58.98,
+   "lead": true,
+   "lon": -2.96,
+   "missed": "The craft stays in the family: his brother Sigurd will make the men's ba' from now on, continuing a tradition their father restarted in the 1960s when Kirkwall had no makers.",
+   "nation": "Scotland",
+   "obscurity": 5,
+   "place": "Kirkwall, Orkney",
+   "region": "Europe",
+   "source": "The Orcadian",
+   "summary": "Edgar Gibson has made 43 ba's for Kirkwall's street game over about 50 years, 36 of them for the men's games, matching his father's total. Early ba's were packed with grocers' cork from grape packing, and when that ran out the family minced cork lumps until the mincer was wrecked; his final one goes up at the New Year's Day men's game.",
+   "url": "https://orcadian.co.uk/ba-maker-retires-after-50-years-of-service-to-the-ancient-street-game/",
+   "why": "A street game with no pitch and almost no rules depends on one family's leather, cork and autumn evenings."
+  },
+  {
+   "category": "Animals",
+   "country": "United Kingdom",
+   "date": "2026-12-31",
+   "headline": "A pine marten has turned up in a garden north of Anniesland, inside Glasgow itself",
+   "id": "glasgow-pine-marten-anniesland",
+   "lat": 55.89,
+   "lon": -4.34,
+   "missed": "Pine martens hunt grey squirrels, which spread squirrelpox to reds; England and Wales have only a few hundred, though Exmoor had its first kits in over a century this year.",
+   "nation": "Scotland",
+   "obscurity": 4,
+   "place": "Anniesland, Glasgow",
+   "region": "Europe",
+   "source": "Glasgow Times (via Yahoo News UK)",
+   "summary": "Wildlife filmmaker Gordon Buchanan says a pine marten was recently seen in a garden just north of Anniesland, and predicts the animals could soon appear in the Botanic Gardens or Kelvingrove Park. Once pushed to the fringes, the species now numbers about 3,500 in Scotland.",
+   "url": "https://uk.news.yahoo.com/rare-animal-spotted-glasgow-garden-140538405.html",
+   "why": "A predator once driven to the margins is now edging into Scotland's biggest city."
+  },
+  {
+   "category": "Science",
+   "country": "United Kingdom",
+   "date": "2026-12-31",
+   "headline": "A slime mould on rotting oak at Crathes Castle is Britain's first record and the world's most northerly",
+   "id": "crathes-slime-mould-first",
+   "lat": 57.06,
+   "lon": -2.44,
+   "missed": "It was one of six notable NTS finds this year, alongside a record 23 black grouse display sites at Mar Lodge, nine of them new since 2023 and higher up as woodland regrows.",
+   "nation": "Scotland",
+   "obscurity": 4,
+   "place": "Crathes Castle, Aberdeenshire",
+   "region": "Europe",
+   "source": "PA Media (via The Irish News)",
+   "summary": "Mycologist Bruce Ing found the many-headed slime mould Badhamia polycephala on rotten oak bark at the National Trust for Scotland property in June 2025, and its identity was confirmed this year. It is the first sighting in Britain and the furthest north it has been recorded anywhere.",
+   "url": "https://www.irishnews.com/news/uk/rare-species-found-at-conservation-charity-sites-in-biodiversity-boost-MWIMKCXPCJO2PN2KOYIDRIWSKI/",
+   "why": "A brainless organism that can solve mazes has only now been noticed in a well-visited castle garden."
+  },
+  {
+   "category": "Culture",
+   "country": "United Kingdom",
+   "date": "2026-12-26",
+   "headline": "Belleek Pottery has kept every mould it has made since 1857, and one worker has been there 55 years",
+   "id": "belleek-every-mould-kept",
+   "lat": 54.48,
+   "lon": -8.09,
+   "missed": "Besides 50 to 60 new pieces a year, Belleek revives five or six old designs for one year only from its complete mould archive, and about 100,000 visitors tour the works.",
+   "nation": "Northern Ireland",
+   "obscurity": 4,
+   "place": "Belleek, County Fermanagh",
+   "region": "Europe",
+   "source": "The Irish News",
+   "summary": "At Ireland's oldest working pottery, on the Erne beside the border, each porcelain piece takes about two weeks and passes through 16 pairs of hands. Most staff have 30 to 40 years' service, and seven or eight retirees have come back to work.",
+   "url": "https://www.irishnews.com/news/northern-ireland/nothing-really-has-changed-inside-irelands-oldest-working-pottery-maintaining-their-170-year-old-traditions-56BSQSXH55GI5HDR22NUFUGP5E/",
+   "why": "A 170-year-old factory still runs on its original methods and an archive of every shape it has ever made."
+  },
+  {
+   "category": "Science",
+   "country": "United Kingdom",
+   "date": "2026-12-31",
+   "headline": "A wild cherry in Dolwyddelan is in blossom at New Year, about four months ahead of its April-May season",
+   "id": "dolwyddelan-wild-cherry-blossom",
+   "lat": 53.05,
+   "lon": -3.89,
+   "missed": "The count, running until 3 January, feeds a UK-wide citizen-science study of how climate change is affecting plants, and the Welsh finds follow one of the mildest Christmases on record.",
+   "nation": "Wales",
+   "obscurity": 4,
+   "place": "Dolwyddelan, Conwy Valley",
+   "region": "Europe",
+   "source": "Nation.Cymru",
+   "summary": "Volunteers for the Botanical Society of Britain and Ireland found the Conwy Valley tree flowering as the annual New Year Plant Hunt got under way. Elsewhere in Wales, Japanese quince was out in Llandybie, and walks in Haverfordwest and Fishguard turned up 22 and 19 plants in bloom.",
+   "url": "https://nation.cymru/news/spring-blossom-spotted-in-welsh-village-in-the-depths-of-winter",
+   "why": "Spring blossom in a Snowdonia valley at New Year is a small, visible sign of how winters are shifting."
+  },
+  {
+   "category": "Mishaps",
+   "country": "United Kingdom",
+   "date": "2026-12-31",
+   "headline": "A Welsh church fire shared widely online never happened: the pictures were from Lyon, Paris and a 2025 blaze",
+   "id": "welsh-church-fire-never-happened",
+   "lat": 51.59,
+   "lon": -3.78,
+   "missed": "The doctored image was caught by Google's SynthID detector, a sign that AI-altered pictures now feature in local-scale misinformation, not just national rows.",
+   "nation": "Wales",
+   "obscurity": 4,
+   "place": "Port Talbot",
+   "region": "Europe",
+   "source": "Nation.Cymru",
+   "summary": "Posts between 22 and 28 December claimed a church in Wales had been set alight by followers of a 'peaceful' religion, but none of Wales' three fire services knew of any such fire. The images were October protests in Lyon and Paris, an AI-doctored Paris photo with a burning church added, and a disused Port Talbot chapel fire from April 2025.",
+   "url": "https://nation.cymru/news/fact-check-claims-about-welsh-church-fire-use-old-photos-including-from-france",
+   "why": "An invented arson story about Wales was assembled from France and an old local fire in under a week."
+  }
+ ],
+ "track": {
+  "avgLeadDays": 16,
+  "flagged": 14,
+  "mainstream": 1,
+  "promoted": [
+   {
+    "date": "2026-12-22",
+    "flagged": "2026-12-06",
+    "id": "stormont-budget-stalemate"
+   }
+  ],
+  "since": "2026-12-06"
+ }
+}
