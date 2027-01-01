@@ -47,7 +47,7 @@
       "bigScore": 3,
       "category": "Environment",
       "country": "Philippines",
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "firstFlagged": "2026-12-24",
       "headline": "Romblon's dead sea turtles pass 300, and the first toxin tests find saxitoxin but no proof of cause",
       "id": "romblon-sea-turtle-deaths",
@@ -68,25 +68,25 @@
           "text": "Toll reaches 271; a second Senate resolution seeks an inquiry into the deaths"
         },
         {
-          "date": "2026-12-28",
-          "text": "Toll reaches 282 across 11 towns, 236 of them green turtles"
-        },
-        {
           "date": "2026-12-30",
           "text": "Toll reaches 306 across 14 towns, 260 of them green turtles"
         },
         {
           "date": "2026-12-31",
           "text": "Saxitoxin found in 4 turtles, below lethal levels; cause still unproven"
+        },
+        {
+          "date": "2027-01-01",
+          "text": "Toll reaches 340 across 14 towns; Banton logs 11 dead turtles in one day"
         }
       ],
       "obscurity": 3,
       "place": "Magdiwang, Sibuyan Island",
       "region": "Asia",
       "signal": "high",
-      "source": "Philippine Daily Inquirer",
-      "summary": "Romblon's count of dead sea turtles reached 306 across 14 towns by 30 December, 260 of them green turtles, with Magdiwang and Romblon town at 105 each. DENR's first toxicology results found marine biotoxins, including saxitoxin, in four turtles, but below lethal levels, so the cause is still unproven; two Senate resolutions seek an inquiry.",
-      "url": "https://newsinfo.inquirer.net/2365914/toxins-detected-in-4-dead-sea-turtles-in-romblon-but-nothing-conclusive",
+      "source": "Bombo Radyo",
+      "summary": "Romblon's Task Force Pawikan counted 340 dead sea turtles across 14 towns by the evening of 1 January, most of them green turtles, with Magdiwang and Romblon town at 107 each; Banton alone logged 11 on 31 December. DENR's first toxicology results found biotoxins including saxitoxin in four turtles, but below lethal levels, so the cause is unproven; two Senate resolutions seek an inquiry.",
+      "url": "https://www.bomboradyo.com/umabot-na-sa-340-ang-patay-na-pawikan-sa-romblon-task-force-pawikan",
       "watchFor": "DENR's results on more samples and its oceanographic backtracking, a Senate hearing date, or the Supreme Court's response to the writ of kalikasan petition.",
       "why": "If tests tie the deaths to mining waste or a toxin in seagrass, it could implicate mining on Sibuyan and raise food-safety questions for fishing grounds shared by Romblon and Masbate."
     },
@@ -768,7 +768,7 @@
       }
     ]
   },
-  "generatedAt": "2027-01-01T12:11:00Z",
+  "generatedAt": "2027-01-01T18:20:00Z",
   "headlines": [
     {
       "category": "Conflict",
@@ -856,7 +856,8 @@
       "country": "United States",
       "coveredBy": [
         "Reuters",
-        "Bloomberg"
+        "Bloomberg",
+        "Al Jazeera"
       ],
       "date": "2026-12-31",
       "headline": "US raises its tariff on Canadian cars and core car parts to 35% as the trade row with Ottawa deepens",
@@ -869,6 +870,25 @@
       "source": "Reuters",
       "summary": "Trump signed a proclamation on 31 December lifting the tariff on Canadian passenger vehicles and core car parts from 25% to 35%, taking effect within a week of a Federal Register notice; goods that qualify under USMCA pay only on their non-US content. Prime Minister Mark Carney called the move entirely unjustified and a breach of US trade obligations, and said Canada would act if it is implemented.",
       "url": "https://www.investing.com/news/economy-news/us-raises-tariff-on-canadian-passenger-vehicles-to-35-from-25-5109303"
+    },
+    {
+      "category": "Conflict",
+      "country": "Pakistan",
+      "coveredBy": [
+        "AFP",
+        "Al Jazeera"
+      ],
+      "date": "2026-12-31",
+      "headline": "Militants using armed drones kill 18 Pakistani soldiers at a Balochistan post on the Afghan border",
+      "id": "pakistan-noshki-border-attack",
+      "lat": 29.7,
+      "lon": 66,
+      "missed": "The army's year-end figures, released the same day, count 1,408 people killed by terrorism in Pakistan in 2026 and 77,610 counterterrorism operations, with militant deaths up 85% on 2025.",
+      "place": "Ani, north of Noshki, Balochistan",
+      "region": "Asia",
+      "source": "AFP",
+      "summary": "Pakistan's military says fighters using armed quadcopters attacked a post guarding the Afghan border at Ani, north of Noshki, killing 18 soldiers, and that 23 attackers died in that fighting and earlier raids; the Baloch Liberation Army said it hit two positions. Five more soldiers were killed in South Waziristan, where the army says it killed 22 Pakistan Taliban fighters over 72 hours.",
+      "url": "https://www.aljazeera.com/news/2026/12/31/pakistan-says-23-soldiers-45-fighters-killed-in-two-provinces"
     },
     {
       "category": "Politics",
@@ -894,7 +914,8 @@
       "country": "Turkey",
       "coveredBy": [
         "AFP",
-        "AP"
+        "AP",
+        "Al Jazeera"
       ],
       "date": "2026-12-31",
       "headline": "A New Year tour bus bound for Tbilisi skidded off an icy road in eastern Turkey, killing 23",
@@ -909,7 +930,7 @@
       "url": "https://www.arabnews.com/middle-east/23-dead-as-tour-bus-plunges-off-road-in-eastern-turkiye-3018369"
     }
   ],
-  "note": "A new year opens with things the ground and sea gave back: a buried car on Nantucket, a Roman camp under a Baden housing plot, and a trawler whose lost cargo became Brazil's 'Summer of the Cans'.",
+  "note": "Things that outlast their stories: a Viking bead-maker's belt forgotten in museum stores since 1998, a gilded cross that survived the fire that melted its pewter Christ, and Romblon's dead turtles, now past 340.",
   "stories": [
     {
       "category": "History",
@@ -1047,6 +1068,57 @@
       "summary": "Empa biologist Francis Schwarze's team grew Desarmillaria tabescens, a foxfire fungus, inside ash, beech, Norway maple and Scots pine; each wood glowed brightest at a different point, from three months for ash to nine for maple. Some pieces still glowed after two years of soaking and drying, and the team made a maple necklace as a demonstration.",
       "url": "https://www.smithsonianmag.com/smart-news/you-could-one-day-light-up-a-room-by-wearing-wooden-jewelry-that-glows-thanks-to-a-bioluminescent-fungus-180990122/",
       "why": "Foxfire, the eerie light of rotting logs, is being turned from folklore into a material."
+    },
+    {
+      "category": "History",
+      "country": "Norway",
+      "date": "2026-12-29",
+      "headline": "A Viking-age grave forgotten in a Norwegian museum since 1998 held a belt of 16 beads and Roman glass",
+      "id": "uthaug-viking-bead-belt",
+      "lat": 63.72,
+      "lon": 9.58,
+      "missed": "The grave was dug in 1998 and barely noticed; NTNU bead specialist Birgit Maixner only recognised it by chance while going through the museum's old bead collections.",
+      "obscurity": 4,
+      "place": "Uthaug, Ørland, Trøndelag",
+      "region": "Europe",
+      "source": "Norwegian SciTech News (NTNU)",
+      "summary": "A man of about 25, buried at Uthaug on the Trøndelag coast in the mid-8th century, was found with a pregnant sheep, fish, a blunt antler arrowhead for fur hunting and a belt carrying 16 beads of glass, amber and stone. His grave goods also held raw glass, including blue, white, red and yellow Roman mosaic tesserae, the first ever found this far north.",
+      "url": "https://norwegianscitechnews.com/2026/12/archaeologist-excited-by-extraordinary-viking-grave-finds/",
+      "why": "It suggests glass beads were being made in central Norway, when the only known Scandinavian workshops of the period were at Ribe in Denmark and Åhus in Sweden."
+    },
+    {
+      "category": "History",
+      "country": "Canada",
+      "date": "2026-12-30",
+      "headline": "A gilded cross from New France's first capital outlasted the fire that melted its pewter figure",
+      "id": "lahave-gilded-cross",
+      "lat": 44.29,
+      "lon": -64.35,
+      "missed": "The cross is going to Ottawa for conservation, and the Fort Point Museum hopes it will return for good before the fort's 400th anniversary in 2032.",
+      "obscurity": 4,
+      "place": "Fort Point, LaHave, Nova Scotia",
+      "region": "Americas",
+      "source": "Archaeology Magazine",
+      "summary": "Volunteers on a dig led by Wesley Weatherbee of Saint Mary's University found a cross just over 2.5 cm long at the site of Fort Sainte Marie de Grace, founded in 1632 by about 300 French settlers. Electron microscopy showed gilded bronze bearing melted pewter, possibly from a small figure of Jesus lost when fire swept the abandoned site in 1653.",
+      "url": "https://archaeology.org/news/2026/12/30/small-cross-pendant-belonged-to-early-french-canadian-settler/",
+      "why": "Jewellery like this points to aristocrats among the first colonists, undercutting the picture of early New France as settled almost entirely by peasants."
+    },
+    {
+      "category": "Science",
+      "country": "Chile",
+      "date": "2026-12-30",
+      "headline": "An 11-million-year-old grazer dug up at 2,900 m in Chile's far north is named after Aymara mountain spirits",
+      "id": "caragua-achachila-fossil",
+      "lat": -18.6,
+      "lon": -69.6,
+      "missed": "The bones were excavated between 2015 and 2017, so nearly a decade passed before anyone showed they did not belong to the Bolivian species.",
+      "obscurity": 4,
+      "place": "Caragua, Arica y Parinacota",
+      "region": "Americas",
+      "source": "BioBioChile",
+      "summary": "Fossil teeth and bones from a single small notoungulate, a group of native South American hoofed mammals with no living descendants, were first filed under a species known from Bolivia. Closer study, including bone microstructure to rule out that it was simply young, showed it was new; it is described in PeerJ as Prohegetotherium? achachila, dated to 11.4-10.4 million years ago.",
+      "url": "https://www.biobiochile.cl/noticias/ciencia-y-tecnologia/ciencia/2026/12/30/descubren-una-nueva-especie-de-mamifero-que-vivio-en-el-norte-de-chile-hace-11-millones-de-anos.shtml",
+      "why": "Its name comes from the Aymara achachila, ancestor spirits believed to live in sacred hills and mountains like those where it was buried."
     }
   ],
   "track": {
