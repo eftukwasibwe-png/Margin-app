@@ -1,0 +1,378 @@
+{
+  "bubbling": [
+    {
+      "bigScore": 2,
+      "category": "Health",
+      "country": "Uganda",
+      "date": "2026-12-27",
+      "firstFlagged": "2026-12-27",
+      "headline": "A woman dies in a stampede as Arua police break up a banned disco, as Ebola gathering rules bite in West Nile",
+      "id": "west-nile-ebola-enforcement",
+      "lat": 3.02,
+      "lon": 30.91,
+      "missed": "In Nebbi, police reportedly dispersed children at a daytime show, confiscated music equipment and caned organisers, while night discos still run in some towns, fuelling accusations of selective enforcement.",
+      "momentum": [
+        {
+          "date": "2026-11-19",
+          "text": "Written Health ministry clearance required for mass gatherings in border districts"
+        },
+        {
+          "date": "2026-12-07",
+          "text": "Directive keeps concerts, festivals and music shows suspended"
+        },
+        {
+          "date": "2026-12-22",
+          "text": "Arua district orders 10pm curfew to 29 Dec and bans fireworks without IGP clearance"
+        },
+        {
+          "date": "2026-12-26",
+          "text": "Woman trampled as revellers flee police at an unauthorised Arua disco"
+        }
+      ],
+      "nation": "Northern",
+      "obscurity": 3,
+      "place": "Ayivu West, Arua City",
+      "region": "Africa",
+      "signal": "medium",
+      "source": "Nile Post",
+      "summary": "A 20-year-old woman was trampled at about 1am on 26 December when revellers fled a police patrol enforcing Health ministry rules at an unauthorised disco at Andelizua Trading Centre in Arua City. Since 19 November, mass gatherings in high-risk border districts have needed written ministry clearance, and a 7 December directive keeps concerts and festivals suspended.",
+      "url": "https://nilepost.co.ug/crime/397022/woman-dies-in-stampede-as-revellers-flee-police-enforcing-ebola-restrictions-in-arua",
+      "watchFor": "A post-mortem result or arrests in the Arua case, complaints to the Human Rights Commission over the Nebbi canings, or a Health ministry decision on New Year gatherings.",
+      "why": "With New Year events still banned and enforcement described as uneven, further injuries or complaints could push the Health ministry and police to explain publicly how the Ebola restrictions are policed."
+    },
+    {
+      "bigScore": 2,
+      "category": "Economy",
+      "country": "Uganda",
+      "date": "2026-12-24",
+      "firstFlagged": "2026-12-24",
+      "headline": "Foot-and-mouth vaccination stalls in Ankole: Ntungamo reaches 5% of herds, Kazo threatens arrests",
+      "id": "ankole-fmd-vaccination-gap",
+      "lat": -0.88,
+      "lon": 30.26,
+      "missed": "Ntungamo leaders say cattle are being moved at night to Rukiga to dodge the quarantine and allege some enforcement staff are corrupt, a route by which the disease could reach Kigezi.",
+      "momentum": [
+        {
+          "date": "2026-12-21",
+          "text": "Groundbreaking for a national foot-and-mouth vaccine factory at Nakyesasa"
+        },
+        {
+          "date": "2026-12-23",
+          "text": "Ntungamo: about 5% of animals vaccinated; Ngoma raises UGX 4m of UGX 70m target"
+        },
+        {
+          "date": "2026-12-24",
+          "text": "Kazo council threatens action against farmers resisting vaccination"
+        }
+      ],
+      "nation": "Western",
+      "obscurity": 3,
+      "place": "Ntungamo and Kazo",
+      "region": "Africa",
+      "signal": "medium",
+      "source": "Nile Post",
+      "summary": "Ntungamo, under foot-and-mouth quarantine since February with livestock markets closed, has vaccinated about 32,000 of 632,000 animals, and its Ngoma sub-county has collected UGX 4 million of a UGX 70 million livestock revenue target. In neighbouring Kazo, where the disease is in nine sub-counties, the council has resolved to act against farmers who refuse to pay UGX 8,000 a cow, some of whom say vaccinated animals still died.",
+      "url": "https://nilepost.co.ug/news/396524/fmd-quarantine-leaves-ntungamo-sub-county-with-shs4m-in-livestock-revenue-against-shs70m-target",
+      "watchFor": "Arrests of farmers in Kazo, the Ntungamo vaccination drive planned for early January, the quarantine being extended, or foot-and-mouth reported in Rukiga.",
+      "why": "With markets shut across two cattle districts and vaccination far below target, a prolonged quarantine or arrests of farmers could turn a local animal-health problem into a national question over the vaccination programme."
+    },
+    {
+      "bigScore": 2,
+      "category": "Society",
+      "country": "Uganda",
+      "date": "2026-12-19",
+      "firstFlagged": "2026-12-21",
+      "headline": "In Zombo, dead pensioners' grants sit unclaimed in the bank while the living wait for a promised lower age",
+      "id": "sage-unclaimed-zombo",
+      "lat": 2.51,
+      "lon": 30.91,
+      "missed": "Census figures cited by Nile Post show Zombo has 18,563 people aged 60 or over but only 3,288 aged 80 or over; our search found no other outlet reporting the unclaimed money.",
+      "momentum": [
+        {
+          "date": "2026-09-30",
+          "text": "Minister: cut in SAGE age to 65 is stalled by a UGX 252bn funding gap"
+        },
+        {
+          "date": "2026-12-19",
+          "text": "SAGE officer reveals about UGX 375m unclaimed for Zombo's deceased beneficiaries"
+        },
+        {
+          "date": "2026-12-26",
+          "text": "Older persons' council meets in Zombo, urges NGOs to fill gaps; UGX 252bn gap still cited"
+        }
+      ],
+      "nation": "Northern",
+      "obscurity": 4,
+      "place": "Zombo",
+      "region": "Africa",
+      "signal": "medium",
+      "source": "Nile Post",
+      "summary": "An officer for SAGE, the state grant for older people, says about UGX 375 million owed to deceased beneficiaries in Zombo is unclaimed at Centenary Bank, and the total could near UGX 1 billion, because paperwork is delayed, especially by parish chiefs. Older residents there also want the age for the state grant cut from 80 to 60.",
+      "url": "https://nilepost.co.ug/news/395830/zombo-elders-want-sage-eligibility-age-reduced-from-80-to-60",
+      "watchFor": "Figures for unclaimed SAGE money from other districts, action against parish chiefs, or funding for the lower qualifying age in the 2027/28 budget.",
+      "why": "If the same paperwork problem exists in other districts, families nationwide could be owed grant money, adding pressure over a cut in the qualifying age to 65 that Cabinet approved but did not fund."
+    },
+    {
+      "bigScore": 1,
+      "category": "Health",
+      "country": "Uganda",
+      "date": "2026-12-29",
+      "firstFlagged": "2026-12-30",
+      "headline": "Kampala food-rights group sues to halt an East African model that would grade foods by sugar, salt and fat",
+      "id": "eac-nutrient-profile-lawsuit",
+      "lat": 0.32,
+      "lon": 32.58,
+      "missed": "The group objects to alleged conflicts of interest in the drafting, not to the tool itself, which it calls a scientific health tool; our search found no other outlet reporting the case.",
+      "momentum": [
+        {
+          "date": "2026-12-29",
+          "text": "CEFROHT files EACJ case seeking an injunction against the regional nutrient model"
+        }
+      ],
+      "nation": "Central",
+      "obscurity": 4,
+      "place": "Kampala",
+      "region": "Africa",
+      "signal": "low",
+      "source": "Nile Post",
+      "summary": "The Centre for Food and Adequate Living Rights (CEFROHT) filed a case at the East African Court of Justice in Kampala on 29 December, seeking a permanent injunction to stop an EAC standards committee developing a regional nutrient profile model. The model would set thresholds for sugar, salt, fat, sweeteners and caffeine to classify processed foods as healthy or unhealthy.",
+      "url": "https://nilepost.co.ug/court/397217/east-african-standards-body-sued-over-proposed-regional-food-nutrition-model",
+      "watchFor": "A first hearing date at the EACJ, a response from the EAC Secretariat, or Uganda's standards bureau taking a public position on the model.",
+      "why": "Once adopted the model would have regional effect, so a court fight over who drafts it could shape food labelling, marketing to children and food taxes across the EAC, including Uganda."
+    },
+    {
+      "bigScore": 1,
+      "category": "Society",
+      "country": "Uganda",
+      "date": "2026-12-30",
+      "firstFlagged": "2026-12-30",
+      "headline": "Cattle theft brings a 10pm curfew to Kitgum's Namokora, with herds kept in army-guarded kraals",
+      "id": "kitgum-namokora-curfew",
+      "lat": 3.33,
+      "lon": 33.1,
+      "missed": "Military intelligence says some Karamoja youths, including students returning to school, steal cattle to pay fees, and the army's 5th Division says it only enforces curfews that local leaders announce.",
+      "momentum": [
+        {
+          "date": "2026-12-30",
+          "text": "Namokora security committee imposes 10pm curfew in trading centres"
+        }
+      ],
+      "nation": "Northern",
+      "obscurity": 4,
+      "place": "Namokora, Kitgum",
+      "region": "Africa",
+      "signal": "low",
+      "source": "New Vision",
+      "summary": "Security officials in Namokora sub-county have ordered trading-centre shops to close by 10pm and told residents of all 16 villages to avoid moving at night and keep livestock in kraals guarded by UPDF soldiers. Leaders blame rustlers from Karamoja and South Sudan, and increasingly theft within communities.",
+      "url": "https://www.newvision.co.ug/category/news/rampant-cattle-theft-prompts-10pm-curfew-in-k-NV_246492_122026",
+      "watchFor": "Neighbouring sub-counties adopting curfews, a large raid, or a joint Acholi-Karamoja security meeting.",
+      "why": "If raids continue, curfews could spread to other Acholi sub-counties on the Karamoja border and renew pressure on the army and district leaders over cross-border cattle theft."
+    },
+    {
+      "bigScore": 1,
+      "category": "Society",
+      "country": "Uganda",
+      "date": "2026-12-30",
+      "firstFlagged": "2027-01-01",
+      "headline": "Apac councillors vote to halt highway works until families of people killed by contractor trucks are paid",
+      "id": "apac-masindi-port-road-deaths",
+      "lat": 1.93,
+      "lon": 32.5,
+      "missed": "Only Daily Express has reported the councillors' resolution; our search found no national outlet covering it, and police findings on the crashes have not been made public.",
+      "momentum": [
+        {
+          "date": "2026-12-16",
+          "text": "Ibuje LC3 chairperson Alex Ogota killed by a truck on the road works"
+        },
+        {
+          "date": "2026-12-28",
+          "text": "Joint council resolves to seek suspension of works until victims' families are paid"
+        },
+        {
+          "date": "2026-12-30",
+          "text": "Maruzi MP pledges to raise the deaths in Parliament"
+        }
+      ],
+      "nation": "Northern",
+      "obscurity": 4,
+      "place": "Ibuje, Apac",
+      "region": "Africa",
+      "signal": "low",
+      "source": "Daily Express",
+      "summary": "A joint council meeting in Ibuje resolved to ask for a temporary suspension of Sadeem Al Kuwait's works on the Apac-Masindi Port highway after sub-county chairperson Alex Ogota was struck and killed by a truck on 16 December. Councillors say about five people have died in crashes since the works began, and Maruzi MP Peter Obong Acuda says he will raise the matter in Parliament.",
+      "url": "https://dailyexpress.co.ug/2026/12/30/apac-leaders-want-roadworks-halted-after-series-of-fatal-accidents/",
+      "watchFor": "The contractor's response, police findings on the crashes, the MP raising it in Parliament, or the works ministry suspending the works.",
+      "why": "A council resolution against a national road contractor, backed by an MP, could draw the works ministry and Parliament into questions of safety and compensation on a major northern route."
+    },
+    {
+      "bigScore": 2,
+      "category": "Politics",
+      "country": "Uganda",
+      "date": "2027-01-01",
+      "firstFlagged": "2027-01-02",
+      "headline": "Kilak North MP plans a constitutional amendment on what happens if a sitting president leaves office",
+      "id": "akol-succession-amendment-bill",
+      "lat": 2.82,
+      "lon": 31.94,
+      "missed": "Both MPs quoted questioned its need and timing rather than its detail, one saying the Constitution is already clear; our search found no other outlet reporting the plan.",
+      "momentum": [
+        {
+          "date": "2027-01-01",
+          "text": "Akol announces plan; Kawempe North MP and ex-Nakaseke South MP question need and timing"
+        }
+      ],
+      "nation": "Northern",
+      "obscurity": 3,
+      "place": "Kilak North, Amuru",
+      "region": "Africa",
+      "signal": "low",
+      "source": "Nile Post",
+      "summary": "Kilak North MP Anthony Akol says he will table a private member's Constitutional Amendment Bill 2027 this year to set clearer rules for succession if a president resigns, dies or is incapacitated. One proposal would revisit when the Vice President takes over; Article 109 currently provides for an election within 90 days.",
+      "url": "https://nilepost.co.ug/news/397758/mp-akol-plans-constitutional-amendment-bill-to-guide-power-transition",
+      "watchFor": "The bill being gazetted or tabled, leave of Parliament being sought, or a response from the Vice President's office or the Attorney General.",
+      "why": "A bill touching presidential succession, tabled while the ruling party has backed the army chief for 2031, would draw national debate and parliamentary scrutiny once it is formally presented."
+    }
+  ],
+  "date": "2027-01-02",
+  "generatedAt": "2027-01-02T05:34:13Z",
+  "headlines": [
+    {
+      "category": "Conflict",
+      "country": "Uganda",
+      "coveredBy": [
+        "Nile Post",
+        "ChimpReports"
+      ],
+      "date": "2027-01-01",
+      "headline": "Police hold a Russian at Entebbe airport with 56 passports after 90 Africans are found in a rented house",
+      "id": "entebbe-russia-recruitment-arrest",
+      "lat": 0.06,
+      "lon": 32.46,
+      "missed": "The same day, New Vision reported at least 50 Busoga job seekers stranded in Makindye after paying for promised jobs in Turkey, some having sold family land or taken bank loans.",
+      "nation": "Central",
+      "place": "Entebbe",
+      "region": "Africa",
+      "source": "Nile Post",
+      "summary": "A joint immigration, police, SFC and ISO raid on a house in Kiwafu, Entebbe, on 31 December found 90 foreigners, 86 of them Burundians, whom investigators suspect were being prepared for military-related travel to Russia. Russian national Fedor Gromov was detained at Entebbe airport carrying 56 of their passports; police say a second Russian has left the country.",
+      "url": "https://nilepost.co.ug/crime/397725/russian-national-arrested-in-uganda-over-suspected-trafficking-of-90-foreigners"
+    },
+    {
+      "category": "Economy",
+      "country": "Uganda",
+      "coveredBy": [
+        "Nile Post"
+      ],
+      "date": "2027-01-01",
+      "headline": "Inflation rises to 7.7% in December as food-crop prices climb 18.3% and fuel stays dear",
+      "id": "inflation-december-2026",
+      "lat": 0.35,
+      "lon": 32.58,
+      "missed": "Festive bus fares show the squeeze outside Kampala: Nile Post reports the fare to Mbarara doubling to UGX 100,000 and Mbale rising from UGX 30,000 to UGX 50,000.",
+      "nation": "Uganda-wide",
+      "place": "Kampala",
+      "region": "Africa",
+      "source": "Nile Post",
+      "summary": "The Uganda Bureau of Statistics says annual inflation reached 7.7% in the year to December 2026, up from 7.2% in November, with core inflation at 5.8%. Food crops rose 18.3%, led by matooke, beans and groundnuts, while energy, fuel and utilities eased slightly to 16.3%.",
+      "url": "https://nilepost.co.ug/businesses/397693/inflation-climbs-to-7-7-as-food-fuel-and-transport-costs-rise"
+    },
+    {
+      "category": "Economy",
+      "country": "Uganda",
+      "coveredBy": [
+        "The Independent (Uganda)",
+        "Daily Monitor",
+        "New Vision"
+      ],
+      "date": "2027-01-01",
+      "headline": "Kingfisher to pump Uganda's first 40,000 barrels a day from 22 January, with Tilenga due in April",
+      "id": "first-oil-january-22",
+      "lat": 1.43,
+      "lon": 31.35,
+      "missed": "A Judiciary and Bank of Uganda delegation visited EACOP's Pump Station One in Hoima for a progress update, but The Independent's report gives no completion figure for the export pipeline.",
+      "nation": "Western",
+      "place": "Hoima",
+      "region": "Africa",
+      "source": "The Independent (Uganda)",
+      "summary": "President Museveni says crude will start flowing on 22 January from CNOOC's Kingfisher field at an initial 40,000 barrels a day, for export through the pipeline from Hoima to Tanga. TotalEnergies' Tilenga is expected in April at a projected 190,000 barrels a day, with a refinery around 2030.",
+      "url": "https://www.independent.co.ug/%F0%9F%9F%A5-ugandas-first-oil-flows-january-22/"
+    },
+    {
+      "category": "Politics",
+      "country": "Uganda",
+      "coveredBy": [
+        "Nile Post",
+        "Daily Monitor"
+      ],
+      "date": "2027-01-01",
+      "headline": "Opposition MPs and Bobi Wine, from exile, call Museveni's end-of-year address out of touch",
+      "id": "opposition-rejects-year-end-address",
+      "lat": 0.35,
+      "lon": 32.58,
+      "missed": "On Parliament's rejection of Enrica Pinetti's proposed coffee investment, a DP MP and an NRM MP both defended the decision, citing money paid for the Lubowa hospital project.",
+      "nation": "Uganda-wide",
+      "place": "Kampala",
+      "region": "Africa",
+      "source": "Nile Post",
+      "summary": "Opposition figures rejected the President's claim that civil disobedience and Parliament's handling of investment proposals had hurt investment, with FDC's Robert Centenary blaming the 2025 Sovereignty Bill instead. NUP leader Bobi Wine, in exile, said in a New Year message that the address ignored ordinary Ugandans' hardship and called for non-violent organisation.",
+      "url": "https://nilepost.co.ug/news/397690/opposition-mps-dismiss-musevenis-end-of-year-address-as-out-of-touch"
+    }
+  ],
+  "note": "A quiet holiday start to 2027. An Entebbe raid on a suspected recruitment network for Russia leads, inflation hits 7.7%, and a Kilak North MP's succession bill joins the watchlist. Only two Margin stories passed verification today.",
+  "stories": [
+    {
+      "category": "Places",
+      "country": "Uganda",
+      "date": "2026-12-30",
+      "headline": "A would-be mayor spent nearly UGX 500m campaigning to lead a Tororo city that still doesn't exist",
+      "id": "tororo-city-that-isnt",
+      "lat": 0.69,
+      "lead": true,
+      "lon": 34.18,
+      "missed": "Tororo's own Jacob Oboth became Speaker in May 2026 without unblocking it, and the third district's headquarters is still disputed; Nagongera won a council vote over Kisoko 30 to 25.",
+      "nation": "Eastern",
+      "obscurity": 4,
+      "place": "Tororo",
+      "region": "Africa",
+      "source": "Nile Post (via AllAfrica)",
+      "summary": "In April 2025 President Museveni announced that Tororo District would be split into new Mukuju and Mulanda districts, a third district and a Tororo city, but 20 months on none of the units exists. Former ambassador Phoebe Otaala says she spent almost half a billion Uganda shillings (UGX) campaigning to be the city's first leader before the 2026 elections came and went without it.",
+      "url": "https://allafrica.com/stories/202612300011.html",
+      "why": "It shows how a presidential promise of new administrative units can shape local politics, and spending, long before the units legally exist."
+    },
+    {
+      "category": "People",
+      "country": "Uganda",
+      "date": "2027-01-01",
+      "headline": "Ibanda's citizens hand the national water utility their 2026 'Worst Performance Service Award'",
+      "id": "ibanda-nwsc-worst-award",
+      "lat": -0.13,
+      "lon": 30.5,
+      "missed": "NWSC says about 65% of the town has safe water and that a UGX 2.5 billion project launched in August, including a 19km pipeline, should lift output to about 2,500 cubic metres a day.",
+      "nation": "Western",
+      "obscurity": 4,
+      "place": "Ibanda",
+      "region": "Africa",
+      "source": "Nile Post",
+      "summary": "The Ibanda Citizens Forum has given the National Water and Sewerage Corporation its 2026 Worst Performance Service Award over erratic piped water in Ibanda Municipality, where some areas have no connections at all. Restaurants, food vendors and salons say they lose money buying water elsewhere during cuts.",
+      "url": "https://nilepost.co.ug/news/397738/ibanda-residents-question-nwsc-water-service-delivery",
+      "why": "A mock prize is an unusually pointed way for townspeople to hold a national utility to account, and it lands on official figures they say do not match their taps."
+    }
+  ],
+  "track": {
+    "avgLeadDays": 4.5,
+    "flagged": 19,
+    "mainstream": 2,
+    "promoted": [
+      {
+        "date": "2026-12-17",
+        "flagged": "2026-12-10",
+        "id": "eudr-coffee-countdown"
+      },
+      {
+        "date": "2026-12-31",
+        "flagged": "2026-12-29",
+        "id": "kampala-mukono-railway-evictions"
+      }
+    ],
+    "since": "2026-12-08"
+  }
+}

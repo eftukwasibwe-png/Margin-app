@@ -1,6 +1,14 @@
 {
-  "updated": "2027-01-01T05:46:17Z",
+  "updated": "2027-01-02T05:35:25Z",
   "editions": [
+    {
+      "date": "2027-01-02",
+      "count": 2,
+      "bubbling": 7,
+      "headlines": 4,
+      "updated": "2027-01-02T05:34:13Z",
+      "lead": "A would-be mayor spent nearly UGX 500m campaigning to lead a Tororo city that still doesn't exist"
+    },
     {
       "date": "2027-01-01",
       "count": 1,
