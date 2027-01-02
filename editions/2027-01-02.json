@@ -17,10 +17,6 @@
           "text": "Roadshow told 1.6m of 2.8m coffee farms mapped as of March; EU rules from 30 Dec"
         },
         {
-          "date": "2026-12-09",
-          "text": "Ministry: 1.65m of about 4m farms mapped, 40% of target; second phase deployed"
-        },
-        {
           "date": "2026-12-17",
           "text": "Deputy Speaker urges MPs to prepare farmers; ministry says $1.47bn a year at risk"
         },
@@ -33,6 +29,10 @@
           "text": "EU deforestation rules now apply; Uganda's SYMOS traceability platform is nationwide"
         },
         {
+          "date": "2026-12-31",
+          "text": "Government extends the coffee farm registration deadline to April 2027"
+        },
+        {
           "date": "2027-01-01",
           "text": "UBC: about 1.8m farms of 1.66m farmers mapped; EU takes 60-70% of coffee exports"
         }
@@ -42,7 +42,7 @@
       "region": "Africa",
       "signal": "high",
       "source": "Uganda Broadcasting Corporation",
-      "summary": "With EU deforestation rules in force for large and medium operators since 30 December, Uganda has mapped about 1.8 million coffee farms belonging to 1.66 million farmers, and aims to map two million more by the 2027 harvest. The EU buys 60-70% of Ugandan coffee, worth US$2.09 billion last year; the minister says trade need not stop while registration continues.",
+      "summary": "With EU deforestation rules in force for large and medium operators since 30 December, Uganda has mapped about 1.8 million coffee farms belonging to 1.66 million farmers, aims to map two million more by the 2027 harvest, and has extended the registration deadline to April 2027. The EU buys 60-70% of Ugandan coffee, worth US$2.09 billion last year; the minister says trade need not stop while registration continues.",
       "url": "https://ubc.go.ug/2027/01/01/uganda-maps-1-8-million-coffee-farms-as-eu-deforestation-rules-take-effect/",
       "watchFor": "Whether EU importers turn away or discount Ugandan coffee lots in January, as the first shipments checked under the new rules arrive.",
       "why": "Uganda supplies about 9% of the coffee entering the EU and Europe takes most of its exports, so hold-ups at EU borders could hit the country's biggest export and the smallholders who grow about 80% of it."
@@ -51,7 +51,7 @@
       "bigScore": 3,
       "category": "Environment",
       "country": "Philippines",
-      "date": "2027-01-01",
+      "date": "2027-01-03",
       "firstFlagged": "2026-12-24",
       "headline": "Romblon's dead sea turtles pass 300, and the first toxin tests find saxitoxin but no proof of cause",
       "id": "romblon-sea-turtle-deaths",
@@ -62,10 +62,6 @@
         {
           "date": "2026-12-21",
           "text": "Romblon toll reaches 247 green, hawksbill and olive ridley turtles in 10 towns"
-        },
-        {
-          "date": "2026-12-24",
-          "text": "Biotoxin results in but lack turtle benchmarks; heavy-metal tests still pending"
         },
         {
           "date": "2026-12-27",
@@ -82,15 +78,19 @@
         {
           "date": "2027-01-01",
           "text": "Toll reaches 340 across 14 towns; Banton logs 11 dead turtles in one day"
+        },
+        {
+          "date": "2027-01-02",
+          "text": "Province starts daily public transparency reports; DENR and BFAR still seek a cause"
         }
       ],
       "obscurity": 3,
       "place": "Magdiwang, Sibuyan Island",
       "region": "Asia",
       "signal": "high",
-      "source": "Bombo Radyo",
-      "summary": "Romblon's Task Force Pawikan counted 340 dead sea turtles across 14 towns by the evening of 1 January, most of them green turtles, with Magdiwang and Romblon town at 107 each; Banton alone logged 11 on 31 December. DENR's first toxicology results found biotoxins including saxitoxin in four turtles, but below lethal levels, so the cause is unproven; two Senate resolutions seek an inquiry.",
-      "url": "https://www.bomboradyo.com/umabot-na-sa-340-ang-patay-na-pawikan-sa-romblon-task-force-pawikan",
+      "source": "Pilipino Star Ngayon",
+      "summary": "Romblon's Task Force Pawikan counted 340 dead sea turtles across 14 towns by the evening of 1 January, most of them green turtles, with Magdiwang and Romblon town at 107 each; Banton alone logged 11 on 31 December. DENR's first toxicology results found biotoxins including saxitoxin in four turtles, but below lethal levels, so the cause is unproven; two Senate resolutions seek an inquiry. The province now publishes a daily public transparency report on the toll.",
+      "url": "https://philstar.com/pilipino-star-ngayon/probinsiya/2027/01/03/2580630/patay-na-pawikan-sa-romblon-pumalo-na-sa-340",
       "watchFor": "DENR's results on more samples and its oceanographic backtracking, a Senate hearing date, or the Supreme Court's response to the writ of kalikasan petition.",
       "why": "If tests tie the deaths to mining waste or a toxin in seagrass, it could implicate mining on Sibuyan and raise food-safety questions for fishing grounds shared by Romblon and Masbate."
     },
@@ -685,28 +685,29 @@
       }
     ]
   },
-  "generatedAt": "2027-01-02T12:10:08Z",
+  "generatedAt": "2027-01-02T18:16:02Z",
   "headlines": [
     {
       "category": "Conflict",
       "country": "Iran",
       "coveredBy": [
         "Al Jazeera",
-        "CNN",
-        "New York Times",
+        "AP",
         "Reuters",
+        "New York Times",
+        "CNN",
         "AFP"
       ],
       "date": "2027-01-02",
-      "headline": "US and Israel strike Iran again; Iran hits Gulf states and bars tankers from Gulf oil terminals",
+      "headline": "Israel believes US-Israeli strikes killed Iran's Mojtaba Khamenei; Tehran says he is alive as 161 die",
       "id": "iran-strikes-resume",
       "lat": 35.69,
       "lon": 51.39,
-      "missed": "QatarEnergy suspended operations and ordered vessels out of Ras Laffan and Mesaieed, squeezing LNG supply just as the EU's ban on Russian LNG, stranding Arctic tankers off Norway, took effect.",
+      "missed": "QatarEnergy's shutdown of Ras Laffan and Mesaieed comes days after the EU closed its market to Russian LNG, leaving Yamal's Arctic tankers circling off Norway.",
       "place": "Tehran",
       "region": "Middle East",
       "source": "Al Jazeera",
-      "summary": "Fresh US and Israeli strikes on 2 January hit Tehran, Mashhad, Isfahan and other cities; Iran's health ministry reports 97 killed and 389 injured, and the fate of Mojtaba Khamenei, reportedly targeted, is unconfirmed. Iran fired missiles at Israel and at US sites in four Gulf states, killing one person in Dubai, and the IRGC says tankers may not berth at Gulf or Sea of Oman oil terminals from 13:30 GMT.",
+      "summary": "Iran's health ministry says 161 people were killed and 765 wounded on the first day of renewed US-Israeli strikes, which hit the Natanz, Fordow and Isfahan nuclear sites and Mashhad, where Israel says it targeted Supreme Leader Mojtaba Khamenei; Israeli officials believe he died, but Foreign Minister Abbas Araghchi says he is fine. Iranian missiles and falling debris killed 12 near Riyadh, three in Kuwait and one in Dubai, while QatarEnergy shut its Ras Laffan and Mesaieed ports and Iraq halted oil exports from its southern terminals.",
       "url": "https://www.aljazeera.com/news/2027/1/2/alerts-issued-as-iran-attacks-gulf-nations-in-response-to-us-israel-strikes"
     },
     {
@@ -714,10 +715,11 @@
       "country": "Cuba",
       "coveredBy": [
         "Al Jazeera",
-        "AP"
+        "AP",
+        "Reuters"
       ],
-      "date": "2026-12-31",
-      "headline": "Cuba cuts ties with Washington after US jets bomb a naval site in Havana's port, the gravest since 1961",
+      "date": "2027-01-01",
+      "headline": "Cuba says the bombed Havana site made drones, as a US intelligence letter says China supplies the parts",
       "id": "us-strike-cuba-havana",
       "lat": 23.13,
       "lon": -82.35,
@@ -725,8 +727,8 @@
       "place": "Port of Havana",
       "region": "Americas",
       "source": "Al Jazeera",
-      "summary": "US F-35s dropped 32 bombs on a naval facility in Havana's port before dawn on 28 December, with Trump claiming without evidence that it held offensive drones and missiles; Cuba, which reports one person wounded, broke off diplomatic relations. On 31 December Deputy Foreign Minister Carlos Fernández de Cossío said talks with the US were still possible, as Cuba's military stepped up its presence in the capital.",
-      "url": "https://aljazeera.com/news/2026/12/28/us-launches-strike-on-cuba-what-we-know"
+      "summary": "A declassified US intelligence assessment sent to Congress says Cuba relies heavily on China for drone systems and may get components and training from Russia, though AP reports US spy agencies saw no imminent Cuban threat before the 28 December strike on Havana's port. Cuba, which has severed diplomatic ties and expelled US diplomats, says the destroyed building made drones strictly for defence, as the facility's director told Reuters.",
+      "url": "https://aljazeera.com/news/2027/1/1/cuba-relying-on-china-to-develop-drones-us-intel-assessment-claims-report"
     },
     {
       "category": "Conflict",
@@ -829,7 +831,7 @@
       "url": "https://www.arabnews.com/middle-east/23-dead-as-tour-bus-plunges-off-road-in-eastern-turkiye-3018369"
     }
   ],
-  "note": "Strikes on Iran resumed as the year turned. Far from the war: a Taipei mountain held a rainbow for nine and a half hours, and Arctic gas tankers circle off Norway, shut out of Europe.",
+  "note": "A quieter top-up: Georgia now guards the last Black Sea river where wild sturgeon spawn, Uganda gives coffee farmers until April to register, and Romblon counts its dead turtles publicly every day.",
   "stories": [
     {
       "category": "Science",
@@ -967,6 +969,23 @@
       "summary": "A proposal to end the indefinite temporary interment of Chiang Kai-shek and Chiang Ching-kuo at mausoleums in Cihu and Dasi, negotiate cremation and burial with the family and return the land to the public passed 5,000 endorsements. The interior ministry, consulting defence officials, must respond by 22 February.",
       "url": "https://www.taipeitimes.com/News/taiwan/archives/2027/01/01/2003870441",
       "why": "Two of Taiwan's founding strongmen still lie in tombs meant as a stopover, a physical reminder of a homecoming that never came."
+    },
+    {
+      "category": "Animals",
+      "country": "Georgia",
+      "date": "2027-01-01",
+      "headline": "Georgia's Rioni is the last Black Sea river where wild sturgeon still spawn, and it is now a reserve",
+      "id": "rioni-sturgeon-reserve",
+      "lat": 42.15,
+      "lon": 42.34,
+      "missed": "Scientists caution that October's record haul of 117 juveniles may reflect different sampling methods, sites or seasons rather than a real recovery of the population.",
+      "obscurity": 4,
+      "place": "Samtredia, Rioni River",
+      "region": "Europe",
+      "source": "Mongabay",
+      "summary": "The 554-hectare Rioni Managed Reserve in western Georgia's Samtredia municipality came into force on 1 January, guarding what officials call the last Black Sea basin river where critically endangered sturgeon still spawn naturally. Gravel mining on the riverbed and poaching are the main threats, and a catch of 117 young sturgeons in October was the first wild sturgeon many of the team had ever seen.",
+      "url": "https://news.mongabay.com/short-article/2027/01/black-sea-sturgeon-win-protection-for-spawning-grounds-in-georgia-river/",
+      "why": "Fish that can outlive a century and take up to 15 years to breed now depend on one protected stretch of a single river."
     }
   ],
   "track": {
