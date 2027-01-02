@@ -685,7 +685,7 @@
       }
     ]
   },
-  "generatedAt": "2027-01-02T06:20:00Z",
+  "generatedAt": "2027-01-02T12:10:08Z",
   "headlines": [
     {
       "category": "Conflict",
@@ -693,19 +693,21 @@
       "coveredBy": [
         "Al Jazeera",
         "CNN",
-        "New York Times"
+        "New York Times",
+        "Reuters",
+        "AFP"
       ],
       "date": "2027-01-02",
-      "headline": "US and Israel strike Iran again, aiming at its supreme leader; Iran fires missiles at Israel and the Gulf",
+      "headline": "US and Israel strike Iran again; Iran hits Gulf states and bars tankers from Gulf oil terminals",
       "id": "iran-strikes-resume",
       "lat": 35.69,
       "lon": 51.39,
-      "missed": "Interception debris fell on a building in Dubai's Nad Al Sheba district, killing an Indian national and injuring two others, as Kuwait, Qatar and Bahrain also fired air defences.",
+      "missed": "QatarEnergy suspended operations and ordered vessels out of Ras Laffan and Mesaieed, squeezing LNG supply just as the EU's ban on Russian LNG, stranding Arctic tankers off Norway, took effect.",
       "place": "Tehran",
       "region": "Middle East",
       "source": "Al Jazeera",
-      "summary": "The US and Israel launched fresh strikes on Iran early on 2 January, with blasts reported in 11 cities including Tehran, Mashhad and Qom; Trump put the chance that Mojtaba Khamenei and the IRGC chief were killed at '50-50, maybe 70-30', and Iranian media confirmed adviser Saeed Jalili's death. Iran fired missiles at Israel, where 40 people were treated for injuries, and across the region, with Saudi Arabia downing five aimed at al-Kharj and Jordan seven.",
-      "url": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far"
+      "summary": "Fresh US and Israeli strikes on 2 January hit Tehran, Mashhad, Isfahan and other cities; Iran's health ministry reports 97 killed and 389 injured, and the fate of Mojtaba Khamenei, reportedly targeted, is unconfirmed. Iran fired missiles at Israel and at US sites in four Gulf states, killing one person in Dubai, and the IRGC says tankers may not berth at Gulf or Sea of Oman oil terminals from 13:30 GMT.",
+      "url": "https://www.aljazeera.com/news/2027/1/2/alerts-issued-as-iran-attacks-gulf-nations-in-response-to-us-israel-strikes"
     },
     {
       "category": "Conflict",
