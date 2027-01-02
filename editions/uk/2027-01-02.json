@@ -1,0 +1,441 @@
+{
+ "bubbling": [
+  {
+   "bigScore": 2,
+   "category": "Technology",
+   "country": "United Kingdom",
+   "date": "2026-12-30",
+   "firstFlagged": "2026-12-30",
+   "headline": "Sanctioned Russian tankers loitered for days near the cable that carries Shetland and Orkney's internet",
+   "id": "shadow-fleet-shefa2-cable",
+   "lat": 60.4,
+   "lon": -2.5,
+   "missed": "Prisma briefly switched its tracker back on while heading for the cable, then went dark again; a monitoring firm says the cable may be an indirect target for mapping or intelligence.",
+   "momentum": [
+    {
+     "date": "2026-12-28",
+     "text": "Tankers Listiga and Prisma leave the Shefa-2 area after days loitering over Christmas"
+    },
+    {
+     "date": "2026-12-28",
+     "text": "Both ships switch off AIS after media reports; MoD gives only a general statement"
+    },
+    {
+     "date": "2026-12-29",
+     "text": "Shetland Times: Centre for Information Resilience calls the ships' behaviour suspicious"
+    },
+    {
+     "date": "2026-12-30",
+     "text": "Northern Isles MP Alistair Carmichael calls for security to be stepped up"
+    }
+   ],
+   "nation": "Scotland",
+   "obscurity": 4,
+   "place": "Off Shetland, towards the Faroe Islands",
+   "region": "Europe",
+   "signal": "medium",
+   "source": "The Shetland Times",
+   "summary": "The UK-sanctioned tankers Listiga and Prisma spent several days around Christmas near the Shefa-2 subsea cable between Shetland and the Faroes, then stopped broadcasting their positions on 28 December after media reports. The Ministry of Defence gave only a general statement, and Orkney and Shetland MP Alistair Carmichael is now calling for security to be stepped up.",
+   "url": "https://www.shetlandtimes.co.uk/news/suspicious-behaviour-russian-shadow-fleet-lingers-near-s-453667/",
+   "watchFor": "A specific Royal Navy or MoD statement on the two tankers, Commons questions when MPs return in January, or any new fault on Shefa-2.",
+   "why": "If ministers, the Navy or MPs respond, or the cable fails again, a Northern Isles security worry could become a national story about protecting undersea infrastructure from Russia."
+  },
+  {
+   "bigScore": 2,
+   "category": "Economy",
+   "country": "United Kingdom",
+   "date": "2026-12-30",
+   "firstFlagged": "2026-12-20",
+   "headline": "Holyrood will review island air links in the New Year while weighing a six-flight cap on islanders' discounts",
+   "id": "ads-flight-cap",
+   "lat": 58.21,
+   "lon": -6.39,
+   "missed": "Flynn's own letter confirms no island communities impact assessment has yet been done, though the cap sits in the draft budget MSPs vote on in the New Year.",
+   "momentum": [
+    {
+     "date": "2026-12-21",
+     "text": "Shetland MSP Goodlad seeks exemptions; constituents say that is not enough"
+    },
+    {
+     "date": "2026-12-22",
+     "text": "Flynn confirms a New Year review of isles air links; cap 'likely' six return flights"
+    },
+    {
+     "date": "2026-12-22",
+     "text": "Loganair says it is 'concerned' and will seek a meeting with ministers over the cap"
+    },
+    {
+     "date": "2026-12-22",
+     "text": "Western Isles MSP and MP call the review 'disingenuous'; no impact assessment yet"
+    },
+    {
+     "date": "2026-12-24",
+     "text": "Orkney MSP McArthur calls the impact assessment 'tick-box'; Orkney council wants evidence published"
+    },
+    {
+     "date": "2026-12-30",
+     "text": "Loganair publicly calls on ministers to drop the cap: 'a step in the wrong direction'"
+    }
+   ],
+   "nation": "Scotland",
+   "obscurity": 4,
+   "place": "Stornoway, Isle of Lewis",
+   "region": "Europe",
+   "signal": "medium",
+   "source": "The Orcadian",
+   "summary": "Transport Secretary Stephen Flynn plans to cap Air Discount Scheme use at six return flights a year to save about £3m, with the saving already built into a proposed £85.4m air services budget for 2027/28, and a review of island air links in the New Year. Orkney MSP Liam McArthur calls the island impact assessment 'the very definition of a tick-box exercise', and Orkney Islands Council is demanding the evidence on how many residents would be hit.",
+   "url": "https://orcadian.co.uk/island-impact-assessments-have-become-the-very-definition-of-a-tick-box-exercise-amid-air-discount-cap-plans/",
+   "watchFor": "Publication of the island communities impact assessment, the remit of the New Year air services review, and whether the cap survives the 2027/28 Scottish budget vote.",
+   "why": "With the islands' airline, the SNP's own island branch and MPs of several parties opposed, a cut to a lifeline subsidy could become a Scotland-wide budget row."
+  },
+  {
+   "bigScore": 2,
+   "category": "Environment",
+   "country": "United Kingdom",
+   "date": "2026-12-31",
+   "firstFlagged": "2027-01-01",
+   "headline": "A 44-point report on Welsh water pollution reaches ministers as Dŵr Cymru's serious incidents rise 50%",
+   "id": "wales-water-pollution-report",
+   "lat": 51.48,
+   "lon": -3.18,
+   "missed": "Welsh Water blames four of its nine serious 2025 incidents on repeated failures of one south Wales pipe, the Marlas rising main, now being replaced for £30m.",
+   "momentum": [
+    {
+     "date": "2026-10-30",
+     "text": "NRW data: Welsh Water serious pollution incidents up from six to nine in 2025"
+    },
+    {
+     "date": "2026-12-31",
+     "text": "Environmental protection assessor's report with 44 recommendations sent to ministers"
+    }
+   ],
+   "nation": "Wales",
+   "obscurity": 4,
+   "place": "Cardiff",
+   "region": "Europe",
+   "signal": "medium",
+   "source": "Nation.Cymru",
+   "summary": "The Interim Environmental Protection Assessor for Wales has sent ministers an independent report on sewage, farm and chemical pollution and on whether Natural Resources Wales can regulate effectively; its 44 recommendations are due to be published in January. Serious pollution incidents involving Dŵr Cymru rose from six in 2024 to nine in 2025, the most under the current assessment system.",
+   "url": "https://nation.cymru/news/report-on-water-pollution-crisis-submitted-to-welsh-ministers",
+   "watchFor": "Publication of the assessor's 44 recommendations in January, and whether ministers or the Senedd act on NRW's regulatory capacity.",
+   "why": "If the report finds Wales' regulator lacks the capacity to police its water company, it could feed into the UK-wide row over failing water firms and public ownership."
+  },
+  {
+   "bigScore": 1,
+   "category": "Politics",
+   "country": "United Kingdom",
+   "date": "2026-12-28",
+   "firstFlagged": "2026-12-29",
+   "headline": "Wales will control £7.5m a year of youth justice funding from April, its first slice of justice powers",
+   "id": "wales-youth-justice-devolution",
+   "lat": 51.48,
+   "lon": -3.18,
+   "missed": "Welsh ministers get no power to raise the age of criminal responsibility or replace centralised custody, and the Ministry of Justice keeps setting national standards for England and Wales.",
+   "momentum": [
+    {
+     "date": "2026-12-28",
+     "text": "MoJ and Welsh Government agree youth justice funding handover from April 2027"
+    }
+   ],
+   "nation": "Wales",
+   "obscurity": 4,
+   "place": "Cardiff",
+   "region": "Europe",
+   "signal": "low",
+   "source": "Nation.Cymru",
+   "summary": "Under a deal with the Ministry of Justice, the Welsh Government will decide from April 2027 how about £7.5m a year in youth justice grants is structured and shared out, and will lead oversight of local youth justice services. Welsh ministers say only full devolution of justice and policing will do, and Andy Burnham says he is open to continuing the conversation.",
+   "url": "https://nation.cymru/news/welsh-government-secures-new-justice-responsibilities-despite-westminsters-resistance-to-further-devolution",
+   "watchFor": "A formal UK Government reply to the Senedd's call for full justice and policing devolution, and how the cut to 20 police forces treats Wales.",
+   "why": "With the Senedd voting 50 to 32 for wider devolution and police forces about to be merged, a first concession could turn Wales' justice settlement into a UK constitutional row."
+  },
+  {
+   "bigScore": 1,
+   "category": "Economy",
+   "country": "United Kingdom",
+   "date": "2026-12-27",
+   "firstFlagged": "2026-12-28",
+   "headline": "Dublin is pressed to seek mediation or arbitration in the Rockall fishing row with the UK",
+   "id": "rockall-fishing-row",
+   "lat": 57.6,
+   "lon": -13.69,
+   "missed": "Scotland's own Rockall haddock fishery has been recertified by the MSC until 2031, potentially putting an extra 8,600 tonnes on the market for its 30-boat fleet.",
+   "momentum": [
+    {
+     "date": "2026-12-27",
+     "text": "Donegal TD presses the Dáil on Rockall access; Irish minister won't comment on mediation"
+    }
+   ],
+   "nation": "Scotland",
+   "obscurity": 4,
+   "place": "Rockall, off the Western Isles",
+   "region": "Europe",
+   "signal": "low",
+   "source": "We Love Stornoway",
+   "summary": "Donegal TD Pádraig Mac Lochlainn asked in the Dáil before Christmas for an update on talks to restore Irish boats' access to the fishing grounds around Rockall, about 230 miles west of North Uist, and the Irish Government is being urged to consider international mediation or arbitration. Minister of State Timmy Dooley would not comment on mediation, saying only that he is committed to finding a way forward.",
+   "url": "https://welovestornoway.com/index.php/articles/44832-rockall-fishing-row-intensifies",
+   "watchFor": "Whether the Irish Government formally proposes mediation or arbitration, and any response from the UK or Scottish governments.",
+   "why": "If Dublin takes the dispute to international mediation or arbitration, a niche fishing quarrel could become a UK–Ireland diplomatic story."
+  },
+  {
+   "bigScore": 1,
+   "category": "Environment",
+   "country": "United Kingdom",
+   "date": "2026-12-31",
+   "firstFlagged": "2027-01-02",
+   "headline": "Fishermen rush to respond before Scotland's consultation on curbs at 160 inshore sites closes on 18 January",
+   "id": "scotland-inshore-mpa-consultation",
+   "lat": 60.15,
+   "lon": -1.15,
+   "missed": "No national outlet has covered the fleet's response; ministers say the proposals followed more than 120 meetings with fishing, environmental and coastal groups over four years.",
+   "momentum": [
+    {
+     "date": "2026-09-14",
+     "text": "Scottish Government opens consultation on fishing measures at over 160 inshore sites"
+    },
+    {
+     "date": "2026-12-31",
+     "text": "Shetland and Scottish fishermen's bodies set up joint open days for 7-8 January"
+    }
+   ],
+   "nation": "Scotland",
+   "obscurity": 4,
+   "place": "Lerwick, Shetland",
+   "region": "Europe",
+   "signal": "low",
+   "source": "The Shetland Times",
+   "summary": "The Scottish Government's consultation on fisheries management measures for inshore Marine Protected Areas and Priority Marine Feature areas covers more than 160 sites and closes on 18 January. The Shetland Fishermen's Association and the Scottish Fishermen's Federation are holding open days on 7 and 8 January to explain the proposals, which the SFA says could have significant implications for the isles' fleet.",
+   "url": "https://www.shetlandtimes.co.uk/news/fishing-leaders-join-forces-to-help-fishermen-respond-to-mpa-453893/",
+   "watchFor": "The 18 January close, and whether fishing bodies, island councils or MSPs demand changes before ministers publish final measures.",
+   "why": "If the final measures shut inshore grounds to some kinds of fishing, a technical consultation could become a Scotland-wide row over island jobs versus protecting maerl beds and seagrass."
+  }
+ ],
+ "date": "2027-01-02",
+ "generatedAt": "2027-01-02T05:49:52Z",
+ "headlines": [
+  {
+   "category": "Conflict",
+   "country": "United Kingdom",
+   "coveredBy": [
+    "ITV News",
+    "BBC News"
+   ],
+   "date": "2027-01-01",
+   "headline": "US and Israel strike Iran as Britain pulls its embassy staff and Burnham urges Trump to seek alternatives",
+   "id": "iran-strikes-uk-embassy",
+   "lat": 51.5,
+   "lon": -0.13,
+   "missed": "BBC News was told British bases were not used in the US strikes, and the Foreign Office says embassy staff will keep working remotely, with the risk of sudden escalation high.",
+   "nation": "UK-wide",
+   "place": "Westminster (UK response)",
+   "region": "Europe",
+   "source": "ITV News",
+   "summary": "Trump said the US had hit Iran with a missile, air and drone attack on Friday night, with explosions reported in Tehran, Mashhad and Isfahan, Israel striking nuclear and missile sites and Iran firing missiles towards Israel. Hours earlier the Foreign Office withdrew all British embassy staff from Iran, and Andy Burnham told Trump that all alternatives to military action should be considered.",
+   "url": "https://www.itv.com/news/2027-01-01/iranian-state-media-reports-explosions-in-tehran-and-mashhad"
+  },
+  {
+   "category": "Economy",
+   "country": "United Kingdom",
+   "coveredBy": [
+    "The Guardian",
+    "PA Media"
+   ],
+   "date": "2026-12-31",
+   "headline": "Burnham calls 2027 a 'year of doing' as £100 energy payments start on Monday and bills rise 26%",
+   "id": "burnham-year-of-doing",
+   "lat": 51.5,
+   "lon": -0.13,
+   "missed": "Nation.Cymru pointed out that every measure Burnham listed, from the £100 payment to the £2 bus fare and free buses for 16- and 17-year-olds from 2028, applies only in England.",
+   "nation": "UK-wide",
+   "place": "Westminster",
+   "region": "Europe",
+   "source": "The Guardian",
+   "summary": "In his first New Year message as prime minister, Andy Burnham put the cost of living first, pointing to a £100 energy payment that councils in England start paying on 4 January to households in bands A to D, the returning £2 bus fare and a 60p-a-mile long-distance rail fare cap from October. Ofgem's cap has meanwhile risen £443 to £2,166 a year, and Nigel Farage said the chance of a May general election had diminished.",
+   "url": "https://www.aol.co.uk/articles/tackling-cost-living-crisis-heart-233003000.html"
+  },
+  {
+   "category": "Climate",
+   "country": "United Kingdom",
+   "coveredBy": [
+    "ITV News",
+    "PA Media"
+   ],
+   "date": "2027-01-01",
+   "headline": "Storm Eric brings 80mph gusts, fallen trees and snow-closed roads, with ice warnings into Saturday morning",
+   "id": "storm-eric-ice-saturday",
+   "lat": 50.26,
+   "lon": -5.05,
+   "missed": "Cornwall's outages were small but scattered: 234 properties lost power in Mullion and 25 in Coverack, and the St Mawes ferry was halted while Bude cancelled its New Year's Day swims.",
+   "nation": "England",
+   "place": "Cornwall, Devon, Gloucestershire and the Midlands",
+   "region": "Europe",
+   "source": "ITV News",
+   "summary": "Storm Eric brought gusts of up to 80mph to the South West on New Year's Day, toppling trees onto roads in Devon and Cornwall, while heavy snow closed roads in Gloucestershire and parts of Bristol. A yellow ice warning covers the Midlands to east Cornwall until 11am on Saturday, and a cold health alert for the South West runs until 4 January.",
+   "url": "https://www.itv.com/news/westcountry/2027-01-01/new-weather-warning-as-storm-eric-arrives"
+  },
+  {
+   "category": "Society",
+   "country": "United Kingdom",
+   "coveredBy": [
+    "PA Media",
+    "ITV News"
+   ],
+   "date": "2026-12-31",
+   "headline": "New Mexico inquiry hears Epstein trafficked a woman from Britain and that Andrew stayed at his ranch",
+   "id": "epstein-ranch-british-woman",
+   "lat": 51.5,
+   "lon": -0.13,
+   "missed": "The commission's wider finding was that New Mexico authorities kept deferring to New York, Palm Beach and Virgin Islands inquiries; it makes 18 recommendations, including longer limitation periods.",
+   "nation": "UK-wide",
+   "place": "Zorro Ranch, New Mexico (UK angle)",
+   "region": "Europe",
+   "source": "PA Media",
+   "summary": "A New Mexico truth commission report includes a mother's account that her mostly non-verbal daughter was trafficked from Britain to Epstein's Zorro Ranch, and a former housekeeper's recollection that Andrew Mountbatten-Windsor stayed about three days around 2000 or 2001. The report makes no accusation against Andrew over the visit, and he has consistently denied Virginia Giuffre's allegations.",
+   "url": "https://www.irishnews.com/news/uk/epstein-trafficked-woman-from-britain-to-new-mexico-ranch-AF6SXGJKPVLFJIYEQ7FJGDPAZU/"
+  },
+  {
+   "category": "Society",
+   "country": "United Kingdom",
+   "coveredBy": [
+    "PA Media",
+    "ITV News"
+   ],
+   "date": "2027-01-01",
+   "headline": "A man dies in a triple stabbing in Slough minutes into 2027, and two men are held on suspicion of murder",
+   "id": "slough-new-year-stabbing",
+   "lat": 51.51,
+   "lon": -0.59,
+   "missed": "Thames Valley Police's Major Crime Unit says it sees no wider risk to the community, and it is asking residents for doorbell or CCTV footage and drivers for dashcam recordings.",
+   "nation": "England",
+   "place": "Slough, Berkshire",
+   "region": "Europe",
+   "source": "PA Media",
+   "summary": "Police were called shortly before 12.15am on New Year's Day to a fight at an address in Cornwall Avenue, Slough, where a man in his 40s died, a man in his 30s was seriously injured with stab wounds to his back and a woman in her 50s was hurt. Two Slough men, aged 28 and 49, were arrested on suspicion of murder.",
+   "url": "https://www.irishnews.com/news/uk/pair-arrested-on-suspicion-of-murder-after-man-dies-in-triple-stabbing-Z6UJXHOIENNS7MJ4I5FMPUWZS4/"
+  }
+ ],
+ "note": "The US and Israel strike Iran as Britain pulls its embassy staff, and £100 energy payments begin on Monday. In the margins: a £1,700 tax bill for a bothy with no power or water, Katesbridge's 42 wet days and a radio station's lost decade.",
+ "stories": [
+  {
+   "category": "People",
+   "country": "United Kingdom",
+   "date": "2027-01-01",
+   "headline": "A Bressay bothy with no electricity, fuel or water has been handed a council tax bill of more than £1,700",
+   "id": "bressay-bothy-council-tax",
+   "lat": 60.13,
+   "lead": true,
+   "lon": -1.1,
+   "missed": "Only the Shetland Times has reported the dispute, and the valuation board's decision on the December appeal was still pending when Wills lodged his new plea.",
+   "nation": "Scotland",
+   "obscurity": 5,
+   "place": "Gorie, Bressay, Shetland",
+   "region": "Europe",
+   "source": "The Shetland Times",
+   "summary": "Former Shetland councillor and crofter Jonathan Wills was told to pay more than £1,700 for a remote shelter at Gorie, and questions how it can be classed as a 'habitable dwelling'. An appeal was heard online on 11 December; he has now written to the assessor arguing that he stopped letting the bothy commercially, offers it free to walkers, and wants an exemption backdated to October 2025.",
+   "url": "https://www.shetlandtimes.co.uk/news/crofter-in-council-tax-row-makes-official-plea-for-bothy-exe-453932/",
+   "why": "It tests where the tax line falls between a home and four walls and a roof on a hill."
+  },
+  {
+   "category": "Science",
+   "country": "United Kingdom",
+   "date": "2026-12-31",
+   "headline": "Katesbridge in Co Down logged 42 days of rain in a row in 2026, the year of NI's warmest summer on record",
+   "id": "katesbridge-42-days-rain",
+   "lat": 54.29,
+   "lon": -6.13,
+   "missed": "The swings ran to the very end: Christmas Eve was NI's mildest on record at 15.0C in Co Down, beating the 14.4C set in Co Tyrone only in 2024.",
+   "nation": "Northern Ireland",
+   "obscurity": 4,
+   "place": "Katesbridge, Co Down",
+   "region": "Europe",
+   "source": "BBC News NI (via Yahoo News)",
+   "summary": "Northern Ireland's year began with its second-wettest January on record, 195.6mm and the wettest since 1877, and Katesbridge went on to record 42 consecutive days of rain in February. By summer the mood had flipped: four heatwaves made it NI's warmest summer on record at a mean 15.4C, with Castlederg reaching 30.8C in June.",
+   "url": "https://www.yahoo.com/news/weather-news/articles/record-rainfall-summer-heatwaves-northern-065245611.html",
+   "why": "One small Co Down village's year swung from a record run of rain to the warmest summer Northern Ireland has measured."
+  },
+  {
+   "category": "Animals",
+   "country": "United Kingdom",
+   "date": "2027-01-01",
+   "headline": "Fewer than 30 pairs of golden plover still breed in Wales, and wildfire hit their last stronghold again",
+   "id": "wales-golden-plover-wildfires",
+   "lat": 52.2,
+   "lon": -3.68,
+   "missed": "About 11,700 golden plovers spend the winter in Wales, so the bird is a familiar sight in winter fields even as its Welsh breeding population nears vanishing point.",
+   "nation": "Wales",
+   "obscurity": 4,
+   "place": "Abergwesyn Common, Powys",
+   "region": "Europe",
+   "source": "Nation.Cymru",
+   "summary": "Wildfires swept the last known golden plover breeding territories on Abergwesyn Common for the second year running, the National Trust says in its annual review of weather and wildlife. Surveys in the 1970s found up to 224 breeding pairs in Wales; numbers have fallen by about 90%, and the Trust recorded four major fires covering 439 hectares on its Welsh land in 2026.",
+   "url": "https://nation.cymru/news/wildfires-threaten-survival-of-one-of-wales-rarest-breeding-birds",
+   "why": "It shows how repeated moorland fires can finish off a breeding population already down by 90%."
+  },
+  {
+   "category": "Mishaps",
+   "country": "United Kingdom",
+   "date": "2026-12-30",
+   "headline": "A broken transmitter link wiped about ten years of shows at the Isle of Wight's nostalgia radio station",
+   "id": "angel-radio-iow-lost-recordings",
+   "lat": 50.69,
+   "lon": -1.3,
+   "missed": "Two volunteers paid for the £2,000 replacement part out of their own pensions and savings; the original component would have cost £5,500.",
+   "nation": "England",
+   "obscurity": 5,
+   "place": "Isle of Wight",
+   "region": "Europe",
+   "source": "OnTheWight",
+   "summary": "Angel Radio Isle of Wight, a community nostalgia station on full-time FM since 2007, lost a vital part of its link transmitter a few weeks before Christmas, and with it about a decade of recorded programmes and its prepared Christmas shows. Volunteers have restored the signal on 91.5 FM, but DAB and streaming are still off and some recordings are gone for good.",
+   "url": "https://onthewight.com/angel-radio-isle-of-wight-back-on-fm-after-breakdown-wipes-ten-years-of-recordings/",
+   "why": "Some of the lost shows were made by presenters no longer with the station, so one hardware fault erased a slice of island memory."
+  },
+  {
+   "category": "People",
+   "country": "United Kingdom",
+   "date": "2027-01-01",
+   "headline": "Shetland hasn't seen a cricket match in years; two newcomers plan the first for mid-January",
+   "id": "shetland-cricket-revival",
+   "lat": 60.15,
+   "lon": -1.15,
+   "missed": "The revival is driven by new islanders: Hippolitus, a council social care supervisor, was raised in India, and Kibria, a UHI Shetland maritime lecturer, comes from Bangladesh.",
+   "nation": "Scotland",
+   "obscurity": 5,
+   "place": "Lerwick, Shetland",
+   "region": "Europe",
+   "source": "The Shetland Times",
+   "summary": "The isles once had their own cricket association, but no matches have been played there for several years. Medwin Hippolitus, who moved to Shetland from Dublin nine months ago and missed the game, has teamed up with Captain Shohel Kibria to stage a first match in mid-January and is looking for players and volunteers.",
+   "url": "https://www.shetlandtimes.co.uk/news/cricket-lovers-plan-to-revive-the-sport-in-the-isles-453930/",
+   "why": "Cricket in a Shetland January is a bet that enthusiasm can beat the weather."
+  },
+  {
+   "category": "Culture",
+   "country": "United Kingdom",
+   "date": "2026-12-29",
+   "headline": "Visitors from Northern Ireland seek out a tiny clay Nutty Krust loaf at an artist's market stall",
+   "id": "nutty-krust-clay-charms",
+   "lat": 51.77,
+   "lon": 0.47,
+   "missed": "It began as an intensive-care nurse's Covid hobby, furnishing a second-hand doll's house; commissions have since come from Primark and SumUp.",
+   "nation": "England",
+   "obscurity": 4,
+   "place": "Essex (Northern Irish maker)",
+   "region": "Europe",
+   "source": "The Irish News",
+   "summary": "Northern Irish artist Amy Smallwoods sculpts and hand-paints polymer-clay charms of home comforts such as Nutty Krust bread and Maud's ice cream, and now has more than 70 designs. She once sold about 300 at a single London market, and is planning box frames in which buyers can pick a miniature pint of Guinness or a packet of Tayto.",
+   "url": "https://www.irishnews.com/entertainment/small-wonders-how-cute-mini-sculptures-capturing-guinness-tayto-and-irish-life-have-become-a-big-hit-with-gift-buyers-YHJAVQBBWZBFJNYWRS5FDQ3TJY/",
+   "why": "Homesickness, it turns out, can be sold as a hand-painted clay charm."
+  }
+ ],
+ "track": {
+  "avgLeadDays": 16,
+  "flagged": 15,
+  "mainstream": 1,
+  "promoted": [
+   {
+    "date": "2026-12-22",
+    "flagged": "2026-12-06",
+    "id": "stormont-budget-stalemate"
+   }
+  ],
+  "since": "2026-12-06"
+ }
+}
