@@ -256,6 +256,435 @@
     }
   ],
   "date": "2027-01-02",
+  "degrees": {
+    "anchors": [
+      {
+        "id": "ug-bonds",
+        "kind": "money",
+        "label": "Uganda bonds"
+      },
+      {
+        "id": "commute",
+        "kind": "place",
+        "label": "Commute"
+      },
+      {
+        "id": "work",
+        "kind": "work",
+        "label": "Work"
+      },
+      {
+        "id": "my-weekly-shop",
+        "kind": "money",
+        "label": "My weekly shop"
+      }
+    ],
+    "anchorsAt": "2026-12-08T00:02:41.034Z",
+    "basedOn": {
+      "ug": "2027-01-02T05:34:13Z",
+      "uk": "2027-01-02T05:49:52Z",
+      "world": "2027-01-02T06:20:00Z"
+    },
+    "generatedAt": "2027-01-02T06:55:10Z",
+    "quiet": [
+      "commute"
+    ],
+    "v": 2,
+    "week": {
+      "byAnchor": {
+        "commute": {
+          "cost": 1,
+          "favour": 0,
+          "watch": 2
+        },
+        "my-weekly-shop": {
+          "cost": 8,
+          "favour": 0,
+          "watch": 6
+        },
+        "ug-bonds": {
+          "cost": 0,
+          "favour": 0,
+          "watch": 8
+        },
+        "work": {
+          "cost": 0,
+          "favour": 0,
+          "watch": 27
+        }
+      },
+      "days": 7,
+      "line": "Work took the most routes this week, all to watch; the weekly shop had the most likely costs, from rising prices."
+    },
+    "you": [
+      {
+        "anchor": "my-weekly-shop",
+        "category": "Conflict",
+        "ed": "world",
+        "headline": "US and Israel strike Iran again, aiming at its supreme leader; Iran fires missiles at Israel and the Gulf",
+        "id": "iran-strikes-resume",
+        "impact": {
+          "dir": "watch",
+          "horizon": "weeks",
+          "size": "small",
+          "sure": 2,
+          "tag": "Fuel",
+          "text": "Fuel, grocery and holiday costs could edge up if oil stays higher",
+          "when": "coming weeks"
+        },
+        "place": "Tehran",
+        "route": [
+          {
+            "node": "The story: new strikes on Iran",
+            "source": "Al Jazeera",
+            "str": "s",
+            "type": "SUPPLY",
+            "url": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far",
+            "verb": "raises supply fears for",
+            "why": "Iran fired missiles across the Gulf, where Saudi Arabia downed five aimed at al-Kharj, as strikes hit 11 Iranian cities."
+          },
+          {
+            "node": "Brent crude oil",
+            "source": "Trading Economics",
+            "str": "s",
+            "type": "MONEY",
+            "url": "https://tradingeconomics.com/commodity/brent-crude-oil/news/580590",
+            "verb": "feeds through to",
+            "why": "Brent had already risen about 7% to around $90 a barrel on 31 December, before this latest round of strikes."
+          },
+          {
+            "node": "UK fuel and delivery costs",
+            "str": "l",
+            "type": "SUPPLY",
+            "verb": "can push up the price of",
+            "weak": true,
+            "why": "Dearer fuel can lift delivery costs and air fares, which can reach grocery and holiday prices if oil stays high."
+          }
+        ],
+        "sec": "head",
+        "short": "Iran strikes",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far"
+      },
+      {
+        "anchor": "my-weekly-shop",
+        "category": "Economy",
+        "ed": "uk",
+        "headline": "Burnham calls 2027 a 'year of doing' as £100 energy payments start on Monday and bills rise 26%",
+        "id": "burnham-year-of-doing",
+        "impact": {
+          "dir": "cost",
+          "horizon": "weeks",
+          "size": "noticeable",
+          "sure": 3,
+          "tag": "Prices",
+          "text": "Dearer energy could keep pushing up food and grocery prices",
+          "when": "this winter"
+        },
+        "place": "Westminster",
+        "route": [
+          {
+            "node": "The story: energy cap up 26%",
+            "source": "The Guardian",
+            "str": "s",
+            "type": "MONEY",
+            "url": "https://www.aol.co.uk/articles/tackling-cost-living-crisis-heart-233003000.html",
+            "verb": "adds to",
+            "why": "Ofgem's cap has risen £443 to £2,166 a year, as £100 payments for England's bands A to D begin on 4 January."
+          },
+          {
+            "node": "UK inflation",
+            "source": "City AM",
+            "str": "s",
+            "type": "MONEY",
+            "url": "https://www.cityam.com/?p=2479542",
+            "verb": "raises the cost of",
+            "why": "City AM says dearer energy could feed into goods prices; the Bank of England sees inflation near 5% by mid-2027."
+          }
+        ],
+        "sec": "head",
+        "short": "Energy cap up 26%",
+        "source": "The Guardian",
+        "url": "https://www.aol.co.uk/articles/tackling-cost-living-crisis-heart-233003000.html"
+      },
+      {
+        "anchor": "ug-bonds",
+        "category": "Economy",
+        "ed": "world",
+        "headline": "EU deforestation rules now apply, and Uganda has mapped about 1.8 million coffee farms of about four million",
+        "id": "uganda-coffee-eudr",
+        "impact": {
+          "dir": "watch",
+          "horizon": "months",
+          "size": "small",
+          "sure": 1,
+          "tag": "Shilling",
+          "text": "Coffee export hold-ups could weigh on the Uganda shilling's value abroad",
+          "when": "1-3 months"
+        },
+        "place": "Kampala",
+        "route": [
+          {
+            "node": "The story: EU coffee rules now apply",
+            "source": "Uganda Broadcasting Corporation",
+            "str": "s",
+            "type": "LAW",
+            "url": "https://ubc.go.ug/2027/01/01/uganda-maps-1-8-million-coffee-farms-as-eu-deforestation-rules-take-effect/",
+            "verb": "could hold up",
+            "why": "EU deforestation rules apply since 30 December; Uganda has mapped about 1.8m of roughly 4m coffee farms."
+          },
+          {
+            "node": "Uganda's coffee sales to Europe",
+            "source": "Uganda Broadcasting Corporation",
+            "str": "s",
+            "type": "MONEY",
+            "url": "https://ubc.go.ug/2027/01/01/uganda-maps-1-8-million-coffee-farms-as-eu-deforestation-rules-take-effect/",
+            "verb": "bring dollars that support",
+            "why": "The EU buys 60-70% of Uganda's coffee, exports valued at US$2.09bn last year."
+          },
+          {
+            "node": "The Uganda shilling",
+            "str": "l",
+            "type": "MONEY",
+            "verb": "sets the overseas value of",
+            "weak": true,
+            "why": "If coffee dollars slow, the shilling could weaken, which changes the value of shilling bonds in other currencies."
+          }
+        ],
+        "sec": "bub",
+        "short": "EU coffee rules",
+        "source": "Uganda Broadcasting Corporation",
+        "url": "https://ubc.go.ug/2027/01/01/uganda-maps-1-8-million-coffee-farms-as-eu-deforestation-rules-take-effect/"
+      },
+      {
+        "anchor": "work",
+        "category": "Politics",
+        "ed": "uk",
+        "headline": "Wales will control £7.5m a year of youth justice funding from April, its first slice of justice powers",
+        "id": "wales-youth-justice-devolution",
+        "impact": {
+          "dir": "watch",
+          "horizon": "months",
+          "size": "small",
+          "sure": 2,
+          "tag": "Devolution",
+          "text": "New Wales-Westminster justice arrangements could need legal work",
+          "when": "April"
+        },
+        "place": "Cardiff",
+        "route": [
+          {
+            "node": "The story: Wales takes youth justice funds",
+            "source": "Nation.Cymru",
+            "str": "s",
+            "type": "LAW",
+            "url": "https://nation.cymru/news/welsh-government-secures-new-justice-responsibilities-despite-westminsters-resistance-to-further-devolution",
+            "verb": "moves powers to",
+            "why": "From April 2027 Welsh ministers will share out about £7.5m a year of youth justice grants and lead oversight of local services."
+          },
+          {
+            "node": "A new Wales-Westminster justice split",
+            "str": "l",
+            "type": "LAW",
+            "verb": "could bring new work to",
+            "weak": true,
+            "why": "Splitting funding and oversight between two governments can need new agreements, guidance and legal advice on who does what."
+          }
+        ],
+        "sec": "bub",
+        "short": "Welsh youth justice",
+        "source": "Nation.Cymru",
+        "url": "https://nation.cymru/news/welsh-government-secures-new-justice-responsibilities-despite-westminsters-resistance-to-further-devolution"
+      },
+      {
+        "anchor": "work",
+        "category": "Economy",
+        "ed": "uk",
+        "headline": "Holyrood will review island air links in the New Year while weighing a six-flight cap on islanders' discounts",
+        "id": "ads-flight-cap",
+        "impact": {
+          "dir": "watch",
+          "horizon": "months",
+          "size": "small",
+          "sure": 1,
+          "tag": "Duty",
+          "text": "A missing island impact assessment could prompt a legal challenge",
+          "when": "early 2027"
+        },
+        "place": "Stornoway, Isle of Lewis",
+        "route": [
+          {
+            "node": "The story: cap on island flight discounts",
+            "source": "The Orcadian",
+            "str": "s",
+            "type": "LAW",
+            "url": "https://orcadian.co.uk/island-impact-assessments-have-become-the-very-definition-of-a-tick-box-exercise-amid-air-discount-cap-plans/",
+            "verb": "has yet to meet",
+            "why": "Flynn's own letter confirms no island communities impact assessment has yet been done for the six-flight cap."
+          },
+          {
+            "node": "An island impact assessment duty",
+            "str": "l",
+            "type": "LAW",
+            "verb": "could prompt a challenge in",
+            "weak": true,
+            "why": "Scotland's Islands Act expects such assessments for policies that hit islands harder, so a gap can invite challenge."
+          }
+        ],
+        "sec": "bub",
+        "short": "Island flights",
+        "source": "The Orcadian",
+        "url": "https://orcadian.co.uk/island-impact-assessments-have-become-the-very-definition-of-a-tick-box-exercise-amid-air-discount-cap-plans/"
+      },
+      {
+        "anchor": "ug-bonds",
+        "category": "Economy",
+        "ed": "ug",
+        "headline": "Inflation rises to 7.7% in December as food-crop prices climb 18.3% and fuel stays dear",
+        "id": "inflation-december-2026",
+        "impact": {
+          "dir": "watch",
+          "horizon": "months",
+          "size": "small",
+          "sure": 2,
+          "tag": "Rates",
+          "text": "High rates could keep Uganda bond yields up as inflation erodes real returns",
+          "when": "coming months"
+        },
+        "place": "Kampala",
+        "route": [
+          {
+            "node": "The story: inflation rises to 7.7%",
+            "source": "Nile Post",
+            "str": "s",
+            "type": "MONEY",
+            "url": "https://nilepost.co.ug/businesses/397693/inflation-climbs-to-7-7-as-food-fuel-and-transport-costs-rise",
+            "verb": "keeps pressure on",
+            "why": "Annual inflation rose to 7.7% in December from 7.2% in November, with food-crop prices up 18.3%."
+          },
+          {
+            "node": "Bank of Uganda's 12% policy rate",
+            "source": "Trading Economics",
+            "str": "s",
+            "type": "MONEY",
+            "url": "https://tradingeconomics.com/uganda/interest-rate/news/599589",
+            "verb": "keeps up",
+            "why": "In November the Bank held its rate at 12% and saw inflation averaging 7.5-8%, with risks to the upside."
+          },
+          {
+            "node": "Yields at Treasury bond auctions",
+            "str": "l",
+            "type": "MONEY",
+            "verb": "set the return on",
+            "weak": true,
+            "why": "A high policy rate usually keeps auction yields high, while inflation eats into what each coupon buys."
+          }
+        ],
+        "sec": "head",
+        "short": "Inflation 7.7%",
+        "source": "Nile Post",
+        "url": "https://nilepost.co.ug/businesses/397693/inflation-climbs-to-7-7-as-food-fuel-and-transport-costs-rise"
+      },
+      {
+        "anchor": "ug-bonds",
+        "category": "Economy",
+        "ed": "ug",
+        "headline": "Kingfisher to pump Uganda's first 40,000 barrels a day from 22 January, with Tilenga due in April",
+        "id": "first-oil-january-22",
+        "impact": {
+          "dir": "watch",
+          "horizon": "months",
+          "size": "small",
+          "sure": 2,
+          "tag": "Shilling",
+          "text": "Oil export dollars could help steady the Uganda shilling",
+          "when": "1-6 months"
+        },
+        "place": "Hoima",
+        "route": [
+          {
+            "node": "The story: first oil on 22 January",
+            "source": "The Independent (Uganda)",
+            "str": "s",
+            "type": "MONEY",
+            "url": "https://www.independent.co.ug/%F0%9F%9F%A5-ugandas-first-oil-flows-january-22/",
+            "verb": "starts export earnings for",
+            "why": "Kingfisher is to pump an initial 40,000 barrels a day from 22 January, for export via the pipeline to Tanga."
+          },
+          {
+            "node": "Uganda's oil-export dollars",
+            "source": "allAfrica",
+            "str": "s",
+            "type": "MONEY",
+            "url": "https://allafrica.com/stories/202611120303.html",
+            "verb": "can support",
+            "why": "In November the Bank of Uganda governor said oil inflows would help a shilling that slid from 3,700 to 4,100 per dollar."
+          },
+          {
+            "node": "The Uganda shilling",
+            "str": "l",
+            "type": "MONEY",
+            "verb": "sets the overseas value of",
+            "weak": true,
+            "why": "A steadier shilling would hold up the value of shilling bonds in other currencies, though the first field is small."
+          }
+        ],
+        "sec": "head",
+        "short": "First oil Jan 22",
+        "source": "The Independent (Uganda)",
+        "url": "https://www.independent.co.ug/%F0%9F%9F%A5-ugandas-first-oil-flows-january-22/"
+      },
+      {
+        "anchor": "ug-bonds",
+        "category": "Economy",
+        "ed": "ug",
+        "headline": "Foot-and-mouth vaccination stalls in Ankole: Ntungamo reaches 5% of herds, Kazo threatens arrests",
+        "id": "ankole-fmd-vaccination-gap",
+        "impact": {
+          "dir": "watch",
+          "horizon": "months",
+          "size": "small",
+          "sure": 1,
+          "tag": "Beef",
+          "text": "Long cattle quarantines can add a little to Ugandan inflation",
+          "when": "coming months"
+        },
+        "place": "Ntungamo and Kazo",
+        "route": [
+          {
+            "node": "The story: FMD jabs stall in Ankole",
+            "source": "Nile Post",
+            "str": "s",
+            "type": "SUPPLY",
+            "url": "https://nilepost.co.ug/news/396524/fmd-quarantine-leaves-ntungamo-sub-county-with-shs4m-in-livestock-revenue-against-shs70m-target",
+            "verb": "keeps markets shut, cutting",
+            "why": "Ntungamo has been under quarantine with livestock markets shut since February, with about 5% of animals vaccinated."
+          },
+          {
+            "node": "Cattle reaching abattoirs",
+            "source": "allAfrica",
+            "str": "s",
+            "type": "SUPPLY",
+            "url": "https://allafrica.com/stories/202606050409.html",
+            "verb": "pushes up",
+            "why": "In June a Kalerwe abattoir leader said FMD quarantines cut cattle supply; beef rose from UGX 16,000 to 20-22,000 a kilo."
+          },
+          {
+            "node": "Beef prices in Uganda",
+            "str": "l",
+            "type": "MONEY",
+            "verb": "can trim the real return on",
+            "weak": true,
+            "why": "Beef is a staple, so dearer meat can add a little to inflation and shrink what a fixed coupon buys."
+          }
+        ],
+        "sec": "bub",
+        "short": "Cattle quarantine",
+        "source": "Nile Post",
+        "url": "https://nilepost.co.ug/news/396524/fmd-quarantine-leaves-ntungamo-sub-county-with-shs4m-in-livestock-revenue-against-shs70m-target"
+      }
+    ]
+  },
   "generatedAt": "2027-01-02T06:20:00Z",
   "headlines": [
     {
