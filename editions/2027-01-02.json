@@ -1,0 +1,554 @@
+{
+  "bubbling": [
+    {
+      "bigScore": 3,
+      "category": "Economy",
+      "country": "Uganda",
+      "date": "2027-01-01",
+      "firstFlagged": "2026-12-16",
+      "headline": "EU deforestation rules now apply, and Uganda has mapped about 1.8 million coffee farms of about four million",
+      "id": "uganda-coffee-eudr",
+      "lat": 0.35,
+      "lon": 32.58,
+      "missed": "A coffee agency official concedes non-compliant exporters may have to seek other markets, and campaigners question how farmers' personal data gathered for registration will be protected.",
+      "momentum": [
+        {
+          "date": "2026-09-14",
+          "text": "Roadshow told 1.6m of 2.8m coffee farms mapped as of March; EU rules from 30 Dec"
+        },
+        {
+          "date": "2026-12-09",
+          "text": "Ministry: 1.65m of about 4m farms mapped, 40% of target; second phase deployed"
+        },
+        {
+          "date": "2026-12-17",
+          "text": "Deputy Speaker urges MPs to prepare farmers; ministry says $1.47bn a year at risk"
+        },
+        {
+          "date": "2026-12-23",
+          "text": "1.745m coffee plots mapped and 1.639m farmers registered; EU envoy says Uganda well placed"
+        },
+        {
+          "date": "2026-12-30",
+          "text": "EU deforestation rules now apply; Uganda's SYMOS traceability platform is nationwide"
+        },
+        {
+          "date": "2027-01-01",
+          "text": "UBC: about 1.8m farms of 1.66m farmers mapped; EU takes 60-70% of coffee exports"
+        }
+      ],
+      "obscurity": 4,
+      "place": "Kampala",
+      "region": "Africa",
+      "signal": "high",
+      "source": "Uganda Broadcasting Corporation",
+      "summary": "With EU deforestation rules in force for large and medium operators since 30 December, Uganda has mapped about 1.8 million coffee farms belonging to 1.66 million farmers, and aims to map two million more by the 2027 harvest. The EU buys 60-70% of Ugandan coffee, worth US$2.09 billion last year; the minister says trade need not stop while registration continues.",
+      "url": "https://ubc.go.ug/2027/01/01/uganda-maps-1-8-million-coffee-farms-as-eu-deforestation-rules-take-effect/",
+      "watchFor": "Whether EU importers turn away or discount Ugandan coffee lots in January, as the first shipments checked under the new rules arrive.",
+      "why": "Uganda supplies about 9% of the coffee entering the EU and Europe takes most of its exports, so hold-ups at EU borders could hit the country's biggest export and the smallholders who grow about 80% of it."
+    },
+    {
+      "bigScore": 3,
+      "category": "Environment",
+      "country": "Philippines",
+      "date": "2027-01-01",
+      "firstFlagged": "2026-12-24",
+      "headline": "Romblon's dead sea turtles pass 300, and the first toxin tests find saxitoxin but no proof of cause",
+      "id": "romblon-sea-turtle-deaths",
+      "lat": 12.48,
+      "lon": 122.51,
+      "missed": "The Supreme Court petition says turtles are also dying in Oriental Mindoro and Masbate, and drift modelling points to waters off Magdiwang and Burias Island rather than Romblon's own shores.",
+      "momentum": [
+        {
+          "date": "2026-12-21",
+          "text": "Romblon toll reaches 247 green, hawksbill and olive ridley turtles in 10 towns"
+        },
+        {
+          "date": "2026-12-24",
+          "text": "Biotoxin results in but lack turtle benchmarks; heavy-metal tests still pending"
+        },
+        {
+          "date": "2026-12-27",
+          "text": "Toll reaches 271; a second Senate resolution seeks an inquiry into the deaths"
+        },
+        {
+          "date": "2026-12-30",
+          "text": "Toll reaches 306 across 14 towns, 260 of them green turtles"
+        },
+        {
+          "date": "2026-12-31",
+          "text": "Saxitoxin found in 4 turtles, below lethal levels; cause still unproven"
+        },
+        {
+          "date": "2027-01-01",
+          "text": "Toll reaches 340 across 14 towns; Banton logs 11 dead turtles in one day"
+        }
+      ],
+      "obscurity": 3,
+      "place": "Magdiwang, Sibuyan Island",
+      "region": "Asia",
+      "signal": "high",
+      "source": "Bombo Radyo",
+      "summary": "Romblon's Task Force Pawikan counted 340 dead sea turtles across 14 towns by the evening of 1 January, most of them green turtles, with Magdiwang and Romblon town at 107 each; Banton alone logged 11 on 31 December. DENR's first toxicology results found biotoxins including saxitoxin in four turtles, but below lethal levels, so the cause is unproven; two Senate resolutions seek an inquiry.",
+      "url": "https://www.bomboradyo.com/umabot-na-sa-340-ang-patay-na-pawikan-sa-romblon-task-force-pawikan",
+      "watchFor": "DENR's results on more samples and its oceanographic backtracking, a Senate hearing date, or the Supreme Court's response to the writ of kalikasan petition.",
+      "why": "If tests tie the deaths to mining waste or a toxin in seagrass, it could implicate mining on Sibuyan and raise food-safety questions for fishing grounds shared by Romblon and Masbate."
+    },
+    {
+      "bigScore": 2,
+      "category": "Economy",
+      "country": "Kyrgyzstan",
+      "date": "2026-12-24",
+      "firstFlagged": "2026-12-05",
+      "headline": "Kyrgyzstan's central bank sells $265m, its most this year, taking 2026's som defence to $3.12bn",
+      "id": "kyrgyz-som-interventions",
+      "lat": 42.87,
+      "lon": 74.59,
+      "missed": "All 17 of this year's interventions were dollar sales, about $618m of them in December alone, yet the bank gives no reason beyond smoothing sharp swings.",
+      "momentum": [
+        {
+          "date": "2026-12-02",
+          "text": "National Bank sells $218m, one of its largest interventions of the year"
+        },
+        {
+          "date": "2026-12-03",
+          "text": "Data show reserves fell about $200m in October; 2026 sales near $2.5bn"
+        },
+        {
+          "date": "2026-12-10",
+          "text": "Som holds at 87.45 per dollar; 2026 sales total about $2.72bn, with no purchases"
+        },
+        {
+          "date": "2026-12-15",
+          "text": "16th intervention: $135m sold; 2026 total $2.85bn, 3.35 times 2025's"
+        },
+        {
+          "date": "2026-12-18",
+          "text": "17th intervention: $264.9m sold, the year's largest; 2026 total reaches $3.12bn"
+        },
+        {
+          "date": "2026-12-24",
+          "text": "Dollar shortage reports grow; National Bank says banks hold enough cash and non-cash FX"
+        }
+      ],
+      "obscurity": 4,
+      "place": "Bishkek",
+      "region": "Asia",
+      "signal": "high",
+      "source": "Economist.kg",
+      "summary": "Reports of dollar shortages on Kyrgyzstan's domestic market are growing more frequent, prompting the National Bank to insist commercial banks hold enough cash and non-cash dollars. It has sold $617.9m since 1 December, including a record $264.9m on 18 December, taking 2026's 17 interventions, all sales, to $3.12bn.",
+      "url": "https://economist.kg/dengi/2026/12/24/natsbank-prokommentiroval-soobshcheniia-o-nekhvatke-dollarov-v-kyrgyzstane/",
+      "watchFor": "Further large dollar sales in January, visible queues or rationing at exchange offices, or a sharp fall in the som.",
+      "why": "Selling on this scale steadily drains reserves; if the pressure behind it persists, it could end in a sharper adjustment of the som, which would ripple through a small, import-dependent economy."
+    },
+    {
+      "bigScore": 2,
+      "category": "Environment",
+      "country": "Zambia",
+      "date": "2026-12-25",
+      "firstFlagged": "2026-12-26",
+      "headline": "A Copperbelt tailings dam has failed twice this year, the latest breach sending mine waste towards the Kafue",
+      "id": "zambia-kitwe-tailings-collapse",
+      "lat": -12.8,
+      "lon": 28.21,
+      "missed": "Kitwe's water utility says its supply is safe only because the Chibuluma joins the Kafue downstream of its intakes, and the government has not said which substances were released.",
+      "momentum": [
+        {
+          "date": "2026-03-30",
+          "text": "Earlier partial collapse reported at the TD33C waste facility near Kitwe"
+        },
+        {
+          "date": "2026-12-17",
+          "text": "TD33C walls break; Chibuluma Stream samples come back brown and highly turbid"
+        },
+        {
+          "date": "2026-12-19",
+          "text": "Three ministers inspect; Krisos ordered to contain the spill at its own cost"
+        },
+        {
+          "date": "2026-12-21",
+          "text": "Joint statement warns against using stream water; Nkana Water says supply safe"
+        },
+        {
+          "date": "2026-12-25",
+          "text": "Heavy-metal results still unpublished; ministry gives no date for them"
+        }
+      ],
+      "obscurity": 4,
+      "place": "Kitwe, Copperbelt Province",
+      "region": "Africa",
+      "signal": "medium",
+      "source": "Mongabay",
+      "summary": "The walls of the TD33C waste facility near Kitwe, owned by Krisos Manufacturing, gave way on 17 December, turning the Chibuluma Stream, a Kafue tributary, brown and highly turbid. The government has told residents not to drink, cook with, bathe in or fish from the stream and ordered the firm to contain the spill at its own cost, but heavy-metal results have not been released.",
+      "url": "https://news.mongabay.com/short-article/2026/12/latest-mining-waste-spill-in-zambia-raises-concerns-over-environmental-oversight/",
+      "watchFor": "The heavy-metal test results the government has promised, or signs of contamination further down the Kafue.",
+      "why": "A 2025 acid spill into the Kafue from a Chinese-owned mine became an international story; if tests show toxic metals, this repeat failure at a dam that partly collapsed in March could reopen questions about how Copperbelt waste dams are overseen."
+    },
+    {
+      "bigScore": 2,
+      "category": "Politics",
+      "country": "Taiwan",
+      "date": "2026-12-28",
+      "firstFlagged": "2026-12-29",
+      "headline": "A 5-metre orange underwater drone marked with a Chinese defence firm's name washed up on Penghu",
+      "id": "penghu-underwater-drone",
+      "lat": 23.58,
+      "lon": 119.48,
+      "missed": "The name on the hull links it to Xi'an Tianhe Defense Technology, a publicly listed Chinese maker of reconnaissance and command systems; no major international outlet had reported the find in our searches.",
+      "momentum": [
+        {
+          "date": "2026-12-27",
+          "text": "Coast guard finds 5 m, one-tonne drone marked 'Tianhe Defense' on a Penghu shore"
+        },
+        {
+          "date": "2026-12-28",
+          "text": "Security units notified; defence analyst says such drones chart the seabed"
+        }
+      ],
+      "obscurity": 4,
+      "place": "Yuwengdao, Penghu County",
+      "region": "Asia",
+      "signal": "medium",
+      "source": "Liberty Times",
+      "summary": "A coast guard patrol found a streamlined orange vehicle about 5 m long and 1 m wide by a pier near the Yuwengdao Visitor Center on 27 December, marked in simplified Chinese with the name of Xi'an Tianhe Defense. National security units were notified and it is being taken away for examination; a defence analyst told the Liberty Times it carried measuring gear but no weapons and was most likely mapping the seabed.",
+      "url": "https://news.ltn.com.tw/news/politics/paper/1783898",
+      "watchFor": "The result of the examination in Taipei, or an official statement on whether the vehicle is military or a survey drone.",
+      "why": "If examination confirms a Chinese military or survey drone, it could become evidence of undersea activity around Taiwan's frontline islands just as Taipei and Washington protest Chinese maritime operations east of Taiwan."
+    },
+    {
+      "bigScore": 1,
+      "category": "Politics",
+      "country": "Chile",
+      "date": "2026-12-27",
+      "firstFlagged": "2026-12-30",
+      "headline": "Chile protests an Argentine gendarme patrol on an undrawn stretch of the Southern Patagonian Ice Field",
+      "id": "chile-argentina-hielo-sur",
+      "lat": -49.3,
+      "lon": -73.25,
+      "missed": "Chile's Senate has scheduled a secret session on the incursions for 4 January, and Carabineros have set up a temporary post at Paso Marconi to watch the area.",
+      "momentum": [
+        {
+          "date": "2026-12-09",
+          "text": "Chile confirms a complaint over Argentine-Italian army exercises in the zone"
+        },
+        {
+          "date": "2026-12-14",
+          "text": "Argentine gendarmes end a four-day patrol of Circo de los Altares"
+        },
+        {
+          "date": "2026-12-24",
+          "text": "Chile sends a diplomatic note; Senate sets a secret session for 4 January"
+        },
+        {
+          "date": "2026-12-27",
+          "text": "Foreign minister briefs MPs in secret; Carabineros open a summer post at Paso Marconi"
+        }
+      ],
+      "obscurity": 4,
+      "place": "Circo de los Altares, Southern Patagonian Ice Field",
+      "region": "Americas",
+      "signal": "medium",
+      "source": "La Prensa Austral",
+      "summary": "A mountain unit of Argentina's Gendarmería patrolled Circo de los Altares from 11 to 14 December, in a sector of the ice field where the 1998 treaty left the border to be drawn later, and posted photos online. Chile sent a diplomatic note saying the treaty and practice require advance notice, after an earlier December complaint over Argentine-Italian army exercises in the same zone.",
+      "url": "https://laprensaaustral.cl/2026/12/27/chile-envia-otra-nota-diplomatica-a-argentina-por-patrullaje-de-gendarmeria-en-campo-de-hielo-sur/",
+      "watchFor": "The Chilean Senate's secret session on 4 January, or any public reply from Argentina's government.",
+      "why": "Repeated incidents in the undrawn Fitz Roy to Cerro Murallón sector could harden into a wider sovereignty row between the neighbours, already at odds over the Strait of Magellan and a planned Punta Arenas to Falklands shipping route."
+    }
+  ],
+  "date": "2027-01-02",
+  "generatedAt": "2027-01-02T06:20:00Z",
+  "headlines": [
+    {
+      "category": "Conflict",
+      "country": "Iran",
+      "coveredBy": [
+        "Al Jazeera",
+        "CNN",
+        "New York Times"
+      ],
+      "date": "2027-01-02",
+      "headline": "US and Israel strike Iran again, aiming at its supreme leader; Iran fires missiles at Israel and the Gulf",
+      "id": "iran-strikes-resume",
+      "lat": 35.69,
+      "lon": 51.39,
+      "missed": "Interception debris fell on a building in Dubai's Nad Al Sheba district, killing an Indian national and injuring two others, as Kuwait, Qatar and Bahrain also fired air defences.",
+      "place": "Tehran",
+      "region": "Middle East",
+      "source": "Al Jazeera",
+      "summary": "The US and Israel launched fresh strikes on Iran early on 2 January, with blasts reported in 11 cities including Tehran, Mashhad and Qom; Trump put the chance that Mojtaba Khamenei and the IRGC chief were killed at '50-50, maybe 70-30', and Iranian media confirmed adviser Saeed Jalili's death. Iran fired missiles at Israel, where 40 people were treated for injuries, and across the region, with Saudi Arabia downing five aimed at al-Kharj and Jordan seven.",
+      "url": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far"
+    },
+    {
+      "category": "Conflict",
+      "country": "Cuba",
+      "coveredBy": [
+        "Al Jazeera",
+        "AP"
+      ],
+      "date": "2026-12-31",
+      "headline": "Cuba cuts ties with Washington after US jets bomb a naval site in Havana's port, the gravest since 1961",
+      "id": "us-strike-cuba-havana",
+      "lat": 23.13,
+      "lon": -82.35,
+      "missed": "Homes about 200 m from the targets had windows and roofs smashed, and Foreign Minister Bruno Rodríguez says the strike endangered roughly 6,000 people living nearby.",
+      "place": "Port of Havana",
+      "region": "Americas",
+      "source": "Al Jazeera",
+      "summary": "US F-35s dropped 32 bombs on a naval facility in Havana's port before dawn on 28 December, with Trump claiming without evidence that it held offensive drones and missiles; Cuba, which reports one person wounded, broke off diplomatic relations. On 31 December Deputy Foreign Minister Carlos Fernández de Cossío said talks with the US were still possible, as Cuba's military stepped up its presence in the capital.",
+      "url": "https://aljazeera.com/news/2026/12/28/us-launches-strike-on-cuba-what-we-know"
+    },
+    {
+      "category": "Conflict",
+      "country": "Ukraine",
+      "coveredBy": [
+        "AFP",
+        "Al Jazeera",
+        "AP",
+        "Reuters"
+      ],
+      "date": "2027-01-01",
+      "headline": "Russia-Ukraine New Year truce ends with missile alerts; a third two-day pause is set for 5 to 7 January",
+      "id": "ukraine-truce-ends",
+      "lat": 50.45,
+      "lon": 30.52,
+      "missed": "US European Command, which is monitoring the truces, said it recorded no long-range strikes by either side, only continuing clashes along the line of contact.",
+      "place": "Kyiv",
+      "region": "Europe",
+      "source": "AFP",
+      "summary": "The 48-hour truce expired at 23:01 on 1 January, with a ballistic missile warning over Chernihiv region and drones over Kharkiv minutes later; Ukraine says six civilians were killed and 15 injured during the pause. Kyiv counts 5,726 Russian violations and Moscow 4,007 Ukrainian ones, and another truce is planned for Orthodox Christmas.",
+      "url": "https://www.newarab.com/news/russia-ukraine-new-year-truce-appears-hold"
+    },
+    {
+      "category": "Disaster",
+      "country": "India",
+      "coveredBy": [
+        "Al Jazeera",
+        "Reuters",
+        "AP"
+      ],
+      "date": "2026-12-31",
+      "headline": "Kashmir avalanche toll reaches 72, and an inquiry targets protective works refused at the buried village",
+      "id": "kashmir-gurez-avalanche",
+      "lat": 34.6,
+      "lon": 75,
+      "missed": "Omar Abdullah has ordered an inquiry after forest officials refused clearance in October for avalanche-protection pit plates at Gund Gul Sheikh; the district forest officer has been moved.",
+      "place": "Gund Gul Sheikh, Tulail valley, Gurez",
+      "region": "Asia",
+      "source": "Al Jazeera",
+      "summary": "Police say 72 bodies have been recovered from avalanches in the Gurez and Tulail areas of Bandipora, 47 of them in Gund Gul Sheikh, with 10 people still missing and 120 civilians evacuated. A second avalanche on 28 December killed 13 in Abdulahan, a village on the Line of Control.",
+      "url": "https://www.aljazeera.com/news/2026/12/31/heaviest-snowfall-in-decades-kills-at-least-25-people-in-kashmir"
+    },
+    {
+      "category": "Economy",
+      "country": "United States",
+      "coveredBy": [
+        "Reuters",
+        "Bloomberg",
+        "Al Jazeera"
+      ],
+      "date": "2026-12-31",
+      "headline": "US raises its tariff on Canadian cars and core car parts to 35% as the trade row with Ottawa deepens",
+      "id": "us-canada-auto-tariff-35",
+      "lat": 38.9,
+      "lon": -77.04,
+      "missed": "Overshadowed by the car news, a separate 15% US tariff on refined copper imports begins on 1 January and is set to double to 30% from January 2028.",
+      "place": "Washington",
+      "region": "Americas",
+      "source": "Reuters",
+      "summary": "Trump signed a proclamation on 31 December lifting the tariff on Canadian passenger vehicles and core car parts from 25% to 35%, taking effect within a week of a Federal Register notice; goods that qualify under USMCA pay only on their non-US content. Prime Minister Mark Carney called the move entirely unjustified and a breach of US trade obligations, and said Canada would act if it is implemented.",
+      "url": "https://www.investing.com/news/economy-news/us-raises-tariff-on-canadian-passenger-vehicles-to-35-from-25-5109303"
+    },
+    {
+      "category": "Conflict",
+      "country": "Pakistan",
+      "coveredBy": [
+        "AFP",
+        "Al Jazeera"
+      ],
+      "date": "2026-12-31",
+      "headline": "Militants using armed drones kill 18 Pakistani soldiers at a Balochistan post on the Afghan border",
+      "id": "pakistan-noshki-border-attack",
+      "lat": 29.7,
+      "lon": 66,
+      "missed": "The army's year-end figures, released the same day, count 1,408 people killed by terrorism in Pakistan in 2026 and 77,610 counterterrorism operations, with militant deaths up 85% on 2025.",
+      "place": "Ani, north of Noshki, Balochistan",
+      "region": "Asia",
+      "source": "AFP",
+      "summary": "Pakistan's military says fighters using armed quadcopters attacked a post guarding the Afghan border at Ani, north of Noshki, killing 18 soldiers, and that 23 attackers died in that fighting and earlier raids; the Baloch Liberation Army said it hit two positions. Five more soldiers were killed in South Waziristan, where the army says it killed 22 Pakistan Taliban fighters over 72 hours.",
+      "url": "https://www.aljazeera.com/news/2026/12/31/pakistan-says-23-soldiers-45-fighters-killed-in-two-provinces"
+    },
+    {
+      "category": "Disaster",
+      "country": "Turkey",
+      "coveredBy": [
+        "AFP",
+        "AP",
+        "Al Jazeera"
+      ],
+      "date": "2026-12-31",
+      "headline": "A New Year tour bus bound for Tbilisi skidded off an icy road in eastern Turkey, killing 23",
+      "id": "turkey-erzurum-bus-crash",
+      "lat": 40.3,
+      "lon": 41.55,
+      "missed": "Turkish outlets report that the tour company's owner, Ahmet Aslan, was among the dead, that his bus was one of seven in the convoy, and that a three-expert panel will examine the crash.",
+      "place": "Tortum, Erzurum province",
+      "region": "Middle East",
+      "source": "AFP",
+      "summary": "A coach carrying tourists from Diyarbakır to Tbilisi for New Year left the icy Erzurum-Tortum highway in the early hours of 31 December and fell about 50 m, killing 23 and injuring 25. Prosecutors have opened an investigation, and survivors allege the coach was speeding.",
+      "url": "https://www.arabnews.com/middle-east/23-dead-as-tour-bus-plunges-off-road-in-eastern-turkiye-3018369"
+    }
+  ],
+  "note": "Strikes on Iran resumed as the year turned. Far from the war: a Taipei mountain held a rainbow for nine and a half hours, and Arctic gas tankers circle off Norway, shut out of Europe.",
+  "stories": [
+    {
+      "category": "Science",
+      "country": "Taiwan",
+      "date": "2027-01-01",
+      "headline": "A rainbow over Taipei's Yangmingshan lasted nine hours and 32 minutes, beating the same team's world record",
+      "id": "yangmingshan-rainbow-record",
+      "lat": 25.16,
+      "lead": true,
+      "lon": 121.55,
+      "missed": "Chou says Yangmingshan's moderate seasonal winds and hilly terrain hold just enough moisture for long rainbows, making October to January the mountain's rainbow season.",
+      "obscurity": 4,
+      "place": "Yangmingshan, Taipei",
+      "region": "Asia",
+      "source": "Taipei Times",
+      "summary": "A Chinese Culture University team led by atmospheric scientist Chou Kun-hsuan watched a rainbow on Yangmingshan from 7:06am to 4:38pm on 12 December, with some interruptions. The same team's 8-hour-58-minute rainbow of November 2017 is the Guinness record; the university has not said whether it will seek recognition for the new one.",
+      "url": "https://www.taipeitimes.com/News/taiwan/archives/2027/01/01/2003870445",
+      "why": "A rainbow usually lasts minutes, so one that outlasts a working day shows how a mountain's steady winds and moisture can turn a fleeting optical trick into a fixture."
+    },
+    {
+      "category": "Places",
+      "country": "Norway",
+      "date": "2026-12-29",
+      "headline": "Six Arctic LNG tankers are circling off Norway's northern coast as Europe shuts its door to Russian gas",
+      "id": "arctic-lng-carriers-circling",
+      "lat": 70.37,
+      "lon": 31.11,
+      "missed": "None of the six ships is on any sanctions list; one, the Rudolf Samoylovich, even made a port call at Honningsvåg in Norway on 29 December while waiting.",
+      "obscurity": 4,
+      "place": "Barents Sea, off Vardø",
+      "region": "Europe",
+      "source": "The Barents Observer",
+      "summary": "Ice-class carriers normally serving Russia's Yamal LNG plant are loitering in the Barents and Norwegian seas; the Hong Kong-flagged Wen Cheng has been there since 5 December and twice visited waters off Vardø. The EU market closed to Russian LNG on 1 January, a serious problem for Novatek, which has sold most of its LNG to Europe.",
+      "url": "https://www.thebarentsobserver.com/news/lng-carriers-zigzagging-off-norways-arctic-coast/464698",
+      "why": "Giant tankers zigzagging aimlessly at the edge of the Arctic are what a sanctions regime looks like from the shore."
+    },
+    {
+      "category": "Culture",
+      "country": "Russia",
+      "date": "2026-12-28",
+      "headline": "Russia's 'Special Forces Father Frost' wears body armour and lets kindergarteners strip a Kalashnikov",
+      "id": "special-forces-father-frost",
+      "lat": 61.62,
+      "lon": 50.77,
+      "missed": "The stunts sit inside a wider shift: military training's share of teaching time has risen from 20% to 50% in two years, with new defence textbooks due in every school by September 2027.",
+      "obscurity": 4,
+      "place": "Vylgort, Komi Republic",
+      "region": "Europe",
+      "source": "The Barents Observer",
+      "summary": "Each New Year, Russia's National Guard sends a helmeted Father Frost to kindergartens and schools, where officers show children weapons and drones and stage mock raids to 'rescue' him. In Komi, cadets and a SOBR unit freed a kidnapped Father Frost and children assembled a Kalashnikov; in Orenburg he arrived at a care home in an armoured vehicle.",
+      "url": "https://www.thebarentsobserver.com/news/russias-santa-claus-comes-armed/464566",
+      "why": "Even Russia's gentlest winter tradition has been drafted into the militarisation of childhood."
+    },
+    {
+      "category": "Mishaps",
+      "country": "Canada",
+      "date": "2026-12-31",
+      "headline": "Iqaluit's curling rink will stay shut for 2027; in 2024 its ice melted when it became a sitcom studio",
+      "id": "iqaluit-curling-closed-2027",
+      "lat": 63.75,
+      "lon": -68.52,
+      "missed": "Installing the part in January leaves too little time to make the ice, plan programmes and line up volunteers, so the club has set no reopening date at all.",
+      "obscurity": 5,
+      "place": "Iqaluit, Nunavut",
+      "region": "Americas",
+      "source": "Nunatsiaq News",
+      "summary": "The Iqaluit Curling Club says it will not open in 2027 because a replacement part for its ice plant has been delayed, with installation only expected in January. Curlers in Nunavut's capital also lost 2024, when the rink was used as a temporary television studio for the sitcom North of North and the ice melted.",
+      "url": "https://nunatsiaq.com/stories/article/iqaluit-curling-club-closed-for-2027/",
+      "why": "In the Arctic, where lakes freeze for months, a whole sport can still hinge on one part for an ice machine."
+    },
+    {
+      "category": "Places",
+      "country": "Comoros",
+      "date": "2027-01-01",
+      "headline": "On Anjouan, where 49 rivers have shrunk to about 10, farmers choose from 112 tree species to replant",
+      "id": "comoros-farmers-pick-trees",
+      "lat": -12.21,
+      "lon": 44.43,
+      "missed": "Anjouan had 49 permanent rivers in the 1950s and about 10 by the 2010s, and Comoros lost more than 28% of its forest between 1990 and 2020.",
+      "obscurity": 4,
+      "place": "Ngandzale, Anjouan",
+      "region": "Africa",
+      "source": "Mongabay",
+      "summary": "Comorian nonprofit Dahari lets farmer groups pick from about 112 species each spring, each chosen for a problem such as erosion, a drying watershed or food; more than 6,000 farmers have planted about 388,000 trees. About 80% of 2025's saplings survived their first six months, against a typical 70%.",
+      "url": "https://news.mongabay.com/2027/01/in-the-comoros-reforestation-takes-root-when-farmers-pick-the-trees/",
+      "why": "Earlier projects paid people to plant on land others farmed, and those trees were neglected or pulled up; handing farmers the choice is what made them live."
+    },
+    {
+      "category": "Culture",
+      "country": "United States",
+      "date": "2026-12-30",
+      "headline": "Georgia towns ring in 2027 by lowering a top-hatted buzzard, a stuffed possum and a giant gnat",
+      "id": "georgia-buzzard-possum-drops",
+      "lat": 32.46,
+      "lon": -83.73,
+      "missed": "Perry's buzzard began as a town joke about real vultures that roosted on its water towers, and USA Today's 10Best ranked the drop ninth in 2026.",
+      "obscurity": 3,
+      "place": "Perry, Georgia",
+      "region": "Americas",
+      "source": "WSB-TV",
+      "summary": "Perry lowers Bob, a seven-foot buzzard in a top hat and bow tie; Tallapoosa, once called Possum Snout, drops a stuffed possum named Spence in a lit ball; Tifton has its Gnat Drop and Brunswick a giant shrimp. Atlanta replaced its peach with one made of illuminated drones.",
+      "url": "https://www.wsbtv.com/news/georgia/georgia-towns-ring-2027-by-dropping-possums-buzzards-even-gnats/VJPVUCXTIFFDFHY6PJKTNF5UKQ/",
+      "why": "Small towns have turned Times Square's ball into a local boast, each choosing the creature or crop that best tells its story."
+    },
+    {
+      "category": "Places",
+      "country": "Australia",
+      "date": "2026-12-31",
+      "headline": "Tasmania grows about 40% of the world's legal poppies, and thieves took 10 tennis courts' worth from one crop",
+      "id": "tasmania-poppy-warning",
+      "lat": -41.18,
+      "lon": 145.9,
+      "missed": "Campaigners stress that with these poppies any dose is a toxic one, which is why the state is targeting the old idea of poppy tea as a harmless high.",
+      "obscurity": 3,
+      "place": "North-west Tasmania",
+      "region": "Oceania",
+      "source": "ABC News (Australia)",
+      "summary": "A new 'Not Your Average Poppy' campaign by the Tasmanian government, growers and drug educators warns that the state's pharmaceutical poppies are highly toxic if eaten or brewed into tea. In January 2026 police reported about 2,500 square metres stripped from a single field.",
+      "url": "https://www.abc.net.au/news/2026-12-31/beware-lethal-danger-of-tasmanian-poppy/107546262",
+      "why": "The pretty fields behind much of the world's legal painkiller supply sit beside ordinary country roads, with little but warning signs between them and the public."
+    },
+    {
+      "category": "History",
+      "country": "Taiwan",
+      "date": "2027-01-01",
+      "headline": "Taiwan must answer a petition to finally bury the Chiangs, whose 'temporary' tombs awaited a return to China",
+      "id": "chiang-temporary-mausoleums",
+      "lat": 24.84,
+      "lon": 121.29,
+      "missed": "The Chiangs wanted to be buried in China once it was recovered from communist rule, which is why their resting places were never made permanent.",
+      "obscurity": 4,
+      "place": "Cihu, Taoyuan",
+      "region": "Asia",
+      "source": "Taipei Times",
+      "summary": "A proposal to end the indefinite temporary interment of Chiang Kai-shek and Chiang Ching-kuo at mausoleums in Cihu and Dasi, negotiate cremation and burial with the family and return the land to the public passed 5,000 endorsements. The interior ministry, consulting defence officials, must respond by 22 February.",
+      "url": "https://www.taipeitimes.com/News/taiwan/archives/2027/01/01/2003870441",
+      "why": "Two of Taiwan's founding strongmen still lie in tombs meant as a stopover, a physical reminder of a homecoming that never came."
+    }
+  ],
+  "track": {
+    "avgLeadDays": 3,
+    "flagged": 19,
+    "mainstream": 1,
+    "promoted": [
+      {
+        "date": "2026-12-21",
+        "flagged": "2026-12-18",
+        "id": "chile-los-bronces-spill"
+      }
+    ],
+    "since": "2026-12-06"
+  }
+}

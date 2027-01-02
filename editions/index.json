@@ -1,6 +1,14 @@
 {
   "editions": [
     {
+      "date": "2027-01-02",
+      "count": 8,
+      "bubbling": 6,
+      "headlines": 7,
+      "updated": "2027-01-02T06:20:00Z",
+      "lead": "A rainbow over Taipei's Yangmingshan lasted nine hours and 32 minutes, beating the same team's world record"
+    },
+    {
       "date": "2027-01-01",
       "count": 8,
       "bubbling": 6,
@@ -258,5 +266,5 @@
       "lead": "An entire island in Kiribati was told to pack up within 24 hours"
     }
   ],
-  "updated": "2027-01-01T18:16:07Z"
+  "updated": "2027-01-02T06:16:13Z"
 }
